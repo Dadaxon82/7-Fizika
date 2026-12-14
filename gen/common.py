@@ -11,14 +11,15 @@ NAV = [
     ("index.html#mavzular", "Mavzular"),
     ("index.html#laboratoriya", "Laboratoriya"),
     ("index.html#reja", "Yillik reja"),
+    ("nazorat.html", "BSB va CHSB"),
     ("standartlar.html", "Xalqaro standartlar"),
     ("index.html#muallif", "Muallif"),
 ]
 
 # Asosiy adabiyotlar (milliy darslik va xalqaro maktab darsliklari)
 BASE_LIT = {
-    1: "Habibullayev P., Boydedayev A., Bahromov A., Yuldasheva M. Fizika. 7-sinf uchun darslik. — Toshkent: O‘zbekiston milliy ensiklopediyasi.",
-    2: "O‘zbekiston Respublikasi umumiy o‘rta ta’lim: Fizika fanidan o‘quv dasturi (7-sinf). — Respublika ta’lim markazi.",
+    1: "Fizika. Umumiy o‘rta ta’lim maktablarining 7-sinfi uchun darslik. — Toshkent.",
+    2: "Fizika fanidan 7-sinf taqvim-mavzu rejasi (2026–2027 o‘quv yili, haftasiga 2 soat, 68 soat).",
 }
 INTL = {
     "cam": "Cambridge Lower Secondary Science Curriculum Framework (0893), Physics strand, Stages 7–9. — Cambridge Assessment International Education, 2018.",
