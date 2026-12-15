@@ -15,7 +15,7 @@ F7-B02-M01,mavzu,2,2.1,Tezlik,Darslik,34,bajarildi,mavzu-2-1.html
 F7-B02-M01-R1,reja bandi (3D: harakat),2,2.1,Nurli darchalar orasida tezlik,—,34,bajarildi,mavzu-2-1.html#F7-B02-M01-R1
 F7-B02-M01-R2,reja bandi (3D: harakat),2,2.1,O‘rtacha tezlik va tezlik o‘zgarishi,—,34,bajarildi,mavzu-2-1.html#F7-B02-M01-R2
 F7-B02-M01-R3,reja bandi (3D: harakat),2,2.1,Yo‘l va vaqtni hisoblash,—,34,bajarildi,mavzu-2-1.html#F7-B02-M01-R3
-F7-B02-M02,mavzu,2,2.2,Yo‘lning vaqtga bog‘liqlik grafiklari,Darslik,39,bajarildi,mavzu-2-2.html
+F7-B02-M02,mavzu,2,2.2,Masofa-vaqt grafiklari,Darslik,39,bajarildi,mavzu-2-2.html
 F7-B02-M02-R1,reja bandi (3D: harakat),2,2.2,Grafik chiziladi,—,39,bajarildi,mavzu-2-2.html#F7-B02-M02-R1
 F7-B02-M02-R2,reja bandi (3D: harakat),2,2.2,Tezlashish va sekinlashish grafigi,—,39,bajarildi,mavzu-2-2.html#F7-B02-M02-R2
 F7-B02-M02-R3,reja bandi (3D: harakat),2,2.2,Qiyalikdan tezlikni topish,—,39,bajarildi,mavzu-2-2.html#F7-B02-M02-R3
@@ -47,7 +47,7 @@ F7-B03-M05,mavzu,3,3.5,Impuls,Darslik,73,bajarildi,mavzu-3-5.html
 F7-B03-M05-R1,reja bandi (3D: impuls),3,3.5,Yopishib qoluvchi to‘qnashuv,—,73,bajarildi,mavzu-3-5.html#F7-B03-M05-R1
 F7-B03-M05-R2,reja bandi (3D: impuls),3,3.5,Elastik to‘qnashuv,—,73,bajarildi,mavzu-3-5.html#F7-B03-M05-R2
 F7-B03-M05-R3,reja bandi (3D: impuls),3,3.5,Kuch impulsi va xavfsizlik,—,73,bajarildi,mavzu-3-5.html#F7-B03-M05-R3
-F7-B03-M06,mavzu,3,3.6,Skalyar va vektor kattaliklar,Darslik,78,bajarildi,mavzu-3-6.html
+F7-B03-M06,mavzu,3,3.6,Skalyar va vektor kattaliklar haqida ma’lumot,Darslik,78,bajarildi,mavzu-3-6.html
 F7-B03-M06-R1,reja bandi (3D: vektor),3,3.6,Ikki kuchni qo‘shish,—,78,bajarildi,mavzu-3-6.html#F7-B03-M06-R1
 F7-B03-M06-R2,reja bandi (3D: vektor),3,3.6,Natijaviy vektor yo‘nalishi,—,78,bajarildi,mavzu-3-6.html#F7-B03-M06-R2
 F7-B03-M06-R3,reja bandi (3D: vektor),3,3.6,Skalyarmi yoki vektormi?,—,78,bajarildi,mavzu-3-6.html#F7-B03-M06-R3
@@ -83,7 +83,7 @@ F7-B05-M05,mavzu,5,5.5,Bosimni hisoblash,Darslik,115,bajarildi,mavzu-5-5.html
 F7-B05-M05-R1,reja bandi (3D: bosim),5,5.5,Qattiq jism bosimini hisoblash,—,115,bajarildi,mavzu-5-5.html#F7-B05-M05-R1
 F7-B05-M05-R2,reja bandi (3D: bosim),5,5.5,ρgh formulasi,—,115,bajarildi,mavzu-5-5.html#F7-B05-M05-R2
 F7-B05-M05-R3,reja bandi (3D: bosim),5,5.5,Atmosfera qalinligini baholash,—,115,bajarildi,mavzu-5-5.html#F7-B05-M05-R3
-F7-B06-M01,mavzu,6,6.1,Energiya turlari va zaxiralari,Darslik,126,bajarildi,mavzu-6-1.html
+F7-B06-M01,mavzu,6,6.1,Energiyaning turlari,Darslik,126,bajarildi,mavzu-6-1.html
 F7-B06-M01-R1,reja bandi (3D: energiya),6,6.1,Balandlik — zaxira,—,126,bajarildi,mavzu-6-1.html#F7-B06-M01-R1
 F7-B06-M01-R2,reja bandi (3D: energiya),6,6.1,Harakat — zaxira,—,126,bajarildi,mavzu-6-1.html#F7-B06-M01-R2
 F7-B06-M01-R3,reja bandi (3D: energiya),6,6.1,Issiqlik — isrof zaxirasi,—,126,bajarildi,mavzu-6-1.html#F7-B06-M01-R3
@@ -91,15 +91,15 @@ F7-B06-M02,mavzu,6,6.2,Energiyani uzatish,Darslik,130,bajarildi,mavzu-6-2.html
 F7-B06-M02-R1,reja bandi (3D: energiya),6,6.2,Sankey: kirish = chiqish,—,130,bajarildi,mavzu-6-2.html#F7-B06-M02-R1
 F7-B06-M02-R2,reja bandi (3D: energiya),6,6.2,Chiroqdagi o‘tish,—,130,bajarildi,mavzu-6-2.html#F7-B06-M02-R2
 F7-B06-M02-R3,reja bandi (3D: energiya),6,6.2,Moylashning foydasi,—,130,bajarildi,mavzu-6-2.html#F7-B06-M02-R3
-F7-B06-M03,mavzu,6,6.3,Energiyaning saqlanish qonuni va FIK,Darslik,133,bajarildi,mavzu-6-3.html
+F7-B06-M03,mavzu,6,6.3,Energiyaning saqlanish qonuni,Darslik,133,bajarildi,mavzu-6-3.html
 F7-B06-M03-R1,reja bandi (3D: energiya),6,6.3,FIKni o‘lchash,—,133,bajarildi,mavzu-6-3.html#F7-B06-M03-R1
 F7-B06-M03-R2,reja bandi (3D: energiya),6,6.3,Ikki lampa,—,133,bajarildi,mavzu-6-3.html#F7-B06-M03-R2
 F7-B06-M03-R3,reja bandi (3D: energiya),6,6.3,Zanjir bo‘ylab FIK,—,133,bajarildi,mavzu-6-3.html#F7-B06-M03-R3
-F7-B06-M04,mavzu,6,6.4,Kinetik va potensial energiyani hisoblash,Darslik,139,bajarildi,mavzu-6-4.html
+F7-B06-M04,mavzu,6,6.4,Energiyani hisoblash,Darslik,139,bajarildi,mavzu-6-4.html
 F7-B06-M04-R1,reja bandi (3D: energiya),6,6.4,Tezlik balandlikka qanday bog‘liq?,—,139,bajarildi,mavzu-6-4.html#F7-B06-M04-R1
 F7-B06-M04-R2,reja bandi (3D: energiya),6,6.4,Tezlik kvadrati,—,139,bajarildi,mavzu-6-4.html#F7-B06-M04-R2
 F7-B06-M04-R3,reja bandi (3D: energiya),6,6.4,Yuqoriga otilgan to‘p,—,139,bajarildi,mavzu-6-4.html#F7-B06-M04-R3
-F7-B07-M01,mavzu,7,7.1,Biz foydalanayotgan energiya manbalari,Darslik,151,bajarildi,mavzu-7-1.html
+F7-B07-M01,mavzu,7,7.1,Biz foydalanadigan energiya,Darslik,151,bajarildi,mavzu-7-1.html
 F7-B07-M01-R1,reja bandi (3D: energiya),7,7.1,Gidroelektr stansiya: suvning g.p.e.si,—,151,bajarildi,mavzu-7-1.html#F7-B07-M01-R1
 F7-B07-M01-R2,reja bandi (3D: energiya),7,7.1,Talabga moslashish,—,151,bajarildi,mavzu-7-1.html#F7-B07-M01-R2
 F7-B07-M01-R3,reja bandi (3D: quyosh),7,7.1,Zich va siyrak manbalar,—,151,bajarildi,mavzu-7-1.html#F7-B07-M01-R3

@@ -1,11 +1,11 @@
 """7-BOB. Energiya manbalari (darslik 150–169-betlar; mashq kitobi 79–86-betlar)."""
 from kitob import R, T, Y, S, Q, LAB
 
-BOB = dict(n=7, title="Energiya manbalari", bet=(150, 169), wb=(79, 86),
+BOB = dict(n=7, title="Energiya resurslari", bet=(150, 169), wb=(79, 86),
            intro="Qayta tiklanadigan va tiklanmaydigan manbalar, elektr energiyasini ishlab chiqarish, Quyosh — energiyaning asosiy manbai, yadro bo‘linishi va termoyadro sintezi.")
 
 TOPICS = [
-T("7.1", "Biz foydalanayotgan energiya manbalari", 151, "7.1–7.2-mashqlar (79–83-betlar)",
+T("7.1", "Biz foydalanadigan energiya", 151, "7.1–7.2-mashqlar (79–83-betlar)",
   "Oyda baza qurilsa, unda ko‘mir yoki neft bo‘lmaydi. Elektr energiyasini nimadan olamiz?",
   ["energiya manbalarini qayta tiklanadigan va tiklanmaydiganlarga ajrataman;",
    "issiqlik, gidro, shamol, atom elektr stansiyalarida energiya qanday o‘zgarishini tushuntiraman;",

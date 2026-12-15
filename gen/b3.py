@@ -220,7 +220,7 @@ T("3.5", "Impuls", 73, "3.8-mashq (45–49-betlar)",
    ("Tashqi kuch bo‘lmasa, to‘qnashuvda:", ["umumiy impuls saqlanadi", "har bir jism impulsi saqlanadi", "tezliklar yig‘indisi saqlanadi", "impuls ikki marta ortadi"], 0, "Saqlanish qonuni.")],
   "Mashq kitobi 3.8-mashq. Loyiha: tuxumni 2 m balandlikdan sindirmay tushiradigan «xavfsizlik qutisi» yasang."),
 
-T("3.6", "Skalyar va vektor kattaliklar", 78, "3.9-mashq (49–53-betlar)",
+T("3.6", "Skalyar va vektor kattaliklar haqida ma’lumot", 78, "3.9-mashq (49–53-betlar)",
   "Daryoni to‘g‘ri kesib o‘tmoqchisiz, lekin oqim sizni chetga suradi. Aslida qaysi tomonga, qanday tezlikda suzasiz?",
   ["skalyar va vektor kattaliklarni ajrataman;",
    "bir chiziqda va to‘g‘ri burchak ostida yo‘nalgan vektorlarni qo‘shaman: masshtabli chizma va Pifagor teoremasi bilan;",
