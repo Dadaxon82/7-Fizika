@@ -126,3 +126,8 @@ a.btn.primary { background:linear-gradient(135deg,#2563eb,#06b6d4); color:#fff; 
   #sinab .v3-read { grid-area:read; } #sinab .v3-bar { grid-area:bar; margin:0; } #sinab .v3-graph { grid-area:graph; }
   #sinab .v3-inset { grid-area:inset; } #sinab .v3-status { grid-area:status; margin:0; }
 }
+/* mavzu sahifasidagi interaktiv 3D model (iframe) */
+.m3d-wrap { position:relative; border-radius:16px; overflow:hidden; border:1px solid var(--line); background:#050a18; }
+.m3d { display:block; width:100%; height:min(80vh,660px); border:0; }
+.m3d-bar { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin-top:.7rem; }
+@media (max-width:760px){ .m3d { height:1250px; } }
