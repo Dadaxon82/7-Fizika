@@ -1,0 +1,322 @@
+﻿ID,Turi,Bob,Mavzu,Nomi,Manba,Bet,Holat,Sahifa
+F7-B01-M01,mavzu,1,1.1,Uzunlik va hajmni o‘lchash,Darslik,14,bajarildi,mavzu-1-1.html
+F7-B01-M01-R1,reja bandi (3D: olchash),1,1.1,Chizg‘ich bilan sim uzunligi,—,14,bajarildi,mavzu-1-1.html#F7-B01-M01-R1
+F7-B01-M01-R2,reja bandi (3D: olchash),1,1.1,Menzurkada suyuqlik hajmi,—,14,bajarildi,mavzu-1-1.html#F7-B01-M01-R2
+F7-B01-M01-R3,reja bandi (3D: olchash),1,1.1,Siqib chiqarish usuli,—,14,bajarildi,mavzu-1-1.html#F7-B01-M01-R3
+F7-B01-M02,mavzu,1,1.2,Zichlik,Darslik,17,bajarildi,mavzu-1-2.html
+F7-B01-M02-R1,reja bandi (3D: zichlik),1,1.2,Tarozi va chizg‘ich bilan zichlik,—,17,bajarildi,mavzu-1-2.html#F7-B01-M02-R1
+F7-B01-M02-R2,reja bandi (3D: zichlik),1,1.2,Suzadimi yoki cho‘kadimi?,—,17,bajarildi,mavzu-1-2.html#F7-B01-M02-R2
+F7-B01-M02-R3,reja bandi (3D: zichlik),1,1.2,Zichlik minorasi,—,17,bajarildi,mavzu-1-2.html#F7-B01-M02-R3
+F7-B01-M03,mavzu,1,1.3,Vaqtni o‘lchash,Darslik,22,bajarildi,mavzu-1-3.html
+F7-B01-M03-R1,reja bandi (3D: mayatnik),1,1.3,20 ta tebranish vaqti,—,22,bajarildi,mavzu-1-3.html#F7-B01-M03-R1
+F7-B01-M03-R2,reja bandi (3D: mayatnik),1,1.3,Davr ip uzunligiga bog‘liqmi?,—,22,bajarildi,mavzu-1-3.html#F7-B01-M03-R2
+F7-B01-M03-R3,reja bandi (3D: mayatnik),1,1.3,Analog va raqamli o‘lchash,—,22,bajarildi,mavzu-1-3.html#F7-B01-M03-R3
+F7-B02-M01,mavzu,2,2.1,Tezlik,Darslik,34,bajarildi,mavzu-2-1.html
+F7-B02-M01-R1,reja bandi (3D: harakat),2,2.1,Nurli darchalar orasida tezlik,—,34,bajarildi,mavzu-2-1.html#F7-B02-M01-R1
+F7-B02-M01-R2,reja bandi (3D: harakat),2,2.1,O‘rtacha tezlik va tezlik o‘zgarishi,—,34,bajarildi,mavzu-2-1.html#F7-B02-M01-R2
+F7-B02-M01-R3,reja bandi (3D: harakat),2,2.1,Yo‘l va vaqtni hisoblash,—,34,bajarildi,mavzu-2-1.html#F7-B02-M01-R3
+F7-B02-M02,mavzu,2,2.2,Yo‘lning vaqtga bog‘liqlik grafiklari,Darslik,39,bajarildi,mavzu-2-2.html
+F7-B02-M02-R1,reja bandi (3D: harakat),2,2.2,Grafik chiziladi,—,39,bajarildi,mavzu-2-2.html#F7-B02-M02-R1
+F7-B02-M02-R2,reja bandi (3D: harakat),2,2.2,Tezlashish va sekinlashish grafigi,—,39,bajarildi,mavzu-2-2.html#F7-B02-M02-R2
+F7-B02-M02-R3,reja bandi (3D: harakat),2,2.2,Qiyalikdan tezlikni topish,—,39,bajarildi,mavzu-2-2.html#F7-B02-M02-R3
+F7-B02-M03,mavzu,2,2.3,Tezlanishni tushunish,Darslik,40,bajarildi,mavzu-2-3.html
+F7-B02-M03-R1,reja bandi (3D: harakat),2,2.3,Tezlik–vaqt grafigi,—,40,bajarildi,mavzu-2-3.html#F7-B02-M03-R1
+F7-B02-M03-R2,reja bandi (3D: harakat),2,2.3,Grafik ostidagi yuza — yo‘l,—,40,bajarildi,mavzu-2-3.html#F7-B02-M03-R2
+F7-B02-M03-R3,reja bandi (3D: harakat),2,2.3,O‘ylash va tormozlanish masofasi,—,40,bajarildi,mavzu-2-3.html#F7-B02-M03-R3
+F7-B02-M04,mavzu,2,2.4,Tezlik va tezlanishni hisoblash,Darslik,47,bajarildi,mavzu-2-4.html
+F7-B02-M04-R1,reja bandi (3D: harakat),2,2.4,Tezlanishni o‘lchash,—,47,bajarildi,mavzu-2-4.html#F7-B02-M04-R1
+F7-B02-M04-R2,reja bandi (3D: harakat),2,2.4,Sekinlanish: manfiy tezlanish,—,47,bajarildi,mavzu-2-4.html#F7-B02-M04-R2
+F7-B02-M04-R3,reja bandi (3D: tushish),2,2.4,Parashyutchi: o‘zgaruvchan tezlanish,—,47,bajarildi,mavzu-2-4.html#F7-B02-M04-R3
+F7-B03-M01,mavzu,3,3.1,Tortishish kuchini yengish,Darslik,61,bajarildi,mavzu-3-1.html
+F7-B03-M01-R1,reja bandi (3D: kuch),3,3.1,Natijaviy kuch,—,61,bajarildi,mavzu-3-1.html#F7-B03-M01-R1
+F7-B03-M01-R2,reja bandi (3D: kuch),3,3.1,Harakat uchun kuch kerakmi?,—,61,bajarildi,mavzu-3-1.html#F7-B03-M01-R2
+F7-B03-M01-R3,reja bandi (3D: kuch),3,3.1,Ishqalanish,—,61,bajarildi,mavzu-3-1.html#F7-B03-M01-R3
+F7-B03-M02,mavzu,3,3.2,"Massa, og‘irlik kuchi va gravitatsiya",Darslik,65,bajarildi,mavzu-3-2.html
+F7-B03-M02-R1,reja bandi (3D: tushish),3,3.2,Turli muhitda og‘irlik,—,65,bajarildi,mavzu-3-2.html#F7-B03-M02-R1
+F7-B03-M02-R2,reja bandi (3D: tushish),3,3.2,W = mg ni tekshiramiz,—,65,bajarildi,mavzu-3-2.html#F7-B03-M02-R2
+F7-B03-M02-R3,reja bandi (3D: tushish),3,3.2,Sayyoralarda sakrash,—,65,bajarildi,mavzu-3-2.html#F7-B03-M02-R3
+F7-B03-M03,mavzu,3,3.3,Tushish va burilish,Darslik,67,bajarildi,mavzu-3-3.html
+F7-B03-M03-R1,reja bandi (3D: tushish),3,3.3,Terminal tezlik,—,67,bajarildi,mavzu-3-3.html#F7-B03-M03-R1
+F7-B03-M03-R2,reja bandi (3D: tushish),3,3.3,Parashyut ochilganda,—,67,bajarildi,mavzu-3-3.html#F7-B03-M03-R2
+F7-B03-M03-R3,reja bandi (3D: aylana),3,3.3,Aylana bo‘ylab harakat,—,67,bajarildi,mavzu-3-3.html#F7-B03-M03-R3
+F7-B03-M04,mavzu,3,3.4,"Kuch, massa va tezlanish",Darslik,70,bajarildi,mavzu-3-4.html
+F7-B03-M04-R1,reja bandi (3D: kuch),3,3.4,Tezlanish kuchga bog‘liq,—,70,bajarildi,mavzu-3-4.html#F7-B03-M04-R1
+F7-B03-M04-R2,reja bandi (3D: kuch),3,3.4,Tezlanish massaga bog‘liq,—,70,bajarildi,mavzu-3-4.html#F7-B03-M04-R2
+F7-B03-M04-R3,reja bandi (3D: kuch),3,3.4,Ishqalanish bilan F = ma,—,70,bajarildi,mavzu-3-4.html#F7-B03-M04-R3
+F7-B03-M05,mavzu,3,3.5,Impuls,Darslik,73,bajarildi,mavzu-3-5.html
+F7-B03-M05-R1,reja bandi (3D: impuls),3,3.5,Yopishib qoluvchi to‘qnashuv,—,73,bajarildi,mavzu-3-5.html#F7-B03-M05-R1
+F7-B03-M05-R2,reja bandi (3D: impuls),3,3.5,Elastik to‘qnashuv,—,73,bajarildi,mavzu-3-5.html#F7-B03-M05-R2
+F7-B03-M05-R3,reja bandi (3D: impuls),3,3.5,Kuch impulsi va xavfsizlik,—,73,bajarildi,mavzu-3-5.html#F7-B03-M05-R3
+F7-B03-M06,mavzu,3,3.6,Skalyar va vektor kattaliklar,Darslik,78,bajarildi,mavzu-3-6.html
+F7-B03-M06-R1,reja bandi (3D: vektor),3,3.6,Ikki kuchni qo‘shish,—,78,bajarildi,mavzu-3-6.html#F7-B03-M06-R1
+F7-B03-M06-R2,reja bandi (3D: vektor),3,3.6,Natijaviy vektor yo‘nalishi,—,78,bajarildi,mavzu-3-6.html#F7-B03-M06-R2
+F7-B03-M06-R3,reja bandi (3D: vektor),3,3.6,Skalyarmi yoki vektormi?,—,78,bajarildi,mavzu-3-6.html#F7-B03-M06-R3
+F7-B04-M01,mavzu,4,4.1,Kuch momenti,Darslik,87,bajarildi,mavzu-4-1.html
+F7-B04-M01-R1,reja bandi (3D: richag),4,4.1,Arg‘imchoq muvozanati,—,87,bajarildi,mavzu-4-1.html#F7-B04-M01-R1
+F7-B04-M01-R2,reja bandi (3D: richag),4,4.1,Masofa ta’siri,—,87,bajarildi,mavzu-4-1.html#F7-B04-M01-R2
+F7-B04-M01-R3,reja bandi (3D: richag),4,4.1,Soat mili bo‘yicha va teskari,—,87,bajarildi,mavzu-4-1.html#F7-B04-M01-R3
+F7-B04-M02,mavzu,4,4.2,Momentlarni hisoblash,Darslik,89,bajarildi,mavzu-4-2.html
+F7-B04-M02-R1,reja bandi (3D: richag),4,4.2,Noma’lum kuchni topish,—,89,bajarildi,mavzu-4-2.html#F7-B04-M02-R1
+F7-B04-M02-R2,reja bandi (3D: richag),4,4.2,Noma’lum masofani topish,—,89,bajarildi,mavzu-4-2.html#F7-B04-M02-R2
+F7-B04-M02-R3,reja bandi (3D: richag),4,4.2,Tayanch reaksiyasi,—,89,bajarildi,mavzu-4-2.html#F7-B04-M02-R3
+F7-B04-M03,mavzu,4,4.3,Barqaror muvozanat va og‘irlik markazi,Darslik,94,bajarildi,mavzu-4-3.html
+F7-B04-M03-R1,reja bandi (3D: agdarilish),4,4.3,Ag‘darilish burchagi,—,94,bajarildi,mavzu-4-3.html#F7-B04-M03-R1
+F7-B04-M03-R2,reja bandi (3D: agdarilish),4,4.3,Past og‘irlik markazi,—,94,bajarildi,mavzu-4-3.html#F7-B04-M03-R2
+F7-B04-M03-R3,reja bandi (3D: agdarilish),4,4.3,Keng asos,—,94,bajarildi,mavzu-4-3.html#F7-B04-M03-R3
+F7-B05-M01,mavzu,5,5.1,Qattiq jismlarga ta’sir qiluvchi kuchlar,Darslik,107,bajarildi,mavzu-5-1.html
+F7-B05-M01-R1,reja bandi (3D: prujina),5,5.1,Cho‘zilishni o‘lchash,—,107,bajarildi,mavzu-5-1.html#F7-B05-M01-R1
+F7-B05-M01-R2,reja bandi (3D: prujina),5,5.1,Elastik yoki plastik?,—,107,bajarildi,mavzu-5-1.html#F7-B05-M01-R2
+F7-B05-M01-R3,reja bandi (3D: prujina),5,5.1,Siqilish,—,107,bajarildi,mavzu-5-1.html#F7-B05-M01-R3
+F7-B05-M02,mavzu,5,5.2,Prujinalarni cho‘zish,Darslik,107,bajarildi,mavzu-5-2.html
+F7-B05-M02-R1,reja bandi (3D: prujina),5,5.2,Yuklanish–cho‘zilish jadvali,—,107,bajarildi,mavzu-5-2.html#F7-B05-M02-R1
+F7-B05-M02-R2,reja bandi (3D: prujina),5,5.2,O‘zgaruvchilarni boshqarish,—,107,bajarildi,mavzu-5-2.html#F7-B05-M02-R2
+F7-B05-M02-R3,reja bandi (3D: prujina),5,5.2,Guk tarozisi,—,107,bajarildi,mavzu-5-2.html#F7-B05-M02-R3
+F7-B05-M03,mavzu,5,5.3,Proporsionallik chegarasi va bikrlik,Darslik,109,bajarildi,mavzu-5-3.html
+F7-B05-M03-R1,reja bandi (3D: prujina),5,5.3,Proporsionallik chegarasini topish,—,109,bajarildi,mavzu-5-3.html#F7-B05-M03-R1
+F7-B05-M03-R2,reja bandi (3D: prujina),5,5.3,Bikrlikni hisoblash,—,109,bajarildi,mavzu-5-3.html#F7-B05-M03-R2
+F7-B05-M03-R3,reja bandi (3D: prujina),5,5.3,F = kx bilan bashorat,—,109,bajarildi,mavzu-5-3.html#F7-B05-M03-R3
+F7-B05-M04,mavzu,5,5.4,Bosim,Darslik,114,bajarildi,mavzu-5-4.html
+F7-B05-M04-R1,reja bandi (3D: bosim),5,5.4,G‘isht qumga botadi,—,114,bajarildi,mavzu-5-4.html#F7-B05-M04-R1
+F7-B05-M04-R2,reja bandi (3D: bosim),5,5.4,Chuqurlik bilan bosim,—,114,bajarildi,mavzu-5-4.html#F7-B05-M04-R2
+F7-B05-M04-R3,reja bandi (3D: bosim),5,5.4,Atmosfera bosimi,—,114,bajarildi,mavzu-5-4.html#F7-B05-M04-R3
+F7-B05-M05,mavzu,5,5.5,Bosimni hisoblash,Darslik,115,bajarildi,mavzu-5-5.html
+F7-B05-M05-R1,reja bandi (3D: bosim),5,5.5,Qattiq jism bosimini hisoblash,—,115,bajarildi,mavzu-5-5.html#F7-B05-M05-R1
+F7-B05-M05-R2,reja bandi (3D: bosim),5,5.5,ρgh formulasi,—,115,bajarildi,mavzu-5-5.html#F7-B05-M05-R2
+F7-B05-M05-R3,reja bandi (3D: bosim),5,5.5,Atmosfera qalinligini baholash,—,115,bajarildi,mavzu-5-5.html#F7-B05-M05-R3
+F7-B06-M01,mavzu,6,6.1,Energiya turlari va zaxiralari,Darslik,126,bajarildi,mavzu-6-1.html
+F7-B06-M01-R1,reja bandi (3D: energiya),6,6.1,Balandlik — zaxira,—,126,bajarildi,mavzu-6-1.html#F7-B06-M01-R1
+F7-B06-M01-R2,reja bandi (3D: energiya),6,6.1,Harakat — zaxira,—,126,bajarildi,mavzu-6-1.html#F7-B06-M01-R2
+F7-B06-M01-R3,reja bandi (3D: energiya),6,6.1,Issiqlik — isrof zaxirasi,—,126,bajarildi,mavzu-6-1.html#F7-B06-M01-R3
+F7-B06-M02,mavzu,6,6.2,Energiyani uzatish,Darslik,130,bajarildi,mavzu-6-2.html
+F7-B06-M02-R1,reja bandi (3D: energiya),6,6.2,Sankey: kirish = chiqish,—,130,bajarildi,mavzu-6-2.html#F7-B06-M02-R1
+F7-B06-M02-R2,reja bandi (3D: energiya),6,6.2,Chiroqdagi o‘tish,—,130,bajarildi,mavzu-6-2.html#F7-B06-M02-R2
+F7-B06-M02-R3,reja bandi (3D: energiya),6,6.2,Moylashning foydasi,—,130,bajarildi,mavzu-6-2.html#F7-B06-M02-R3
+F7-B06-M03,mavzu,6,6.3,Energiyaning saqlanish qonuni va FIK,Darslik,133,bajarildi,mavzu-6-3.html
+F7-B06-M03-R1,reja bandi (3D: energiya),6,6.3,FIKni o‘lchash,—,133,bajarildi,mavzu-6-3.html#F7-B06-M03-R1
+F7-B06-M03-R2,reja bandi (3D: energiya),6,6.3,Ikki lampa,—,133,bajarildi,mavzu-6-3.html#F7-B06-M03-R2
+F7-B06-M03-R3,reja bandi (3D: energiya),6,6.3,Zanjir bo‘ylab FIK,—,133,bajarildi,mavzu-6-3.html#F7-B06-M03-R3
+F7-B06-M04,mavzu,6,6.4,Kinetik va potensial energiyani hisoblash,Darslik,139,bajarildi,mavzu-6-4.html
+F7-B06-M04-R1,reja bandi (3D: energiya),6,6.4,Tezlik balandlikka qanday bog‘liq?,—,139,bajarildi,mavzu-6-4.html#F7-B06-M04-R1
+F7-B06-M04-R2,reja bandi (3D: energiya),6,6.4,Tezlik kvadrati,—,139,bajarildi,mavzu-6-4.html#F7-B06-M04-R2
+F7-B06-M04-R3,reja bandi (3D: energiya),6,6.4,Yuqoriga otilgan to‘p,—,139,bajarildi,mavzu-6-4.html#F7-B06-M04-R3
+F7-B07-M01,mavzu,7,7.1,Biz foydalanayotgan energiya manbalari,Darslik,151,bajarildi,mavzu-7-1.html
+F7-B07-M01-R1,reja bandi (3D: energiya),7,7.1,Gidroelektr stansiya: suvning g.p.e.si,—,151,bajarildi,mavzu-7-1.html#F7-B07-M01-R1
+F7-B07-M01-R2,reja bandi (3D: energiya),7,7.1,Talabga moslashish,—,151,bajarildi,mavzu-7-1.html#F7-B07-M01-R2
+F7-B07-M01-R3,reja bandi (3D: quyosh),7,7.1,Zich va siyrak manbalar,—,151,bajarildi,mavzu-7-1.html#F7-B07-M01-R3
+F7-B07-M02,mavzu,7,7.2,Quyosh energiyasi,Darslik,161,bajarildi,mavzu-7-2.html
+F7-B07-M02-R1,reja bandi (3D: quyosh),7,7.2,Quyosh paneli va nur burchagi,—,161,bajarildi,mavzu-7-2.html#F7-B07-M02-R1
+F7-B07-M02-R2,reja bandi (3D: quyosh),7,7.2,FIK va maydon,—,161,bajarildi,mavzu-7-2.html#F7-B07-M02-R2
+F7-B07-M02-R3,reja bandi (3D: quyosh),7,7.2,Bir soatda qancha energiya?,—,161,bajarildi,mavzu-7-2.html#F7-B07-M02-R3
+F7-B08-M01,mavzu,8,8.1,Ish bajarish,Darslik,171,bajarildi,mavzu-8-1.html
+F7-B08-M01-R1,reja bandi (3D: kuch),8,8.1,Kuch ko‘chirsa — ish bajariladi,—,171,bajarildi,mavzu-8-1.html#F7-B08-M01-R1
+F7-B08-M01-R2,reja bandi (3D: kuch),8,8.1,Ishqalanishga qarshi ish,—,171,bajarildi,mavzu-8-1.html#F7-B08-M01-R2
+F7-B08-M01-R3,reja bandi (3D: tushish),8,8.1,Tushayotgan olma,—,171,bajarildi,mavzu-8-1.html#F7-B08-M01-R3
+F7-B08-M02,mavzu,8,8.2,Bajarilgan ishni hisoblash,Darslik,172,bajarildi,mavzu-8-2.html
+F7-B08-M02-R1,reja bandi (3D: energiya),8,8.2,Vertikal balandlik muhim,—,172,bajarildi,mavzu-8-2.html#F7-B08-M02-R1
+F7-B08-M02-R2,reja bandi (3D: kran),8,8.2,Kran bajargan ish,—,172,bajarildi,mavzu-8-2.html#F7-B08-M02-R2
+F7-B08-M02-R3,reja bandi (3D: energiya),8,8.2,Qiya tekislik FIKi,—,172,bajarildi,mavzu-8-2.html#F7-B08-M02-R3
+F7-B08-M03,mavzu,8,8.3,Quvvat,Darslik,176,bajarildi,mavzu-8-3.html
+F7-B08-M03-R1,reja bandi (3D: kran),8,8.3,Tezroq ko‘tarish,—,176,bajarildi,mavzu-8-3.html#F7-B08-M03-R1
+F7-B08-M03-R2,reja bandi (3D: kran),8,8.3,Og‘irroq yuk,—,176,bajarildi,mavzu-8-3.html#F7-B08-M03-R2
+F7-B08-M03-R3,reja bandi (3D: kran),8,8.3,Dvigatel FIKi va quvvat,—,176,bajarildi,mavzu-8-3.html#F7-B08-M03-R3
+F7-B08-M04,mavzu,8,8.4,Quvvatni hisoblash,Darslik,177,bajarildi,mavzu-8-4.html
+F7-B08-M04-R1,reja bandi (3D: kran),8,8.4,Kran quvvatini o‘lchash,—,177,bajarildi,mavzu-8-4.html#F7-B08-M04-R1
+F7-B08-M04-R2,reja bandi (3D: kuch),8,8.4,Avtomobilning tezlanishi,—,177,bajarildi,mavzu-8-4.html#F7-B08-M04-R2
+F7-B08-M04-R3,reja bandi (3D: kran),8,8.4,Inson quvvati,—,177,bajarildi,mavzu-8-4.html#F7-B08-M04-R3
+F7-L01,laboratoriya,1,1.2,To‘g‘ri shakldagi jism zichligini aniqlash,Darslik,21,bajarildi,lab-01.html
+F7-L02,laboratoriya,1,1.3,Mayatnik tebranish davrining ip uzunligiga bog‘liqligi,Darslik,24,bajarildi,lab-02.html
+F7-L03,laboratoriya,2,2.1,Nurli darchalar yordamida tezlikni o‘lchash,Darslik,35,bajarildi,lab-03.html
+F7-L04,laboratoriya,3,3.4,"Kuch, massa va tezlanish orasidagi bog‘lanish",Darslik,70,bajarildi,lab-04.html
+F7-L05,laboratoriya,3,3.5,To‘qnashuvda impulsning saqlanishi,Darslik,76,bajarildi,lab-05.html
+F7-L06,laboratoriya,4,4.2,Momentlar qoidasini tekshirish,Darslik,93,bajarildi,lab-06.html
+F7-L07,laboratoriya,5,5.2,Prujinaning cho‘zilishi va bikrligi (Guk qonuni),Darslik,110,bajarildi,lab-07.html
+F7-L08,laboratoriya,6,6.4,Energiyaning saqlanishi: qiyalikdan tushgan sharcha,Darslik,140,bajarildi,lab-08.html
+F7-L09,laboratoriya,7,7.2,Quyosh paneli quvvatining nur tushish burchagiga bog‘liqligi,Darslik,161,bajarildi,lab-09.html
+F7-L10,laboratoriya,8,8.4,Kran quvvatini aniqlash,Darslik,177,bajarildi,lab-10.html
+F7-B01-M01-T01,topshiriq (tushuntirish),1,1.1,"1.1-mashq, 1",Mashq kitobi,8,bajarildi,masalalar.html#F7-B01-M01-T01
+F7-B01-M01-T02,topshiriq (hisoblash),1,1.1,"1.1-mashq, 2",Mashq kitobi,8,bajarildi,masalalar.html#F7-B01-M01-T02
+F7-B01-M01-T03,topshiriq (hisoblash),1,1.1,"1.1-mashq, 3",Mashq kitobi,9,bajarildi,masalalar.html#F7-B01-M01-T03
+F7-B01-M02-T01,topshiriq (hisoblash),1,1.2,"1.2-mashq, 1",Mashq kitobi,10,bajarildi,masalalar.html#F7-B01-M02-T01
+F7-B01-M02-T02,topshiriq (tushuntirish),1,1.2,"1.2-mashq, 2",Mashq kitobi,10,bajarildi,masalalar.html#F7-B01-M02-T02
+F7-B01-M02-T03,topshiriq (tushuntirish),1,1.2,"1.2-mashq, 3",Mashq kitobi,11,bajarildi,masalalar.html#F7-B01-M02-T03
+F7-B01-M02-T04,topshiriq (hisoblash),1,1.2,"1.2-mashq, 4",Mashq kitobi,11,bajarildi,masalalar.html#F7-B01-M02-T04
+F7-B01-M02-T05,topshiriq (hisoblash),1,1.2,"1.2-mashq, 5",Mashq kitobi,11,bajarildi,masalalar.html#F7-B01-M02-T05
+F7-B01-M02-T06,topshiriq (tajriba / tadqiqot),1,1.2,"1.2-mashq, 6",Mashq kitobi,11,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B01-M02-T06
+F7-B01-M03-T01,topshiriq (tajriba / tadqiqot),1,1.3,"1.3-mashq, 1–3",Mashq kitobi,13,bajarildi,masalalar.html#F7-B01-M03-T01
+F7-B01-M03-T02,topshiriq (tajriba / tadqiqot),1,1.3,"1.3-mashq, 4",Mashq kitobi,14,bajarildi,masalalar.html#F7-B01-M03-T02
+F7-B01-M02-T07,topshiriq (hisoblash),1,1.2,1.1-masala yechish namunasi,Darslik,18,bajarildi,masalalar.html#F7-B01-M02-T07
+F7-B01-M01-T04,topshiriq (hisoblash),1,1.1,1-savol,Darslik,16,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B01-M01-T04
+F7-B01-M01-T05,topshiriq (hisoblash),1,1.1,2-savol,Darslik,16,bajarildi,masalalar.html#F7-B01-M01-T05
+F7-B01-M02-T08,topshiriq (hisoblash),1,1.2,3-savol,Darslik,18,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B01-M02-T08
+F7-B01-M02-T09,topshiriq (hisoblash),1,1.2,4-savol,Darslik,19,bajarildi,masalalar.html#F7-B01-M02-T09
+F7-B01-M02-T10,topshiriq (hisoblash),1,1.2,5-savol,Darslik,19,bajarildi,masalalar.html#F7-B01-M02-T10
+F7-B01-M02-T11,topshiriq (hisoblash),1,1.2,6-savol,Darslik,19,bajarildi,masalalar.html#F7-B01-M02-T11
+F7-B01-M02-T12,topshiriq (hisoblash),1,1.2,7-savol,Darslik,19,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B01-M02-T12
+F7-B01-M03-T03,topshiriq (hisoblash),1,1.3,8-savol,Darslik,24,bajarildi,masalalar.html#F7-B01-M03-T03
+F7-B01-M03-T04,topshiriq (grafik),1,1.3,9-savol,Darslik,24,bajarildi,masalalar.html#F7-B01-M03-T04
+F7-B01-M02-T13,topshiriq (tushuntirish),1,1.2,Nazorat 1,Darslik,28,bajarildi,masalalar.html#F7-B01-M02-T13
+F7-B01-M02-T14,topshiriq (tushuntirish),1,1.2,Nazorat 2,Darslik,28,bajarildi,masalalar.html#F7-B01-M02-T14
+F7-B01-M02-T15,topshiriq (hisoblash),1,1.2,Nazorat 3,Darslik,28,bajarildi,masalalar.html#F7-B01-M02-T15
+F7-B01-M01-T06,topshiriq (hisoblash),1,1.1,Nazorat 5,Darslik,29,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B01-M01-T06
+F7-B01-M01-T07,topshiriq (tushuntirish),1,1.1,Nazorat 6,Darslik,29,bajarildi,masalalar.html#F7-B01-M01-T07
+F7-B01-M02-T16,topshiriq (hisoblash),1,1.2,Nazorat 7,Darslik,29,bajarildi,masalalar.html#F7-B01-M02-T16
+F7-B01-M02-T17,topshiriq (hisoblash),1,1.2,Nazorat 8,Darslik,30,bajarildi,masalalar.html#F7-B01-M02-T17
+F7-B01-M02-T18,topshiriq (tushuntirish),1,1.2,Nazorat 9,Darslik,30,bajarildi,masalalar.html#F7-B01-M02-T18
+F7-B01-M02-T19,topshiriq (tajriba / tadqiqot),1,1.2,Nazorat 10,Darslik,30,bajarildi,masalalar.html#F7-B01-M02-T19
+F7-B02-M01-T01,topshiriq (tushuntirish),2,2.1,"2.1-mashq, 1",Mashq kitobi,16,bajarildi,masalalar.html#F7-B02-M01-T01
+F7-B02-M01-T02,topshiriq (hisoblash),2,2.1,"2.1-mashq, 2",Mashq kitobi,16,bajarildi,masalalar.html#F7-B02-M01-T02
+F7-B02-M01-T03,topshiriq (hisoblash),2,2.1,"2.1-mashq, 3",Mashq kitobi,17,bajarildi,masalalar.html#F7-B02-M01-T03
+F7-B02-M01-T04,topshiriq (tushuntirish),2,2.1,"2.1-mashq, 4",Mashq kitobi,17,bajarildi,masalalar.html#F7-B02-M01-T04
+F7-B02-M01-T05,topshiriq (hisoblash),2,2.1,"2.2-mashq, 1",Mashq kitobi,18,bajarildi,masalalar.html#F7-B02-M01-T05
+F7-B02-M01-T06,topshiriq (hisoblash),2,2.1,"2.2-mashq, 2",Mashq kitobi,18,bajarildi,masalalar.html#F7-B02-M01-T06
+F7-B02-M01-T07,topshiriq (hisoblash),2,2.1,"2.2-mashq, 3",Mashq kitobi,18,bajarildi,masalalar.html#F7-B02-M01-T07
+F7-B02-M01-T08,topshiriq (hisoblash),2,2.1,"2.2-mashq, 4",Mashq kitobi,19,bajarildi,masalalar.html#F7-B02-M01-T08
+F7-B02-M01-T09,topshiriq (hisoblash),2,2.1,"2.3-mashq, 1",Mashq kitobi,19,bajarildi,masalalar.html#F7-B02-M01-T09
+F7-B02-M01-T10,topshiriq (hisoblash),2,2.1,"2.3-mashq, 2",Mashq kitobi,20,bajarildi,masalalar.html#F7-B02-M01-T10
+F7-B02-M01-T11,topshiriq (hisoblash),2,2.1,"2.3-mashq, 3",Mashq kitobi,20,bajarildi,masalalar.html#F7-B02-M01-T11
+F7-B02-M02-T01,topshiriq (grafik),2,2.2,"2.4-mashq, 1",Mashq kitobi,21,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B02-M02-T01
+F7-B02-M02-T02,topshiriq (grafik),2,2.2,"2.4-mashq, 2",Mashq kitobi,22,bajarildi,masalalar.html#F7-B02-M02-T02
+F7-B02-M02-T03,topshiriq (grafik),2,2.2,"2.4-mashq, 3",Mashq kitobi,23,bajarildi,masalalar.html#F7-B02-M02-T03
+F7-B02-M02-T04,topshiriq (grafik),2,2.2,"2.4-mashq, 4",Mashq kitobi,23,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B02-M02-T04
+F7-B02-M04-T01,topshiriq (hisoblash),2,2.4,"2.5-mashq, 1",Mashq kitobi,25,bajarildi,masalalar.html#F7-B02-M04-T01
+F7-B02-M04-T02,topshiriq (hisoblash),2,2.4,"2.5-mashq, 2–3",Mashq kitobi,25,bajarildi,masalalar.html#F7-B02-M04-T02
+F7-B02-M04-T03,topshiriq (hisoblash),2,2.4,"2.5-mashq, 4",Mashq kitobi,25,bajarildi,masalalar.html#F7-B02-M04-T03
+F7-B02-M04-T04,topshiriq (hisoblash),2,2.4,"2.5-mashq, 5",Mashq kitobi,25,bajarildi,masalalar.html#F7-B02-M04-T04
+F7-B02-M03-T01,topshiriq (grafik),2,2.3,"2.6-mashq, 1",Mashq kitobi,26,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B02-M03-T01
+F7-B02-M04-T05,topshiriq (grafik),2,2.4,"2.6-mashq, 2–3",Mashq kitobi,26,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B02-M04-T05
+F7-B02-M03-T02,topshiriq (grafik),2,2.3,"2.6-mashq, 4",Mashq kitobi,28,bajarildi,masalalar.html#F7-B02-M03-T02
+F7-B02-M04-T06,topshiriq (grafik),2,2.4,"2.7-mashq, 1–2",Mashq kitobi,29,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B02-M04-T06
+F7-B02-M04-T07,topshiriq (grafik),2,2.4,"2.7-mashq, 4",Mashq kitobi,31,bajarildi,masalalar.html#F7-B02-M04-T07
+F7-B02-M01-T12,topshiriq (hisoblash),2,2.1,2.1-masala yechish namunasi,Darslik,35,bajarildi,masalalar.html#F7-B02-M01-T12
+F7-B02-M01-T13,topshiriq (hisoblash),2,2.1,2.2-masala yechish namunasi,Darslik,36,bajarildi,masalalar.html#F7-B02-M01-T13
+F7-B02-M01-T14,topshiriq (hisoblash),2,2.1,1–2-savollar,Darslik,35,bajarildi,masalalar.html#F7-B02-M01-T14
+F7-B02-M01-T15,topshiriq (hisoblash),2,2.1,4–7-savollar,Darslik,37,bajarildi,masalalar.html#F7-B02-M01-T15
+F7-B02-M01-T16,topshiriq (hisoblash),2,2.1,8-savol,Darslik,37,bajarildi,masalalar.html#F7-B02-M01-T16
+F7-B02-M01-T17,topshiriq (hisoblash),2,2.1,11-savol,Darslik,42,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B02-M01-T17
+F7-B02-M03-T03,topshiriq (grafik),2,2.3,13-savol,Darslik,43,bajarildi,masalalar.html#F7-B02-M03-T03
+F7-B02-M03-T04,topshiriq (grafik),2,2.3,2.5-masala yechish namunasi,Darslik,45,bajarildi,masalalar.html#F7-B02-M03-T04
+F7-B02-M03-T05,topshiriq (grafik),2,2.3,15-savol,Darslik,46,bajarildi,masalalar.html#F7-B02-M03-T05
+F7-B02-M02-T05,topshiriq (grafik),2,2.2,2.6-masala yechish namunasi,Darslik,48,bajarildi,masalalar.html#F7-B02-M02-T05
+F7-B02-M04-T08,topshiriq (hisoblash),2,2.4,2.7-masala yechish namunasi,Darslik,49,bajarildi,masalalar.html#F7-B02-M04-T08
+F7-B02-M04-T09,topshiriq (hisoblash),2,2.4,18–20-savollar,Darslik,49,bajarildi,masalalar.html#F7-B02-M04-T09
+F7-B02-M04-T10,topshiriq (grafik),2,2.4,2.8-masala yechish namunasi,Darslik,50,bajarildi,masalalar.html#F7-B02-M04-T10
+F7-B02-M04-T11,topshiriq (grafik),2,2.4,21-savol,Darslik,51,bajarildi,masalalar.html#F7-B02-M04-T11
+F7-B02-M03-T06,topshiriq (tushuntirish),2,2.3,Nazorat 1–2,Darslik,56,bajarildi,masalalar.html#F7-B02-M03-T06
+F7-B02-M01-T18,topshiriq (hisoblash),2,2.1,Nazorat 3,Darslik,56,bajarildi,masalalar.html#F7-B02-M01-T18
+F7-B02-M03-T07,topshiriq (hisoblash),2,2.3,Nazorat 4,Darslik,56,bajarildi,masalalar.html#F7-B02-M03-T07
+F7-B02-M04-T12,topshiriq (hisoblash),2,2.4,Nazorat 5,Darslik,57,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B02-M04-T12
+F7-B03-M01-T01,topshiriq (tushuntirish),3,3.1,"3.1-mashq, 1",Mashq kitobi,32,bajarildi,masalalar.html#F7-B03-M01-T01
+F7-B03-M01-T02,topshiriq (tushuntirish),3,3.1,"3.1-mashq, 2–4",Mashq kitobi,32,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B03-M01-T02
+F7-B03-M01-T03,topshiriq (tushuntirish),3,3.1,"3.2-mashq, 2–3",Mashq kitobi,35,bajarildi,masalalar.html#F7-B03-M01-T03
+F7-B03-M01-T04,topshiriq (hisoblash),3,3.1,"3.3-mashq, 1",Mashq kitobi,36,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B03-M01-T04
+F7-B03-M01-T05,topshiriq (tushuntirish),3,3.1,"3.3-mashq, 2–4",Mashq kitobi,36,bajarildi,masalalar.html#F7-B03-M01-T05
+F7-B03-M02-T01,topshiriq (hisoblash),3,3.2,"3.4-mashq, 1–3",Mashq kitobi,37,bajarildi,masalalar.html#F7-B03-M02-T01
+F7-B03-M02-T02,topshiriq (tushuntirish),3,3.2,"3.4-mashq, 4–5",Mashq kitobi,39,bajarildi,masalalar.html#F7-B03-M02-T02
+F7-B03-M03-T01,topshiriq (grafik),3,3.3,"3.5-mashq, 1–4",Mashq kitobi,40,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B03-M03-T01
+F7-B03-M04-T01,topshiriq (hisoblash),3,3.4,"3.6-mashq (F = ma), 1–2",Mashq kitobi,43,bajarildi,masalalar.html#F7-B03-M04-T01
+F7-B03-M04-T02,topshiriq (hisoblash),3,3.4,"3.6-mashq (F = ma), 4",Mashq kitobi,43,bajarildi,masalalar.html#F7-B03-M04-T02
+F7-B03-M04-T03,topshiriq (hisoblash),3,3.4,"3.6-mashq (F = ma), 5",Mashq kitobi,43,bajarildi,masalalar.html#F7-B03-M04-T03
+F7-B03-M03-T02,topshiriq (tushuntirish),3,3.3,"3.6-mashq (aylana), 1–3",Mashq kitobi,44,bajarildi,masalalar.html#F7-B03-M03-T02
+F7-B03-M05-T01,topshiriq (hisoblash),3,3.5,"3.8-mashq, 1–2",Mashq kitobi,46,bajarildi,masalalar.html#F7-B03-M05-T01
+F7-B03-M05-T02,topshiriq (hisoblash),3,3.5,"3.8-mashq, 4",Mashq kitobi,47,bajarildi,masalalar.html#F7-B03-M05-T02
+F7-B03-M05-T03,topshiriq (hisoblash),3,3.5,"3.8-mashq, 5",Mashq kitobi,48,bajarildi,masalalar.html#F7-B03-M05-T03
+F7-B03-M06-T01,topshiriq (tushuntirish),3,3.6,"3.9-mashq, 1",Mashq kitobi,50,bajarildi,masalalar.html#F7-B03-M06-T01
+F7-B03-M06-T02,topshiriq (hisoblash),3,3.6,"3.9-mashq, 3",Mashq kitobi,51,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B03-M06-T02
+F7-B03-M06-T03,topshiriq (hisoblash),3,3.6,"3.9-mashq, 4",Mashq kitobi,52,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B03-M06-T03
+F7-B03-M04-T04,topshiriq (hisoblash),3,3.4,3.1–3.2-masala yechish namunalari,Darslik,71,bajarildi,masalalar.html#F7-B03-M04-T04
+F7-B03-M02-T03,topshiriq (tushuntirish),3,3.2,4-savol,Darslik,66,bajarildi,masalalar.html#F7-B03-M02-T03
+F7-B03-M04-T05,topshiriq (hisoblash),3,3.4,11–12-savollar,Darslik,72,bajarildi,masalalar.html#F7-B03-M04-T05
+F7-B03-M05-T04,topshiriq (hisoblash),3,3.5,3.3-masala yechish namunasi,Darslik,73,bajarildi,masalalar.html#F7-B03-M05-T04
+F7-B03-M05-T05,topshiriq (hisoblash),3,3.5,13–14-savollar,Darslik,74,bajarildi,masalalar.html#F7-B03-M05-T05
+F7-B03-M05-T06,topshiriq (hisoblash),3,3.5,3.4-masala yechish namunasi,Darslik,74,bajarildi,masalalar.html#F7-B03-M05-T06
+F7-B03-M05-T07,topshiriq (hisoblash),3,3.5,16-savol,Darslik,75,bajarildi,masalalar.html#F7-B03-M05-T07
+F7-B03-M05-T08,topshiriq (hisoblash),3,3.5,3.5-masala yechish namunasi,Darslik,76,bajarildi,masalalar.html#F7-B03-M05-T08
+F7-B03-M06-T04,topshiriq (hisoblash),3,3.6,3.6-masala namunasi va 17-savol,Darslik,79,bajarildi,masalalar.html#F7-B03-M06-T04
+F7-B03-M04-T06,topshiriq (hisoblash),3,3.4,Nazorat 2,Darslik,82,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B03-M04-T06
+F7-B03-M04-T07,topshiriq (hisoblash),3,3.4,Nazorat 3,Darslik,82,bajarildi,masalalar.html#F7-B03-M04-T07
+F7-B03-M04-T08,topshiriq (hisoblash),3,3.4,Nazorat 5,Darslik,83,bajarildi,masalalar.html#F7-B03-M04-T08
+F7-B03-M05-T09,topshiriq (hisoblash),3,3.5,Nazorat 6,Darslik,83,bajarildi,masalalar.html#F7-B03-M05-T09
+F7-B04-M01-T01,topshiriq (hisoblash),4,4.1,"4.1-mashq, 1–2",Mashq kitobi,54,bajarildi,masalalar.html#F7-B04-M01-T01
+F7-B04-M01-T02,topshiriq (hisoblash),4,4.1,"4.1-mashq, 3–4",Mashq kitobi,55,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M01-T02
+F7-B04-M02-T01,topshiriq (hisoblash),4,4.2,"4.2-mashq, 1–3",Mashq kitobi,56,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M02-T01
+F7-B04-M02-T02,topshiriq (tushuntirish),4,4.2,"4.3-mashq, 1",Mashq kitobi,57,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M02-T02
+F7-B04-M02-T03,topshiriq (hisoblash),4,4.2,"4.3-mashq, 2",Mashq kitobi,57,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M02-T03
+F7-B04-M02-T04,topshiriq (hisoblash),4,4.2,"4.3-mashq, 3",Mashq kitobi,58,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M02-T04
+F7-B04-M02-T05,topshiriq (tushuntirish),4,4.2,"4.3-mashq, 4",Mashq kitobi,58,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M02-T05
+F7-B04-M03-T01,topshiriq (tushuntirish),4,4.3,"4.4-mashq, 1–5",Mashq kitobi,59,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M03-T01
+F7-B04-M01-T03,topshiriq (tushuntirish),4,4.1,1–4-savollar,Darslik,88,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M01-T03
+F7-B04-M02-T06,topshiriq (hisoblash),4,4.2,4.1–4.2-masala yechish namunalari,Darslik,89,bajarildi,masalalar.html#F7-B04-M02-T06
+F7-B04-M02-T07,topshiriq (hisoblash),4,4.2,6–8-savollar,Darslik,90,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M02-T07
+F7-B04-M02-T08,topshiriq (hisoblash),4,4.2,9–10-savollar,Darslik,92,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M02-T08
+F7-B04-M02-T09,topshiriq (tajriba / tadqiqot),4,4.2,4.1-amaliy ko‘nikma,Darslik,93,bajarildi,masalalar.html#F7-B04-M02-T09
+F7-B04-M03-T02,topshiriq (tushuntirish),4,4.3,12-savol,Darslik,99,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B04-M03-T02
+F7-B04-M02-T10,topshiriq (hisoblash),4,4.2,Nazorat 7–8,Darslik,103,bajarildi,masalalar.html#F7-B04-M02-T10
+F7-B04-M01-T04,topshiriq (tushuntirish),4,4.1,Nazorat 5–6,Darslik,103,bajarildi,masalalar.html#F7-B04-M01-T04
+F7-B05-M03-T01,topshiriq (grafik),5,5.3,"5.1-mashq, 2–3",Mashq kitobi,63,bajarildi,masalalar.html#F7-B05-M03-T01
+F7-B05-M03-T02,topshiriq (tushuntirish),5,5.3,"5.1-mashq, 4",Mashq kitobi,65,bajarildi,masalalar.html#F7-B05-M03-T02
+F7-B05-M03-T03,topshiriq (hisoblash),5,5.3,"5.2-mashq, 1–4",Mashq kitobi,65,bajarildi,masalalar.html#F7-B05-M03-T03
+F7-B05-M03-T04,topshiriq (hisoblash),5,5.3,"5.2-mashq, 5",Mashq kitobi,66,bajarildi,masalalar.html#F7-B05-M03-T04
+F7-B05-M04-T01,topshiriq (tushuntirish),5,5.4,"5.3-mashq, 1–2",Mashq kitobi,67,bajarildi,masalalar.html#F7-B05-M04-T01
+F7-B05-M05-T01,topshiriq (hisoblash),5,5.5,"5.3-mashq, 3–5",Mashq kitobi,68,bajarildi,masalalar.html#F7-B05-M05-T01
+F7-B05-M05-T02,topshiriq (hisoblash),5,5.5,"5.4-mashq, 1–4",Mashq kitobi,69,bajarildi,masalalar.html#F7-B05-M05-T02
+F7-B05-M03-T05,topshiriq (hisoblash),5,5.3,1-savol va 5.1-masala namunasi,Darslik,112,bajarildi,masalalar.html#F7-B05-M03-T05
+F7-B05-M03-T06,topshiriq (hisoblash),5,5.3,3–4-savollar,Darslik,113,bajarildi,masalalar.html#F7-B05-M03-T06
+F7-B05-M05-T03,topshiriq (hisoblash),5,5.5,5.2-masala namunasi va 8–9-savollar,Darslik,116,bajarildi,masalalar.html#F7-B05-M05-T03
+F7-B05-M05-T04,topshiriq (hisoblash),5,5.5,10–11-savollar,Darslik,116,bajarildi,masalalar.html#F7-B05-M05-T04
+F7-B05-M05-T05,topshiriq (hisoblash),5,5.5,5.3-masala namunasi va 12–15-savollar,Darslik,117,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B05-M05-T05
+F7-B05-M03-T07,topshiriq (hisoblash),5,5.3,Nazorat 2,Darslik,120,bajarildi,masalalar.html#F7-B05-M03-T07
+F7-B05-M05-T06,topshiriq (hisoblash),5,5.5,Nazorat 5–7,Darslik,120,bajarildi,masalalar.html#F7-B05-M05-T06
+F7-B06-M01-T01,topshiriq (tushuntirish),6,6.1,"6.1-mashq, 1",Mashq kitobi,71,bajarildi,masalalar.html#F7-B06-M01-T01
+F7-B06-M02-T01,topshiriq (tushuntirish),6,6.2,"6.1-mashq, 2–3",Mashq kitobi,72,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B06-M02-T01
+F7-B06-M02-T02,topshiriq (hisoblash),6,6.2,"6.1-mashq, 4–5",Mashq kitobi,73,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B06-M02-T02
+F7-B06-M03-T01,topshiriq (hisoblash),6,6.3,"6.1-mashq, 6–7",Mashq kitobi,73,bajarildi,masalalar.html#F7-B06-M03-T01
+F7-B06-M03-T02,topshiriq (hisoblash),6,6.3,"6.2-mashq, 1–2",Mashq kitobi,74,bajarildi,masalalar.html#F7-B06-M03-T02
+F7-B06-M03-T03,topshiriq (hisoblash),6,6.3,"6.2-mashq, 3–4",Mashq kitobi,75,bajarildi,masalalar.html#F7-B06-M03-T03
+F7-B06-M03-T04,topshiriq (hisoblash),6,6.3,"6.2-mashq, 5",Mashq kitobi,75,bajarildi,masalalar.html#F7-B06-M03-T04
+F7-B06-M04-T01,topshiriq (hisoblash),6,6.4,"6.3-mashq, 2–4",Mashq kitobi,76,bajarildi,masalalar.html#F7-B06-M04-T01
+F7-B06-M04-T02,topshiriq (hisoblash),6,6.4,"6.3-mashq, 5–6",Mashq kitobi,77,bajarildi,masalalar.html#F7-B06-M04-T02
+F7-B06-M01-T02,topshiriq (tushuntirish),6,6.1,1–5-savollar,Darslik,129,bajarildi,masalalar.html#F7-B06-M01-T02
+F7-B06-M03-T05,topshiriq (hisoblash),6,6.3,6.1-masala namunasi va 8-savol,Darslik,134,bajarildi,masalalar.html#F7-B06-M03-T05
+F7-B06-M03-T06,topshiriq (hisoblash),6,6.3,12–14-savollar,Darslik,137,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B06-M03-T06
+F7-B06-M04-T03,topshiriq (hisoblash),6,6.4,6.2-masala namunasi va 16–17-savollar,Darslik,139,bajarildi,masalalar.html#F7-B06-M04-T03
+F7-B06-M04-T04,topshiriq (tushuntirish),6,6.4,15-savol,Darslik,142,bajarildi,masalalar.html#F7-B06-M04-T04
+F7-B06-M04-T05,topshiriq (hisoblash),6,6.4,6.3-masala namunasi va 19–21-savollar,Darslik,142,bajarildi,masalalar.html#F7-B06-M04-T05
+F7-B06-M04-T06,topshiriq (hisoblash),6,6.4,Nazorat 1,Darslik,146,bajarildi,masalalar.html#F7-B06-M04-T06
+F7-B06-M03-T07,topshiriq (tushuntirish),6,6.3,Nazorat 3–4,Darslik,146,bajarildi,masalalar.html#F7-B06-M03-T07
+F7-B06-M04-T07,topshiriq (hisoblash),6,6.4,Nazorat 5,Darslik,147,bajarildi,masalalar.html#F7-B06-M04-T07
+F7-B06-M03-T08,topshiriq (hisoblash),6,6.3,Nazorat 6,Darslik,148,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B06-M03-T08
+F7-B07-M01-T01,topshiriq (tushuntirish),7,7.1,"7.1-mashq, 1",Mashq kitobi,79,bajarildi,masalalar.html#F7-B07-M01-T01
+F7-B07-M01-T02,topshiriq (tushuntirish),7,7.1,"7.1-mashq, 2–3",Mashq kitobi,80,bajarildi,masalalar.html#F7-B07-M01-T02
+F7-B07-M01-T03,topshiriq (hisoblash),7,7.1,"7.2-mashq, 1",Mashq kitobi,81,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B07-M01-T03
+F7-B07-M01-T04,topshiriq (tushuntirish),7,7.1,"7.2-mashq, 2–3",Mashq kitobi,83,bajarildi,masalalar.html#F7-B07-M01-T04
+F7-B07-M02-T01,topshiriq (tushuntirish),7,7.2,"7.3-mashq, 1–4",Mashq kitobi,84,bajarildi,masalalar.html#F7-B07-M02-T01
+F7-B07-M02-T02,topshiriq (tushuntirish),7,7.2,"7.3-mashq, 5",Mashq kitobi,85,bajarildi,masalalar.html#F7-B07-M02-T02
+F7-B07-M01-T05,topshiriq (tushuntirish),7,7.1,1–3-savollar,Darslik,154,bajarildi,masalalar.html#F7-B07-M01-T05
+F7-B07-M01-T06,topshiriq (tushuntirish),7,7.1,4–9-savollar,Darslik,156,bajarildi,masalalar.html#F7-B07-M01-T06
+F7-B07-M01-T07,topshiriq (tushuntirish),7,7.1,10–11-savollar,Darslik,159,bajarildi,masalalar.html#F7-B07-M01-T07
+F7-B07-M02-T03,topshiriq (hisoblash),7,7.2,Matn bo‘yicha hisob,Darslik,151,bajarildi,masalalar.html#F7-B07-M02-T03
+F7-B07-M01-T08,topshiriq (tushuntirish),7,7.1,Nazorat 1–4,Darslik,166,bajarildi,masalalar.html#F7-B07-M01-T08
+F7-B07-M01-T09,topshiriq (hisoblash),7,7.1,Nazorat 6–7,Darslik,167,bajarildi,masalalar.html#F7-B07-M01-T09
+F7-B07-M02-T04,topshiriq (tushuntirish),7,7.2,Nazorat 8–9,Darslik,167,bajarildi,masalalar.html#F7-B07-M02-T04
+F7-B08-M01-T01,topshiriq (hisoblash),8,8.1,"8.1-mashq, 1–2",Mashq kitobi,87,bajarildi,masalalar.html#F7-B08-M01-T01
+F7-B08-M01-T02,topshiriq (tushuntirish),8,8.1,"8.1-mashq, 3–5",Mashq kitobi,88,bajarildi,masalalar.html#F7-B08-M01-T02
+F7-B08-M02-T01,topshiriq (hisoblash),8,8.2,"8.2-mashq, 2–4",Mashq kitobi,90,bajarildi,masalalar.html#F7-B08-M02-T01
+F7-B08-M02-T02,topshiriq (tushuntirish),8,8.2,"8.2-mashq, 5",Mashq kitobi,91,bajarildi,masalalar.html#F7-B08-M02-T02
+F7-B08-M03-T01,topshiriq (hisoblash),8,8.3,"8.3-mashq, 1–2",Mashq kitobi,92,bajarildi,masalalar.html#F7-B08-M03-T01
+F7-B08-M04-T01,topshiriq (hisoblash),8,8.4,"8.3-mashq, 3–4",Mashq kitobi,92,bajarildi,masalalar.html#F7-B08-M04-T01
+F7-B08-M02-T03,topshiriq (hisoblash),8,8.2,8.1-masala namunasi,Darslik,173,bajarildi,masalalar.html#F7-B08-M02-T03
+F7-B08-M02-T04,topshiriq (hisoblash),8,8.2,8.2-masala namunasi,Darslik,174,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B08-M02-T04
+F7-B08-M02-T05,topshiriq (hisoblash),8,8.2,1–4-savollar,Darslik,176,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B08-M02-T05
+F7-B08-M04-T02,topshiriq (hisoblash),8,8.4,8.3-masala namunasi va 10–11-savollar,Darslik,178,bajarildi,masalalar.html#F7-B08-M04-T02
+F7-B08-M04-T03,topshiriq (hisoblash),8,8.4,7-savol (ot kuchi),Darslik,179,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B08-M04-T03
+F7-B08-M04-T04,topshiriq (hisoblash),8,8.4,8.3-topshiriq (sprinter va inson),Darslik,179,bajarildi,masalalar.html#F7-B08-M04-T04
+F7-B08-M04-T05,topshiriq (hisoblash),8,8.4,Loyiha: to‘xtash masofasi,Darslik,181,bajarildi,masalalar.html#F7-B08-M04-T05
+F7-B08-M04-T06,topshiriq (hisoblash),8,8.4,Nazorat 1–4,Darslik,182,bajarildi,masalalar.html#F7-B08-M04-T06
+F7-B08-M04-T07,topshiriq (hisoblash),8,8.4,Nazorat 5,Darslik,183,bajarildi,masalalar.html#F7-B08-M04-T07
+F7-B08-M04-T08,topshiriq (hisoblash),8,8.4,Nazorat 6,Darslik,183,bajarildi,masalalar.html#F7-B08-M04-T08
+F7-B08-M04-T09,topshiriq (tushuntirish),8,8.4,Takrorlash 1–2,Darslik,185,bajarildi,masalalar.html#F7-B08-M04-T09
+F7-B08-M04-T10,topshiriq (hisoblash),8,8.4,Takrorlash 5–6,Darslik,186,bajarildi,masalalar.html#F7-B08-M04-T10
+F7-B08-M04-T11,topshiriq (tushuntirish),8,8.4,Takrorlash 9–10,Darslik,188,bajarildi,masalalar.html#F7-B08-M04-T11
+F7-B08-M04-T12,topshiriq (hisoblash),8,8.4,Takrorlash: bosim va og‘irlik,Darslik,189,bajarildi,masalalar.html#F7-B08-M04-T12
+F7-B08-M04-T13,topshiriq (hisoblash),8,8.4,"Takrorlash: kuch, quvvat, impuls",Darslik,190,bajarildi,masalalar.html#F7-B08-M04-T13
+F7-B08-M04-T14,topshiriq (hisoblash),8,8.4,Takrorlash: momentlar,Darslik,191,bajarildi,masalalar.html#F7-B08-M04-T14

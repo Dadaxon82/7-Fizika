@@ -1,0 +1,457 @@
+﻿ID,Manba,Bet,Kitobdagi raqam,Bob,Mavzu,Daraja,Turi,Band,Savol,Javob,Ruxsat
+F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,a,Uzunlik va hajmning SI dagi birligi (nomi va belgisi) qanday?,namuna: Uzunlik — metr (m); hajm — metr kub (m³).,—
+F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,b,«Ming metr» va «metrning mingdan bir ulushi» qanday nomlanadi va belgilanadi?,namuna: Ming metr — kilometr (km); metrning mingdan bir ulushi — millimetr (mm).,—
+F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,d1,1 metrda necha santimetr bor?,100,±2 %
+F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,d2,1 metr kubda necha litr bor?,1 000,±2 %
+F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,a,1 m² da necha cm² bor?,10 000,±2 %
+F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,b,1 km² da necha m² bor?,1 × 10^6,±2 %
+F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,a,Kub sirtining yuzasini cm² da toping.,735 000 cm²,±2 %
+F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,b,Kub hajmini mm³ da toping.,"4,2875 × 10^10 mm³",±2 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a1,Simob zichligini g/cm³ da ifodalang.,"13,5 g/cm³",±2 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a2,Po‘kak zichligini g/cm³ da ifodalang.,"0,25 g/cm³",±2 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a3,Volfram zichligini g/cm³ da ifodalang.,"19,3 g/cm³",±2 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a4,Olmos zichligini g/cm³ da ifodalang.,"3,5 g/cm³",±2 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,b,Jadval ma’lumotlari bo‘yicha muz nega suvda suzishini tushuntiring.,namuna: Muzning zichligi (920 kg/m³) suvnikidan (1000 kg/m³) kichik; zichligi kichik jism suvda suzadi.,—
+F7-B01-M02-T02,Mashq kitobi,10,"1.2-mashq, 2",1,1.2,Diqqat,sifat,,Qaysi suyuqlik ustida suzadi? Jadvaldan foydalanib asoslang.,"namuna: Zaytun moyi (920 kg/m³) suvdan (1000 kg/m³) siyrak, shuning uchun moy suv ustida suzadi.",—
+F7-B01-M02-T03,Mashq kitobi,11,"1.2-mashq, 3",1,1.2,Amaliy,sifat,,Bu fikrga qo‘shilasizmi? Jadval bilan asoslang.,"namuna: To‘liq emas: metallmas bo‘r (2700) alyuminiy (2700) bilan teng, olmos (3500) esa alyuminiydan zich. Ko‘p metallar zich bo‘lsa-da, bu qoida har doim bajarilmaydi.",—
+F7-B01-M02-T04,Mashq kitobi,11,"1.2-mashq, 4",1,1.2,Amaliy,hisob,,Bo‘lak massasini hisoblang.,"57,9 kg",±2 %
+F7-B01-M02-T05,Mashq kitobi,11,"1.2-mashq, 5",1,1.2,Amaliy,hisob,a,Bo‘lakning zichligini hisoblang.,"19,3 g/cm³",±2 %
+F7-B01-M02-T05,Mashq kitobi,11,"1.2-mashq, 5",1,1.2,Amaliy,hisob,b,Bu qanday metall bo‘lishi mumkin?,"namuna: Zichligi 19 300 kg/m³ — oltin yoki volfram; bo‘lak kumushrang, demak volfram.",—
+F7-B01-M02-T06,Mashq kitobi,11,"1.2-mashq, 6",1,1.2,Murakkab,tajriba,,"Buyum zichligini qanday topishni yozing: asboblar ro‘yxati, ulardan foydalanish, natijalarni qayta ishlash.","namuna: Asboblar: tarozi, menzurka (buyumdan 3–4 marta katta), suv, ip. 1) Tarozida massani o‘lchang. 2) Menzurkaga suv quyib V₀ ni o‘qing (menisk pasti bo‘yicha). 3) Buyumni ipga bog‘lab to‘liq botiring, V₁ ni o‘qing. 4) V = V₁ − V₀; ρ = m/V. O‘lchashni 2–3 marta takrorlab o‘rtachasini oling.",—
+F7-B01-M03-T01,Mashq kitobi,13,"1.3-mashq, 1–3",1,1.3,Diqqat,tajriba,1,Besh natija bir-biridan qanchalik farq qiladi? Sababi nimada: sanash qiyinmi yoki yurak urishi o‘zgarib turadimi?,"namuna: Odatda natijalar 0,5–1 s gacha farq qiladi: sanash va sekundomerni bosishdagi xato hamda yurak urish tezligining tabiiy o‘zgarishi sabab bo‘ladi.",—
+F7-B01-M03-T01,Mashq kitobi,13,"1.3-mashq, 1–3",1,1.3,Diqqat,tajriba,3,"Misol: 50 ta urish 41,0 s davom etdi. Bitta urishning o‘rtacha vaqti qancha?","0,82 s",±2 %
+F7-B01-M03-T02,Mashq kitobi,14,"1.3-mashq, 4",1,1.3,Murakkab,tajriba,,"Mashqni tavsiflang, natijalarni yozing. Galiley fikriga qo‘shilasizmi: vaqtni o‘lchashda puls emas, mayatnik ishonchliroqmi?","namuna: Mashqdan keyin puls tezlashadi va asta-sekin tiklanadi — davri o‘zgarmas emas. Mayatnik davri esa (kichik burchaklarda) o‘zgarmaydi, shuning uchun vaqt o‘lchagichi sifatida ishonchliroq.",—
+F7-B01-M02-T07,Darslik,18,1.1-masala yechish namunasi,1,1.2,Namuna,hisob,,Spirtning zichligini toping.,"0,79 g/cm³",±2 %
+F7-B01-M01-T04,Darslik,16,1-savol,1,1.1,Savol,hisob,a,Jarayonni yozma ravishda ifodalang.,"namuna: 1) Suvga faqat cho‘ktirgichni botirib, sathni o‘qiymiz (V₁). 2) Yog‘ochni cho‘ktirgichga bog‘lab, ikkalasini to‘liq botiramiz (V₂). 3) Yog‘och hajmi V = V₂ − V₁.",—
+F7-B01-M01-T04,Darslik,16,1-savol,1,1.1,Savol,hisob,b,"Rasmdagi ko‘rsatishlar bo‘yicha yog‘och hajmini toping (namuna: V₁ = 50 cm³, V₂ = 70 cm³).",20 cm³,±2 %
+F7-B01-M01-T05,Darslik,16,2-savol,1,1.1,Savol,hisob,a,Bitta varaqning qalinligi qancha?,"0,1 mm",±2 %
+F7-B01-M01-T05,Darslik,16,2-savol,1,1.1,Savol,hisob,b,Qog‘oz to‘plamining hajmi necha cm³?,"3 118,5 cm³",±2 %
+F7-B01-M02-T08,Darslik,18,3-savol,1,1.2,Savol,hisob,a,G‘isht o‘lchamlarini metrda ifodalang (uzunligini yozing).,"0,215 m",±2 %
+F7-B01-M02-T08,Darslik,18,3-savol,1,1.2,Savol,hisob,b,G‘isht hajmini hisoblang.,"0,00143 m³",±2 %
+F7-B01-M02-T08,Darslik,18,3-savol,1,1.2,Savol,hisob,d,G‘isht zichligini hisoblang.,1 950 kg/m³,±2 %
+F7-B01-M02-T09,Darslik,19,4-savol,1,1.2,Savol,hisob,a,Bitta gugurt cho‘pining massasi necha gramm?,"0,0971 g",±2 %
+F7-B01-M02-T09,Darslik,19,4-savol,1,1.2,Savol,hisob,b,Har bir cho‘pning hajmi necha cm³?,"0,222 cm³",±2 %
+F7-B01-M02-T09,Darslik,19,4-savol,1,1.2,Savol,hisob,d,Gugurt cho‘plarining zichligi qancha?,"0,437 g/cm³",±2 %
+F7-B01-M02-T09,Darslik,19,4-savol,1,1.2,Savol,hisob,e,Cho‘plar suvda suzadimi?,"namuna: Ha: zichligi (≈0,44 g/cm³) suvnikidan (1,0 g/cm³) kichik.",—
+F7-B01-M02-T10,Darslik,19,5-savol,1,1.2,Savol,hisob,,Yerning o‘rtacha zichligini kg/m³ da toping.,5 464 kg/m³,±3 %
+F7-B01-M02-T11,Darslik,19,6-savol,1,1.2,Savol,hisob,,Bitta mix hajmini mm³ da toping.,"50,4 mm³",±2 %
+F7-B01-M02-T12,Darslik,19,7-savol,1,1.2,Savol,hisob,a,Simning umumiy uzunligini toping.,840 cm,±2 %
+F7-B01-M02-T12,Darslik,19,7-savol,1,1.2,Savol,hisob,b,Simning radiusini toping.,"0,286 cm",±2 %
+F7-B01-M02-T12,Darslik,19,7-savol,1,1.2,Savol,hisob,d,To‘g‘rilangan sim (silindr) hajmini toping.,"215,5 cm³",±3 %
+F7-B01-M02-T12,Darslik,19,7-savol,1,1.2,Savol,hisob,e,Halqa massasini kg da toping.,"1,88 kg",±3 %
+F7-B01-M03-T03,Darslik,24,8-savol,1,1.3,Savol,hisob,a,Ketma-ket ikki kadr orasidagi vaqt qancha?,"0,0167 s",±2 %
+F7-B01-M03-T03,Darslik,24,8-savol,1,1.3,Savol,hisob,b,"Biz 24 kadr/s tasvirni uzluksiz harakat sifatida ko‘ramiz. 60 kadr/s video eng ko‘pi bilan necha marta sekinlashtirilsa, hali uzluksiz ko‘rinadi?","2,5",±2 %
+F7-B01-M03-T04,Darslik,24,9-savol,1,1.3,Savol,grafik,a,Nima uchun o‘quvchi 20 ta tebranishni o‘lchadi?,"namuna: Bitta tebranish juda qisqa; 20 tasini o‘lchab 20 ga bo‘lsak, sekundomerni bosishdagi xato 20 marta kamayadi.",—
+F7-B01-M03-T04,Darslik,24,9-savol,1,1.3,Savol,grafik,b,"Uzunlik 1,00 m bo‘lganda bitta tebranish vaqtini toping.","2,025 s",±2 %
+F7-B01-M03-T04,Darslik,24,9-savol,1,1.3,Savol,grafik,b2,"Uzunlik 0,40 m bo‘lganda davrni toping.","1,255 s",±2 %
+F7-B01-M03-T04,Darslik,24,9-savol,1,1.3,Savol,grafik,d,T(L) grafigini chizing. Qaysi o‘lchash boshqalardan ajralib turadi?,"namuna: 0,80 m dagi nuqta (39,4 s → 1,97 s) grafikdan yuqorida — ehtimol sanashda xato bo‘lgan; uni qayta o‘lchash kerak.",—
+F7-B01-M03-T04,Darslik,24,9-savol,1,1.3,Savol,grafik,e,Grafikdan davri 2 s bo‘lgan mayatnik uzunligini toping.,1 m,±6 %
+F7-B01-M02-T13,Darslik,28,Nazorat 1,1,1.2,Nazorat,sifat,,Qaysi kub suv sathini eng ko‘p ko‘taradi? a) oltin; b) kumush; d) qo‘rg‘oshin; e) hammasi bir xil.,"namuna: e) — sath hajmga bog‘liq, hajmlar teng.",—
+F7-B01-M02-T14,Darslik,28,Nazorat 2,1,1.2,Nazorat,sifat,,Qaysi kub sathni eng ko‘p ko‘taradi?,"namuna: b) kumush — zichligi eng kichik, demak bir xil massada hajmi eng katta.",—
+F7-B01-M02-T15,Darslik,28,Nazorat 3,1,1.2,Nazorat,hisob,,Sayyoradagi havo zichligini toping.,"1,6 kg/m³",±2 %
+F7-B01-M01-T06,Darslik,29,Nazorat 5,1,1.1,Nazorat,hisob,ii,Quvur aylanasi uzunligining o‘rtacha qiymatini hisoblang.,"88,5 mm",±2 %
+F7-B01-M01-T07,Darslik,29,Nazorat 6,1,1.1,Nazorat,sifat,,Bitta varaq qalinligini qanday hisoblaysiz?,"namuna: Ko‘p varaqni (masalan, 100 ta) zich taxlab, to‘plam qalinligini o‘lchaymiz va varaqlar soniga bo‘lamiz.",—
+F7-B01-M02-T16,Darslik,29,Nazorat 7,1,1.2,Nazorat,hisob,,Shishaning massasini toping.,"4,37 g",±3 %
+F7-B01-M02-T17,Darslik,30,Nazorat 8,1,1.2,Nazorat,hisob,i,Etanol hajmini toping.,"25,3 cm³",±2 %
+F7-B01-M02-T17,Darslik,30,Nazorat 8,1,1.2,Nazorat,hisob,ii,Glitserin hajmini toping.,"15,9 cm³",±2 %
+F7-B01-M02-T17,Darslik,30,Nazorat 8,1,1.2,Nazorat,hisob,iii,Zaytun moyining zichligini toping.,"0,899 g/cm³",±2 %
+F7-B01-M02-T17,Darslik,30,Nazorat 8,1,1.2,Nazorat,hisob,iv,Turpentin zichligini toping.,"0,85 g/cm³",±2 %
+F7-B01-M02-T17,Darslik,30,Nazorat 8,1,1.2,Nazorat,hisob,b,Qatlamlarni pastdan yuqoriga tartiblang.,"namuna: Pastdan: glitserin (qizil, 1,26), zaytun moyi (yashil, 0,90), turpentin (ko‘k, 0,85), etanol (shaffof, 0,79). Silindr 100 cm³ ↔ 10 cm bo‘lgani uchun qalinliklar ≈ 1,6; 2,9; 3,5; 2,5 cm.",—
+F7-B01-M02-T18,Darslik,30,Nazorat 9,1,1.2,Nazorat,sifat,,Nima uchun metall kema suvda suzadi?,namuna: Kema ichi bo‘sh (havo bilan to‘la); butun kemaning o‘rtacha zichligi (massa : umumiy hajm) suvnikidan kichik.,—
+F7-B01-M02-T19,Darslik,30,Nazorat 10,1,1.2,Nazorat,tajriba,,Uning zichligini hisoblash yo‘lini taklif qiling.,"namuna: Ko‘p mixni (masalan, 50 ta) tarozida o‘lchaymiz; ularni menzurkadagi suvga botirib hajmini siqib chiqarish usulida topamiz; ρ = m/V (ikkalasi ham 50 ta uchun).",—
+F7-B02-M01-T01,Mashq kitobi,16,"2.1-mashq, 1",2,2.1,Diqqat,sifat,a,Har uch kattalikning SI dagi birligini yozing.,namuna: Yo‘l — metr (m); vaqt — sekund (s); tezlik — metr taqsim sekund (m/s).,—
+F7-B02-M01-T01,Mashq kitobi,16,"2.1-mashq, 1",2,2.1,Diqqat,sifat,b,SI ga kirmaydigan boshqa birliklarini va o‘lchash asboblarini yozing.,"namuna: Yo‘l: km, cm — chizg‘ich, ruletka, odometr. Vaqt: min, soat — soat, sekundomer, nurli darcha. Tezlik: km/h — spidometr, radar.",—
+F7-B02-M01-T01,Mashq kitobi,16,"2.1-mashq, 1",2,2.1,Diqqat,sifat,d,1 soatda necha sekund bor?,3 600 s,±2 %
+F7-B02-M01-T02,Mashq kitobi,16,"2.1-mashq, 2",2,2.1,Diqqat,hisob,a,Tezlikni topish uchun yana nimani o‘lchash kerak?,namuna: Ikki darcha orasidagi masofani (chizg‘ich yoki ruletka bilan).,—
+F7-B02-M01-T02,Mashq kitobi,16,"2.1-mashq, 2",2,2.1,Diqqat,hisob,d,"Darchalar orasi 2,24 m, aravacha uni 0,80 s da o‘tdi. O‘rtacha tezlikni hisoblang.","2,8 m/s",±2 %
+F7-B02-M01-T03,Mashq kitobi,17,"2.1-mashq, 3",2,2.1,Amaliy,hisob,a,Avtomobil tezligi qanday hisoblanadi?,namuna: Taymer avtomobil birinchi detektordan ikkinchisigacha ketgan vaqtni o‘lchaydi; tezlik = detektorlar orasidagi masofa : shu vaqt.,—
+F7-B02-M01-T03,Mashq kitobi,17,"2.1-mashq, 3",2,2.1,Amaliy,hisob,b,Avtomobil tezligini hisoblang.,24 m/s,±2 %
+F7-B02-M01-T03,Mashq kitobi,17,"2.1-mashq, 3",2,2.1,Amaliy,hisob,d,Chegarani buzmaydigan avtomobil detektorlar orasini kamida qancha vaqtda o‘tishi kerak?,"0,048 s",±2 %
+F7-B02-M01-T04,Mashq kitobi,17,"2.1-mashq, 4",2,2.1,Murakkab,sifat,,Bunday tizim qanday ishlashini qisqacha yozing.,"namuna: Taymer o‘lchagan vaqt kompyuterga uzatiladi; u v = s/t ni hisoblaydi va chegaraviy qiymat (25 m/s) bilan solishtiradi. v > 25 m/s bo‘lsa (ya’ni t < 0,048 s), chiroq yonadi va kamera raqamni suratga oladi.",—
+F7-B02-M01-T05,Mashq kitobi,18,"2.2-mashq, 1",2,2.1,Diqqat,hisob,a,Qizil avtomobil tezligi.,"23,8 m/s",±2 %
+F7-B02-M01-T05,Mashq kitobi,18,"2.2-mashq, 1",2,2.1,Diqqat,hisob,b,Yashil avtomobil tezligi.,"26,3 m/s",±2 %
+F7-B02-M01-T05,Mashq kitobi,18,"2.2-mashq, 1",2,2.1,Diqqat,hisob,d,Sariq avtomobil tezligi.,"21,3 m/s",±2 %
+F7-B02-M01-T06,Mashq kitobi,18,"2.2-mashq, 2",2,2.1,Diqqat,hisob,a,Masofani metrda ifodalang.,"1,2 × 10^6 m",±2 %
+F7-B02-M01-T06,Mashq kitobi,18,"2.2-mashq, 2",2,2.1,Diqqat,hisob,b,Parvoz vaqtini minutda ifodalang.,80 min,±2 %
+F7-B02-M01-T06,Mashq kitobi,18,"2.2-mashq, 2",2,2.1,Diqqat,hisob,d,Parvoz vaqtini sekundda ifodalang.,4 800 s,±2 %
+F7-B02-M01-T06,Mashq kitobi,18,"2.2-mashq, 2",2,2.1,Diqqat,hisob,e,O‘rtacha tezlikni hisoblang.,250 m/s,±2 %
+F7-B02-M01-T07,Mashq kitobi,18,"2.2-mashq, 3",2,2.1,Amaliy,hisob,a,"Dastlabki 2,0 s dagi o‘rtacha tezlik.",10 m/s,±2 %
+F7-B02-M01-T07,Mashq kitobi,18,"2.2-mashq, 3",2,2.1,Amaliy,hisob,b,3 s davomidagi o‘rtacha tezlik.,15 m/s,±2 %
+F7-B02-M01-T07,Mashq kitobi,18,"2.2-mashq, 3",2,2.1,Amaliy,hisob,d,Nega faqat o‘rtacha tezlikni hisoblay olamiz?,"namuna: Bizda faqat oraliqlar boshidagi va oxiridagi yo‘l va vaqt bor; tosh tezlashib bormoqda, uning har bir paytdagi tezligi har xil.",—
+F7-B02-M01-T07,Mashq kitobi,18,"2.2-mashq, 3",2,2.1,Amaliy,hisob,e,Toshning vektor tezligi haqida yozing.,"namuna: Vektor tezlik pastga yo‘nalgan va kattaligi ortib bormoqda; yo‘nalish ko‘rsatilmasa, faqat tezlik (skalyar) aytilgan bo‘ladi.",—
+F7-B02-M01-T08,Mashq kitobi,19,"2.2-mashq, 4",2,2.1,Murakkab,hisob,,"To‘lqin buyumga borib, qaytib kelishi uchun qancha vaqt ketadi?","1,333 × 10^-6 s",±2 %
+F7-B02-M01-T09,Mashq kitobi,19,"2.3-mashq, 1",2,2.1,Diqqat,hisob,a,Avtomobil 22 m/s tezlikda 35 s da qancha masofa o‘tadi?,770 m,±2 %
+F7-B02-M01-T09,Mashq kitobi,19,"2.3-mashq, 1",2,2.1,Diqqat,hisob,b,"Qaldirg‘och 25 m/s tezlikda 1,0 km ni qancha vaqtda uchadi?",40 s,±2 %
+F7-B02-M01-T10,Mashq kitobi,20,"2.3-mashq, 2",2,2.1,Amaliy,hisob,a,Chorrahada turgan odam yonidan qancha vaqtda o‘tadi?,"3,6 s",±2 %
+F7-B02-M01-T10,Mashq kitobi,20,"2.3-mashq, 2",2,2.1,Amaliy,hisob,b,Uzunligi 220 m stansiyadan to‘liq o‘tib ketishi uchun-chi?,8 s,±2 %
+F7-B02-M01-T11,Mashq kitobi,20,"2.3-mashq, 3",2,2.1,Murakkab,hisob,,G‘olib marrani kesgan paytda ikkinchi poygachi necha metr orqada edi?,"1,96 m",±2 %
+F7-B02-M02-T01,Mashq kitobi,21,"2.4-mashq, 1",2,2.2,Diqqat,grafik,,Har bir harakat turiga mos grafikni toping: o‘zgarmas tezlik; tinch holat; sekinlanish; tezligi o‘zgaradigan harakat.,namuna: O‘zgarmas tezlik — A; tinch holat — B; sekinlanish — D; tezligi o‘zgaradigan harakat — D va E.,—
+F7-B02-M02-T02,Mashq kitobi,22,"2.4-mashq, 2",2,2.2,Amaliy,grafik,a,Yo‘l–vaqt grafigini chizing.,"namuna: O‘qlar: gorizontal — vaqt, s (0–12); vertikal — masofa, m (0–110). Boshida egri (tezlashish), 4 s dan keyin to‘g‘ri chiziq.",—
+F7-B02-M02-T02,Mashq kitobi,22,"2.4-mashq, 2",2,2.2,Amaliy,grafik,bi,"Dastlabki 9,0 s da o‘tilgan masofa.",75 m,±4 %
+F7-B02-M02-T02,Mashq kitobi,22,"2.4-mashq, 2",2,2.2,Amaliy,grafik,bii,"Dastlabki 50,0 m ga ketgan vaqt.","6,5 s",±4 %
+F7-B02-M02-T02,Mashq kitobi,22,"2.4-mashq, 2",2,2.2,Amaliy,grafik,biii,100 m ga ketgan vaqt.,"11,5 s",±4 %
+F7-B02-M02-T02,Mashq kitobi,22,"2.4-mashq, 2",2,2.2,Amaliy,grafik,d,"4,0 s dan 10,0 s gacha o‘rtacha tezlik (gradiyentdan).",10 m/s,±2 %
+F7-B02-M02-T03,Mashq kitobi,23,"2.4-mashq, 3",2,2.2,Amaliy,grafik,,Yo‘l–vaqt grafigining ko‘rinishini tavsiflang.,namuna: 0–20 s: qiya to‘g‘ri chiziq; 20–60 s: tikroq to‘g‘ri chiziq; 60–80 s: gorizontal chiziq; 80 s dan keyin: eng yotiq qiya chiziq.,—
+F7-B02-M02-T04,Mashq kitobi,23,"2.4-mashq, 4",2,2.2,Murakkab,grafik,a,Avtobus qaysi qismda tezroq harakatlangan?,namuna: 0–40 s qismida — grafik tikroq.,—
+F7-B02-M02-T04,Mashq kitobi,23,"2.4-mashq, 4",2,2.2,Murakkab,grafik,bi,Tezroq qismdagi tezlik.,"17,5 m/s",±2 %
+F7-B02-M02-T04,Mashq kitobi,23,"2.4-mashq, 4",2,2.2,Murakkab,grafik,bii,Butun harakatdagi o‘rtacha tezlik.,10 m/s,±2 %
+F7-B02-M04-T01,Mashq kitobi,25,"2.5-mashq, 1",2,2.4,Diqqat,hisob,,Tezligi har sekundda o‘rtacha qanchaga ortadi?,8 km/h,±2 %
+F7-B02-M04-T02,Mashq kitobi,25,"2.5-mashq, 2–3",2,2.4,Amaliy,hisob,2,"Velosipedchi tezligini 5,6 s da 4,0 m/s dan 16 m/s gacha oshirdi. Tezlanishi?","2,14 m/s²",±2 %
+F7-B02-M04-T02,Mashq kitobi,25,"2.5-mashq, 2–3",2,2.4,Amaliy,hisob,3,"Tosh 9,8 m/s² tezlanish bilan tusha boshladi. 3,5 s dan keyingi tezligi?","34,3 m/s",±2 %
+F7-B02-M04-T03,Mashq kitobi,25,"2.5-mashq, 4",2,2.4,Amaliy,hisob,,Tosh 10 m/s tezlikka erishishi uchun qancha vaqt kerak?,"6,25 s",±2 %
+F7-B02-M04-T04,Mashq kitobi,25,"2.5-mashq, 5",2,2.4,Murakkab,hisob,,Plutonda toshning uchish vaqti Yerdagidan necha marta ko‘p?,"15,8",±2 %
+F7-B02-M03-T01,Mashq kitobi,26,"2.6-mashq, 1",2,2.3,Diqqat,grafik,,Har bir harakatga mos grafikni ko‘rsating.,"namuna: O‘zgarmas tezlik — A; avval tezlashib, keyin sekinlashish — D; o‘zgarmas tezlanish — B; o‘zgarmas tezlikka erishguncha tezlashish — E.",—
+F7-B02-M04-T05,Mashq kitobi,26,"2.6-mashq, 2–3",2,2.4,Amaliy,grafik,2,Birinchi qismdagi tezlanish.,"1,6 m/s²",±2 %
+F7-B02-M04-T05,Mashq kitobi,26,"2.6-mashq, 2–3",2,2.4,Amaliy,grafik,3a,Tezlashishdagi yo‘l (A soha).,180 m,±2 %
+F7-B02-M04-T05,Mashq kitobi,26,"2.6-mashq, 2–3",2,2.4,Amaliy,grafik,3b,"O‘zgarmas tezlikdagi yo‘l (B soha, 15–45 s).",720 m,±2 %
+F7-B02-M04-T05,Mashq kitobi,26,"2.6-mashq, 2–3",2,2.4,Amaliy,grafik,3d,Umumiy yo‘l.,900 m,±2 %
+F7-B02-M03-T02,Mashq kitobi,28,"2.6-mashq, 4",2,2.3,Murakkab,grafik,,v(t) grafigini tavsiflang.,namuna: 0–20 s: gorizontal chiziq; 20–30 s: yuqoriga qiya to‘g‘ri chiziq; 30–50 s: balandroq gorizontal chiziq; 50–60 s: vaqt o‘qigacha pastga qiya chiziq.,—
+F7-B02-M04-T06,Mashq kitobi,29,"2.7-mashq, 1–2",2,2.4,Diqqat,grafik,1,1-jism harakatini oraliqlar bo‘yicha tavsiflang.,namuna: O–A: o‘zgarmas tezlanish; A–B: kamayuvchi tezlanish; B–D: o‘zgarmas tezlik; D–E: ortib boruvchi sekinlanish; E–F: kichik o‘zgarmas tezlik.,—
+F7-B02-M04-T06,Mashq kitobi,29,"2.7-mashq, 1–2",2,2.4,Diqqat,grafik,2a,O–A oralig‘idagi tezlanish.,"1,83 m/s²",±5 %
+F7-B02-M04-T06,Mashq kitobi,29,"2.7-mashq, 1–2",2,2.4,Diqqat,grafik,2d,B–D oralig‘idagi tezlanish.,0 m/s²,±2 %
+F7-B02-M04-T07,Mashq kitobi,31,"2.7-mashq, 4",2,2.4,Murakkab,grafik,,Uning harakatini v(t) grafigi yordamida tushuntiring.,"namuna: Boshida tezlanish ≈ 9,8 m/s², havo qarshiligi o‘sib, tezlik terminal qiymatga (≈ 50 m/s) yetadi. Parashyut ochilgach qarshilik keskin ortadi — keskin sekinlanish, keyin kichik terminal tezlik (≈ 5 m/s). Yerga tushganda tezlik nolga tushadi.",—
+F7-B02-M01-T12,Darslik,35,2.1-masala yechish namunasi,2,2.1,Namuna,hisob,,O‘rtacha tezlikni toping.,40 m/s,±2 %
+F7-B02-M01-T13,Darslik,36,2.2-masala yechish namunasi,2,2.1,Namuna,hisob,,Bir aylanish vaqtini toping.,5 500 s,±2 %
+F7-B02-M01-T14,Darslik,35,1–2-savollar,2,2.1,Savol,hisob,1a,"Usain Bolt 100 m ni 9,58 s da yugurdi. O‘rtacha tezligi?","10,4 m/s",±2 %
+F7-B02-M01-T14,Darslik,35,1–2-savollar,2,2.1,Savol,hisob,1b,Uning eng katta tezligi bundan katta bo‘lganini qanday bilamiz?,"namuna: Start paytida tezlik nol edi; o‘rtacha 10,4 m/s bo‘lishi uchun keyingi qismida tezlik o‘rtachadan katta bo‘lishi kerak.",—
+F7-B02-M01-T14,Darslik,35,1–2-savollar,2,2.1,Savol,hisob,2,"Qoplon 100 m ni 3,11 s da o‘tadi. Tezligi?","32,2 m/s",±2 %
+F7-B02-M01-T15,Darslik,37,4–7-savollar,2,2.1,Savol,hisob,4,"Samolyot 3,0 s da 900 m uchdi. Tezligi?",300 m/s,±2 %
+F7-B02-M01-T15,Darslik,37,4–7-savollar,2,2.1,Savol,hisob,5a,"Avtomobil 400 km ni 3,5 soatda o‘tdi. Tezligi km/h da?","114,3 km/h",±2 %
+F7-B02-M01-T15,Darslik,37,4–7-savollar,2,2.1,Savol,hisob,5b,Xuddi shu tezlik m/s da?,"31,7 m/s",±2 %
+F7-B02-M01-T15,Darslik,37,4–7-savollar,2,2.1,Savol,hisob,6,«Voyajer» 17 000 m/s tezlikda bir yilda qancha km uchadi?,"5,36 × 10^8 km",±3 %
+F7-B02-M01-T15,Darslik,37,4–7-savollar,2,2.1,Savol,hisob,7,Yorug‘lik (3 × 10⁸ m/s) Quyoshdan (149 mln km) qancha vaqtda yetib keladi?,497 s,±2 %
+F7-B02-M01-T16,Darslik,37,8-savol,2,2.1,Savol,hisob,a,Qoplon 100 m ni qancha vaqtda o‘tadi?,"3,23 s",±2 %
+F7-B02-M01-T16,Darslik,37,8-savol,2,2.1,Savol,hisob,b,Yaqinlashish tezligi (tezliklar farqi).,6 m/s,±2 %
+F7-B02-M01-T16,Darslik,37,8-savol,2,2.1,Savol,hisob,d,Kiyik qochib qutulishi uchun qoplondan kamida qancha uzoqda bo‘lishi kerak?,"19,4 m",±3 %
+F7-B02-M01-T17,Darslik,42,11-savol,2,2.1,Savol,hisob,a,Sindor maktabga necha minutda yetadi?,33 min,±2 %
+F7-B02-M01-T17,Darslik,42,11-savol,2,2.1,Savol,hisob,b,Husniya necha minutda yetadi?,30 min,±2 %
+F7-B02-M03-T03,Darslik,43,13-savol,2,2.3,Savol,grafik,a,v(t) grafigini tavsiflang.,"namuna: 0–0,7 s: 20 m/s da gorizontal chiziq; 0,7–4,0 s: 20 m/s dan 0 gacha pastga qiya to‘g‘ri chiziq.",—
+F7-B02-M03-T03,Darslik,43,13-savol,2,2.3,Savol,grafik,b,O‘ylash masofasi.,14 m,±2 %
+F7-B02-M03-T03,Darslik,43,13-savol,2,2.3,Savol,grafik,d,Tormozlanish masofasi.,33 m,±2 %
+F7-B02-M03-T04,Darslik,45,2.5-masala yechish namunasi,2,2.3,Namuna,grafik,,60 s dagi yo‘lni toping.,520 m,±2 %
+F7-B02-M03-T05,Darslik,46,15-savol,2,2.3,Savol,grafik,d,10 s dagi yo‘lni hisoblang.,105 m,±2 %
+F7-B02-M02-T05,Darslik,48,2.6-masala yechish namunasi,2,2.2,Namuna,grafik,,Grafik qiyaligidan tezlikni toping.,80 km/h,±2 %
+F7-B02-M04-T08,Darslik,49,2.7-masala yechish namunasi,2,2.4,Namuna,hisob,,Tezlanishni toping.,2 m/s²,±2 %
+F7-B02-M04-T09,Darslik,49,18–20-savollar,2,2.4,Savol,hisob,18,Avtomobil svetofordan 10 s da 21 m/s ga erishdi. Tezlanishi?,"2,1 m/s²",±2 %
+F7-B02-M04-T09,Darslik,49,18–20-savollar,2,2.4,Savol,hisob,19,Poyezd 120 s da 15 m/s dan 39 m/s gacha tezlashdi. Tezlanishi?,"0,2 m/s²",±2 %
+F7-B02-M04-T09,Darslik,49,18–20-savollar,2,2.4,Savol,hisob,20b,Avtomobil 4 s da 12 m/s dan 20 m/s gacha tekis tezlashdi. Tezlanishi?,2 m/s²,±2 %
+F7-B02-M04-T09,Darslik,49,18–20-savollar,2,2.4,Savol,hisob,20d,Shu 4 s dagi yo‘l?,64 m,±2 %
+F7-B02-M04-T10,Darslik,50,2.8-masala yechish namunasi,2,2.4,Namuna,grafik,,Grafik qiyaligidan tezlanishni toping.,"0,2 m/s²",±2 %
+F7-B02-M04-T11,Darslik,51,21-savol,2,2.4,Savol,grafik,b,Tormozlanishdagi tezlanish.,"-6,06 m/s²",±2 %
+F7-B02-M04-T11,Darslik,51,21-savol,2,2.4,Savol,grafik,d,"4,0 s davomidagi yo‘l.",47 m,±2 %
+F7-B02-M03-T06,Darslik,56,Nazorat 1–2,2,2.3,Nazorat,sifat,1,O‘zgarmas tezlik grafikning qaysi qismida?,namuna: B — gorizontal qismda.,—
+F7-B02-M03-T06,Darslik,56,Nazorat 1–2,2,2.3,Nazorat,sifat,2,Bosib o‘tilgan yo‘l qanday topiladi?,namuna: D — grafik ostidagi yuza orqali.,—
+F7-B02-M01-T18,Darslik,56,Nazorat 3,2,2.1,Nazorat,hisob,,O‘rtacha tezligini toping.,"0,00429 m/s",±2 %
+F7-B02-M03-T07,Darslik,56,Nazorat 4,2,2.3,Nazorat,hisob,,Taqribiy maksimal tezlikni toping.,104 m/s,±2 %
+F7-B02-M04-T12,Darslik,57,Nazorat 5,2,2.4,Nazorat,hisob,a,Harakat boshlagach birinchi 10 m ga ketgan vaqt.,"1,744 s",±2 %
+F7-B02-M04-T12,Darslik,57,Nazorat 5,2,2.4,Nazorat,hisob,b,Shu qismdagi o‘rtacha tezlik.,"5,73 m/s",±2 %
+F7-B02-M04-T12,Darslik,57,Nazorat 5,2,2.4,Nazorat,hisob,d,Birinchi 10 m dagi maksimal tezlik (tezlanish o‘zgarmas).,"11,47 m/s",±2 %
+F7-B02-M04-T12,Darslik,57,Nazorat 5,2,2.4,Nazorat,hisob,e,Birinchi 10 m dagi tezlanish.,"6,58 m/s²",±2 %
+F7-B03-M01-T01,Mashq kitobi,32,"3.1-mashq, 1",3,3.1,Diqqat,sifat,,Kuch jismning … ni o‘zgartira oladi.,namuna: Tezligini (kattaligi va yo‘nalishini) va shaklini.,—
+F7-B03-M01-T02,Mashq kitobi,32,"3.1-mashq, 2–4",3,3.1,Amaliy,sifat,2,"Har bir jismga ta’sir qiluvchi kamida bitta kuchni strelka bilan chizing: turi, uni hosil qiluvchi va u ta’sir qiluvchi jismni yozing.",namuna: Masalan: «Yer tomonidan olmaga ta’sir qiluvchi gravitatsiya (og‘irlik) kuchi — pastga»; «yo‘l tomonidan g‘ildirakka ishqalanish kuchi — harakatga qarshi»; «havo tomonidan velosipedchiga qarshilik kuchi — orqaga».,—
+F7-B03-M01-T02,Mashq kitobi,32,"3.1-mashq, 2–4",3,3.1,Amaliy,sifat,3,"Kuchlar haqidagi bilimga tayanib, nima uchun ba’zi vaziyatlar imkonsiz ekanini tushuntiring (3.2-rasm).","namuna: Jism muvozanatda turishi yoki o‘zgarmas tezlikda harakatlanishi uchun natijaviy kuch nol bo‘lishi kerak; rasmda kuchlarni muvozanatlaydigan kuch (masalan, tayanch reaksiyasi) yo‘q.",—
+F7-B03-M01-T03,Mashq kitobi,35,"3.2-mashq, 2–3",3,3.1,Amaliy,sifat,a,Bolaga ta’sir qiluvchi ishqalanish kuchi qayerga yo‘nalgan?,namuna: Qiyalik bo‘ylab yuqoriga — harakatga qarshi.,—
+F7-B03-M01-T03,Mashq kitobi,35,"3.2-mashq, 2–3",3,3.1,Amaliy,sifat,b,Bu kuchning bola harakatiga ta’sirini baholang.,"namuna: Ishqalanish natijaviy kuchni kamaytiradi: bola sekinroq tezlashadi; ishqalanish katta bo‘lsa, u o‘zgarmas tezlikda yoki sekinlashib tushadi.",—
+F7-B03-M01-T03,Mashq kitobi,35,"3.2-mashq, 2–3",3,3.1,Amaliy,sifat,3,"Telefon past joydan tushsa sinmaydi, birinchi qavat derazasidan tushsa sinadi. Og‘irlik bir xil — nega?","namuna: Balanddan tushgan telefon yerga kattaroq tezlik (impuls) bilan yetadi; yerga urilganda shu impulsni juda qisqa vaqtda yo‘qotadi, shuning uchun unga ta’sir qiluvchi kuch katta bo‘ladi.",—
+F7-B03-M01-T04,Mashq kitobi,36,"3.3-mashq, 1",3,3.1,Diqqat,hisob,a,80 N o‘ngga va 40 N chapga — natijaviy kuch.,40 N,±2 %
+F7-B03-M01-T04,Mashq kitobi,36,"3.3-mashq, 1",3,3.1,Diqqat,hisob,b,"50 N o‘ngga, 20 N va 20 N chapga — natijaviy kuch.",10 N,±2 %
+F7-B03-M01-T05,Mashq kitobi,36,"3.3-mashq, 2–4",3,3.1,Amaliy,sifat,2,Natijaviy kuch avtomobil harakatiga qanday ta’sir qiladi?,"namuna: Harakat yo‘nalishida bo‘lsa — tezlashtiradi, qarshi bo‘lsa — sekinlashtiradi, yon tomonga bo‘lsa — burib yuboradi; nol bo‘lsa — tezlik o‘zgarmaydi.",—
+F7-B03-M01-T05,Mashq kitobi,36,"3.3-mashq, 2–4",3,3.1,Amaliy,sifat,4,"Natijaviy kuchi 4 N, vertikal pastga bo‘lgan to‘rtta kuch diagrammasini chizing.","namuna: Masalan: pastga 10 N, yuqoriga 6 N, o‘ngga 5 N, chapga 5 N. Gorizontal kuchlar muvozanatlashadi, vertikal: 10 − 6 = 4 N pastga.",—
+F7-B03-M02-T01,Mashq kitobi,37,"3.4-mashq, 1–3",3,3.2,Diqqat,hisob,1a,Og‘irlik kuchiga ta’rif bering.,"namuna: Jismga massasi tufayli ta’sir qiluvchi, pastga (sayyora markaziga) yo‘nalgan gravitatsiya kuchi.",—
+F7-B03-M02-T01,Mashq kitobi,37,"3.4-mashq, 1–3",3,3.2,Diqqat,hisob,1b,Massa va og‘irlik kuchini bog‘lovchi formula.,namuna: W = mg.,—
+F7-B03-M02-T01,Mashq kitobi,37,"3.4-mashq, 1–3",3,3.2,Diqqat,hisob,2,Yerda g ning qabul qilingan qiymati.,"9,8 N/kg",±2 %
+F7-B03-M02-T01,Mashq kitobi,37,"3.4-mashq, 1–3",3,3.2,Diqqat,hisob,3,Xalqaro kosmik stansiyadagi astronavt «vaznsiz»mi?,"namuna: Gravitatsiya u yerda ham bor (Yerdagining ≈ 90 %); astronavt va stansiya birga Yer atrofida erkin tushyapti, shuning uchun u tayanchga bosim bermaydi — vaznsizlik «his qilinadi».",—
+F7-B03-M02-T02,Mashq kitobi,39,"3.4-mashq, 4–5",3,3.2,Murakkab,sifat,4,Yerdagi binoda va ochiq kosmosda muallaq odamni gorizontal siljitish uchun kerakli kuchlarni solishtiring.,"namuna: Ikkalasida ham massa bir xil, shuning uchun bir xil tezlanish uchun bir xil kuch kerak; binoda esa havo qarshiligini ham yengish kerak, shuning uchun biroz kattaroq kuch kerak.",—
+F7-B03-M02-T02,Mashq kitobi,39,"3.4-mashq, 4–5",3,3.2,Murakkab,sifat,5,Musobaqada kim g‘olib bo‘ladi?,"namuna: Yupiterda g ≈ 25 N/kg — Yerdagidan 2,5 marta katta. U yerda yashagan jonzotlarning mushaklari kuchliroq, Yerda ular ancha baland sakraydi.",—
+F7-B03-M03-T01,Mashq kitobi,40,"3.5-mashq, 1–4",3,3.3,Amaliy,grafik,1,Nuqtalar orasidagi masofa ortib boradi. Bu nima haqida xabar beradi?,namuna: Tosh tezlashmoqda: teng vaqtlarda tobora ko‘proq yo‘l o‘tmoqda.,—
+F7-B03-M03-T01,Mashq kitobi,40,"3.5-mashq, 1–4",3,3.3,Amaliy,grafik,2,"Xuddi shunday yuzali, lekin og‘irroq jism uchun nuqtalar qanday bo‘ladi?","namuna: Havo qarshiligi kichik bo‘lsa, deyarli bir xil — ikkala jism bir xil tezlanish bilan tushadi.",—
+F7-B03-M03-T01,Mashq kitobi,40,"3.5-mashq, 1–4",3,3.3,Amaliy,grafik,3,Toshni parashyutga bog‘lab tashlansa-chi?,"namuna: Avval nuqtalar oralig‘i ortadi, keyin teng bo‘lib qoladi — tosh terminal tezlikka yetdi.",—
+F7-B03-M03-T01,Mashq kitobi,40,"3.5-mashq, 1–4",3,3.3,Amaliy,grafik,4d,O‘simlik moyida tushayotgan tosh uchun v(t) grafigi qanday bo‘ladi?,"namuna: Tezlik tezroq barqarorlashadi va terminal tezlik ancha kichik bo‘ladi, chunki moy qarshiligi havodagidan katta.",—
+F7-B03-M04-T01,Mashq kitobi,43,"3.6-mashq (F = ma), 1–2",3,3.4,Diqqat,hisob,1,F = ma dan m va a ni ifodalang.,"namuna: m = F/a; a = F/m. Birliklar: F — N, m — kg, a — m/s².",—
+F7-B03-M04-T01,Mashq kitobi,43,"3.6-mashq (F = ma), 1–2",3,3.4,Diqqat,hisob,2,"20 kg massaga 0,72 m/s² tezlanish berish uchun natijaviy kuch.","14,4 N",±2 %
+F7-B03-M04-T02,Mashq kitobi,43,"3.6-mashq (F = ma), 4",3,3.4,Amaliy,hisob,,Kosmik kema massasini hisoblang.,1 667 kg,±2 %
+F7-B03-M04-T03,Mashq kitobi,43,"3.6-mashq (F = ma), 5",3,3.4,Murakkab,hisob,a,Natijaviy kuch.,"5,6 N",±2 %
+F7-B03-M04-T03,Mashq kitobi,43,"3.6-mashq (F = ma), 5",3,3.4,Murakkab,hisob,b,Toshning tezlanishi.,7 m/s²,±2 %
+F7-B03-M03-T02,Mashq kitobi,44,"3.6-mashq (aylana), 1–3",3,3.3,Amaliy,sifat,1a,Bosqon tezligi ortgan sari simdagi taranglik kuchi qanday o‘zgaradi?,namuna: Ortadi (F ~ v²).,—
+F7-B03-M03-T02,Mashq kitobi,44,"3.6-mashq (aylana), 1–3",3,3.3,Amaliy,sifat,1b,Bosqon tezligi yo‘nalishi va aylanishni ta’minlovchi kuchni tavsiflang.,"namuna: Tezlik aylanaga urinma bo‘ylab, doim yo‘nalishini o‘zgartiradi; sim taranglik kuchi aylana markaziga (sportchi tomon) yo‘nalgan.",—
+F7-B03-M03-T02,Mashq kitobi,44,"3.6-mashq (aylana), 1–3",3,3.3,Amaliy,sifat,2,"Sim kaltaroq bo‘lsa (tezlik o‘sha-o‘sha), kuch qanday o‘zgaradi?",namuna: Radius kichik — kuch kattaroq bo‘ladi.,—
+F7-B03-M03-T02,Mashq kitobi,44,"3.6-mashq (aylana), 1–3",3,3.3,Amaliy,sifat,3a,Massa oshirilsa-chi?,namuna: Kuch massaga proporsional ravishda ortadi.,—
+F7-B03-M05-T01,Mashq kitobi,46,"3.8-mashq, 1–2",3,3.5,Diqqat,hisob,1,Parashyutchi impulsi.,1 200 kg·m/s,±2 %
+F7-B03-M05-T01,Mashq kitobi,46,"3.8-mashq, 1–2",3,3.5,Diqqat,hisob,2,Parashyut ochilganda paydo bo‘lgan kuch impulsi (impuls o‘zgarishi).,800 N·s,±2 %
+F7-B03-M05-T02,Mashq kitobi,47,"3.8-mashq, 4",3,3.5,Amaliy,hisob,a,Harakatdagi vagon impulsi.,9 000 kg·m/s,±2 %
+F7-B03-M05-T02,Mashq kitobi,47,"3.8-mashq, 4",3,3.5,Amaliy,hisob,b,Nega ikkinchi vagon impulsi nol edi?,"namuna: U tinch turgan edi: v = 0, demak p = 0.",—
+F7-B03-M05-T02,Mashq kitobi,47,"3.8-mashq, 4",3,3.5,Amaliy,hisob,d,To‘qnashuvdan keyingi umumiy massa.,3 000 kg,±2 %
+F7-B03-M05-T02,Mashq kitobi,47,"3.8-mashq, 4",3,3.5,Amaliy,hisob,f,Birgalikdagi tezlik.,3 m/s,±2 %
+F7-B03-M05-T02,Mashq kitobi,47,"3.8-mashq, 4",3,3.5,Amaliy,hisob,g,Avval turgan vagonning keyingi impulsi.,6 000 kg·m/s,±2 %
+F7-B03-M05-T03,Mashq kitobi,48,"3.8-mashq, 5",3,3.5,Murakkab,hisob,a,Tezlatuvchi kuch impulsi.,2 400 N·s,±2 %
+F7-B03-M05-T03,Mashq kitobi,48,"3.8-mashq, 5",3,3.5,Murakkab,hisob,e,Tezlanishdan keyingi tezlik.,"14,8 m/s",±2 %
+F7-B03-M05-T03,Mashq kitobi,48,"3.8-mashq, 5",3,3.5,Murakkab,hisob,f,Devorga urilishdagi o‘rtacha kuch.,14 800 N,±2 %
+F7-B03-M06-T01,Mashq kitobi,50,"3.9-mashq, 1",3,3.6,Diqqat,sifat,,"Qaysilari vektor, qaysilari skalyar?","namuna: Vektor: kuch, gravitatsion maydon kuchlanganligi, tezlik, og‘irlik, elektr maydon kuchlanganligi. Skalyar: yo‘l, harorat, massa, energiya, vaqt.",—
+F7-B03-M06-T02,Mashq kitobi,51,"3.9-mashq, 3",3,3.6,Diqqat,hisob,,Natijaviy kuchni toping.,3 N,±2 %
+F7-B03-M06-T03,Mashq kitobi,52,"3.9-mashq, 4",3,3.6,Amaliy,hisob,a,Vertikal natijaviy kuch.,100 N,±2 %
+F7-B03-M06-T03,Mashq kitobi,52,"3.9-mashq, 4",3,3.6,Amaliy,hisob,b,Umumiy natijaviy kuch kattaligi.,412 N,±2 %
+F7-B03-M06-T03,Mashq kitobi,52,"3.9-mashq, 4",3,3.6,Amaliy,hisob,d,Natijaviy kuchning gorizontal bilan burchagi.,14 °,±5 %
+F7-B03-M04-T04,Darslik,71,3.1–3.2-masala yechish namunalari,3,3.4,Namuna,hisob,1,"0,10 kg to‘pga 500 m/s² tezlanish berish uchun kuch.",50 N,±2 %
+F7-B03-M04-T04,Darslik,71,3.1–3.2-masala yechish namunalari,3,3.4,Namuna,hisob,2,"«Airbus A380»: 4 × 320 000 N, massa 560 000 kg. Eng katta tezlanish?","2,29 m/s²",±2 %
+F7-B03-M02-T03,Darslik,66,4-savol,3,3.2,Savol,sifat,a,"Oyga olib borilsa, massasi va og‘irligi haqida nima deysiz?","namuna: Massa 1 kg bo‘lib qoladi; og‘irlik kamayadi (≈ 1,6 N).",—
+F7-B03-M02-T03,Darslik,66,4-savol,3,3.2,Savol,sifat,b,Yupiterga olib borilsa-chi?,namuna: Massa o‘zgarmaydi; og‘irlik ortadi (≈ 25 N).,—
+F7-B03-M04-T05,Darslik,72,11–12-savollar,3,3.4,Savol,hisob,11a,"2,4 kg g‘ishtga ta’sir qiluvchi og‘irlik kuchi.","23,5 N",±2 %
+F7-B03-M04-T05,Darslik,72,11–12-savollar,3,3.4,Savol,hisob,11b,"Shu g‘isht 9,8 m/s² bilan erkin tushmoqda. Unga ta’sir qiluvchi kuch?","23,5 N",±2 %
+F7-B03-M04-T05,Darslik,72,11–12-savollar,3,3.4,Savol,hisob,12,"0,15 kg jismga 10 N kuch qo‘yilsa, tezlanish?","66,7 m/s²",±2 %
+F7-B03-M05-T04,Darslik,73,3.3-masala yechish namunasi,3,3.5,Namuna,hisob,a,Avtomobil impulsi.,9 000 kg·m/s,±2 %
+F7-B03-M05-T04,Darslik,73,3.3-masala yechish namunasi,3,3.5,Namuna,hisob,b,Kuch impulsi.,300 N·s,±2 %
+F7-B03-M05-T04,Darslik,73,3.3-masala yechish namunasi,3,3.5,Namuna,hisob,d,Keyingi impuls.,9 300 kg·m/s,±2 %
+F7-B03-M05-T05,Darslik,74,13–14-savollar,3,3.5,Savol,hisob,13,"Tezligi 553 m/s, massasi 10,5 g bo‘lgan o‘q impulsi.","5,81 kg·m/s",±2 %
+F7-B03-M05-T05,Darslik,74,13–14-savollar,3,3.5,Savol,hisob,14,Raketaga 500 N kuch 600 s ta’sir qildi. Impulsi qanchaga ortadi?,300 000 N·s,±2 %
+F7-B03-M05-T06,Darslik,74,3.4-masala yechish namunasi,3,3.5,Namuna,hisob,1,Yostiqchasiz kuch.,35 000 N,±2 %
+F7-B03-M05-T06,Darslik,74,3.4-masala yechish namunasi,3,3.5,Namuna,hisob,2,Yostiqcha bilan kuch.,7 000 N,±2 %
+F7-B03-M05-T07,Darslik,75,16-savol,3,3.5,Savol,hisob,b,Sakrash uchun kerakli kuch.,24 000 N,±2 %
+F7-B03-M05-T07,Darslik,75,16-savol,3,3.5,Savol,hisob,d,Unga ta’sir qiluvchi og‘irlik kuchi.,980 N,±2 %
+F7-B03-M05-T07,Darslik,75,16-savol,3,3.5,Savol,hisob,e,Sakrash kuchi og‘irlikdan necha marta katta?,"24,5",±2 %
+F7-B03-M05-T08,Darslik,76,3.5-masala yechish namunasi,3,3.5,Namuna,hisob,a,Raketka yo‘qotgan impuls.,6 kg·m/s,±2 %
+F7-B03-M05-T08,Darslik,76,3.5-masala yechish namunasi,3,3.5,Namuna,hisob,d,To‘p tezligi.,24 m/s,±2 %
+F7-B03-M06-T04,Darslik,79,3.6-masala namunasi va 17-savol,3,3.6,Savol,hisob,n,"Raketaga 4,0 N gorizontal va 3,0 N vertikal kuch ta’sir qiladi. Natijaviy kuch?",5 N,±2 %
+F7-B03-M06-T04,Darslik,79,3.6-masala namunasi va 17-savol,3,3.6,Savol,hisob,17a,"1,5 m/s da 0,2 m/s oqimga qarshi suzsangiz, natijaviy tezlik?","1,3 m/s",±2 %
+F7-B03-M06-T04,Darslik,79,3.6-masala namunasi va 17-savol,3,3.6,Savol,hisob,17b,"Qayiq janubga 4 m/s, oqim sharqqa 3 m/s. Natijaviy tezlik?",5 m/s,±2 %
+F7-B03-M04-T06,Darslik,82,Nazorat 2,3,3.4,Nazorat,hisob,a,Natijaviy kuchni toping.,"24,5 N",±2 %
+F7-B03-M04-T06,Darslik,82,Nazorat 2,3,3.4,Nazorat,hisob,b,X va Y qancha?,"namuna: Vertikal yo‘nalishda tezlanish yo‘q — X = 320 N. Gorizontal: Y − 70 = 24,5 ⇒ Y = 94,5 N. Javob: D.",—
+F7-B03-M04-T07,Darslik,82,Nazorat 3,3,3.4,Nazorat,hisob,,A jamoaning tezlanishi.,"0,2 m/s²",±2 %
+F7-B03-M04-T08,Darslik,83,Nazorat 5,3,3.4,Nazorat,hisob,b,Tezlanish.,"2,5 m/s²",±2 %
+F7-B03-M04-T08,Darslik,83,Nazorat 5,3,3.4,Nazorat,hisob,d,Tinch holatdan ko‘tarilishgacha vaqt.,14 s,±2 %
+F7-B03-M04-T08,Darslik,83,Nazorat 5,3,3.4,Nazorat,hisob,f,Uchish yo‘lagining eng kichik uzunligi.,245 m,±2 %
+F7-B03-M04-T08,Darslik,83,Nazorat 5,3,3.4,Nazorat,hisob,g,"Qo‘ngandan keyin o‘zgarmas tezlikda yursa ham, tezlanish qanday bo‘lishi mumkin?",namuna: Burilganda tezlik yo‘nalishi o‘zgaradi — bu ham tezlanish.,—
+F7-B03-M05-T09,Darslik,83,Nazorat 6,3,3.5,Nazorat,hisob,b,Maneken impulsi.,1 079 kg·m/s,±2 %
+F7-B03-M05-T09,Darslik,83,Nazorat 6,3,3.5,Nazorat,hisob,d,"Boshqa sinovda impuls 0,17 s da 1250 kg·m/s ga o‘zgardi. O‘rtacha kuch?",7 353 N,±2 %
+F7-B03-M05-T09,Darslik,83,Nazorat 6,3,3.5,Nazorat,hisob,e,Kamar va siqiladigan zonalar jarohatni qanday kamaytiradi?,"namuna: Impuls o‘zgarishi bir xil; ular to‘xtash vaqtini uzaytiradi, F = Δp/Δt bo‘yicha kuch kamayadi.",—
+F7-B04-M01-T01,Mashq kitobi,54,"4.1-mashq, 1–2",4,4.1,Diqqat,hisob,1,Arg‘imchoq qanday holatda muvozanatda bo‘ladi?,namuna: Soat mili bo‘yicha va unga teskari momentlar teng bo‘lganda (va natijaviy kuch nol bo‘lganda).,—
+F7-B04-M01-T01,Mashq kitobi,54,"4.1-mashq, 1–2",4,4.1,Diqqat,hisob,2,Muvozanatdagi jismga ta’sir qiluvchi natijaviy kuch qancha?,0 N,±2 %
+F7-B04-M01-T02,Mashq kitobi,55,"4.1-mashq, 3–4",4,4.1,Amaliy,hisob,3,"Aravani qanday harakatga keltirasiz? Kuchni qayerga, qaysi tomonga qo‘yasiz?",namuna: Dastaklarni g‘ildirak o‘qidan imkon qadar uzoqdan yuqoriga ko‘taramiz — katta yelka kichik kuch bilan katta moment beradi.,—
+F7-B04-M01-T02,Mashq kitobi,55,"4.1-mashq, 3–4",4,4.1,Amaliy,hisob,4a,"100 N kuch soat mili bo‘yicha moment beradi. 200 N kuch xuddi shunday teskari moment berishi uchun o‘qdan qanday masofada bo‘lishi kerak (100 N 0,4 m da bo‘lsa)?","0,2 m",±2 %
+F7-B04-M01-T02,Mashq kitobi,55,"4.1-mashq, 3–4",4,4.1,Amaliy,hisob,4d,Nega tayanch reaksiyasi va balka og‘irligi momentlarini hisobga olmaymiz?,"namuna: Ikkalasi ham tayanch (o‘q) orqali o‘tadi — yelkasi nol, momenti nol.",—
+F7-B04-M02-T01,Mashq kitobi,56,"4.2-mashq, 1–3",4,4.2,Amaliy,hisob,1,Bo‘sh joyni to‘ldiring: kuch … — kuchning aylantiruvchi ta’siri; u kuchni tayanchdan kuch chizig‘iga o‘tkazilgan … masofaga ko‘paytirib topiladi.,namuna: Kuch momenti; tik (perpendikulyar) masofaga.,—
+F7-B04-M02-T01,Mashq kitobi,56,"4.2-mashq, 1–3",4,4.2,Amaliy,hisob,A,x masofani toping.,"0,667 m",±2 %
+F7-B04-M02-T01,Mashq kitobi,56,"4.2-mashq, 1–3",4,4.2,Amaliy,hisob,D,z kuchni toping.,"62,5 N",±2 %
+F7-B04-M02-T01,Mashq kitobi,56,"4.2-mashq, 1–3",4,4.2,Amaliy,hisob,3,Nega balka og‘irligini hisobga olmadik?,"namuna: Balka bir jinsli va tayanch uning o‘rtasida — og‘irligi tayanch orqali o‘tadi, momenti nol.",—
+F7-B04-M02-T02,Mashq kitobi,57,"4.3-mashq, 1",4,4.2,Diqqat,sifat,a,A nuqtaga nisbatan qaysi kuch eng katta momentga ega?,namuna: 3-kuch — u A dan eng uzoqda va balkaga tik ta’sir qiladi.,—
+F7-B04-M02-T02,Mashq kitobi,57,"4.3-mashq, 1",4,4.2,Diqqat,sifat,b,B nuqtaga nisbatan qaysi kuch moment hosil qilmaydi?,"namuna: 4-kuch — u B nuqta orqali, balka bo‘ylab ta’sir qiladi (yelkasi nol).",—
+F7-B04-M02-T03,Mashq kitobi,57,"4.3-mashq, 2",4,4.2,Amaliy,hisob,A,A kuch momenti (soat miliga teskari).,6 N·m,±2 %
+F7-B04-M02-T03,Mashq kitobi,57,"4.3-mashq, 2",4,4.2,Amaliy,hisob,B,B kuch momenti (soat mili bo‘yicha).,6 N·m,±2 %
+F7-B04-M02-T03,Mashq kitobi,57,"4.3-mashq, 2",4,4.2,Amaliy,hisob,D,D kuch momenti (soat mili bo‘yicha).,8 N·m,±2 %
+F7-B04-M02-T03,Mashq kitobi,57,"4.3-mashq, 2",4,4.2,Amaliy,hisob,b,Muvozanat uchun qaysi kuchni olib tashlash kerak?,"namuna: D ni: shunda 6,0 N·m (teskari) = 6,0 N·m (soat mili bo‘yicha).",—
+F7-B04-M02-T04,Mashq kitobi,58,"4.3-mashq, 3",4,4.2,Amaliy,hisob,,F ni toping.,340 N,±2 %
+F7-B04-M02-T05,Mashq kitobi,58,"4.3-mashq, 4",4,4.2,Murakkab,sifat,,X nuqtaga nisbatan momentni qaysi masofa bilan hisoblash kerak va nega?,namuna: x bilan — u X nuqtadan kuch chizig‘iga o‘tkazilgan perpendikulyar; moment = F × tik masofa.,—
+F7-B04-M03-T01,Mashq kitobi,59,"4.4-mashq, 1–5",4,4.3,Amaliy,sifat,1,Jism qachon ag‘dariladi?,"namuna: Og‘irlik markazidan o‘tgan vertikal chiziq tayanch yuzasidan tashqariga chiqqanda; shunda og‘irlik momenti jismni joyiga qaytarmay, ag‘daradi.",—
+F7-B04-M03-T01,Mashq kitobi,59,"4.4-mashq, 1–5",4,4.3,Amaliy,sifat,4,Qiyshaygan gultuvak va suvli stakandan qaysi biri qulaydi?,namuna: Og‘irlik chizig‘i asosdan tashqariga chiqqani qulaydi; asos ichida qolgani joyiga qaytadi.,—
+F7-B04-M03-T01,Mashq kitobi,59,"4.4-mashq, 1–5",4,4.3,Amaliy,sifat,5,Sport avtomobili va yo‘ltanlamasdan qaysi biri burilishdan katta tezlikda o‘ta oladi?,"namuna: Sport avtomobili: og‘irlik markazi past, g‘ildiraklar orasi keng — og‘irlik chizig‘i tayanch yuzasi ichida qoladi.",—
+F7-B04-M01-T03,Darslik,88,1–4-savollar,4,4.1,Savol,sifat,1,"To‘g‘ri so‘zni tanlang: kuch (kichikroq/kattaroq) bo‘lsa, moment kattaroq; kuch o‘qdan (yaqinroq/uzoqroq) ta’sir qilsa, moment kattaroq; kuch 0°; 45°; 90° da ta’sir qilsa moment eng katta.",namuna: kattaroq; uzoqroq; 90°.,—
+F7-B04-M01-T03,Darslik,88,1–4-savollar,4,4.1,Savol,sifat,2,"Lyuk qopqog‘iga 300 N (oshiq-moshiq yonida), 200 N (chetida, tik) va 200 N (chetida, qiya) kuchlar. Qaysi biri eng katta aylantirish ta’siriga ega?",namuna: Chetidagi tik 200 N — tik masofasi eng katta.,—
+F7-B04-M01-T03,Darslik,88,1–4-savollar,4,4.1,Savol,sifat,3,Nega uzun dastakli kalit qulay?,namuna: Yelka katta — bir xil kuch katta moment beradi.,—
+F7-B04-M01-T03,Darslik,88,1–4-savollar,4,4.1,Savol,sifat,4,Nega baland daraxtlar shamolda tezroq ag‘dariladi?,namuna: Shamol kuchi yerdan balandda ta’sir qiladi — yelka va moment katta.,—
+F7-B04-M02-T06,Darslik,89,4.1–4.2-masala yechish namunalari,4,4.2,Namuna,hisob,1,"Qizcha 500 N, o‘qdan 2,0 m. Otasi 800 N. Ota qancha masofada o‘tirsin?","1,25 m",±2 %
+F7-B04-M02-T06,Darslik,89,4.1–4.2-masala yechish namunalari,4,4.2,Namuna,hisob,2,"2,0 m richag (20 N, og‘irligi tayanchdan 0,5 m da), 10 N kuch 1,5 m da. Teskari tomonda 0,5 m da qanday kuch kerak?",50 N,±2 %
+F7-B04-M02-T07,Darslik,90,6–8-savollar,4,4.2,Savol,hisob,6,Kalit uchiga 30 N kuch tik qo‘yilgan; o‘qdan kuch chizig‘igacha tik masofa 40 cm. Moment?,12 N·m,±2 %
+F7-B04-M02-T07,Darslik,90,6–8-savollar,4,4.2,Savol,hisob,7,"Metr tayoq: 90 N o‘qdan 0,18 m da; F o‘qdan 0,07 m da (qarama-qarshi tomonda). F = ?",231 N,±2 %
+F7-B04-M02-T07,Darslik,90,6–8-savollar,4,4.2,Savol,hisob,8,"Bola 60 kg, o‘qdan 2,7 m; singlisi 49 kg. Singlisi qayerda o‘tirsin?","3,31 m",±2 %
+F7-B04-M02-T08,Darslik,92,9–10-savollar,4,4.2,Savol,hisob,9a,125 N yuk tayanchdan qancha masofada?,"0,115 m",±3 %
+F7-B04-M02-T08,Darslik,92,9–10-savollar,4,4.2,Savol,hisob,9b,Tayanch reaksiyasi (tayoq og‘irligisiz).,257 N,±2 %
+F7-B04-M02-T08,Darslik,92,9–10-savollar,4,4.2,Savol,hisob,10a,"0,47 N kuchning momenti.","0,0611 N·m",±2 %
+F7-B04-M02-T08,Darslik,92,9–10-savollar,4,4.2,Savol,hisob,10d,"Richag og‘irligi 0,79 N. Og‘irlik markazi tayanchdan qancha masofada?","0,0773 m",±2 %
+F7-B04-M02-T09,Darslik,93,4.1-amaliy ko‘nikma,4,4.2,Savol,tajriba,1,Nega har o‘lchashdan oldin tayoq gorizontal bo‘lishi kerak?,namuna: Shunda masofalar tik masofaga teng bo‘ladi va tarozilar vertikal kuchni to‘g‘ri ko‘rsatadi.,—
+F7-B04-M02-T09,Darslik,93,4.1-amaliy ko‘nikma,4,4.2,Savol,tajriba,2,"Nega F_A + F_B yuk og‘irligidan (9,8 N) biroz katta chiqadi?",namuna: Tarozilar tayoqning o‘z og‘irligini ham ko‘taradi.,—
+F7-B04-M03-T02,Darslik,99,12-savol,4,4.3,Savol,sifat,a,"Qiyalik yanada oshirilsa, nega avtobuslar ag‘dariladi?",namuna: Og‘irlik chizig‘i g‘ildiraklar orasidagi tayanch yuzasidan tashqariga chiqadi va og‘irlik momenti avtobusni ag‘daradi.,—
+F7-B04-M03-T02,Darslik,99,12-savol,4,4.3,Savol,sifat,b,Yuqori qavatdagi yo‘lovchilar soni muvozanatga qanday ta’sir qiladi?,namuna: Ko‘p yo‘lovchi og‘irlik markazini ko‘taradi — turg‘unlik kamayadi.,—
+F7-B04-M03-T02,Darslik,99,12-savol,4,4.3,Savol,sifat,d,Nega qum qoplari yuqori qavatga qo‘yiladi?,namuna: Eng noqulay holatni — to‘la yuqori qavatni — sinash uchun.,—
+F7-B04-M02-T10,Darslik,103,Nazorat 7–8,4,4.2,Nazorat,hisob,7b,Tutqich gorizontal bo‘lganda moment.,"0,9375 N·m",±2 %
+F7-B04-M02-T10,Darslik,103,Nazorat 7–8,4,4.2,Nazorat,hisob,7d,"Tutqich egilganda 3,75 N kuch momenti qanday o‘zgaradi?",namuna: Kamayadi: o‘qdan og‘irlik chizig‘igacha tik masofa qisqaradi.,—
+F7-B04-M02-T10,Darslik,103,Nazorat 7–8,4,4.2,Nazorat,hisob,8d,Syorfingchi og‘irlik markazini o‘qdan qancha masofaga surgan?,"0,5 m",±2 %
+F7-B04-M02-T10,Darslik,103,Nazorat 7–8,4,4.2,Nazorat,hisob,8e,"Shamol susaysa, syorfingchi nima qilishi kerak?","namuna: Og‘irlik markazini o‘qqa yaqinlashtirishi (tikroq turishi) kerak, aks holda uning og‘irlik momenti katta bo‘lib, yiqiladi.",—
+F7-B04-M01-T04,Darslik,103,Nazorat 5–6,4,4.1,Nazorat,sifat,5,Momentni oshirishning ikki usuli.,namuna: Kuchni oshirish; kuchni o‘qdan uzoqroqqa (va tik) qo‘yish.,—
+F7-B04-M01-T04,Darslik,103,Nazorat 5–6,4,4.1,Nazorat,sifat,6,Jism muvozanatda emasligini ko‘rsatuvchi ikki belgi.,namuna: U tezlashyapti (natijaviy kuch bor) yoki aylana boshlaydi (natijaviy moment bor).,—
+F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,a,"4,0 N dagi cho‘zilish (mm).",16 mm,±2 %
+F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,a2,"10,0 N dagi cho‘zilish (mm).",49 mm,±2 %
+F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,b,"Prujinani 1,0 cm cho‘zish uchun kerakli kuch (to‘g‘ri qism).","2,5 N",±2 %
+F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,3a,To‘g‘ri qism gradiyenti (bikrlik) N/m da.,250 N/m,±2 %
+F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,3b,Proporsionallik chegarasiga mos yuklanish.,7 N,±8 %
+F7-B05-M03-T02,Mashq kitobi,65,"5.1-mashq, 4",5,5.3,Murakkab,sifat,,Qanday cheklovlar bo‘lishi mumkin va ularning yechimi?,"namuna: Uzun tros o‘z og‘irligi bilan ham cho‘ziladi va proporsionallik chegarasiga yaqinlashadi; lift kabinasi «sakraydi». Yechimlar: liftni bir necha bosqichga bo‘lish (qayta o‘tirish qavatlari), yengil va bikr materiallar (uglerod tolali tros).",—
+F7-B05-M03-T03,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,1,"Cho‘zilgan uzunlik, dastlabki uzunlik va cho‘zilish orasidagi ikki formula.",namuna: cho‘zilish = cho‘zilgan uzunlik − dastlabki uzunlik; cho‘zilgan uzunlik = dastlabki uzunlik + cho‘zilish.,—
+F7-B05-M03-T03,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,2,"k = 12 N/m, cho‘zilish 10 cm. Kuch?","1,2 N",±2 %
+F7-B05-M03-T03,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,3,10 N kuch prujinani 3 cm cho‘zdi. Bikrlik?,333 N/m,±2 %
+F7-B05-M03-T03,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,4,"4 × 90 kg yo‘lovchi; kuzov 1,1 cm pastladi (4 ta amortizator). Bitta amortizator bikrligi (g = 9,8)?",80 182 N/m,±3 %
+F7-B05-M03-T04,Mashq kitobi,66,"5.2-mashq, 5",5,5.3,Murakkab,hisob,a,Ketma-ket ulanganda umumiy bikrlik.,6 N/m,±2 %
+F7-B05-M03-T04,Mashq kitobi,66,"5.2-mashq, 5",5,5.3,Murakkab,hisob,b,Parallel ulanganda umumiy bikrlik.,24 N/m,±2 %
+F7-B05-M04-T01,Mashq kitobi,67,"5.3-mashq, 1–2",5,5.4,Diqqat,sifat,1,Kattaliklar va birliklarini yozing; F va A ni ifodalang.,"namuna: p — bosim, Pa; F — kuch, N; A — yuza, m². F = pA; A = F/p.",—
+F7-B05-M04-T01,Mashq kitobi,67,"5.3-mashq, 1–2",5,5.4,Diqqat,sifat,2,Muz ustida bir oyoqda turish nega xavfliroq? Hayvon qanday yuradi?,"namuna: Bir oyoqda yuza kichik — bosim katta, muz yoriladi. Hayvon oyoqlarini keng yoyib yoki qorni bilan sudralib, yuzani oshiradi.",—
+F7-B05-M05-T01,Mashq kitobi,68,"5.3-mashq, 3–5",5,5.5,Amaliy,hisob,3,"0,40 m² yuzaga 200 N kuch. Bosim?",500 Pa,±2 %
+F7-B05-M05-T01,Mashq kitobi,68,"5.3-mashq, 3–5",5,5.5,Amaliy,hisob,4,"Shina ichidagi bosim 250 kPa, ichki yuza 0,64 m². Umumiy kuch?",160 000 N,±2 %
+F7-B05-M05-T01,Mashq kitobi,68,"5.3-mashq, 3–5",5,5.5,Amaliy,hisob,5,"111 m balandlik, 3 100 000 kg raketani tashuvchi mashina qanday ko‘taradi?","namuna: Og‘irlik ≈ 3 × 10⁷ N; mashina juda ko‘p g‘ildirak yoki keng zanjirlarga ega — tayanch yuzasi katta, shuning uchun yerga bosim ruxsat etilgan chegaradan oshmaydi.",—
+F7-B05-M05-T02,Mashq kitobi,69,"5.4-mashq, 1–4",5,5.5,Murakkab,hisob,2,"Neft (980 kg/m³) 2,50 m chuqurlikda, g = 10 N/kg. Bosim?",24 500 Pa,±2 %
+F7-B05-M05-T02,Mashq kitobi,69,"5.4-mashq, 1–4",5,5.5,Murakkab,hisob,3,"Atmosfera bosimi 100 kPa, havo zichligi 1,29 kg/m³. Atmosfera balandligi (g = 10)?",7 752 m,±2 %
+F7-B05-M05-T02,Mashq kitobi,69,"5.4-mashq, 1–4",5,5.5,Murakkab,hisob,4,"Brusok (gorizontal yog‘lari 2 m², qirrasi 1 m) suvda, tubi 6 m chuqurlikda. Havodagi va suvdagi vazn farqi (g = 10)?",20 000 N,±2 %
+F7-B05-M03-T05,Darslik,112,1-savol va 5.1-masala namunasi,5,5.3,Namuna,hisob,1,Shnur 75 cm dan 97 cm gacha cho‘zildi. Cho‘zilish?,22 cm,±2 %
+F7-B05-M03-T05,Darslik,112,1-savol va 5.1-masala namunasi,5,5.3,Namuna,hisob,n,"Bikrlik 20 N/cm; 2,5 cm cho‘zish uchun kuch?",50 N,±2 %
+F7-B05-M03-T06,Darslik,113,3–4-savollar,5,5.3,Savol,hisob,3,"5,0 cm uchun 7,5 N kerak. 12 cm uchun?",18 N,±2 %
+F7-B05-M03-T06,Darslik,113,3–4-savollar,5,5.3,Savol,hisob,4,"Prujina 13 cm, k = 7,0 N/cm. 18 cm gacha cho‘zish uchun?",35 N,±2 %
+F7-B05-M05-T03,Darslik,116,5.2-masala namunasi va 8–9-savollar,5,5.5,Namuna,hisob,n,600 N raqqosa 1 cm² poshnada. Bosim?,6 × 10^6 Pa,±2 %
+F7-B05-M05-T03,Darslik,116,5.2-masala namunasi va 8–9-savollar,5,5.5,Namuna,hisob,8,"200 N kuch 1,0 m² yoki 2,0 m² ga — qaysi holda bosim katta?","namuna: 1,0 m² da: 200 Pa > 100 Pa.",—
+F7-B05-M05-T03,Darslik,116,5.2-masala namunasi va 8–9-savollar,5,5.5,Namuna,hisob,9,"50 000 N kuch 2,5 m² ga. Bosim?",20 000 Pa,±2 %
+F7-B05-M05-T04,Darslik,116,10–11-savollar,5,5.5,Savol,hisob,10,Hovuz tubiga suvning umumiy kuchi (= suv og‘irligi).,"1,875 × 10^6 N",±2 %
+F7-B05-M05-T04,Darslik,116,10–11-savollar,5,5.5,Savol,hisob,11f,Fil beradigan bosim.,376 923 Pa,±2 %
+F7-B05-M05-T04,Darslik,116,10–11-savollar,5,5.5,Savol,hisob,11a,Ayol beradigan bosim.,"2,352 × 10^7 Pa",±2 %
+F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,hisob,n,"2,5 m chuqur hovuz tubidagi bosim.",25 000 Pa,±2 %
+F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,hisob,12,G‘avvos 25 m chuqurlikda. Suv bosimi?,250 000 Pa,±2 %
+F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,hisob,13,"Moy tankeri 2,0 m × 1,5 m × 1,0 m (balandligi 1,0 m), moy 920 kg/m³. Tubdagi bosim?",9 200 Pa,±2 %
+F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,hisob,14,"Atmosfera 100 000 Pa, tom 50 m². Kuch?",5 × 10^6 N,±2 %
+F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,hisob,15,10-savoldagi hovuz chuqurligi (p = 15 000 Pa).,"1,5 m",±2 %
+F7-B05-M03-T07,Darslik,120,Nazorat 2,5,5.3,Nazorat,hisob,,30 N da umumiy uzunligi necha cm?,23 cm,±2 %
+F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,5d,Atmosfera balandligi (g = 10).,7 692 m,±2 %
+F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,6g,Bochka tubidagi bosim (g = 10).,8 000 Pa,±2 %
+F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,7a,Tormoz suyuqligidagi bosim.,250 000 Pa,±2 %
+F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,7b,Tormoz diskidagi kuch.,1 000 N,±2 %
+F7-B06-M01-T01,Mashq kitobi,71,"6.1-mashq, 1",6,6.1,Diqqat,sifat,,Uran yadrosi; dizel yoqilg‘isi; bosh ustida ushlangan to‘p; issiq qahva — energiya turlari.,namuna: yadro energiyasi; kimyoviy energiya; gravitatsiya potensial energiya; ichki (issiqlik) energiya.,—
+F7-B06-M02-T01,Mashq kitobi,72,"6.1-mashq, 2–3",6,6.2,Amaliy,sifat,2,Har bir o‘tishni qanday bilamiz?,namuna: tovush — kuchli shovqin; yorug‘lik — alanga ko‘rinadi; issiqlik — gazlar va atrof qiziydi; g.p.e. — raketa ko‘tariladi; k.e. — raketa tezlashadi.,—
+F7-B06-M02-T01,Mashq kitobi,72,"6.1-mashq, 2–3",6,6.2,Amaliy,sifat,3,Saqlanish qonuni diagrammada qanday ko‘rinadi?,namuna: Kirgan kimyoviy energiya strelkasining eni chiqqan barcha strelkalar enlari yig‘indisiga teng: umumiy energiya o‘zgarmaydi.,—
+F7-B06-M02-T02,Mashq kitobi,73,"6.1-mashq, 4–5",6,6.2,Amaliy,hisob,4,Har sekundda issiqlikka ketgan energiya.,300 J,±2 %
+F7-B06-M02-T02,Mashq kitobi,73,"6.1-mashq, 4–5",6,6.2,Amaliy,hisob,5,Har sekunddagi yorug‘lik energiyasi.,"3,6 J",±2 %
+F7-B06-M03-T01,Mashq kitobi,73,"6.1-mashq, 6–7",6,6.3,Murakkab,hisob,6,Nega dvigatelli mashina qishda «samaraliroq» tuyuladi?,"namuna: Dvigatel issiqligi salonni isitishga ishlatiladi — qishda bu issiqlik foydali, yozda isrof.",—
+F7-B06-M03-T01,Mashq kitobi,73,"6.1-mashq, 6–7",6,6.3,Murakkab,hisob,b1,Tejamkor chiroq bilan butun tizim FIKi.,"46,9 %",±2 %
+F7-B06-M03-T01,Mashq kitobi,73,"6.1-mashq, 6–7",6,6.3,Murakkab,hisob,b2,Cho‘g‘lanma chiroq bilan butun tizim FIKi.,"5,52 %",±2 %
+F7-B06-M03-T02,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,1,Har sekunddagi issiqlik.,300 J,±2 %
+F7-B06-M03-T02,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,2a,FIK (%).,75 %,±2 %
+F7-B06-M03-T02,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,2b,Nega issiqlik «isrof» deyiladi?,"namuna: Mashinaning vazifasi — barabanni aylantirish; issiqlik bu maqsadga xizmat qilmaydi va atrofga tarqalib, qayta foydalanib bo‘lmaydi.",—
+F7-B06-M03-T03,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,3g,Gaz stansiyasi FIKi.,45 %,±2 %
+F7-B06-M03-T03,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,3k,Ko‘mir stansiyasi FIKi.,25 %,±2 %
+F7-B06-M03-T03,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,4,Chiroq FIKi.,30 %,±2 %
+F7-B06-M03-T04,Mashq kitobi,75,"6.2-mashq, 5",6,6.3,Murakkab,hisob,e,Iste’molchiga yetib borgan energiya.,163 J,±2 %
+F7-B06-M03-T04,Mashq kitobi,75,"6.2-mashq, 5",6,6.3,Murakkab,hisob,b,Tizimning umumiy FIKi.,"16,3 %",±2 %
+F7-B06-M04-T01,Mashq kitobi,76,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,2,Mashinaning k.e.si.,187 500 J,±2 %
+F7-B06-M04-T01,Mashq kitobi,76,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,3,Cho‘qqida ryukzakning g.p.e.si.,500 000 J,±2 %
+F7-B06-M04-T01,Mashq kitobi,76,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,4,Mashina 12 m/s gacha sekinlashdi. K.e. kamayishi.,144 300 J,±2 %
+F7-B06-M04-T02,Mashq kitobi,77,"6.3-mashq, 5–6",6,6.4,Murakkab,hisob,5,To‘pning ko‘tarilish balandligi.,"3,2 m",±2 %
+F7-B06-M04-T02,Mashq kitobi,77,"6.3-mashq, 5–6",6,6.4,Murakkab,hisob,6,Mashinaning pastdagi tezligi (g = 10).,"6,32 m/s",±3 %
+F7-B06-M01-T02,Darslik,129,1–5-savollar,6,6.1,Savol,sifat,1,Harakatlanayotgan jism energiyasi nima deb ataladi?,namuna: Kinetik energiya (k.e.).,—
+F7-B06-M01-T02,Darslik,129,1–5-savollar,6,6.1,Savol,sifat,2,G.p.e. nimani anglatadi va jismga qanday beriladi?,namuna: Gravitatsiya potensial energiya; jismni yuqoriga ko‘tarish orqali.,—
+F7-B06-M01-T02,Darslik,129,1–5-savollar,6,6.1,Savol,sifat,3,Cho‘zilgan prujinada qanday energiya to‘planadi?,namuna: Elastik potensial energiya.,—
+F7-B06-M01-T02,Darslik,129,1–5-savollar,6,6.1,Savol,sifat,4,Nega bug‘ qaynoq suvga nisbatan qattiqroq kuydiradi?,"namuna: Bug‘ teriga tegib suvga aylanganda qo‘shimcha ichki energiya ajratadi, shundan keyin ham qaynoq suv sifatida issiqlik beradi.",—
+F7-B06-M03-T05,Darslik,134,6.1-masala namunasi va 8-savol,6,6.3,Namuna,hisob,n,Avtomobil har sekundda qancha issiqlik chiqaradi?,100 000 J,±2 %
+F7-B06-M03-T05,Darslik,134,6.1-masala namunasi va 8-savol,6,6.3,Namuna,hisob,8a,Lampadan har sekundda qancha energiya chiqadi?,60 J,±2 %
+F7-B06-M03-T05,Darslik,134,6.1-masala namunasi va 8-savol,6,6.3,Namuna,hisob,8b,Har sekundda qancha issiqlik?,56 J,±2 %
+F7-B06-M03-T06,Darslik,137,12–14-savollar,6,6.3,Savol,hisob,12,Tejamkor lampa FIKi.,60 %,±2 %
+F7-B06-M03-T06,Darslik,137,12–14-savollar,6,6.3,Savol,hisob,13,To‘lqin stansiyasi FIKi.,32 %,±2 %
+F7-B06-M03-T06,Darslik,137,12–14-savollar,6,6.3,Savol,hisob,14,Har sekundda beriladigan elektr energiya.,150 J,±2 %
+F7-B06-M04-T03,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,n,Atletning g.p.e. ortishi.,400 kJ,±2 %
+F7-B06-M04-T03,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,16,Qahramon g.p.e.si ortishi (g = 10).,200 000 J,±2 %
+F7-B06-M04-T03,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,17,Bulut balandligi.,800 m,±2 %
+F7-B06-M04-T04,Darslik,142,15-savol,6,6.4,Savol,sifat,,a) havo shari ko‘tarilmoqda; b) qush o‘zgarmas balandlikda uchmoqda; d) yomg‘ir tomchisi tushmoqda.,namuna: a) ortadi; b) o‘zgarmaydi; d) kamayadi.,—
+F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,na,Mashinaning k.e.si.,100 kJ,±2 %
+F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,nb,20 m/s gacha tezlashganda k.e. ortishi.,300 kJ,±2 %
+F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,19,O‘qning k.e.si.,1 605 J,±2 %
+F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,20,Yuguruvchining k.e.si.,6 192 J,±2 %
+F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,21,Qaysi hasharotning k.e.si katta?,"namuna: Asalari: ½ × 0,002 × 1² = 0,001 J; ari: ½ × 0,001 × 2² = 0,002 J — arining k.e.si 2 marta katta (tezlik kvadrati!).",—
+F7-B06-M04-T06,Darslik,146,Nazorat 1,6,6.4,Nazorat,hisob,d,R nuqtaning balandligi.,30 m,±2 %
+F7-B06-M03-T07,Darslik,146,Nazorat 3–4,6,6.3,Nazorat,sifat,3,Qaysi mulohaza saqlanish qonuniga yaqin: A) faqat to‘plash yoki uzatish mumkin; B) zaxiralar energiya yaratadi; D) uzatish bilan yo‘q qilish mumkin; E) faqat uzatish mumkin.,"namuna: A — energiya yaratilmaydi va yo‘q qilinmaydi, faqat to‘planadi yoki uzatiladi.",—
+F7-B06-M03-T07,Darslik,146,Nazorat 3–4,6,6.3,Nazorat,sifat,4,isrof energiya = ?; FIK = ?,namuna: isrof = berilgan − foydali; FIK = foydali/berilgan (× 100 %).,—
+F7-B06-M04-T07,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,b,Blokning k.e.si.,"3,61 J",±2 %
+F7-B06-M04-T07,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,e,Blokning eng katta ko‘tarilish balandligi.,"0,0785 m",±3 %
+F7-B06-M04-T07,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,g,Blokka o‘tmagan k.e. qayerga ketadi?,"namuna: Snaryad va blokning deformatsiyasiga, ichki energiyaga (qizishga) va tovushga.",—
+F7-B06-M03-T08,Darslik,148,Nazorat 6,6,6.3,Nazorat,hisob,a,Stansiyaga kirgan energiya.,312 J,±2 %
+F7-B06-M03-T08,Darslik,148,Nazorat 6,6,6.3,Nazorat,hisob,b,Stansiya FIKi.,"33,3 %",±2 %
+F7-B06-M03-T08,Darslik,148,Nazorat 6,6,6.3,Nazorat,hisob,d,Lampa FIKi.,7 %,±2 %
+F7-B06-M03-T08,Darslik,148,Nazorat 6,6,6.3,Nazorat,hisob,e,Lampadagi isrof.,93 J,±2 %
+F7-B07-M01-T01,Mashq kitobi,79,"7.1-mashq, 1",7,7.1,Diqqat,sifat,,Tabiiy gaz; ko‘mir; uran yadrosi bo‘linishi; vodorod yadrolari birlashishi; quyosh nurining yutilishi; yer osti issiq jinslari; shamol; pastga oqayotgan suv.,namuna: qazilma yoqilg‘i — tiklanmaydi; qazilma yoqilg‘i — tiklanmaydi; yadro — tiklanmaydi; termoyadro sintezi — (amalda) tiklanadigan deb qaraladi; quyosh — tiklanadi; geotermal — tiklanadi; shamol — tiklanadi; gidro — tiklanadi.,—
+F7-B07-M01-T02,Mashq kitobi,80,"7.1-mashq, 2–3",7,7.1,Amaliy,sifat,2,Nega GES quvvati qayta tiklanadigan manba?,"namuna: Quyosh suvni bug‘latadi, bulutlar tog‘larga yog‘in olib keladi, daryolar suv omborini yana to‘ldiradi — sikl to‘xtamaydi.",—
+F7-B07-M01-T02,Mashq kitobi,80,"7.1-mashq, 2–3",7,7.1,Amaliy,sifat,3,"Manbalarni ishonchlilik, narx va atrof-muhitga ta’sir bo‘yicha taqqoslang.","namuna: Masalan: yadro — ishonchli, CO₂ yo‘q, chiqindi xavfli; quyosh — toza, tunda yo‘q; geotermal — ishonchli, faqat ayrim hududlarda; gidro — ishonchli, yerlarni suv bosadi; shamol — toza, beqaror; to‘lqin — beqaror, uskunalar korroziyaga uchraydi.",—
+F7-B07-M01-T03,Mashq kitobi,81,"7.2-mashq, 1",7,7.1,Diqqat,hisob,i,1996-yildan beri shamol quvvati har yili oshganmi?,namuna: ROST — diagrammada har yil oldingisidan katta.,—
+F7-B07-M01-T03,Mashq kitobi,81,"7.2-mashq, 1",7,7.1,Diqqat,hisob,ii,2006-yilda 100 GW dan oshganmi?,"namuna: YOLG‘ON — 2006-yilda 74,0 GW; 100 GW dan 2008-yilda oshgan.",—
+F7-B07-M01-T03,Mashq kitobi,81,"7.2-mashq, 1",7,7.1,Diqqat,hisob,iii,2002-yildan 2005-yilgacha necha marta oshgan?,"1,9",±3 %
+F7-B07-M01-T03,Mashq kitobi,81,"7.2-mashq, 1",7,7.1,Diqqat,hisob,iv,Top-3 davlat ulushi yig‘indisi (%).,"65,1 %",±2 %
+F7-B07-M01-T03,Mashq kitobi,81,"7.2-mashq, 1",7,7.1,Diqqat,hisob,v,Buyuk Britaniya Fransiyadan kamroq oladimi?,"namuna: YOLG‘ON — 4,0 % > 3,0 %.",—
+F7-B07-M01-T04,Mashq kitobi,83,"7.2-mashq, 2–3",7,7.1,Murakkab,sifat,2,Shamol turbinasini qayerga o‘rnatasiz?,"namuna: Ochiq, baland, shamol doimiy esadigan joyga: tepaliklar, dasht, suv havzasi bo‘yi (masalan, Qoraqalpog‘iston, Navoiy cho‘llari); turar joylardan uzoqroq.",—
+F7-B07-M01-T04,Mashq kitobi,83,"7.2-mashq, 2–3",7,7.1,Murakkab,sifat,3,Shamolni asosiy manba qilishga qanday e’tirozlar bor?,"namuna: Shamol beqaror — energiyani saqlash kerak; katta maydon, shovqin va landshaft; qushlarga xavf; bitta turbina quvvati kichik (≈ 2 MW).",—
+F7-B07-M02-T01,Mashq kitobi,84,"7.3-mashq, 1–4",7,7.2,Amaliy,sifat,1,Quyosh energiyasini elektrga nima aylantiradi?,"namuna: Quyosh elementlari (fotoelementlar, quyosh panellari).",—
+F7-B07-M02-T01,Mashq kitobi,84,"7.3-mashq, 1–4",7,7.2,Amaliy,sifat,2,Dastlab Quyoshdan bo‘lganlarini belgilang.,"namuna: Ha: yog‘och, qazilma yoqilg‘i, shamol, gidro, to‘lqin (shamol hosil qiladi), quyosh nuri. Yo‘q: yadro, suv sathining ko‘tarilishi (Oy), geotermal.",—
+F7-B07-M02-T01,Mashq kitobi,84,"7.3-mashq, 1–4",7,7.2,Amaliy,sifat,3,Ko‘mir energiyasi nega dastlab Quyoshdan?,namuna: Ko‘mir — millionlab yil oldin fotosintez bilan Quyosh energiyasini yutgan o‘simliklar qoldig‘i.,—
+F7-B07-M02-T01,Mashq kitobi,84,"7.3-mashq, 1–4",7,7.2,Amaliy,sifat,4,Xususiyatlarni ajrating.,namuna: og‘ir yadroning bo‘linishi — bo‘linish; kichik yadrolar birlashishi — sintez; energiya chiqishi — ikkalasi ham; AES dagi uran — bo‘linish; Quyosh manbai — sintez; geliy yadrosi hosil bo‘lishi — sintez.,—
+F7-B07-M02-T02,Mashq kitobi,85,"7.3-mashq, 5",7,7.2,Murakkab,sifat,,Asosiy muammolarni tavsiflang.,"namuna: Tunda va bulutli kunda ishlamaydi; FIK past (15–22 %), katta maydon kerak; energiyani saqlash (batareya) qimmat; panel ishlab chiqarishda energiya va materiallar sarflanadi.",—
+F7-B07-M01-T05,Darslik,154,1–3-savollar,7,7.1,Savol,sifat,1,Shamol energiyasi nega Quyoshga bog‘liq?,"namuna: Quyosh Yer sirtini notekis qizdiradi: issiq havo ko‘tariladi, o‘rniga sovuq havo keladi — shamol hosil bo‘ladi.",—
+F7-B07-M01-T05,Darslik,154,1–3-savollar,7,7.1,Savol,sifat,2,Quyosh paneli va quyosh elementi farqi?,namuna: Quyosh paneli (kollektor) nurni yutib suvni isitadi; quyosh elementi (fotoelement) nurni bevosita elektrga aylantiradi.,—
+F7-B07-M01-T05,Darslik,154,1–3-savollar,7,7.1,Savol,sifat,3,Quyosh energetikasining afzallik va kamchiliklari?,"namuna: Afzallik: toza, bepul, tiklanadi, tomlarga o‘rnatish mumkin. Kamchilik: tunda yo‘q, ob-havoga bog‘liq, FIK past, katta maydon.",—
+F7-B07-M01-T06,Darslik,156,4–9-savollar,7,7.1,Savol,sifat,4,Bio- va qazilma yoqilg‘ida qaysi energiya saqlanadi?,namuna: Kimyoviy energiya.,—
+F7-B07-M01-T06,Darslik,156,4–9-savollar,7,7.1,Savol,sifat,5,Ular orasidagi farq?,namuna: Bioyoqilg‘i yaqinda o‘sgan moddadan (tez tiklanadi); qazilma yoqilg‘i millionlab yil avval nobud bo‘lgan organizmlardan (tiklanmaydi).,—
+F7-B07-M01-T06,Darslik,156,4–9-savollar,7,7.1,Savol,sifat,7,AES afzallik va kamchiliklari?,"namuna: Afzallik: CO₂ chiqarmaydi, juda zich yoqilg‘i, barqaror quvvat. Kamchilik: radioaktiv chiqindi, halokat xavfi, qurilishi qimmat va uzoq.",—
+F7-B07-M01-T06,Darslik,156,4–9-savollar,7,7.1,Savol,sifat,9,GES qaysi xususiyati bilan batareyaga o‘xshaydi?,namuna: To‘g‘on ortida energiya g.p.e. ko‘rinishida saqlanadi va kerak bo‘lganda chiqariladi. Qayta zaryadlanuvchi bo‘lishi uchun talab past paytda suvni yuqori omborga nasos bilan haydash kerak.,—
+F7-B07-M01-T07,Darslik,159,10–11-savollar,7,7.1,Savol,sifat,10,Qaysi biri qayta tiklanuvchi: A) neft; B) yadro; D) bioyoqilg‘i; E) ko‘mir?,namuna: D) bioyoqilg‘i.,—
+F7-B07-M01-T07,Darslik,159,10–11-savollar,7,7.1,Savol,sifat,11,Qaysi biri qayta tiklanmaydi: A) gidro; B) shamol; D) to‘lqin; E) yadro?,namuna: E) yadro.,—
+F7-B07-M02-T03,Darslik,151,Matn bo‘yicha hisob,7,7.2,Savol,hisob,a,Quyosh nuri Yerga necha sekundda yetib keladi?,500 s,±2 %
+F7-B07-M02-T03,Darslik,151,Matn bo‘yicha hisob,7,7.2,Savol,hisob,b,Saturnga tushadigan nur intensivligi Yerdagidan necha marta kam?,100,±2 %
+F7-B07-M01-T08,Darslik,166,Nazorat 1–4,7,7.1,Nazorat,sifat,1,Quyosh nuriga bog‘liq emas: A) gidro; B) suv sathining ko‘tarilishi; D) ko‘mir; E) shamol.,namuna: B.,—
+F7-B07-M01-T08,Darslik,166,Nazorat 1–4,7,7.1,Nazorat,sifat,2,Issiqxona gazini hosil qiladi: A) gidro; B) yadro; D) bioyoqilg‘i; E) tabiiy gaz.,"namuna: E (bioyoqilg‘i ham CO₂ chiqaradi, lekin o‘simlik uni o‘sishda yutgan).",—
+F7-B07-M01-T08,Darslik,166,Nazorat 1–4,7,7.1,Nazorat,sifat,3,G.p.e. hisobiga elektr: A) GES; B) geotermal; D) shamol; E) AES.,namuna: A.,—
+F7-B07-M01-T08,Darslik,166,Nazorat 1–4,7,7.1,Nazorat,sifat,4,Issiqlikdan elektr: A) GES; B) shamol; D) ko‘mir IES; E) quyosh.,namuna: D.,—
+F7-B07-M01-T09,Darslik,167,Nazorat 6–7,7,7.1,Nazorat,hisob,6a,GES dagi ikki energiya o‘tishi.,namuna: g.p.e. → k.e. (suv oqimi); k.e. → elektr energiya (turbina va generator).,—
+F7-B07-M01-T09,Darslik,167,Nazorat 6–7,7,7.1,Nazorat,hisob,6d,GES talabga qanday moslashadi?,"namuna: Talab oshganda suv tez ochiladi, kamayganda yopiladi; ortiqcha energiya bilan suvni yuqoriga haydab saqlash mumkin.",—
+F7-B07-M01-T09,Darslik,167,Nazorat 6–7,7,7.1,Nazorat,hisob,7,"Ko‘mir IES o‘rnini bosish uchun nechta 2,0 MW turbina kerak?",1 250,±2 %
+F7-B07-M01-T09,Darslik,167,Nazorat 6–7,7,7.1,Nazorat,hisob,7b,Nega shamol turbinalari ko‘mirni hali almashtirmagan?,"namuna: Bitta turbina quvvati kichik, juda ko‘p turbina va katta maydon kerak; shamol beqaror, energiyani saqlash qimmat.",—
+F7-B07-M02-T04,Darslik,167,Nazorat 8–9,7,7.2,Nazorat,sifat,8,Joylashuv va iqlim tanlovga qanday ta’sir qiladi?,"namuna: Quyosh ES — ochiq, bulutsiz, janubiy hududlarda samarali; geotermal — faqat issiq jinslar yer betiga yaqin hududlarda (vulqonli joylar).",—
+F7-B07-M02-T04,Darslik,167,Nazorat 8–9,7,7.2,Nazorat,sifat,9,"Quyosh to‘xtasa, qaysi stansiyalar ishlaydi?","namuna: Atom, geotermal va suv sathining ko‘tarilishi (Oy) stansiyalari. Sovuqda daryolar muzlab, GES va to‘lqin stansiyasi to‘xtaydi.",—
+F7-B08-M01-T01,Mashq kitobi,87,"8.1-mashq, 1–2",8,8.1,Diqqat,hisob,1,Ish va energiya qanday bog‘langan?,namuna: Bajarilgan ish uzatilgan energiyaga teng: W = ΔE.,—
+F7-B08-M01-T01,Mashq kitobi,87,"8.1-mashq, 1–2",8,8.1,Diqqat,hisob,2,"Olmaning k.e.si 2,0 J ga ortdi. Olma ustida bajarilgan ish?",2 J,±2 %
+F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3–5",8,8.1,Murakkab,sifat,3,Yuk energiyasining ortishini qanday tushuntirasiz?,namuna: Odam arqonni tortib ish bajaradi; yuk yuqoriga ko‘chadi va uning g.p.e.si ortadi; odamning kimyoviy energiyasi kamayadi.,—
+F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3–5",8,8.1,Murakkab,sifat,4,Nega 20 N kuch 10 N kuchdan ko‘p ish bajaradi?,namuna: Bir xil masofada W = F·d — kuch 2 marta katta; yoki 20 N kuch jismga ko‘proq energiya beradi (u tezroq tezlanadi).,—
+F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3–5",8,8.1,Murakkab,sifat,5,Muzlagan yo‘lda yurish nega qiyin?,"namuna: Ishqalanish kichik: oyoq orqaga sirpanadi, bizni oldinga itaruvchi kuch kichik va u ish bajara olmaydi; muvozanatni saqlashga ham energiya ketadi.",—
+F7-B08-M02-T01,Mashq kitobi,90,"8.2-mashq, 2–4",8,8.2,Amaliy,hisob,2,Bola bajargan ish.,300 J,±2 %
+F7-B08-M02-T01,Mashq kitobi,90,"8.2-mashq, 2–4",8,8.2,Amaliy,hisob,3,Kran bajargan ish.,15 000 J,±2 %
+F7-B08-M02-T01,Mashq kitobi,90,"8.2-mashq, 2–4",8,8.2,Amaliy,hisob,4a,Qiz bajargan ish.,192 J,±2 %
+F7-B08-M02-T01,Mashq kitobi,90,"8.2-mashq, 2–4",8,8.2,Amaliy,hisob,4d,Nega qiya tekislik qulayroq?,namuna: Kerakli kuch kichikroq; uzunroq masofada kichik kuch bilan bir xil (ishqalanishsiz) ish bajariladi.,—
+F7-B08-M02-T02,Mashq kitobi,91,"8.2-mashq, 5",8,8.2,Murakkab,sifat,,"Energiya saqlanishini hisobga olib, kuch kamayganda nima o‘zgarishi kerak?","namuna: Ish (F·d) o‘zgarmasligi uchun kuch qo‘yilgan masofa ortishi kerak: kuch necha marta kamaysa, masofa shuncha marta ortadi (ishqalanishsiz).",—
+F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1–2",8,8.3,Diqqat,hisob,1a,Lampa 1 s da qancha energiya aylantiradi?,60 J,±2 %
+F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1–2",8,8.3,Diqqat,hisob,1b,1 minutda?,3 600 J,±2 %
+F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1–2",8,8.3,Diqqat,hisob,2,O‘smirning o‘rtacha quvvati.,116 W,±5 %
+F7-B08-M04-T01,Mashq kitobi,92,"8.3-mashq, 3–4",8,8.4,Murakkab,hisob,3b,Har sekundda havo qarshiligiga qarshi ish.,48 000 J,±2 %
+F7-B08-M04-T01,Mashq kitobi,92,"8.3-mashq, 3–4",8,8.4,Murakkab,hisob,3d,Dvigatel quvvati.,48 kW,±2 %
+F7-B08-M04-T01,Mashq kitobi,92,"8.3-mashq, 3–4",8,8.4,Murakkab,hisob,4,Nazariy maksimal tezlik.,"97,7 m/s",±3 %
+F7-B08-M02-T03,Darslik,173,8.1-masala namunasi,8,8.2,Namuna,hisob,a,Ko‘tarish kuchi bajargan ish.,100 kJ,±2 %
+F7-B08-M02-T03,Darslik,173,8.1-masala namunasi,8,8.2,Namuna,hisob,b,Qutiga berilgan energiya.,100 kJ,±2 %
+F7-B08-M02-T04,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,a,Bola bajargan ish.,500 J,±2 %
+F7-B08-M02-T04,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,b,Qutining g.p.e. ortishi.,300 J,±2 %
+F7-B08-M02-T04,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,c,Qiyalikning FIKi.,60 %,±2 %
+F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,1,Nega Quyoshning tortishishi Yerga ish bajarmaydi?,namuna: Yer Quyosh atrofida deyarli aylana bo‘ylab harakatlanadi — tortishish kuchi yo‘nalishida (markazga) ko‘chish yo‘q.,—
+F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,2,Bola bajargan ish.,12 500 J,±2 %
+F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,3b,Og‘irlik kuchining ishi.,6 J,±2 %
+F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4a,Odam bajargan ish.,704 J,±2 %
+F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4b,Supermen bajargan ish (vertikal ko‘tardi).,520 J,±2 %
+F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4e,Qiyalikning samaradorligi (FIK).,"73,9 %",±2 %
+F7-B08-M04-T02,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,n,Avtomobil quvvati.,25 kW,±2 %
+F7-B08-M04-T02,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,10,Lampa quvvati.,100 W,±2 %
+F7-B08-M04-T02,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,11,Ikkinchi holdagi quvvat.,"16,7 W",±3 %
+F7-B08-M04-T03,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,b,Suvning og‘irligi.,149 686 N,±2 %
+F7-B08-M04-T03,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,d,1 minutda bajarilgan ish.,45 624 J,±2 %
+F7-B08-M04-T03,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,e,Otning quvvati.,760 W,±3 %
+F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,a,Sprinterning o‘rtacha tezligi.,"10,44 m/s",±2 %
+F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,b,O‘rtacha tezlikdagi k.e.,4 686 J,±3 %
+F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,d,Miya 1 soatda sarflaydigan energiya.,144 kJ,±2 %
+F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,e,2500 kkal joulda.,"10,45 MJ",±2 %
+F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,f,O‘rtacha odam quvvati.,121 W,±3 %
+F7-B08-M04-T05,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,1,"26,8 m/s tezlikdagi tormozlanish masofasi.","53,9 m",±3 %
+F7-B08-M04-T05,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,4,"Tormoz kuchi 2 marta kamaysa, 26,8 m/s da masofa.","107,7 m",±3 %
+F7-B08-M04-T05,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,3,Tormozlanish kuchini nima kamaytiradi?,"namuna: Ho‘l, muzlagan yoki qumli yo‘l; yeyilgan shinalar va tormoz kolodkalari; og‘ir yuk.",—
+F7-B08-M04-T06,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,1,Ish birligi: A) nyuton; B) vatt; D) kilogramm; E) joul.,namuna: E) joul.,—
+F7-B08-M04-T06,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,2,Quvvat birligi.,namuna: B) vatt.,—
+F7-B08-M04-T06,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,3,Issiqlikka aylangan energiya.,500 J,±2 %
+F7-B08-M04-T06,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,4,Bo‘sh joylarni to‘ldiring: a) kichikroq kuch … ish; b) uzoqroq ko‘chsa … ish; d) quvvat — … ni uzatish tezligi; e) quvvat — … ning bajarilish tezligi.,namuna: a) kamroq; b) ko‘proq; d) energiya; e) ish.,—
+F7-B08-M04-T07,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,a,Sportchining og‘irligi.,"612,5 N",±2 %
+F7-B08-M04-T07,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,d,Bajarilgan ish (kJ).,196 kJ,±2 %
+F7-B08-M04-T07,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,f,O‘rtacha quvvat.,342 W,±3 %
+F7-B08-M04-T08,Darslik,183,Nazorat 6,8,8.4,Nazorat,hisob,a,Baland platformaning afzalligi?,namuna: Kirishda poyezd yuqoriga chiqib k.e.ni g.p.e.ga aylantiradi — tormoz kamroq ish bajaradi (kamroq issiqlik); chiqishda pastga tushib g.p.e. k.e.ga o‘tadi — motor kamroq ish bajaradi.,—
+F7-B08-M04-T08,Darslik,183,Nazorat 6,8,8.4,Nazorat,hisob,ii,Poyezdning maksimal tezligi.,"24,6 m/s",±2 %
+F7-B08-M04-T09,Darslik,185,Takrorlash 1–2,8,8.4,Takrorlash,sifat,1,Silindr yordamida toshning qaysi xususiyati aniqlanadi?,namuna: D) hajmi (siqib chiqarilgan suv bo‘yicha).,—
+F7-B08-M04-T09,Darslik,185,Takrorlash 1–2,8,8.4,Takrorlash,sifat,2,Toshlar qanday tushadi va nega?,"namuna: Ikkalasi bir vaqtda tushadi, chunki erkin tushish tezlanishi bir xil (o‘zgarmas).",—
+F7-B08-M04-T10,Darslik,186,Takrorlash 5–6,8,8.4,Takrorlash,hisob,5,Jismning Marsdagi og‘irligi.,"7,4 N",±2 %
+F7-B08-M04-T10,Darslik,186,Takrorlash 5–6,8,8.4,Takrorlash,hisob,6,Suyuqlik zichligi.,"0,8 g/cm³",±2 %
+F7-B08-M04-T11,Darslik,188,Takrorlash 9–10,8,8.4,Takrorlash,sifat,9,Qaysi holda ish bajarilmaydi: A) sirpanib to‘xtayotgan avtomobil; B) yuk ko‘tarayotgan kran; D) sterjenga osilgan yuk; E) qutini sudrayotgan o‘quvchi?,namuna: D — ko‘chish yo‘q.,—
+F7-B08-M04-T11,Darslik,188,Takrorlash 9–10,8,8.4,Takrorlash,sifat,10,"Isitish, yorug‘lik tushirish, tok o‘tkazish — qaysilari energiya uzatadi?","namuna: E) uchalasi ham: issiqlik, nurlanish va elektr toki orqali uzatish.",—
+F7-B08-M04-T12,Darslik,189,Takrorlash: bosim va og‘irlik,8,8.4,Takrorlash,hisob,p,Kitobning stolga bosimi.,200 Pa,±2 %
+F7-B08-M04-T12,Darslik,189,Takrorlash: bosim va og‘irlik,8,8.4,Takrorlash,hisob,o,Jismning Oydagi og‘irligi.,"3,2 N",±2 %
+F7-B08-M04-T13,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,f,Ishqalanish kuchi.,45 N,±2 %
+F7-B08-M04-T13,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,P,Dvigatel quvvati.,2 kW,±2 %
+F7-B08-M04-T13,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,i,Devorga ta’sir qilgan kuch impulsi.,8 N·s,±2 %
+F7-B08-M04-T14,Darslik,191,Takrorlash: momentlar,8,8.4,Takrorlash,hisob,b,F kuchni toping.,300 N,±2 %
