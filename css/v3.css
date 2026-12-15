@@ -117,3 +117,12 @@ a.btn.primary { background:linear-gradient(135deg,#2563eb,#06b6d4); color:#fff; 
 [data-theme="light"] .mtext { background:#fff; color:#0f172a; }
 .sub.done > p::after { content:" ✓"; color:#4ade80; font-weight:700; }
 @media (max-width:860px){ .hero-grid { grid-template-columns:1fr; } }
+/* Bosh sahifadagi «Sinab ko‘ring» bloki: yuqorida 3D + boshqaruv, pastda grafik va energiya diagrammasi yonma-yon */
+@media (min-width:861px){
+  #sinab .v3 { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:.8rem; align-items:start;
+    grid-template-areas:"head head" "stage ctl" "stage read" "stage bar" "graph inset" "status status"; grid-template-rows:auto auto auto 1fr auto auto; }
+  #sinab .v3-grid, #sinab .v3-side { display:contents; }
+  #sinab .v3-head { grid-area:head; margin:0; } #sinab .v3-stage { grid-area:stage; } #sinab .v3-ctl { grid-area:ctl; }
+  #sinab .v3-read { grid-area:read; } #sinab .v3-bar { grid-area:bar; margin:0; } #sinab .v3-graph { grid-area:graph; }
+  #sinab .v3-inset { grid-area:inset; } #sinab .v3-status { grid-area:status; margin:0; }
+}
