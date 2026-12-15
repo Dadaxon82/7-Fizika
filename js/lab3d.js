@@ -115,7 +115,6 @@
     init3d() {
       const W = 640, Hh = 400;
       const r = this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, preserveDrawingBuffer: false });
-      r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
       r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
       r.outputEncoding = THREE.sRGBEncoding;
       this.stage.prepend(r.domElement);
@@ -123,7 +122,7 @@
       const dark = document.documentElement.dataset.theme !== 'light';
       s.background = new THREE.Color(dark ? 0x0b1424 : 0xeef3fa);
       s.add(new THREE.HemisphereLight(0xffffff, dark ? 0x334466 : 0x99aabb, .75));
-      const d = new THREE.DirectionalLight(0xffffff, .85); d.position.set(3, 6, 4); d.castShadow = true; d.shadow.mapSize.set(1024, 1024);
+      const d = new THREE.DirectionalLight(0xffffff, .85); d.position.set(3, 6, 4); d.castShadow = true; d.shadow.mapSize.set(2048, 2048);
       Object.assign(d.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4 });
       s.add(d);
       const floor = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), M(dark ? 0x16233a : 0xd7e0ec, { roughness: .95 }));
@@ -138,6 +137,7 @@
       this.bindOrbit();
       this.resize();
       new ResizeObserver(() => { this.resize(); this.kick(); }).observe(this.stage);
+      addEventListener('resize', () => { this.resize(); this.kick(); });
     }
     noGL() {
       this.stage.classList.add('nogl');
@@ -146,6 +146,8 @@
     resize() {
       if (!this.renderer) return;
       const w = this.stage.clientWidth || 640, hh = Math.max(240, Math.min(520, Math.round(w * .62)));
+      // kamida 2x: 1x ekranda ham supersampling (chiziqlar tiniq), brauzer masshtabi o‘zgarsa ham yangilanadi
+      this.renderer.setPixelRatio(Math.min(3, Math.max(2, window.devicePixelRatio || 1)));
       this.renderer.setSize(w, hh, false); this.renderer.domElement.style.width = '100%'; this.renderer.domElement.style.height = hh + 'px';
       this.camera.aspect = w / hh; this.camera.updateProjectionMatrix(); this.W = w; this.Hh = hh;
     }

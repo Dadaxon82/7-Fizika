@@ -241,6 +241,11 @@ def topic_page(t, prev, nxt):
                   + f'<p class="muted" style="font-size:.85rem">Manba: darslik {t["bet"]}-bet; mashq kitobi — {t["wb"]}. Tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>'
                   + (f'<p><a class="secondary btn" href="{t["mfile"]}">{t["n"]}-mashq: tayanch tushunchalar, formulalar, eslatma →</a></p>' if t["mfile"] else "")))
     S_.append(sec("nazariya", "2", "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"])))
+    M3 = MODELS.get(t["n"])
+    if M3:
+        S_.append(sec("model3d", "", f"Interaktiv model: {M3[1]} (3D)",
+                      f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>'
+                      f'<div class="m3d-bar"><button class="voice-btn" type="button" data-m3d-tour>{SPEAKER}<span>Ovozli namoyish</span></button><a class="secondary btn" href="{M3[0]}" target="_blank" rel="noopener">To‘liq oynada ochish ↗</a></div>'))
     S_.append(sec("reja", "3", f"Reja bandlari ({len(t['reja'])} ta) — 3D model bilan",
                   '<p class="muted">Har bir band o‘z 3D holatini yuklaydi. Qadamlarni ketma-ket bajaring: taxminingiz saqlanadi va «Tushuntir» qadamida tekshiriladi.</p>'
                   + "".join(reja_block(r, k) for k, r in enumerate(t["reja"], 1))))
@@ -253,7 +258,8 @@ def topic_page(t, prev, nxt):
     if labs:
         S_.append(sec("lab", str(n), "3D laboratoriya", "".join(card_link(L["file"], L["id"], L["title"], L["maqsad"]) for L in labs))); n += 1
     S_.append(sec("oqituvchi", str(n), "O‘qituvchi uchun", teacher_plan(t) + (f'<h3>Uy vazifasi</h3><p>{t["uy"]}</p>' if t["uy"] else "")))
-    toc = [("kirish", "Bugun nimani bilib olaman?"), ("nazariya", "Nazariya"), ("reja", "Reja bandlari (3D)"), ("test", "Test"), ("masalalar", "Topshiriqlar")] + ([("lab", "Laboratoriya")] if labs else []) + [("oqituvchi", "O‘qituvchi uchun")]
+    S_ = [re.sub(r'<h2>(<span class="num">[^<]*</span>)?', f'<h2><span class="num">{i}</span>', x, count=1) for i, x in enumerate(S_, 1)]
+    toc = [("kirish", "Bugun nimani bilib olaman?"), ("nazariya", "Nazariya")] + ([("model3d", "Interaktiv model (3D)")] if M3 else []) + [("reja", "Reja bandlari (3D)"), ("test", "Test"), ("masalalar", "Topshiriqlar")] + ([("lab", "Laboratoriya")] if labs else []) + [("oqituvchi", "O‘qituvchi uchun")]
     pg = pager((prev["file"], f"{prev['n']}. {prev['title']}") if prev else None, (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else None)
     return page(f"{t['n']}. {t['title']}", strip_tags(t["savol"]), "index.html#mavzular", hero_ + doc(toc, S_, pg), three=True)
 
@@ -374,6 +380,23 @@ def minnatdorlik_page():
             + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar;', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', "ochiq litsenziyali shriftlar."])
             + "<p>Kitoblardagi rasmlar saytda ishlatilmagan; barcha tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>")
     return end_page("minnatdorlik.html", "Minnatdorlik", "Manbalar va foydalanilgan vositalar mualliflariga rahmat.", body)
+
+
+# ---------------- Interaktiv 3D modellar (alohida sahifa, mavzuga iframe orqali) ----------------
+MODELS = {"1.1": ("model-1-1.html", "uzunlik va hajmni o‘lchash", "Yetti sahna darslik ketma-ketligida: chizg‘ich (nol belgisi va paralaks), yupqa varaqlar, egri chiziq (ip), brusok hajmi, menzurka (menisk), siqib chiqarish usuli va suzuvchi jism. Har sahnada ko‘rsatishni lupadan o‘zingiz o‘qing va javobni tekshiring.", "model-olchash.js")}
+
+
+def model_page(file, title, js):
+    return f"""<!doctype html>
+<html lang="uz-Latn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interaktiv model: {esc(title)} (3D) — {SITE}</title><meta name="description" content="Interaktiv model: {esc(title)} (3D)">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml"><script src="js/alifbo.js?v={V}"></script>
+<link rel="stylesheet" href="vendor/fonts/fonts.css?v={V}"><link rel="stylesheet" href="css/model3d.css?v={V}"></head>
+<body><div id="stage"><div id="labels"></div><div id="lupa" hidden><span>Lupa</span></div><div id="hud" aria-live="polite"></div></div>
+<div class="top"><button class="ibtn" id="full" type="button" aria-label="To‘liq ekran" title="To‘liq ekran (F)">⛶</button><nav id="scenes" aria-label="Sahnalar"></nav></div>
+<aside id="side" aria-label="Boshqaruv paneli"></aside><div id="cap" role="status"></div><div id="loader">3D MODEL TAYYORLANMOQDA…</div>
+<script src="vendor/three/three.min.js"></script><script src="js/{js}?v={V}"></script></body></html>
+"""
 
 
 def lab_page(L):
@@ -532,6 +555,8 @@ def main():
             write(t["mfile"], mashq_page(t, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
     for f, pg in zip([f for f, _ in END], [qoshimcha_page(), glossariy_page(), formulalar_page(), indeks_page(), minnatdorlik_page()]):
         write(f, pg)
+    for n, (mf, mt, _, js) in MODELS.items():
+        write(mf, model_page(mf, mt, js))
     for L in LABS:
         write(L["file"], lab_page(L))
     write("laboratoriya.html", lab_index())

@@ -349,3 +349,16 @@
     $$('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
   });
 })();
+
+/* Interaktiv 3D model (iframe): «Ovozli namoyish» tugmasi modelga buyruq yuboradi */
+(() => {
+  document.querySelectorAll('[data-m3d-tour]').forEach(b => {
+    const fr = b.closest('section').querySelector('iframe.m3d'); let on = false;
+    const lbl = b.querySelector('span'), A = s => window.YAF_ALIF ? YAF_ALIF.A(s) : s;
+    b.addEventListener('click', () => {
+      on = !on; lbl.textContent = A(on ? 'Namoyishni to‘xtatish' : 'Ovozli namoyish');
+      fr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      fr.contentWindow && fr.contentWindow.postMessage({ m3d: on ? 'tour' : 'stop' }, location.origin === 'null' ? '*' : location.origin);
+    });
+  });
+})();
