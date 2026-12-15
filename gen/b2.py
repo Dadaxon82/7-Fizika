@@ -49,7 +49,7 @@ T("2.1", "Tezlik", 34, "2.1–2.3-mashqlar (15–20-betlar)",
    ("O‘rtacha tezlik — bu:", ["butun yo‘l : butun vaqt", "eng katta va eng kichik tezlik yig‘indisi", "oxirgi tezlik", "boshlang‘ich tezlik"], 0, "Ta’rif bo‘yicha.")],
   "Mashq kitobi 2.1–2.3-mashqlar. Uyda: uydan maktabgacha yo‘lni qadamlar bilan o‘lchab, sarflagan vaqtingizdan o‘rtacha tezligingizni toping."),
 
-T("2.2", "Yo‘lning vaqtga bog‘liqlik grafiklari", 39, "2.4-mashq (21–24-betlar)",
+T("2.2", "Masofa-vaqt grafiklari", 39, "2.4-mashq (21–24-betlar)",
   "Bitta chiziq butun safarni hikoya qilib bera oladimi: qayerda tez yurilgan, qayerda to‘xtalgan?",
   ["yo‘l–vaqt grafigini jadval ma’lumotlari bo‘yicha chizaman;",
    "grafik shaklidan tinch holat, tekis harakat, tezlashish va sekinlashishni ajrataman;",

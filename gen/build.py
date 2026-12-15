@@ -6,6 +6,7 @@ import os, sys, re, json, random, csv, io, importlib, zlib
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
 from alifbo import html_to_new
+from mashq import M as MASHQ
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 BOBLAR = []
@@ -82,6 +83,10 @@ for B in BOBLAR:
         L["bob"] = b; L["tid"] = tmap[L["topic"]]["id"]; L["file"] = f"lab-{L['id'][-2:]}.html"
         LABS.append(L)
 TBYN = {t["n"]: t for t in TOPICS}
+for t in TOPICS:
+    t["mashq"] = MASHQ.get(t["n"])
+    t["mfile"] = f"mashq-{t['n'].replace('.', '-')}.html" if t["mashq"] else None
+assert set(MASHQ) <= set(TBYN) and [t["n"] for t in TOPICS if not t["mashq"]] == ["3.6"], "mashq.py: har mavzuga (3.6 dan tashqari) mashq kerak"
 BOB_OF = {B.BOB["n"]: B.BOB for B in BOBLAR}
 
 # Ichki tekshiruvlar
@@ -233,7 +238,8 @@ def topic_page(t, prev, nxt):
                   f'<p class="lead" style="font-size:1rem">{t["savol"]}</p><h3>Dars oxirida men:</h3>{ul(t["out"])}'
                   f'<h3>Tayanch tushunchalar</h3>{ul([f"<b>{a}</b> — {b}" for a, b in t["terms"]])}'
                   + (f'<h3>Asosiy formulalar</h3>' + "".join(f'<div class="formula">{f}</div>' for f in t["formula"]) if t["formula"] else "")
-                  + f'<p class="muted" style="font-size:.85rem">Manba: darslik {t["bet"]}-bet; mashq kitobi — {t["wb"]}. Tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>'))
+                  + f'<p class="muted" style="font-size:.85rem">Manba: darslik {t["bet"]}-bet; mashq kitobi — {t["wb"]}. Tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>'
+                  + (f'<p><a class="secondary btn" href="{t["mfile"]}">{t["n"]}-mashq: tayanch tushunchalar, formulalar, eslatma →</a></p>' if t["mfile"] else "")))
     S_.append(sec("nazariya", "2", "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"])))
     S_.append(sec("reja", "3", f"Reja bandlari ({len(t['reja'])} ta) — 3D model bilan",
                   '<p class="muted">Har bir band o‘z 3D holatini yuklaydi. Qadamlarni ketma-ket bajaring: taxminingiz saqlanadi va «Tushuntir» qadamida tekshiriladi.</p>'
@@ -250,6 +256,124 @@ def topic_page(t, prev, nxt):
     toc = [("kirish", "Bugun nimani bilib olaman?"), ("nazariya", "Nazariya"), ("reja", "Reja bandlari (3D)"), ("test", "Test"), ("masalalar", "Topshiriqlar")] + ([("lab", "Laboratoriya")] if labs else []) + [("oqituvchi", "O‘qituvchi uchun")]
     pg = pager((prev["file"], f"{prev['n']}. {prev['title']}") if prev else None, (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else None)
     return page(f"{t['n']}. {t['title']}", strip_tags(t["savol"]), "index.html#mavzular", hero_ + doc(toc, S_, pg), three=True)
+
+
+# ---------------- Mashq sahifalari (N.N-mashq) ----------------
+def mashq_page(t, nxt):
+    B = BOB_OF[t["bob"]]; m = t["mashq"]
+    probs = [p for p in PROBLEMS if p["tid"] == t["id"] and p["src"] == "M"] or [p for p in PROBLEMS if p["tid"] == t["id"]]
+    xato = [r["xato"] for r in t["reja"] if not r["xato"][1]]
+    hero_ = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], t["n"]), (None, f"{t['n']}-mashq")],
+                 f"{t['bob']}-BOB · {B['title']}", f"{t['n']}-mashq", f"«{t['title']}» mavzusi bo‘yicha mashq: tayanch tushunchalar, asosiy formulalar va eslatmalar.",
+                 [("c", f"{t['id']}-MASHQ"), ("a", f"Mashq kitobi: {t['wb']}"), ("g", f"{len(probs)} ta topshiriq")])
+    S_ = [sec("maqsad", "1", "Ushbu mashqda", ul(m["maq"])),
+          sec("tushuncha", "2", "Tayanch tushunchalar", ul([f"<b>{a}</b> — {b}" for a, b in t["terms"]])),
+          sec("formula", "3", "Asosiy formulalar", "".join(f'<div class="formula">{f}</div>' for f in t["formula"])),
+          sec("eslatma", "4", "Eslatma", ul(m["es"]) + (f'<h3>Ko‘p uchraydigan xatolar</h3>' + ul([f"<s>{a}</s> — {b}" for a, _, b in xato]) if xato else "")),
+          sec("masalalar", "5", f"Topshiriqlar ({len(probs)} ta)",
+              '<p class="muted">Mashq kitobidagi topshiriqlar (sharti, sonlari va birliklari kitobdagidek). Avval o‘zingiz yeching, keyin javobni tekshiring.</p>'
+              + "".join(problem_card(p) for p in probs))]
+    toc = [("maqsad", "Ushbu mashqda"), ("tushuncha", "Tayanch tushunchalar"), ("formula", "Asosiy formulalar"), ("eslatma", "Eslatma"), ("masalalar", "Topshiriqlar")]
+    pg = pager((t["file"], f"{t['n']}. {t['title']}"), (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else ("qoshimcha.html", "Qo‘shimcha ma’lumotlar"))
+    return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: tayanch tushunchalar, asosiy formulalar, eslatma", "index.html#mavzular", hero_ + doc(toc, S_, pg))
+
+
+# ---------------- Yakuniy bo'limlar ----------------
+END = [("qoshimcha.html", "Qo‘shimcha ma’lumotlar"), ("glossariy.html", "Glossariy"), ("formulalar.html", "Asosiy formulalar"),
+       ("indeks.html", "Indeks"), ("minnatdorlik.html", "Minnatdorlik")]
+ALIF = ["a", "b", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "x", "y", "z", "o‘", "g‘", "sh", "ch", "ng"]
+
+
+def alif_key(w):
+    w = w.lower().replace("ʻ", "‘").replace("'", "‘").replace("’", "‘"); k = []
+    while w:
+        for d in ("o‘", "g‘", "sh", "ch"):
+            if w.startswith(d):
+                k.append(ALIF.index(d)); w = w[2:]; break
+        else:
+            c = w[0]; k.append(ALIF.index(c) if c in ALIF else 100 + ord(c)); w = w[1:]
+    return k
+
+
+def harf(w):
+    w = w.replace("ʻ", "‘").replace("'", "‘").replace("’", "‘")
+    return w[:2].capitalize() if w[:2].lower() in ("o‘", "g‘", "sh", "ch") else w[0].upper()
+
+
+def atamalar():
+    d = {}
+    for t in TOPICS:
+        for a, b in t["terms"]:
+            e = d.setdefault(strip_tags(a).strip().lower(), dict(a=a, b=b, ts=[]))
+            if t not in e["ts"]:
+                e["ts"].append(t)
+    return sorted(d.values(), key=lambda e: alif_key(strip_tags(e["a"])))
+
+
+def end_page(file, title, lead, body, toc=None):
+    i = [f for f, _ in END].index(file)
+    pv = END[i - 1] if i else (TOPICS[-1]["mfile"] or TOPICS[-1]["file"], f"{TOPICS[-1]['n']}-mashq")
+    pg = pager(pv, END[i + 1] if i + 1 < len(END) else None)
+    h = hero([("index.html", "Bosh sahifa"), ("index.html#yakun", "Qo‘shimcha"), (None, title)], "QO‘SHIMCHA BO‘LIMLAR", title, lead, [])
+    return page(title, f"Fizika 7: {title}", "index.html#mavzular", h + doc(toc or [(file[:-5], title)], body if isinstance(body, list) else [sec(file[:-5], "", title, body)], pg))
+
+
+def qoshimcha_page():
+    asosiy = [("uzunlik", "l, h, d, s, x", "km, m, cm, mm"), ("yuza", "A", "m², cm²"), ("hajm", "V", "m³, dm³, cm³"), ("massa", "m, M", "kg, g"),
+              ("vaqt", "t", "h, min, s"), ("zichlik", "ρ", "kg/m³, g/cm³"), ("tezlik", "v", "km/h, m/s, cm/s"), ("tezlanish", "a", "m/s²"),
+              ("erkin tushish tezlanishi", "g", "m/s²"), ("kuch", "F", "N"), ("og‘irlik kuchi", "W", "N"), ("gravitatsion maydon kuchlanganligi", "g", "N/kg"),
+              ("kuch momenti", "M", "N·m"), ("bajarilgan ish", "W", "J, kJ, MJ"), ("energiya", "E", "J, kJ, MJ, kW·h"), ("quvvat", "P", "W, kW, MW"),
+              ("bosim", "p", "Pa, N/m², N/cm²"), ("harorat", "t, T", "°C, K")]
+    qosh = [("massa", "m", "mg"), ("vaqt", "t", "ms, µs"), ("prujina bikrligi", "k", "N/m, N/cm"), ("jism impulsi", "p", "kg·m/s"), ("kuch impulsi", "FΔt", "N·s")]
+    old = [("kilo-", "k", "10³"), ("mega-", "M", "10⁶"), ("giga-", "G", "10⁹"), ("santi-", "c", "10⁻²"), ("milli-", "m", "10⁻³"), ("mikro-", "µ", "10⁻⁶")]
+    S_ = [sec("belgi", "1", "Kattaliklar, belgilari va birliklari", '<p>Fizik kattaliklarning odatiy belgilari va ular o‘lchanadigan birliklar (darslikning «Qo‘shimcha ma’lumotlar» bo‘limi asosida, 192-bet).</p>'
+              + "<h3>Asosiy kattaliklar</h3>" + table(["Kattalik", "Belgisi", "Birligi"], asosiy) + "<h3>Qo‘shimcha kattaliklar</h3>" + table(["Kattalik", "Belgisi", "Birligi"], qosh)),
+          sec("old", "2", "Birliklar oldidagi qo‘shimchalar", table(["Qo‘shimcha", "Belgisi", "Ko‘paytuvchi"], old)),
+          sec("ozgarmas", "3", "Kerakli kattaliklar", ul(["Yerda erkin tushish tezlanishi \\(g \\approx 9{,}8\\ \\text{m/s}^2\\); masalalarda ko‘pincha \\(g = 10\\ \\text{N/kg}\\) olinadi.",
+                                                    "Suvning zichligi 1000 kg/m³ = 1 g/cm³.", "Yorug‘likning vakuumdagi tezligi \\(3{,}0 \\times 10^8\\ \\text{m/s}\\).", "Normal atmosfera bosimi taxminan 100 kPa."]))]
+    return end_page("qoshimcha.html", "Qo‘shimcha ma’lumotlar", "Belgilashlar, birliklar va kerakli sonlar.", S_, [("belgi", "Belgilashlar"), ("old", "Qo‘shimchalar"), ("ozgarmas", "Kerakli kattaliklar")])
+
+
+def glossariy_page():
+    out, cur = [], None
+    for e in atamalar():
+        h = harf(strip_tags(e["a"]))
+        if h != cur:
+            out.append(f'<h3 id="g-{len(out)}">{h}</h3>'); cur = h
+        out.append(f'<p><b>{e["a"]}</b> — {e["b"]} <span class="muted">({", ".join(f"<a href={chr(34)}{t["file"]}{chr(34)}>{t["n"]}</a>" for t in e["ts"])})</span></p>')
+    return end_page("glossariy.html", "Glossariy", "Mavzulardagi tayanch tushunchalar alifbo tartibida; qavs ichida — tushuncha uchraydigan mavzu.", "".join(out))
+
+
+def formulalar_page():
+    S_ = []
+    for B in BOBLAR:
+        b = B.BOB
+        rows = "".join(f'<h3><a href="{t["file"]}">{t["n"]}. {t["title"]}</a></h3>' + "".join(f'<div class="formula">{f}</div>' for f in t["formula"])
+                       for t in TOPICS if t["bob"] == b["n"] and t["formula"])
+        S_.append(sec(f"f{b['n']}", str(b["n"]), f"{b['n']}-BOB. {b['title']}", rows))
+    return end_page("formulalar.html", "Asosiy formulalar", "Barcha mavzulardagi asosiy formulalar boblar bo‘yicha.", S_, [(f"f{B.BOB['n']}", f"{B.BOB['n']}-bob") for B in BOBLAR])
+
+
+def indeks_page():
+    groups = {}
+    for e in atamalar():
+        groups.setdefault(harf(strip_tags(e["a"])), []).append(e)
+    nav = " · ".join(f'<a href="#i-{k}">{h}</a>' for k, h in enumerate(groups))
+    body = f'<p class="muted">{nav}</p>' + "".join(
+        f'<h3 id="i-{k}">{h}</h3><ul>' + "".join(f'<li>{strip_tags(e["a"])} — ' + ", ".join(f'<a href="{t["file"]}">{t["n"]}</a> ({t["bet"]}-bet)' for t in e["ts"]) + "</li>" for e in es) + "</ul>"
+        for k, (h, es) in enumerate(groups.items()))
+    return end_page("indeks.html", "Indeks", "Atamalar alifbo tartibida: mavzu raqami va darslikdagi beti.", body)
+
+
+def minnatdorlik_page():
+    body = ("<p>Ushbu elektron darslik quyidagi nashrlar asosida tayyorlandi va ularning mualliflari, tarjimonlari hamda mutaxassislariga minnatdorlik bildiramiz:</p>"
+            + ul(["«Fizika. 7-sinf. Darslik» — David Sang, Mike Follows, Sheila Tarpey, Kusharbay Suyarov (Cambridge University Press &amp; Assessment, o‘zbekcha mahalliylashtirilgan nashr, «Yosh avlod matbaa», 2023).",
+                  "«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton (o‘zbekcha nashr, 2023); tarjimonlar, fan mutaxassislari, taqrizchilar va nashr jamoasi.",
+                  "Cambridge Assessment International Education — o‘quv dasturi va darslik majmuasi uchun."])
+            + "<p>Saytda ochiq kodli vositalardan foydalanilgan:</p>"
+            + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar;', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', "ochiq litsenziyali shriftlar."])
+            + "<p>Kitoblardagi rasmlar saytda ishlatilmagan; barcha tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>")
+    return end_page("minnatdorlik.html", "Minnatdorlik", "Manbalar va foydalanilgan vositalar mualliflariga rahmat.", body)
 
 
 def lab_page(L):
@@ -324,8 +448,9 @@ def index_page():
     for B in BOBLAR:
         b = B.BOB; ts = [t for t in TOPICS if t["bob"] == b["n"]]
         np_ = sum(1 for p in PROBLEMS if p["bob"] == b["n"]); nl = sum(1 for L in LABS if L["bob"] == b["n"])
-        lis = "".join(f'<li><a href="{t["file"]}"><b>{t["n"]}.</b> {t["title"]}</a> <span class="muted">· {t["bet"]}-bet · {len(t["reja"])} band</span></li>' for t in ts)
-        bobs.append(f'<div class="card" id="bob{b["n"]}"><span class="badge">{b["n"]}-BOB · darslik {b["bet"][0]}–{b["bet"][1]}-betlar</span><h3>{b["title"]}</h3><p class="muted">{b["intro"]}</p><ul>{lis}</ul><p class="muted" style="font-size:.8rem">{np_} ta topshiriq · {nl} ta 3D laboratoriya</p></div>')
+        lis = "".join(f'<li><a href="{t["file"]}"><b>{t["n"]}</b> {t["title"]}</a> <span class="muted">· {t["bet"]}-bet</span>'
+                      + (f'<ul class="mashq-li"><li><a href="{t["mfile"]}">{t["n"]}-mashq</a></li></ul>' if t["mfile"] else "") + '</li>' for t in ts)
+        bobs.append(f'<div class="card" id="bob{b["n"]}"><span class="badge">darslik {b["bet"][0]}–{b["bet"][1]}-betlar</span><h3>{b["n"]}-BOB. {b["title"]}</h3><p class="muted">{b["intro"]}</p><ul>{lis}</ul><p class="muted" style="font-size:.8rem">{np_} ta topshiriq · {nl} ta 3D laboratoriya</p></div>')
     nb = sum(len(t["reja"]) for t in TOPICS)
     body = f"""<section class="hero7"><div class="container hero-grid"><div><span class="eyebrow">7-SINF · FIZIKA · INTERAKTIV 3D DARSLIK</span>
 <h1>Fizika 7. <span class="grad">Kuzat, o‘lcha, tushuntir</span></h1>
@@ -334,7 +459,7 @@ def index_page():
 <div class="chips"><span class="chip c">{len(BOBLAR)} bob · {len(TOPICS)} mavzu</span><span class="chip g">{nb} ta reja bandi (3D)</span><span class="chip a">{len(LABS)} ta laboratoriya</span><span class="chip v">{len(PROBLEMS)} ta topshiriq</span></div></div>
 <div>{v3("energiya", {"h": 2, "m": 1, "loss": 0}, "h,loss", "Sinab ko‘ring: energiyaning aylanishi")}</div></div></section>
 <div class="container" style="padding:2rem 0 3rem">
-<section class="doc-sec" id="mavzular"><h2>Mavzular</h2><p class="muted">Bo‘limlar darslik mundarijasi bo‘yicha (8 bob). Har bir mavzuda: «Bugun nimani bilib olaman?», natijalar, tayanch tushunchalar, 3–5 reja bandi (3D), test, topshiriqlar va o‘qituvchi uchun 45 daqiqalik reja.</p><div class="bobgrid">{''.join(bobs)}</div></section>
+<section class="doc-sec" id="mavzular"><h2>Mavzular</h2><p class="muted">Bo‘limlar darslik mundarijasi bo‘yicha (8 bob). Har bir mavzuda: «Bugun nimani bilib olaman?», natijalar, tayanch tushunchalar, 3–5 reja bandi (3D), test, topshiriqlar va o‘qituvchi uchun 45 daqiqalik reja. Mavzudan keyingi «mashq» sahifasida — tayanch tushunchalar, asosiy formulalar, eslatma va mashq kitobi topshiriqlari.</p><div class="bobgrid">{''.join(bobs)}<div class="card" id="yakun"><span class="badge">darslik 192–205-betlar</span><h3>Qo‘shimcha ma’lumotlar</h3><ul>{''.join(f'<li><a href="{f}">{n}</a></li>' for f, n in END)}</ul></div></div></section>
 <section class="doc-sec" id="manba" style="margin-top:1.2rem"><h2>Manbalar</h2><p>Mazmun foydalanuvchi bergan nashrga asoslangan va boshqa nashr bilan aralashtirilmagan:</p>{ul(['«Fizika. 7-sinf. Darslik» — David Sang, Mike Follows, Sheila Tarpey, Kusharbay Suyarov. Cambridge University Press &amp; Assessment, o‘zbekcha mahalliylashtirilgan nashr, «Yosh avlod matbaa», 2023 (208 bet).', '«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton. O‘zbekcha nashr, 2023 (96 bet).'])}<p class="muted">Kitob matni ko‘chirilmagan: tushuntirishlar o‘z so‘zlarimiz bilan yozilgan; topshiriqlarning sharti, sonlari va birliklari saqlangan, beti ko‘rsatilgan. Batafsil: <a href="annotatsiya.html">Darslik haqida</a>.</p></section>
 <section class="doc-sec" id="muallif" style="margin-top:1.2rem"><h2>Muallif</h2><div class="author"><img src="img/muallif.webp" alt="Muallif surati" width="96" height="96" loading="lazy"><div><b>{AUTHOR_FULL}</b><p class="muted">Elektron darslik muallifi va tuzuvchisi.</p></div></div></section>
 </div>"""
@@ -401,6 +526,11 @@ def masalalar_csv():
 def main():
     for i, t in enumerate(TOPICS):
         write(t["file"], topic_page(t, TOPICS[i - 1] if i else None, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
+    for i, t in enumerate(TOPICS):
+        if t["mfile"]:
+            write(t["mfile"], mashq_page(t, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
+    for f, pg in zip([f for f, _ in END], [qoshimcha_page(), glossariy_page(), formulalar_page(), indeks_page(), minnatdorlik_page()]):
+        write(f, pg)
     for L in LABS:
         write(L["file"], lab_page(L))
     write("laboratoriya.html", lab_index())

@@ -1,11 +1,11 @@
 """6-BOB. Energiya turlari va uning bir turdan boshqa turga o‘tishi (darslik 125–149-betlar; mashq kitobi 71–78-betlar)."""
 from kitob import R, T, Y, S, Q, LAB
 
-BOB = dict(n=6, title="Energiya turlari va uning o‘tishi", bet=(125, 149), wb=(71, 78),
+BOB = dict(n=6, title="Energiya turlari va uning bir turdan boshqa turga o‘tishi", bet=(125, 149), wb=(71, 78),
            intro="Energiya zaxiralari va uzatilishi, energiyaning saqlanish qonuni, Sankey diagrammalari, foydali ish koeffitsiyenti, kinetik va gravitatsiya potensial energiyani hisoblash.")
 
 TOPICS = [
-T("6.1", "Energiya turlari va zaxiralari", 126, "6.1-mashq, 1 (71-bet)",
+T("6.1", "Energiyaning turlari", 126, "6.1-mashq, 1 (71-bet)",
   "Fonar yonadi, murvatli o‘yinchoq yuradi, kometa qaytib keladi. Bularning barchasida qanday umumiy «narsa» bor?",
   ["energiya zaxiralarini (kimyoviy, yadro, elastik, gravitatsiya potensial, ichki/issiqlik) ajrataman;",
    "energiya uzatish usullarini (mexanik ish, elektr toki, yorug‘lik, tovush, issiqlik) zaxiralardan farqlayman;",
@@ -96,7 +96,7 @@ T("6.2", "Energiyani uzatish", 130, "6.1-mashq, 2–6 (72–73-betlar)",
    ("Raketa uchishida foydali energiya:", ["k.e. va g.p.e.", "tovush", "yorug‘lik", "issiqlik"], 0, "Raketa tezlashadi va ko‘tariladi.")],
   "Mashq kitobi 6.1-mashq, 2–6: raketa va kir yuvish mashinasi uchun energiya oqimi diagrammalarini chizing."),
 
-T("6.3", "Energiyaning saqlanish qonuni va FIK", 133, "6.2-mashq (74–76-betlar)",
+T("6.3", "Energiyaning saqlanish qonuni", 133, "6.2-mashq (74–76-betlar)",
   "Mashina yoqilg‘ining hammasini harakatga sarflaydimi? Qolgan energiya qayerga yo‘qoladi?",
   ["energiyaning saqlanish qonunini ifodalayman va hisoblarda qo‘llayman;",
    "FIKni energiya yoki quvvat orqali ulush va foizda hisoblayman;",
@@ -140,7 +140,7 @@ T("6.3", "Energiyaning saqlanish qonuni va FIK", 133, "6.2-mashq (74–76-betlar
    ("FIKi eng yuqori qurilma:", ["elektr isitkich", "bug‘ lokomotivi", "dizel dvigateli", "benzin dvigateli"], 0, "100 %.")],
   "Mashq kitobi 6.2-mashq. Uyingizdagi lampalarning qadog‘idan iste’mol quvvati va yorug‘lik oqimini topib, ularni solishtiring."),
 
-T("6.4", "Kinetik va potensial energiyani hisoblash", 139, "6.3-mashq (76–78-betlar)",
+T("6.4", "Energiyani hisoblash", 139, "6.3-mashq (76–78-betlar)",
   "Balandlikka sakrovchi sportchi to‘siqdan qanday o‘tadi? U qancha energiya «sotib oladi»?",
   ["g.p.e. o‘zgarishini \\(\\Delta E_p = mg\\Delta h\\) bilan hisoblayman;",
    "kinetik energiyani \\(E_k = \\tfrac12 mv^2\\) bilan hisoblayman va tezlik kvadratining ta’sirini tushuntiraman;",
