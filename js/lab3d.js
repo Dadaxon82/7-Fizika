@@ -1,0 +1,333 @@
+/* Fizika 7 — 3D ko'rinish dvigateli (Three.js r128).
+   Har bir <div class="v3" data-scene="KALIT" data-p='{...}' data-ctl="a,b"> uchun bitta ko'rinish yaratiladi.
+   Sahnalar js/sahna.js da: L3.S[KALIT] = {title, tags, ctl, def, dyn, build, reset, step, draw, read, graph, inset}.
+   Qoida: ko'rinish, sonlar, jadval, grafik va tekshiruv bitta fizik funksiyadan (sahna.phys/step) oladi.
+   Model vaqti kadr tezligiga bog'liq emas: qat'iy qadam H bilan integrallanadi; Pauza — vaqt (sekundomer) ham to'xtaydi. */
+(() => {
+  'use strict';
+  const A = s => (window.YAF_ALIF ? window.YAF_ALIF.A(s) : String(s));
+  const L3 = window.L3 = window.L3 || {};
+  L3.S = L3.S || {};
+  L3.A = A;
+  const H = 1 / 240;                       // fizik qadam, s (model vaqti)
+  const fmt = (v, dp = 2) => (v == null || !isFinite(v)) ? '—' : Number(v).toFixed(dp).replace('.', ',').replace(/^-0(,0+)?$/, '0$1');
+  L3.fmt = fmt;
+  const h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  L3.h = h;
+  const glOK = (() => { try { const c = document.createElement('canvas'); return !!(window.WebGLRenderingContext && (c.getContext('webgl') || c.getContext('experimental-webgl'))); } catch (e) { return false; } })();
+  L3.glOK = glOK;
+
+  // ---------- Three.js yordamchilari ----------
+  const M = (color, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color, roughness: .55, metalness: .05 }, o));
+  L3.M = M;
+  L3.box = (w, hh, d, c, o) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, hh, d), c instanceof THREE.Material ? c : M(c, o)); m.castShadow = true; m.receiveShadow = true; return m; };
+  L3.cyl = (r1, r2, hh, c, o, seg = 32) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r1, r2, hh, seg), c instanceof THREE.Material ? c : M(c, o)); m.castShadow = true; return m; };
+  L3.sph = (r, c, o) => { const m = new THREE.Mesh(new THREE.SphereGeometry(r, 32, 20), c instanceof THREE.Material ? c : M(c, o)); m.castShadow = true; return m; };
+  L3.line = (pts, color = 0xffffff, dashed = false) => {
+    const g = new THREE.BufferGeometry().setFromPoints(pts.map(p => new THREE.Vector3(...p)));
+    const m = dashed ? new THREE.LineDashedMaterial({ color, dashSize: .05, gapSize: .04 }) : new THREE.LineBasicMaterial({ color });
+    const l = new THREE.Line(g, m); if (dashed) l.computeLineDistances(); return l;
+  };
+  // Kanvas teksturasi (shkalalar, displeylar uchun)
+  L3.canvasTex = (w, hh, draw) => {
+    const c = document.createElement('canvas'); c.width = w; c.height = hh;
+    const t = new THREE.CanvasTexture(c); t.anisotropy = 4; t._c = c; t._redraw = (...a) => { draw(c.getContext('2d'), w, hh, ...a); t.needsUpdate = true; };
+    t._redraw(); return t;
+  };
+  // Kuch strelkasi: shartli tasvir, uzunligi kuchga proporsional
+  L3.arrow = (color) => { const a = new THREE.ArrowHelper(new THREE.Vector3(1, 0, 0), new THREE.Vector3(), 1, color, .12, .08); a.line.material.linewidth = 2; return a; };
+  L3.setArrow = (a, from, dir, len) => {
+    if (!(len > 1e-4)) { a.visible = false; return; }
+    a.visible = true; a.position.set(...from); a.setDirection(new THREE.Vector3(...dir).normalize());
+    a.setLength(len, Math.min(.14, len * .35), Math.min(.09, len * .25));
+  };
+
+  // ---------- Ko'rinish (View) ----------
+  class View {
+    constructor(host) {
+      this.host = host;
+      this.key = host.dataset.scene;
+      this.sc = L3.S[this.key];
+      if (!this.sc) { host.textContent = 'Sahna topilmadi: ' + this.key; return; }
+      let p0 = {}; try { p0 = JSON.parse(host.dataset.p || '{}'); } catch (e) { }
+      this.p = Object.assign({}, this.sc.def, p0);
+      this.p0 = Object.assign({}, this.p);
+      const ctl = host.dataset.ctl;
+      this.ctlKeys = ctl === '' ? [] : (ctl ? ctl.split(',') : Object.keys(this.sc.ctl || {}));
+      this.t = 0; this.acc = 0; this.speed = 1; this.paused = !this.sc.dyn; this.series = {}; this.o = {}; this.lbl = {};
+      this.listeners = [];
+      this.layout();
+      if (glOK && window.THREE) this.init3d(); else this.noGL();
+      this.buildControls();
+      this.restart();
+      this.loop = this.loop.bind(this);
+      this.visible = true;
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(es => { this.visible = es[0].isIntersecting; if (this.visible) this.kick(); }, { rootMargin: '100px' }).observe(host);
+      }
+      this.kick();
+      host._v = this;
+    }
+    layout() {
+      const sc = this.sc, host = this.host;
+      host.classList.add('v3-on');
+      const title = host.dataset.title || sc.title;
+      host.innerHTML = '';
+      const head = h('div', 'v3-head', `<b>${A(title)}</b>`);
+      this.tagsEl = h('div', 'v3-tags');
+      head.appendChild(this.tagsEl);
+      const stage = this.stage = h('div', 'v3-stage');
+      stage.tabIndex = 0;
+      stage.setAttribute('role', 'img');
+      stage.setAttribute('aria-label', A(`3D model: ${title}. Kamerani sichqoncha yoki barmoq bilan aylantiring; klaviaturada strelkalar — aylantirish, + va − — yaqinlashtirish, 0 — kamerani tiklash.`));
+      this.lblLayer = h('div', 'v3-lbl'); stage.appendChild(this.lblLayer);
+      const cam = h('div', 'v3-cam');
+      [['−', 'Uzoqlashtirish', () => this.zoom(1.15)], ['+', 'Yaqinlashtirish', () => this.zoom(1 / 1.15)], ['⟲', 'Kamerani tiklash', () => this.camReset()]].forEach(([t, l, f]) => {
+        const b = h('button', 'v3-btn', t); b.type = 'button'; b.title = A(l); b.setAttribute('aria-label', A(l)); b.onclick = f; cam.appendChild(b);
+      });
+      stage.appendChild(cam);
+      const side = this.side = h('div', 'v3-side');
+      this.ctlEl = h('div', 'v3-ctl');
+      this.readEl = h('div', 'v3-read'); this.readEl.setAttribute('aria-live', 'polite');
+      side.append(this.ctlEl, this.readEl);
+      if (sc.graph && host.dataset.graph !== '0') { this.gEl = h('canvas', 'v3-graph'); this.gEl.width = 520; this.gEl.height = 260; this.gEl.setAttribute('role', 'img'); this.gEl.setAttribute('aria-label', A('Grafik: ' + (sc.graph.title || ''))); side.appendChild(this.gEl); }
+      if (sc.inset) { this.iEl = h('canvas', 'v3-inset'); this.iEl.width = 520; this.iEl.height = 200; this.iEl.setAttribute('role', 'img'); this.iEl.setAttribute('aria-label', A(sc.insetLabel || 'Asbob shkalasi yaqindan')); side.appendChild(this.iEl); }
+      const bar = h('div', 'v3-bar');
+      if (sc.dyn) {
+        this.playBtn = h('button', 'v3-btn wide', ''); this.playBtn.type = 'button'; this.playBtn.onclick = () => this.paused ? this.play() : this.pause();
+        const rs = h('button', 'v3-btn wide', A('↺ Qayta boshlash')); rs.type = 'button'; rs.onclick = () => { this.restart(); this.play(); };
+        const sp = h('select', 'v3-sel'); sp.setAttribute('aria-label', A('Model vaqti tezligi'));
+        [[.25, '×0,25 (sekin)'], [.5, '×0,5'], [1, '×1 (real)'], [2, '×2']].forEach(([v, t]) => { const o = h('option', null, A(t)); o.value = v; if (v === 1) o.selected = true; sp.appendChild(o); });
+        sp.onchange = () => { this.speed = +sp.value; this.updTags(); };
+        bar.append(this.playBtn, rs, sp);
+      }
+      if (sc.buttons) sc.buttons.forEach(([t, f]) => { const b = h('button', 'v3-btn wide', A(t)); b.type = 'button'; b.onclick = () => { f(this); this.kick(); }; bar.appendChild(b); });
+      host.append(head, h('div', 'v3-grid'));
+      host.lastChild.append(stage, side);
+      host.appendChild(bar);
+      this.statusEl = h('p', 'v3-status muted'); this.statusEl.setAttribute('aria-live', 'polite'); host.appendChild(this.statusEl);
+    }
+    updTags() {
+      const tags = (typeof this.sc.tags === 'function' ? this.sc.tags(this) : this.sc.tags) || [];
+      const sp = this.sc.dyn && this.speed !== 1 ? [`Vaqt ×${String(this.speed).replace('.', ',')}`] : [];
+      this.tagsEl.innerHTML = tags.concat(sp).map(t => `<span class="v3-tag">${A(t)}</span>`).join('');
+    }
+    init3d() {
+      const W = 640, Hh = 400;
+      const r = this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, preserveDrawingBuffer: false });
+      r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+      r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+      r.outputEncoding = THREE.sRGBEncoding;
+      this.stage.prepend(r.domElement);
+      const s = this.scene = new THREE.Scene();
+      const dark = document.documentElement.dataset.theme !== 'light';
+      s.background = new THREE.Color(dark ? 0x0b1424 : 0xeef3fa);
+      s.add(new THREE.HemisphereLight(0xffffff, dark ? 0x334466 : 0x99aabb, .75));
+      const d = new THREE.DirectionalLight(0xffffff, .85); d.position.set(3, 6, 4); d.castShadow = true; d.shadow.mapSize.set(1024, 1024);
+      Object.assign(d.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4 });
+      s.add(d);
+      const floor = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), M(dark ? 0x16233a : 0xd7e0ec, { roughness: .95 }));
+      floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; floor.position.y = -.001; s.add(floor);
+      const grid = new THREE.GridHelper(30, 60, dark ? 0x2a3b57 : 0xb8c6d8, dark ? 0x1c2b44 : 0xc9d5e3); grid.position.y = .001; s.add(grid);
+      this.floor = floor; this.grid = grid;
+      this.camera = new THREE.PerspectiveCamera(40, W / Hh, .01, 200);
+      const c0 = this.sc.cam || { t: [0, .6, 0], r: 4, th: .5, ph: 1.15 };
+      this.cam0 = Object.assign({}, c0); this.cam = Object.assign({}, c0, { t: c0.t.slice() });
+      this.root = new THREE.Group(); s.add(this.root);
+      this.sc.build && this.sc.build(this, THREE);
+      this.bindOrbit();
+      this.resize();
+      new ResizeObserver(() => { this.resize(); this.kick(); }).observe(this.stage);
+    }
+    noGL() {
+      this.stage.classList.add('nogl');
+      this.stage.appendChild(h('div', 'v3-nogl', A(`<b>3D ko‘rinish ochilmadi</b> (brauzerda WebGL o‘chirilgan yoki qo‘llab-quvvatlanmaydi). Model hisoblari ishlayveradi: parametrlarni o‘zgartiring, o‘ngdagi sonlar va grafikni kuzating. ${this.sc.text || ''}`)));
+    }
+    resize() {
+      if (!this.renderer) return;
+      const w = this.stage.clientWidth || 640, hh = Math.max(240, Math.min(520, Math.round(w * .62)));
+      this.renderer.setSize(w, hh, false); this.renderer.domElement.style.width = '100%'; this.renderer.domElement.style.height = hh + 'px';
+      this.camera.aspect = w / hh; this.camera.updateProjectionMatrix(); this.W = w; this.Hh = hh;
+    }
+    bindOrbit() {
+      const el = this.renderer.domElement, st = this.stage; let drag = null; const pts = new Map();
+      el.style.touchAction = 'none';
+      el.addEventListener('pointerdown', e => { el.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); drag = [e.clientX, e.clientY]; });
+      el.addEventListener('pointermove', e => {
+        if (!pts.has(e.pointerId)) return;
+        const prev = pts.get(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
+        if (pts.size === 2) { const [a, b] = [...pts.values()]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (this._pd) this.zoom(this._pd / d); this._pd = d; return; }
+        this.cam.th -= (e.clientX - prev[0]) * .008; this.cam.ph = Math.max(.15, Math.min(1.55, this.cam.ph - (e.clientY - prev[1]) * .006)); this.kick();
+      });
+      const up = e => { pts.delete(e.pointerId); this._pd = null; drag = null; };
+      el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+      el.addEventListener('wheel', e => { e.preventDefault(); this.zoom(e.deltaY > 0 ? 1.1 : 1 / 1.1); }, { passive: false });
+      st.addEventListener('keydown', e => {
+        const k = e.key; let used = true;
+        if (k === 'ArrowLeft') this.cam.th += .12; else if (k === 'ArrowRight') this.cam.th -= .12;
+        else if (k === 'ArrowUp') this.cam.ph = Math.max(.15, this.cam.ph - .08); else if (k === 'ArrowDown') this.cam.ph = Math.min(1.55, this.cam.ph + .08);
+        else if (k === '+' || k === '=') this.zoom(1 / 1.15); else if (k === '-' || k === '_') this.zoom(1.15);
+        else if (k === '0') this.camReset(); else if (k === ' ' && this.sc.dyn) { this.paused ? this.play() : this.pause(); }
+        else used = false;
+        if (used) { e.preventDefault(); this.kick(); }
+      });
+    }
+    zoom(f) { if (!this.cam) return; this.cam.r = Math.max(.4, Math.min(40, this.cam.r * f)); this.kick(); }
+    camReset() { if (!this.cam0) return; this.cam = Object.assign({}, this.cam0, { t: this.cam0.t.slice() }); this.kick(); }
+    placeCam() {
+      const c = this.cam, cp = this.camera;
+      cp.position.set(c.t[0] + c.r * Math.sin(c.ph) * Math.sin(c.th), c.t[1] + c.r * Math.cos(c.ph), c.t[2] + c.r * Math.sin(c.ph) * Math.cos(c.th));
+      cp.lookAt(...c.t);
+    }
+    // Yorliq (HTML), 3D nuqtaga bog'langan
+    label(key, text, pos, cls = '') {
+      if (!this.renderer) return;
+      let e = this.lbl[key];
+      if (!e) { e = this.lbl[key] = h('span', 'v3-l ' + cls); this.lblLayer.appendChild(e); }
+      if (text == null) { e.style.display = 'none'; return; }
+      if (e._t !== text) { e.innerHTML = A(text); e._t = text; }
+      e._p = pos; e.style.display = '';
+    }
+    placeLabels() {
+      const v = new THREE.Vector3();
+      for (const k in this.lbl) {
+        const e = this.lbl[k]; if (!e._p || e.style.display === 'none') continue;
+        v.set(...e._p).project(this.camera);
+        if (v.z > 1) { e.style.visibility = 'hidden'; continue; }
+        e.style.visibility = '';
+        e.style.transform = `translate(${((v.x + 1) / 2 * this.W).toFixed(1)}px,${((1 - v.y) / 2 * this.Hh).toFixed(1)}px) translate(-50%,-120%)`;
+      }
+    }
+    buildControls() {
+      const sc = this.sc; this.inputs = {};
+      this.ctlKeys.forEach(k => {
+        const c = sc.ctl[k]; if (!c) return;
+        const id = 'v3' + Math.random().toString(36).slice(2, 8) + k;
+        const row = h('div', 'v3-row');
+        if (c.opts) {
+          row.innerHTML = `<label for="${id}">${A(c.l)}</label>`;
+          const s = h('select', 'v3-sel'); s.id = id;
+          c.opts.forEach((o, i) => { const op = h('option', null, A(o)); op.value = i; s.appendChild(op); });
+          s.value = this.p[k]; s.onchange = () => this.set({ [k]: +s.value }, true);
+          row.appendChild(s); this.inputs[k] = s;
+        } else {
+          row.innerHTML = `<label for="${id}">${A(c.l)}: <output>${fmt(this.p[k], c.dp ?? 1)}</output> ${A(c.u || '')}</label>`;
+          const r = h('input'); r.type = 'range'; r.id = id; r.min = c.min; r.max = c.max; r.step = c.st || .1; r.value = this.p[k];
+          r.oninput = () => this.set({ [k]: +r.value }, true);
+          row.appendChild(r); this.inputs[k] = r;
+        }
+        this.ctlEl.appendChild(row);
+      });
+      if (!this.ctlKeys.length) this.ctlEl.style.display = 'none';
+    }
+    syncControls() {
+      for (const k in this.inputs) {
+        const i = this.inputs[k]; i.value = this.p[k];
+        const o = i.parentNode.querySelector('output'); if (o) o.textContent = fmt(this.p[k], this.sc.ctl[k].dp ?? 1);
+      }
+    }
+    set(p, user) {
+      Object.assign(this.p, p);
+      this.syncControls();
+      const live = Object.keys(p).every(k => (this.sc.live || []).includes(k));
+      if (this.sc.dyn && !live) { this.restart(); if (user && this.sc.autoplay !== false) this.play(); }
+      else { this.sc.reset && !this.sc.dyn && this.sc.reset(this); this.render(); }
+      this.emit('set', p);
+      this.kick();
+    }
+    restart() { this.t = 0; this.acc = 0; this.done = false; this._lastRec = null; this.series = {}; this.sc.reset && this.sc.reset(this); this.paused = this.sc.dyn ? true : this.paused; this.record(true); this.render(); this.updTags(); this.updPlay(); this.emit('restart'); }
+    play() { if (!this.sc.dyn) return; if (this.done) this.restart(); this.paused = false; this.last = null; this.updPlay(); this.kick(); this.emit('play'); }
+    pause() { this.paused = true; this.updPlay(); this.emit('pause'); }
+    updPlay() { if (this.playBtn) this.playBtn.textContent = A(this.paused ? (this.t > 0 && !this.done ? '▶ Davom etish' : '▶ Boshlash') : '⏸ Pauza'); }
+    on(f) { this.listeners.push(f); }
+    emit(ev, d) { this.listeners.forEach(f => f(ev, d, this)); }
+    record(force) {
+      const g = this.sc.graph; if (!g) return;
+      const tt = this.sc.gx ? this.sc.gx(this) : this.t;
+      if (!force && this._lastRec != null && tt - this._lastRec < (g.dt || .05)) return;
+      this._lastRec = tt;
+      const vals = this.sc.gy(this);
+      (this.series.x = this.series.x || []).push(tt);
+      vals.forEach((v, i) => (this.series[i] = this.series[i] || []).push(v));
+    }
+    kick() { if (!this.raf) this.raf = requestAnimationFrame(this.loop); }
+    loop(ts) {
+      this.raf = null;
+      if (!this.visible) return;
+      const sc = this.sc;
+      if (sc.dyn && !this.paused) {
+        const dt = this.last == null ? 0 : Math.min(.1, (ts - this.last) / 1000);
+        this.last = ts; this.acc += dt * this.speed;
+        let n = 0;
+        while (this.acc >= H && n < 2000) { this.acc -= H; this.t += H; sc.step(this, H); n++; this.record(); if (this.done) { this.pause(); break; } }
+      } else this.last = null;
+      this.render();
+      if (sc.dyn && !this.paused) this.kick();
+    }
+    render() {
+      const sc = this.sc;
+      sc.draw && this.scene && sc.draw(this, THREE);
+      if (this.renderer) { this.placeCam(); this.renderer.render(this.scene, this.camera); this.placeLabels(); }
+      this.drawRead(); this.drawGraph(); this.drawInset();
+      if (sc.status) { const s = sc.status(this); if (s !== this._st) { this.statusEl.innerHTML = A(s || ''); this._st = s; } }
+    }
+    readings() { return this.sc.read ? this.sc.read(this) : []; }
+    drawRead() {
+      const rs = this.readings();
+      const html = rs.map(([k, l, v, u, dp]) => `<span>${A(l)}</span><b>${typeof v === 'string' ? A(v) : fmt(v, dp ?? 2)} ${A(u || '')}</b>`).join('');
+      if (html !== this._rh) { this.readEl.innerHTML = html; this._rh = html; }
+      this.readEl.style.display = rs.length ? '' : 'none';
+    }
+    reading(key) { const r = this.readings().find(x => x[0] === key); return r ? r[2] : undefined; }
+    drawGraph() {
+      if (!this.gEl) return;
+      const g = this.sc.graph, c = this.gEl.getContext('2d'), W = this.gEl.width, Hh = this.gEl.height;
+      const css = getComputedStyle(document.documentElement);
+      const tx = css.getPropertyValue('--text').trim() || '#e2e8f0', mu = css.getPropertyValue('--muted').trim() || '#94a3b8', ln = css.getPropertyValue('--line').trim() || '#334155';
+      c.clearRect(0, 0, W, Hh);
+      const L = 54, R = 14, T = 22, B = 34, pw = W - L - R, ph = Hh - T - B;
+      const xs = this.series.x || [];
+      const xmax = Math.max(g.xmax ? g.xmax(this) : 1, xs.length ? xs[xs.length - 1] : 1);
+      let ymin = 0, ymax = g.ymax ? g.ymax(this) : 1;
+      g.y.forEach((_, i) => (this.series[i] || []).forEach(v => { if (v > ymax) ymax = v; if (v < ymin) ymin = v; }));
+      if (g.ymin) ymin = Math.min(ymin, g.ymin(this));
+      const X = x => L + x / xmax * pw, Y = y => T + ph - (y - ymin) / ((ymax - ymin) || 1) * ph;
+      c.strokeStyle = ln; c.lineWidth = 1; c.font = '12px Inter, sans-serif'; c.fillStyle = mu;
+      for (let i = 0; i <= 4; i++) {
+        const yy = T + ph * i / 4, xx = L + pw * i / 4;
+        c.beginPath(); c.moveTo(L, yy); c.lineTo(L + pw, yy); c.moveTo(xx, T); c.lineTo(xx, T + ph); c.stroke();
+        c.textAlign = 'right'; c.fillText(fmt(ymax - (ymax - ymin) * i / 4, 1), L - 6, yy + 4);
+        c.textAlign = 'center'; c.fillText(fmt(xmax * i / 4, 1), xx, T + ph + 16);
+      }
+      c.fillStyle = tx; c.textAlign = 'center'; c.fillText(A(g.xl || 't, s'), L + pw / 2, Hh - 4);
+      const cols = ['#22d3ee', '#f472b6', '#fbbf24', '#a3e635'];
+      g.y.forEach((lab, i) => {
+        const ys = this.series[i] || []; c.strokeStyle = cols[i]; c.lineWidth = 2.2; c.beginPath();
+        ys.forEach((v, j) => { const px = X(xs[j]), py = Y(v); j ? c.lineTo(px, py) : c.moveTo(px, py); }); c.stroke();
+        c.fillStyle = cols[i]; c.textAlign = 'left'; c.fillText(A(lab), L + 8 + i * 120, T - 7);
+      });
+      if (g.extra) g.extra(this, c, X, Y);
+    }
+    drawInset() {
+      if (!this.iEl) return;
+      const c = this.iEl.getContext('2d'); c.clearRect(0, 0, this.iEl.width, this.iEl.height);
+      this.sc.inset(this, c, this.iEl.width, this.iEl.height);
+    }
+  }
+  L3.View = View;
+  L3.mount = (root = document) => root.querySelectorAll('.v3:not(.v3-on)').forEach(e => { try { new View(e); } catch (err) { console.error(err); e.textContent = '3D model xatosi: ' + err.message; } });
+  // Shkala chizish (inset va teksturalar uchun umumiy)
+  L3.scale = (c, x0, y0, len, vmin, vmax, step, major, label, vert = false, color = '#e5edf7') => {
+    c.strokeStyle = color; c.fillStyle = color; c.lineWidth = 1.4; c.font = '13px Inter, sans-serif';
+    const n = Math.round((vmax - vmin) / step);
+    for (let i = 0; i <= n; i++) {
+      const v = vmin + i * step, f = i / n, big = Math.abs(v / major - Math.round(v / major)) < 1e-6, mid = !big && Math.abs(v / (major / 2) - Math.round(v / (major / 2))) < 1e-6;
+      const tl = big ? 18 : mid ? 12 : 7;
+      c.beginPath();
+      if (vert) { const y = y0 - f * len; c.moveTo(x0, y); c.lineTo(x0 + tl, y); if (big) { c.textAlign = 'left'; c.fillText(label(v), x0 + 22, y + 4); } }
+      else { const x = x0 + f * len; c.moveTo(x, y0); c.lineTo(x, y0 + tl); if (big) { c.textAlign = 'center'; c.fillText(label(v), x, y0 + 32); } }
+      c.stroke();
+    }
+  };
+  document.addEventListener('DOMContentLoaded', () => L3.mount());
+})();
