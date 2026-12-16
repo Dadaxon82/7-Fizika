@@ -1,1 +1,55 @@
-{"voice": null, "items": {}}
+{
+"voice": "ru-RU-DmitryNeural",
+"items": {
+"vd77d60f2": {
+"f": "audio/model-1-1/ru/vd77d60f2.mp3",
+"h": "9980cb59f8af",
+"d": 16.8
+},
+"v56877ce1": {
+"f": "audio/model-1-1/ru/v56877ce1.mp3",
+"h": "d4bf3054fd82",
+"d": 11.52
+},
+"vca242613": {
+"f": "audio/model-1-1/ru/vca242613.mp3",
+"h": "b3073ce99136",
+"d": 16.2
+},
+"vb2b91d05": {
+"f": "audio/model-1-1/ru/vb2b91d05.mp3",
+"h": "4e2560a981b5",
+"d": 8.04
+},
+"v39addfd0": {
+"f": "audio/model-1-1/ru/v39addfd0.mp3",
+"h": "c4a4a1392b13",
+"d": 8.88
+},
+"v63e6d4a7": {
+"f": "audio/model-1-1/ru/v63e6d4a7.mp3",
+"h": "2c2bc41c3f09",
+"d": 10.06
+},
+"vaa18e419": {
+"f": "audio/model-1-1/ru/vaa18e419.mp3",
+"h": "6118801e4c8d",
+"d": 11.14
+},
+"v3552c6f7": {
+"f": "audio/model-1-1/ru/v3552c6f7.mp3",
+"h": "959efad9c9b5",
+"d": 7.46
+},
+"v1af8a2ca": {
+"f": "audio/model-1-1/ru/v1af8a2ca.mp3",
+"h": "0ddf57b0df50",
+"d": 13.97
+},
+"va7e88b39": {
+"f": "audio/model-1-1/ru/va7e88b39.mp3",
+"h": "73aa765ce868",
+"d": 17.3
+}
+}
+}

@@ -1,1 +1,55 @@
-{"voice": null, "items": {}}
+{
+"voice": "uz-UZ-SardorNeural",
+"items": {
+"vd77d60f2": {
+"f": "audio/model-1-1/uz/vd77d60f2.mp3",
+"h": "a74e06d9826a",
+"d": 14.95
+},
+"v56877ce1": {
+"f": "audio/model-1-1/uz/v56877ce1.mp3",
+"h": "337f92065bd8",
+"d": 9.72
+},
+"vca242613": {
+"f": "audio/model-1-1/uz/vca242613.mp3",
+"h": "3da250204d60",
+"d": 13.51
+},
+"vb2b91d05": {
+"f": "audio/model-1-1/uz/vb2b91d05.mp3",
+"h": "e87fb83f60ce",
+"d": 7.49
+},
+"v39addfd0": {
+"f": "audio/model-1-1/uz/v39addfd0.mp3",
+"h": "c27bfd27a018",
+"d": 8.14
+},
+"v63e6d4a7": {
+"f": "audio/model-1-1/uz/v63e6d4a7.mp3",
+"h": "b86e9a04c596",
+"d": 8.45
+},
+"vaa18e419": {
+"f": "audio/model-1-1/uz/vaa18e419.mp3",
+"h": "98aeee50164f",
+"d": 9.94
+},
+"v3552c6f7": {
+"f": "audio/model-1-1/uz/v3552c6f7.mp3",
+"h": "dfcfc0670566",
+"d": 7.63
+},
+"v1af8a2ca": {
+"f": "audio/model-1-1/uz/v1af8a2ca.mp3",
+"h": "915a66330e09",
+"d": 11.95
+},
+"va7e88b39": {
+"f": "audio/model-1-1/uz/va7e88b39.mp3",
+"h": "35eafa1067b6",
+"d": 14.59
+}
+}
+}
