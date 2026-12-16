@@ -2,11 +2,11 @@
 """Fizika 7 — uch tilli ovoz (UZ / RU / EN).
 
 Ekrandagi matn (i18n/<sahifa>.<til>.json) → ovoz matni (formula, son, birlik va belgilar so‘z bilan) →
-neyron TTS (Azure) → MP3 → audio/<sahifa>/<til>/manifest.json. Faqat matni o‘zgargan bo‘laklar qayta yaratiladi.
+neyron TTS (Azure kaliti bo‘lsa, aks holda kalitsiz Microsoft Edge ovozi — Umumiy-fizika dagidek) → MP3 → audio/<sahifa>/<til>/manifest.json. Faqat matni o‘zgargan bo‘laklar qayta yaratiladi.
 
 Buyruqlar:
   python3 tools/ovoz.py matn               ovoz matnlari (voice/<sahifa>.<til>.json) va manifestlar; kalit shart emas
-  python3 tools/ovoz.py audio --jins f     MP3 yaratish (f — ayol, m — erkak ovoz); AZURE_SPEECH_KEY va AZURE_SPEECH_REGION kerak
+  python3 tools/ovoz.py audio --jins f     MP3 yaratish (f — ayol, m — erkak ovoz); Azure kaliti bo‘lmasa edge-tts (pip install edge-tts)
   python3 tools/ovoz.py namuna             har til uchun ~30 soniyalik ayol va erkak ovoz namunasi (audio/namuna/)
   python3 tools/ovoz.py ovozlar            Azure dagi uz-UZ, ru-RU, en-GB ovozlari ro‘yxati (nomlarni tekshirish)
   python3 tools/ovoz.py test               o‘z-o‘zini tekshirish
@@ -14,6 +14,7 @@ Buyruqlar:
 Kalit FAQAT muhit o‘zgaruvchisida (yoki .env faylida — u .gitignore da). Kalit saytga ham, repoga ham yozilmaydi.
 """
 import hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "gen"))
@@ -548,7 +549,15 @@ def env(k):
     return None
 
 
-def tts(ss, out_mp3):
+def engine():
+    """azure — AZURE kaliti bo‘lsa; aks holda edge (Umumiy-fizika dagi kalitsiz Microsoft Edge ovozi). OVOZ_ENGINE bilan majburlash mumkin."""
+    e = env("OVOZ_ENGINE")
+    if e in ("azure", "edge"):
+        return e
+    return "azure" if env("AZURE_SPEECH_KEY") and env("AZURE_SPEECH_REGION") else "edge"
+
+
+def _azure(ss):
     key, region = env("AZURE_SPEECH_KEY"), env("AZURE_SPEECH_REGION")
     if not key or not region:
         sys.exit("AZURE_SPEECH_KEY va AZURE_SPEECH_REGION topilmadi (muhit o‘zgaruvchisi yoki .env). Qo‘llanma: tools/OVOZ.md")
@@ -558,13 +567,36 @@ def tts(ss, out_mp3):
     for i in range(5):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
-                raw = r.read()
-            break
+                return r.read()
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503) and i < 4:
                 time.sleep(2 ** i * 2)
                 continue
             raise SystemExit(f"Azure xatosi {e.code}: {e.read()[:300]!r}")
+
+
+def _edge(text, name):
+    # shortcut: Edge «Read aloud» xizmati SSML (pauza, harfma-harf) qabul qilmaydi — faqat matn va tezlik; rasmiy kafolat yo‘q.
+    import asyncio
+    import edge_tts
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "a.mp3")
+        for i in range(6):
+            try:
+                asyncio.run(edge_tts.Communicate(text, name, rate=RATE).save(f))
+                if os.path.getsize(f) > 400:
+                    with open(f, "rb") as fh:
+                        return fh.read()
+            except Exception as e:  # tarmoq uzilishi, 403, NoAudioReceived
+                if i == 5:
+                    raise SystemExit(f"Edge TTS xatosi ({name}): {e}")
+            time.sleep(2 ** i)
+        raise SystemExit(f"Edge TTS bo‘sh audio qaytardi ({name}): {text[:80]!r}")
+
+
+def tts(texts, lang, voice, out_mp3):
+    """texts: [(matn, pauza_ms)] → MP3 (−16 LUFS, mono); davomiylik (s)."""
+    raw = _azure(ssml(texts, lang, voice)) if engine() == "azure" else _edge(" ".join(plain(t) for t, _ in texts), voice[1])
     with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as tf:
         tf.write(raw)
     # ovoz balandligi ≈ −16 LUFS, mono, 48 kbit/s
@@ -593,6 +625,8 @@ def cmd_ovozlar():
 
 
 def check_voices(jins):
+    if engine() == "edge":
+        return  # Edge ro‘yxati kalitsiz; nom noto‘g‘ri bo‘lsa _edge xato beradi
     have = {v["ShortName"] for v in voices_live()}
     miss = [VOICES[l][jins][1] for l in LANGS if VOICES[l][jins][1] not in have]
     if miss:
@@ -610,18 +644,21 @@ def cmd_audio(pages, jins, only_lang=None):
             mp = os.path.join(ROOT, "audio", page, l, "manifest.json")
             man = load(mp, {}) or {}
             items = man.get("items", {}) if man.get("voice") == voice[1] else {}
-            new, made = {}, 0
+            new, todo = {}, []
             for cid, tx, f, h in ch:
-                t = speak_text(tx[l], l)
-                ss = ssml([(t, BREAK_F if f else BREAK_H if h else 0)], l, voice)
-                hh = hashlib.sha1(ss.encode()).hexdigest()[:12]
+                parts = [(speak_text(tx[l], l), BREAK_F if f else BREAK_H if h else 0)]
+                hh = hashlib.sha1((engine() + ssml(parts, l, voice)).encode()).hexdigest()[:12]
                 rel = f"audio/{page}/{l}/{cid}.mp3"
-                if cid in items and items[cid].get("h") == hh and os.path.getsize(os.path.join(ROOT, rel)) > 0:
+                if cid in items and items[cid].get("h") == hh and os.path.exists(os.path.join(ROOT, rel)) and os.path.getsize(os.path.join(ROOT, rel)) > 0:
                     new[cid] = items[cid]
-                    continue
-                d = tts(ss, os.path.join(ROOT, rel))
-                new[cid] = {"f": rel, "h": hh, "d": d}
-                made += 1
+                else:
+                    todo.append((cid, parts, hh, rel))
+            os.makedirs(os.path.join(ROOT, "audio", page, l), exist_ok=True)
+            with ThreadPoolExecutor(4) as ex:  # Umumiy-fizika dagidek 4 ta parallel so‘rov
+                for (cid, _, hh, rel), d in zip(todo, ex.map(lambda x: tts(x[1], l, voice, os.path.join(ROOT, x[3])), todo)):
+                    new[cid] = {"f": rel, "h": hh, "d": d}
+            new = {cid: new[cid] for cid, *_ in ch if cid in new}  # tartib saqlanadi
+            made = len(todo)
             for old in set(items) - set(new):  # endi kerak bo‘lmagan fayllar
                 try:
                     os.unlink(os.path.join(ROOT, items[old]["f"]))
@@ -645,7 +682,7 @@ def cmd_namuna():
         parts = [(speak_text(d[l][k], l), BREAK_F) for k in SAMPLE[l]]
         for j in ("f", "m"):
             out = os.path.join(ROOT, "audio", "namuna", f"{l}-{j}.mp3")
-            print(out, tts(ssml(parts, l, VOICES[l][j]), out), "s")
+            print(out, tts(parts, l, VOICES[l][j], out), "s")
 
 
 # ======================= O‘z-o‘zini tekshirish =======================

@@ -1,15 +1,22 @@
-# Tabiiy ovoz (MP3) yaratish: Actions → «Ovoz yaratish» → Run workflow.
-# Kalit faqat GitHub sirlarida (Settings → Secrets and variables → Actions): AZURE_SPEECH_KEY, AZURE_SPEECH_REGION.
+# Tabiiy ovoz (MP3) yaratish — Umumiy-fizika dagidek: main ga matn o‘zgarishi tushganda o‘zi ishlaydi,
+# yoki Actions → «Ovoz yaratish» → Run workflow.
+# Dvigatel: AZURE_SPEECH_KEY sirlari bo‘lsa — Azure; bo‘lmasa — kalitsiz Microsoft Edge ovozi (edge-tts).
 # Kalit repoga ham, saytga ham tushmaydi; tayyor MP3 lar va manifestlar commit qilinadi.
 name: Ovoz yaratish
 on:
+  push:
+    branches: [main]
+    paths:
+      - "i18n/**"
+      - "tools/ovoz.py"
+      - ".github/workflows/ovoz.yml"
   workflow_dispatch:
     inputs:
       buyruq:
-        description: "namuna — har til uchun ayol va erkak ovoz namunasi; audio — sahifalar uchun MP3"
+        description: "audio — sahifalar uchun MP3; namuna — har til uchun ayol va erkak ovoz namunasi"
         type: choice
-        options: [namuna, audio]
-        default: namuna
+        options: [audio, namuna]
+        default: audio
       jins:
         description: "audio uchun ovoz: m — erkak (foydalanuvchi tanlovi), f — ayol"
         type: choice
@@ -17,16 +24,23 @@ on:
         default: m
 permissions:
   contents: write
-concurrency: ovoz
+  pages: write
+concurrency:
+  group: ovoz
+  cancel-in-progress: false
 jobs:
   ovoz:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      BUYRUQ: ${{ inputs.buyruq || 'audio' }}
+      JINS: ${{ inputs.jins || 'm' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install beautifulsoup4 && sudo apt-get install -y ffmpeg
+      - run: pip install beautifulsoup4 "edge-tts>=7" && sudo apt-get install -y ffmpeg
       - name: Ovoz matni va test
         run: python3 tools/ovoz.py test && python3 tools/ovoz.py matn
       - name: MP3
@@ -34,11 +48,18 @@ jobs:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
         run: |
-          if [ "${{ inputs.buyruq }}" = "namuna" ]; then python3 tools/ovoz.py namuna; else python3 tools/ovoz.py audio --jins "${{ inputs.jins }}"; fi
+          if [ "$BUYRUQ" = "namuna" ]; then python3 tools/ovoz.py namuna; else python3 tools/ovoz.py audio --jins "$JINS"; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add audio voice
-          git diff --cached --quiet || git commit -m "Ovoz: ${{ inputs.buyruq }} (${{ inputs.jins }})"
-          git push
+          git add -A audio voice
+          if git diff --cached --quiet; then echo "O‘zgarish yo‘q"; exit 0; fi
+          git commit -m "Ovoz: $BUYRUQ ($JINS)"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
+      # bot push i sayt yig‘ilishini o‘zi boshlamaydi
+      - name: Saytni yangilash
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

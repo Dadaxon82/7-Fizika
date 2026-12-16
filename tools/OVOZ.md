@@ -1,7 +1,23 @@
-# Ovozni yaratish: Azure kaliti va ishga tushirish
+# Ovozni yaratish
 
-Ovoz matnlari, pleyer va skript tayyor. MP3 fayllarni yaratish uchun Microsoft Azure AI Speech kaliti kerak.
-Kalit bo‘lmasa sayt qurilmaning shu tildagi ovozi bilan o‘qiydi (agar qurilmada bunday ovoz bo‘lsa).
+## 0. Asosiy yo‘l: kalitsiz, Umumiy-fizika dagidek (Microsoft Edge ovozi)
+
+Umumiy-fizika saytidagi ovoz bilan bir xil: Microsoft Edge brauzerining «Ovoz chiqarib o‘qish» neyron ovozlari,
+`edge-tts` kutubxonasi orqali, GitHub Actions da. Kalit, Azure hisobi va pul kerak emas.
+Erkak ovozlar: uz-UZ-SardorNeural (Umumiy-fizika dagi ovozning o‘zi), ru-RU-DmitryNeural, en-GB-RyanNeural.
+
+- `main` ga matn o‘zgarishi tushganda (`i18n/**`, `tools/ovoz.py`) «Ovoz yaratish» workflow i o‘zi ishga tushadi,
+  faqat o‘zgargan bo‘laklarning MP3 ini yaratadi, commit qiladi va saytni qayta yig‘diradi.
+- Qo‘lda: Actions → «Ovoz yaratish» → Run workflow (audio, m).
+- Kompyuterda: `pip install edge-tts beautifulsoup4`, ffmpeg, so‘ng `python3 tools/ovoz.py audio --jins m`.
+
+Shartlar (ochiq aytamiz): bu Microsoft ning rasmiy API si emas — Edge brauzeri ishlatadigan bepul xizmat.
+Microsoft uni istalgan payt cheklashi yoki o‘zgartirishi mumkin; SSML yo‘q, ya’ni formuladan keyingi aniq pauza
+va harfma-harf o‘qish (⟦V⟧) qo‘llanmaydi — matn oddiy gap sifatida o‘qiladi. Ishlamay qolsa yoki rasmiy yo‘l kerak bo‘lsa,
+quyidagi Azure kalitini qo‘shing: sirlar bo‘lsa skript Azure ni o‘zi tanlaydi (`OVOZ_ENGINE=edge|azure` bilan majburlash mumkin).
+MP3 hali yaratilmagan bo‘lsa sayt qurilmaning shu tildagi ovozi bilan o‘qiydi.
+
+# Ixtiyoriy: Azure kaliti
 
 ## 1. Kalit olish (bir marta)
 

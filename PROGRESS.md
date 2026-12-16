@@ -10,7 +10,7 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
   `i18n/src/talaffuz.json` (talaffuz). Yetishmagan tarjimalar ro‘yxati: `i18n/src/_todo.json` (faqat to‘liq sahifalar uchun).
 - Til, pleyer va ovoz — bitta umumiy modul `js/f7.js`.
 - Ovoz: `tools/ovoz.py` (qo‘llanma: `tools/OVOZ.md`). Kalit faqat muhit o‘zgaruvchisida, `.env` da yoki GitHub sirida.
-- MP3 ni GitHub da yaratish: Actions → «Ovoz yaratish» (`.github/workflows/ovoz.yml`), sirlar `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`.
+- MP3 ni GitHub da yaratish: «Ovoz yaratish» (`.github/workflows/ovoz.yml`) — main ga matn tushganda o‘zi ishlaydi. Kalitsiz: Microsoft Edge ovozi (edge-tts, Umumiy-fizika dagidek); `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION` sirlari bo‘lsa — Azure.
 
 ## Sahifalar
 
