@@ -373,3 +373,18 @@
     });
   });
 })();
+
+/* Nazariyadagi «3D modelda sinab ko‘ring» havolalari: modelni kerakli sahnada ochadi */
+(() => {
+  const fr = document.querySelector('iframe.m3d'); if (!fr) return;
+  let ready = false; const O = location.origin === 'null' ? '*' : location.origin;
+  addEventListener('message', e => { if (e.source === fr.contentWindow && e.data && e.data.m3d === 'ready') ready = true; });
+  // hodisa hujjatda tutiladi: til almashganda havola qayta yaratiladi (tarjima innerHTML)
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('[data-m3d-scene]'); if (!a) return;
+    e.preventDefault(); const s = a.dataset.m3dScene;
+    if (ready) fr.contentWindow.postMessage({ m3d: 'scene', s }, O);
+    else fr.src = fr.getAttribute('src').split('#')[0] + '#' + s;
+    fr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+})();

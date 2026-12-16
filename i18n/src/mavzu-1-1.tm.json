@@ -1,4 +1,14 @@
 {
+"004b0118": {
+"en": "6.8 cm ✗",
+"ru": "6,8 см ✗",
+"uz": "6,8 cm ✗"
+},
+"0073bdfd": {
+"en": "Choose a cylinder to suit the volume. In a 1-litre cylinder, 5 cm³ of water (one teaspoon) is just a thin layer on the bottom and cannot be read; in a 10 cm³ cylinder it reads accurately. Remember: <b>1 ml = 1 cm³</b>, <b>1 l = 1 dm³ = 1000 cm³</b>.",
+"ru": "Мензурку выбирают под измеряемый объём. В литровой мензурке 5 см³ (одна чайная ложка) воды растекутся тонким слоем по дну, и их не прочитать; в мензурке на 10 см³ — прочитаешь точно. Запомните: <b>1 мл = 1 см³</b>, <b>1 л = 1 дм³ = 1000 см³</b>.",
+"uz": "Menzurka ölçanadigan hajmga mos tanlanadi. 1 litrli menzurkada 5 cm³ (bir çoy qoşiq) suv tubda yupqa qatlam bölib qoladi va uni öqib bölmaydi; 10 cm³ li menzurkada esa aniq öqiladi. Esda tuting: <b>1 ml = 1 cm³</b>, <b>1 l = 1 dm³ = 1000 cm³</b>."
+},
 "0085a0b1": {
 "en": "0.73 cm",
 "ru": "0,73 см",
@@ -29,6 +39,11 @@
 "ru": "Пункт плана 3; 3D-модель, сцены 6–7; реальный опыт с камнем",
 "uz": "3-reja bandi; 3D model, 6–7-sahnalar; toş bilan real tajriba"
 },
+"02ae01d0": {
+"en": "<b>Did you know?</b>The story goes that when Archimedes got into his bath, he saw the water level rise, realised he could find the volume of a crown this way and shouted “Eureka!” (I have found it!).",
+"ru": "<b>Знаете ли вы?</b>По преданию, Архимед, опустившись в ванну, заметил, что уровень воды поднялся, понял, что так можно найти объём короны, и воскликнул: «Эврика!» (Нашёл!).",
+"uz": "<b>Bilasizmi?</b>Rivoyat qilişlariça, Arximed vannaga tuşganda suv sathi kötarilganini körib, toj hajmini şu yöl bilan aniqlaş mumkinligini tuşungan va «Evrika!» (Topdim!) deb xitob qilgan."
+},
 "0364d7c8": {
 "en": "<b>If your eye is above the level of the meniscus, how does the volume you read compare with the true volume?</b>",
 "ru": "<b>Если глаз выше уровня мениска, каким окажется отсчитанный объём по сравнению с настоящим?</b>",
@@ -44,11 +59,6 @@
 "ru": "На сколько поднялся уровень? Равно ли это число объёму тела?",
 "uz": "Sath qançaga kötarildi? Bu son jism hajmiga tengmi?"
 },
-"0646ee51": {
-"en": "Seven scenes in the order of the textbook: the ruler (zero mark and parallax), thin sheets, a curved line (thread), the volume of a block, the measuring cylinder (meniscus), the displacement method and a floating object. In each scene, take the reading through the magnifier yourself and check your answer.",
-"ru": "Семь сцен в порядке учебника: линейка (нулевая отметка и параллакс), тонкие листы, кривая линия (нитка), объём бруска, мензурка (мениск), метод вытеснения и плавающее тело. В каждой сцене снимите показание через лупу сами и проверьте ответ.",
-"uz": "Yetti sahna darslik ketma-ketligida: çizğiç (nol belgisi va paralaks), yupqa varaqlar, egri çiziq (ip), brusok hajmi, menzurka (menisk), siqib çiqariş usuli va suzuvçi jism. Har sahnada körsatişni lupadan özingiz öqing va javobni tekşiring."
-},
 "06504168": {
 "en": "Questions and tasks",
 "ru": "Вопросы и задания",
@@ -59,10 +69,25 @@
 "ru": "D) Результаты различаются, потому что линейки разные",
 "uz": "D) Çizğiçlar har xil bölgani uçun natijalar farq qilgan"
 },
+"0837b800": {
+"en": "1 centimetre (cm)",
+"ru": "1 сантиметр (см)",
+"uz": "1 santimetr (cm)"
+},
+"086532d8": {
+"en": "1 kilometre (km)",
+"ru": "1 километр (км)",
+"uz": "1 kilometr (km)"
+},
 "09ca7acb": {
 "en": "The water level in a measuring cylinder rose from 50 cm³ to 62 cm³. What is the volume of the object?",
 "ru": "Уровень воды в мензурке поднялся с 50 см³ до 62 см³. Каков объём тела?",
 "uz": "Menzurkadagi suv sathi 50 cm³ dan 62 cm³ ga kötarildi. Jism hajmi qança?"
+},
+"09f6add4": {
+"en": "from a larger unit to a smaller one — multiply; from smaller to larger — divide",
+"ru": "от большей единицы к меньшей — умножаем, от меньшей к большей — делим",
+"uz": "katta birlikdan kiçigiga — köpaytiramiz, kiçigidan kattasiga — bölamiz"
 },
 "0acab237": {
 "en": "3. How is the volume of water in a measuring cylinder read? <span class=\"lvl\">knowledge</span>",
@@ -79,25 +104,40 @@
 "ru": "Правильный ответ: <b>C</b>. V = 45 − 30 = 15 см³.",
 "uz": "Töğri javob: <b>C</b>. V = 45 − 30 = 15 cm³."
 },
+"0c000a26": {
+"en": "N = 500 sheets",
+"ru": "N = 500 листов",
+"uz": "N = 500 varaq"
+},
 "0cceda8c": {
 "en": "How many m² are there in 1 km²? — answer",
 "ru": "Сколько м² в 1 км²? — ответ",
 "uz": "1 km² da neça m² bor? — javob"
-},
-"0cf05cbf": {
-"en": "The smallest division of a ruler (usually 1 mm) sets its <b>precision</b>. The object must lie straight and flat against the ruler, with its end exactly at the <b>zero mark</b>. Your eye should look straight down at the scale: if you look at an angle, the reading shifts. To find the length of a curved line, lay a piece of thread along it, then measure the thread with the ruler.",
-"ru": "Наименьшее деление линейки (обычно 1 мм) определяет её <b>точность</b>. Предмет должен лежать прямо и плотно к линейке, а его начало — совпадать с <b>нулевой отметкой</b>. Смотреть на шкалу нужно перпендикулярно: если смотреть сбоку, отсчёт сместится. Длину кривой линии можно найти так: уложить вдоль неё нитку, а потом измерить нитку линейкой.",
-"uz": "Çizğiçning eng kiçik bölimi (odatda 1 mm) uning <b>aniqligini</b> belgilaydi. Jism töğri va çizğiçga tekis yotişi, boşi <b>nol çiziğiga</b> töğri kelişi kerak. Köz şkalaga tik qaraşi lozim — qiya qarasangiz, körsatiş siljiydi. Egri çiziq uzunligini ip yotqizib, keyin ipni çizğiçda ölçab topiş mumkin."
 },
 "0da29548": {
 "en": "Textbook, p. 14",
 "ru": "Учебник, с. 14",
 "uz": "Darslik, 14-bet"
 },
+"0db166d8": {
+"en": "<b>Did you know?</b>Today the metre is defined using the speed of light: in a vacuum, light travels 1 m in 1/299 792 458 of a second. That is why the metre is the same in every laboratory.",
+"ru": "<b>Знаете ли вы?</b>Сегодня метр определяют через скорость света: в вакууме свет проходит 1 м за 1/299 792 458 долю секунды. Поэтому метр одинаков в любой лаборатории.",
+"uz": "<b>Bilasizmi?</b>Bugun metr yoruğlik tezligi orqali aniqlanadi: yoruğlik vakuumda 1 m masofani sekundning 1/299 792 458 qismida bosib ötadi. Şuning uçun metr har qanday laboratoriyada bir xil."
+},
+"0db7048c": {
+"en": "52 ml ✓",
+"ru": "52 мл ✓",
+"uz": "52 ml ✓"
+},
 "0dc716d2": {
 "en": "How can we measure accurately with a ruler and a measuring cylinder?",
 "ru": "Как точно измерить линейкой и мензуркой?",
 "uz": "Çizğiç va menzurka bilan qanday qilib aniq ölçaş mumkin?"
+},
+"0de8c36e": {
+"en": "<b>Did you know?</b>An Olympic swimming pool holds at least 50 m × 25 m × 2 m = 2500 m³, that is 2.5 million litres. Carrying that much water in 1-litre bottles would take 2 500 000 bottles!",
+"ru": "<b>Знаете ли вы?</b>Объём олимпийского плавательного бассейна не меньше 50 м × 25 м × 2 м = 2500 м³, то есть 2,5 миллиона литров. Чтобы перевезти столько воды в литровых бутылках, понадобилось бы 2 500 000 бутылок!",
+"uz": "<b>Bilasizmi?</b>Olimpiya suziş havzasining hajmi kamida 50 m × 25 m × 2 m = 2500 m³, ya’ni 2,5 million litr. Şunça suvni 1 litrli şişalarda taşiş uçun 2 500 000 ta şişa kerak bölardi!"
 },
 "0df77d90": {
 "en": "C) 360 mm",
@@ -109,6 +149,11 @@
 "ru": "1. Цена деления линейки 1 мм. С какой точностью записывают результат измерения длины? <span class=\"lvl\">знание</span>",
 "uz": "1. Çizğiçning bölim qiymati 1 mm. Uzunlik natijasi qanday aniqlikda yoziladi? <span class=\"lvl\">biliş</span>"
 },
+"0f58e44e": {
+"en": "Fig. 1. Calibration: the ruler scale is compared with a standard.",
+"ru": "Рис. 1. Калибровка: шкалу линейки сравнивают со стандартом (эталоном).",
+"uz": "1-rasm. Kalibrlaş: çizğiç şkalasi standart (etalon) bilan soliştiriladi."
+},
 "0f69d66f": {
 "en": "<b>Precision of measurement</b> — how close the results of repeated measurements are to each other",
 "ru": "<b>Точность измерения</b> — близость результатов повторных измерений друг к другу",
@@ -118,11 +163,6 @@
 "en": "Each step loads its own 3D set-up. Work through the stages in order: your prediction is saved and checked at the “Explain” stage.",
 "ru": "Каждый пункт загружает своё состояние 3D-модели. Выполняйте шаги по порядку: ваше предположение сохранится и будет проверено на шаге «Объясни».",
 "uz": "Har bir band öz 3D holatini yuklaydi. Qadamlarni ketma-ket bajaring: taxminingiz saqlanadi va «Tuşuntir» qadamida tekşiriladi."
-},
-"0fbce69b": {
-"en": "The volume of a rectangular block is the product of its three dimensions. The volume of a liquid is measured with a measuring cylinder: your eye must be level with the meniscus, and the reading is taken at the <b>bottom</b> of the meniscus. Choose a cylinder that suits the volume: 5 cm³ is measured more precisely in a 10 cm³ cylinder than in a 1-litre one.",
-"ru": "Объём прямоугольного бруска равен произведению трёх его размеров. Объём жидкости измеряют мензуркой (измерительным цилиндром): глаз должен быть на уровне мениска, а отсчёт берут по <b>нижней</b> части мениска. Мензурку выбирают под измеряемый объём: 5 см³ точнее измерить в цилиндре на 10 см³, а не в литровом.",
-"uz": "Töğri burçakli brusokning hajmi uçta ölçamning köpaytmasi. Suyuqlik hajmi menzurka (ölçov silindri) bilan ölçanadi: köz menisk bilan bir sathda bölişi, körsatiş meniskning <b>pastki</b> qismi böyiça olinişi kerak. Menzurka ölçanadigan hajmga mos tanlanadi: 5 cm³ ni 1 litrli silindrda emas, 10 cm³ li silindrda aniqroq ölçaymiz."
 },
 "0fee3cdc": {
 "en": "What is a meniscus, and which part of it do you read for water?",
@@ -154,10 +194,30 @@
 "ru": "Ребро куба 3,50 м.",
 "uz": "Kubning qirrasi 3,50 m."
 },
+"12ebd654": {
+"en": "<b>Immersion</b> — putting an object completely under a liquid",
+"ru": "<b>Погружение</b> — полное опускание тела в жидкость",
+"uz": "<b>Botiriş</b> — jismni suyuqlikka töliq tuşiriş"
+},
+"132b03db": {
+"en": "b = 5 cm",
+"ru": "b = 5 см",
+"uz": "b = 5 cm"
+},
 "13a48c93": {
 "en": "<a href=\"#nazariya\">Theory</a>",
 "ru": "<a href=\"#nazariya\">Теория</a>",
 "uz": "<a href=\"#nazariya\">Nazariya</a>"
+},
+"13bb23dc": {
+"en": "A river or road on a map is curved — you cannot bend a ruler along it. So take a thread: lay it along the line following every bend, and mark where it starts and ends. Then straighten the thread and measure between the marks with a ruler. The thread must not stretch, or the result will change.",
+"ru": "Река или дорога на карте извилистая — линейку по ней не согнёшь. Возьмём нить: укладываем её вдоль линии, повторяя все изгибы, и отмечаем начало и конец. Затем выпрямляем нить и измеряем расстояние между метками линейкой. Нить должна быть нерастяжимой, иначе результат изменится.",
+"uz": "Xaritadagi daryo yoki yöl egri — çizğiçni unga bukib bölmaydi. Buning uçun ip olamiz: ipni çiziq böylab egilişlarini takrorlab yotqizamiz, boşlaniş va tugaş joylarini belgilaymiz. Keyin ipni töğrilab, belgilar orasini çizğiçda ölçaymiz. Ip çözilmaydigan bölişi kerak, aks holda natija özgaradi."
+},
+"14313536": {
+"en": "wire wound on a pencil",
+"ru": "проволока на карандаше",
+"uz": "sim qalamga öralgan"
 },
 "14434c35": {
 "en": "Put in the numbers: 70 − 50 = …",
@@ -179,10 +239,25 @@
 "ru": "Найдите площадь поверхности куба в см². — ответ",
 "uz": "Kub sirtining yuzasini cm² da toping. — javob"
 },
+"154a43bf": {
+"en": "Fig. 2. The pencil starts at the zero mark and its tip is on the 3rd millimetre mark after 7 cm: length 7.3 cm = 73 mm.",
+"ru": "Рис. 2. Начало карандаша на нулевой отметке, кончик — на 3-м миллиметровом штрихе после 7 см: длина 7,3 см = 73 мм.",
+"uz": "2-rasm. Qalam boşi nol belgisida, uçi 7 cm dan keyingi 3-millimetr çiziğida: uzunlik 7,3 cm = 73 mm."
+},
 "1577d9eb": {
 "en": "<b>If the stone is completely immersed in water, how much does the level rise?</b>",
 "ru": "<b>Если камень полностью погрузить в воду, на сколько поднимется уровень?</b>",
 "uz": "<b>Toş suvga töliq botirilsa, sath qançaga kötariladi?</b>"
+},
+"15e56658": {
+"en": "1 cm³ = 1 ml",
+"ru": "1 см³ = 1 мл",
+"uz": "1 cm³ = 1 ml"
+},
+"166da3a0": {
+"en": "On many rulers the zero line is set slightly in from the end, and the end of an old ruler is worn. If you line the object up with the end of the ruler, part of it lies outside the scale and the result comes out <b>smaller</b> than the true length.",
+"ru": "На многих линейках нулевой штрих стоит немного внутри от края, а край старой линейки стёрт. Если приложить тело к краю линейки, часть его окажется вне шкалы, и результат получится <b>меньше</b> истинного.",
+"uz": "Köp çizğiçlarda nol çiziği çetdan biroz içkarida turadi, eski çizğiçning çeti esa yeyilib ketgan böladi. Agar jismni çizğiç çetidan qöysak, uning bir qismi şkaladan taşqarida qoladi va natija haqiqiydan <b>kiçik</b> çiqadi."
 },
 "16d8d6fd": {
 "en": "<b>Choose the law or formula.</b> 1 m = 100 cm",
@@ -208,6 +283,16 @@
 "en": "D) The decimal point is in the wrong place: 18 ÷ 20 = 0.9.",
 "ru": "D) При делении неправильно поставлена запятая: 18 : 20 = 0,9.",
 "uz": "D) Bölişda vergul notöğri qöyilgan: 18 : 20 = 0,9."
+},
+"188e67ad": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"siqib\" href=\"#model3d\">▶ Try it in the 3D model: scene 6</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"siqib\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 6</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"siqib\" href=\"#model3d\">▶ 3D modelda sinab köring: 6-sahna</a>"
+},
+"18aacb37": {
+"en": "Fig. 11. The ladder of length units and a 1-litre cube: it holds 1000 cubic centimetres.",
+"ru": "Рис. 11. Лесенка единиц длины и кубик объёмом 1 литр: в нём 1000 кубических сантиметров.",
+"uz": "11-rasm. Uzunlik birliklari zinapoyasi va 1 litrli kub: unda 1000 ta kubik santimetr bor."
 },
 "1aa39bef": {
 "en": "<b>Write down what is given.</b> 1 m³",
@@ -264,20 +349,55 @@
 "ru": "<span class=\"num\">8</span>Контрольный тест (10 вопросов)",
 "uz": "<span class=\"num\">8</span>Nazorat testi (10 savol)"
 },
+"209015f5": {
+"en": "Fig. 10. The floating wood is put under water together with a steel sinker; the sinker’s own volume is subtracted.",
+"ru": "Рис. 10. Плавающее дерево погружают вместе со стальным грузилом; собственный объём грузила вычитают.",
+"uz": "10-rasm. Suzuvçi yoğoç pölat çöktirgiç bilan birga botiriladi; çöktirgiçning öz hajmi ayirib taşlanadi."
+},
 "20c9b434": {
 "en": "<b>Write down what is given.</b> 1 km = 1000 m",
 "ru": "<b>Запишите, что дано.</b> 1 км = 1000 м",
 "uz": "<b>Berilganlarni yozing.</b> 1 km = 1000 m"
+},
+"21c8389a": {
+"en": "not fully under ✗",
+"ru": "погружено не полностью ✗",
+"uz": "töliq botmaydi ✗"
 },
 "223c5597": {
 "en": "Does every number have a unit next to it, and is it the right one?",
 "ru": "Есть ли рядом с каждым числом единица измерения, и правильная ли она?",
 "uz": "Har bir son yonida birlik bormi va u töğrimi?"
 },
+"223c65e5": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"brusok\" href=\"#model3d\">▶ Try it in the 3D model: scene 4</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"brusok\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 4</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"brusok\" href=\"#model3d\">▶ 3D modelda sinab köring: 4-sahna</a>"
+},
+"22bbaaad": {
+"en": "1 cubic centimetre (cm³) = 1 millilitre (ml)",
+"ru": "1 кубический сантиметр (см³) = 1 миллилитр (мл)",
+"uz": "1 kubik santimetr (cm³) = 1 millilitr (ml)"
+},
 "22f270b8": {
 "en": "7 stages with the 3D model: get curious → predict → do it → observe → explain → check the mistake → new situation. Pair work; results are written in exercise books.",
 "ru": "7 шагов с 3D-моделью: заинтересованность → предположение → выполнение → наблюдение → объяснение → поиск ошибки → новая ситуация. Работа в парах, результат записывается в тетрадь.",
 "uz": "3D model bilan 7 qadam: qiziqtiriş → taxmin → bajariş → kuzatiş → tuşuntiriş → xatoni tekşiriş → yangi vaziyat. Juftlikda işlaş, natijani daftarga yoziş."
+},
+"2476047e": {
+"en": "1 millimetre (mm)",
+"ru": "1 миллиметр (мм)",
+"uz": "1 millimetr (mm)"
+},
+"24f18347": {
+"en": "1 cm = 10 divisions",
+"ru": "1 см = 10 делений",
+"uz": "1 cm = 10 bölim"
+},
+"2553f474": {
+"en": "= 120 cm³",
+"ru": "= 120 см³",
+"uz": "= 120 cm³"
 },
 "257f8cd9": {
 "en": "measure a length with a ruler to the nearest smallest division and write the result with its unit;",
@@ -319,11 +439,6 @@
 "ru": "D) Это слишком грубо: карандаш метрами не измеришь.",
 "uz": "D) Bu juda qöpol: metr bilan qalamni ölçab bölmaydi."
 },
-"2998a6b2": {
-"en": "<a href=\"#si\">Artificial intelligence</a>",
-"ru": "<a href=\"#si\">Искусственный интеллект</a>",
-"uz": "<a href=\"#si\">Sun’iy intellekt</a>"
-},
 "2af39dac": {
 "en": "C) 15 cm³",
 "ru": "C) 15 см³",
@@ -344,25 +459,50 @@
 "ru": "<b>Что нужно найти.</b> объём дерева",
 "uz": "<b>Nimani topiş kerak.</b> yoğoç hajmi"
 },
+"2d0b5c1f": {
+"en": "1 square = 1 cm³",
+"ru": "1 клетка = 1 см³",
+"uz": "1 katak = 1 cm³"
+},
 "2d8d62d1": {
 "en": "<b>Substitute the numbers with their units.</b> 1000",
 "ru": "<b>Подставьте числа с единицами.</b> 1000",
 "uz": "<b>Sonlarni birliklari bilan qöying.</b> 1000"
+},
+"2dd01c4e": {
+"en": "7.3 cm ✓",
+"ru": "7,3 см ✓",
+"uz": "7,3 cm ✓"
 },
 "2def4b99": {
 "en": "On a measuring cylinder there are 5 divisions between the 40 cm³ and 50 cm³ marks. What is the value of one division?",
 "ru": "В мензурке между отметками 40 и 50 см³ — 5 делений. Какова цена деления?",
 "uz": "Menzurkada 40 va 50 cm³ belgilari orasida 5 ta bölim bor. Bölim qiymati qança?"
 },
+"2e175a3b": {
+"en": "Fig. 4. Parallax: when the eye looks at an angle (A, C), the end of the object “lands” on a different scale mark.",
+"ru": "Рис. 4. Параллакс: когда глаз смотрит наискось (A, C), конец тела «попадает» на другой штрих шкалы.",
+"uz": "4-rasm. Paralaks: köz qiya turganda (A, C) jism uçi şkalaning boşqa çiziğiga «tuşadi»."
+},
 "2e8a7fbb": {
 "en": "<b>Meniscus</b> — the curved upper surface of a liquid in a container",
 "ru": "<b>Мениск</b> — изогнутая верхняя поверхность жидкости в сосуде",
 "uz": "<b>Menisk</b> — idişdagi suyuqlikning egilgan ustki sirti"
 },
+"2eeeca47": {
+"en": "0.001 m",
+"ru": "0,001 м",
+"uz": "0,001 m"
+},
 "2f8b3041": {
 "en": "A) A bigger number is not a sign of precision — the method is wrong.",
 "ru": "A) Большое число — не признак точности; ошибка в способе.",
 "uz": "A) Katta son aniqlik belgisi emas — usul xato."
+},
+"30170ca8": {
+"en": "Note: although 1 m = 10 dm, 1 m³ = 10 · 10 · 10 = <b>1000 dm³</b>, because all three edges of the cube are 10 times longer. In the same way 1 dm³ = <b>1000 cm³</b> and 1 m³ = <b>1 000 000 cm³</b>.",
+"ru": "Обратите внимание: хотя 1 м = 10 дм, 1 м³ = 10 · 10 · 10 = <b>1000 дм³</b>, потому что все три ребра куба в 10 раз больше. Точно так же 1 дм³ = <b>1000 см³</b> и 1 м³ = <b>1 000 000 см³</b>.",
+"uz": "E’tibor bering: 1 m = 10 dm bölsa ham, 1 m³ = 10 · 10 · 10 = <b>1000 dm³</b>, çunki kubning uçala qirrasi ham 10 marta katta. Xuddi şunday 1 dm³ = <b>1000 cm³</b> va 1 m³ = <b>1 000 000 cm³</b>."
 },
 "31c258b9": {
 "en": "A ream of paper has 500 sheets. The ream measures 0.297 m × 21.0 cm × 50.0 mm.",
@@ -378,6 +518,11 @@
 "en": "<b>Calculate and round.</b> Answer: <b>4.2875 × 10^10 mm³</b>",
 "ru": "<b>Вычислите и округлите.</b> Ответ: <b>4,2875 × 10^10 мм³</b>",
 "uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>4,2875 × 10^10 mm³</b>"
+},
+"3280de43": {
+"en": "There is a small gap between the ruler’s scale and the end of the object (the thickness of the ruler). If you look at the scale from the side, at an angle, the end of the object seems to “land” on a neighbouring mark — the reading shifts by 1–2 mm. This is <b>parallax error</b>.",
+"ru": "Между шкалой линейки и концом тела есть небольшое расстояние (толщина линейки). Если смотреть на шкалу сбоку, наискось, конец тела словно «попадает» на соседний штрих — отсчёт смещается на 1–2 мм. Это <b>ошибка параллакса</b>.",
+"uz": "Çizğiç şkalasi bilan jism uçi orasida ozgina masofa bor (çizğiçning qalinligi). Agar şkalaga yon tomondan qiya qarasak, jism uçi qöşni çiziqqa «tuşganday» körinadi — körsatiş 1–2 mm siljiydi. Bu <b>paralaks xatosi</b>."
 },
 "32d2b247": {
 "en": "Put in the numbers: 1000 m × 1000 m = …",
@@ -414,6 +559,11 @@
 "ru": "C) Взгляд наискось даёт ошибку параллакса.",
 "uz": "C) Qiya qaraş paralaks xatosini beradi."
 },
+"38c5f2a9": {
+"en": "2) steel only",
+"ru": "2) только сталь",
+"uz": "2) faqat pölat"
+},
 "38e07125": {
 "en": "A) 45 cm³",
 "ru": "A) 45 см³",
@@ -444,10 +594,20 @@
 "ru": "<b>Выберите закон или формулу.</b> 1 км² = 1 км × 1 км",
 "uz": "<b>Qonun yoki formulani tanlang.</b> 1 km² = 1 km × 1 km"
 },
+"3c5aa05b": {
+"en": "1 m",
+"ru": "1 м",
+"uz": "1 m"
+},
 "3c806223": {
 "en": "<b>Write down what is given.</b> thickness of the ream 50.0 mm; N = 500",
 "ru": "<b>Запишите, что дано.</b> толщина пачки 50,0 мм; N = 500",
 "uz": "<b>Berilganlarni yozing.</b> töplam qalinligi 50,0 mm; N = 500"
+},
+"3da17c8d": {
+"en": "1) lay the thread along the curve",
+"ru": "1) укладываем нить вдоль кривой",
+"uz": "1) ipni egri çiziq böylab yotqizamiz"
 },
 "3dc260f4": {
 "en": "B) The part of the finger under water also displaces water.",
@@ -469,6 +629,21 @@
 "ru": "(0,92 + 0,90 + 0,91 + 0,91) : 4 = 3,64 : 4 = 0,91 мм. Наибольшее отклонение 0,01 мм, результат: 0,91 ± 0,01 мм.",
 "uz": "(0,92 + 0,90 + 0,91 + 0,91) : 4 = 3,64 : 4 = 0,91 mm. Eng katta farq 0,01 mm, natija: 0,91 ± 0,01 mm."
 },
+"3e50f5a0": {
+"en": "Before cutting a shirt, a tailor measures the shoulder width; before fitting a door, a carpenter measures the opening in the wall. A few millimetres out, and the shirt is too tight or the door will not close. In sport, records are set by a centimetre or even a millimetre. In physics, too, every experiment starts with <b>measuring</b>.",
+"ru": "Портной перед кройкой рубашки измеряет ширину плеч, а столяр перед установкой двери — проём в стене. Ошибка в несколько миллиметров — и рубашка окажется тесной, а дверь не закроется. В спорте рекорды фиксируют с разницей в сантиметр и даже миллиметр. В физике тоже каждый опыт начинается с <b>измерения</b>.",
+"uz": "Tikuvçi köylak biçişdan oldin yelka kengligini, duradgor esa eşik örnatişdan oldin devor öyiğini ölçaydi. Bir neça millimetr xato bölsa, köylak tor keladi, eşik yopilmaydi. Sport musobaqalarida rekordlar santimetr, hatto millimetr farq bilan qayd etiladi. Fizikada ham har bir tajriba <b>ölçaşdan</b> boşlanadi."
+},
+"3eec6c60": {
+"en": "A stone or a key has an irregular shape — you cannot multiply its dimensions. An ancient method helps here: when an object is completely under water, it <b>displaces</b> its own volume of water and the level rises.",
+"ru": "У камня или ключа неправильная форма — их размеры не перемножишь. Здесь помогает старинный способ: если полностью погрузить тело в воду, оно <b>вытесняет</b> объём воды, равный своему, и уровень поднимается.",
+"uz": "Toşning yoki kalitning şakli notöğri — uning ölçamlarini köpaytirib bölmaydi. Bunda qadimiy usul yordam beradi: jismni suvga töliq botirsak, u öz hajmiga teng suvni çetga <b>siqib çiqaradi</b> va sath kötariladi."
+},
+"3f0bb05d": {
+"en": "<b>Measuring length</b><b>Standard</b> — a reference measure that others are compared with<br/><b>Precision</b> — how close repeated measurements are to each other; depends on the instrument’s scale division<br/><b>Calibration</b> — adjusting an instrument’s readings to match a standard",
+"ru": "<b>Измерение длины</b><b>Стандарт</b> — образцовая мера, с которой сравнивают другие (эталон)<br/><b>Точность измерения</b> — близость результатов повторных измерений друг к другу; зависит от цены деления прибора<br/><b>Калибровка</b> — согласование показаний прибора со стандартом",
+"uz": "<b>Uzunlikni ölçaş</b><b>Standart</b> — boşqa ölçovlar soliştiriladigan namunaviy ölçov (etalon)<br/><b>Ölçaş aniqligi</b> — takroriy ölçaş natijalarining bir-biriga yaqinligi; asbobning bölim qiymatiga boğliq<br/><b>Kalibrlaş</b> — asbob körsatişini standartga moslaş"
+},
 "3f2fcb1e": {
 "en": "Reads a volume in a measuring cylinder at the meniscus and finds the value of a division (application)",
 "ru": "Отсчитывает объём в мензурке по мениску и находит цену деления (применение)",
@@ -484,6 +659,11 @@
 "ru": "B) Цена деления больше измеряемого объёма — отсчитать нельзя.",
 "uz": "B) Bölim qiymati ölçanadigan hajmdan katta — öqib bölmaydi."
 },
+"401022fc": {
+"en": "Only B (looking straight down) gives the right reading",
+"ru": "Только B (взгляд прямо) даёт верный отсчёт",
+"uz": "Faqat B (tik qaraş) töğri körsatişni beradi"
+},
 "406bab99": {
 "en": "B) 18 mm",
 "ru": "B) 18 мм",
@@ -498,6 +678,11 @@
 "en": "<b>Calculate and round.</b> Answer: <b>10 000</b>",
 "ru": "<b>Вычислите и округлите.</b> Ответ: <b>10 000</b>",
 "uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>10 000</b>"
+},
+"412b6e90": {
+"en": "A liquid has no shape of its own — it takes the shape of its container. So its volume is measured with a glass vessel with a scale, a <b>measuring cylinder</b>. Next to the glass the water surface rises a little and forms a curved, dipped surface — the <b>meniscus</b>.",
+"ru": "У жидкости нет своей формы — она принимает форму сосуда. Поэтому её объём измеряют стеклянным сосудом со шкалой — <b>мензуркой</b> (измерительным цилиндром). У стенок поверхность воды немного поднимается и образует вогнутую поверхность — это <b>мениск</b>.",
+"uz": "Suyuqlikning öz şakli yöq, u idiş şaklini oladi. Şuning uçun uning hajmi şkalali şişa idiş — <b>menzurka</b> (ölçov silindri) bilan ölçanadi. Suv sirti devor yonida biroz kötarilib, botiq egri sirt hosil qiladi — bu <b>menisk</b>."
 },
 "41851943": {
 "en": "B) 1000 cm²",
@@ -518,6 +703,11 @@
 "en": "The volume of the object is \\(V = V_1 - V_0\\). The water must cover the object completely but must not overflow the cylinder. It is best if the cylinder’s volume is 3–4 times larger than the object’s.",
 "ru": "Объём тела \\(V = V_1 - V_0\\). Вода должна полностью покрывать тело, но не переливаться через край мензурки. Лучше, чтобы мензурка была в 3–4 раза больше тела по объёму.",
 "uz": "Jism hajmi \\(V = V_1 - V_0\\). Suv jismni töliq yopişi, lekin menzurkadan toşmasligi kerak. Menzurka jismdan 3–4 marta katta hajmli bölgani ma’qul."
+},
+"443cfc85": {
+"en": "km",
+"ru": "км",
+"uz": "km"
 },
 "4459ba39": {
 "en": "First decide what is given and what you need to find: you need the length of one turn.",
@@ -549,6 +739,11 @@
 "ru": "B) Край у стенки выше — объём получится завышенным.",
 "uz": "B) Devor yonidagi qirra yuqoriroq — hajm ortiqça çiqadi."
 },
+"470be04e": {
+"en": "A single sheet of paper is thinner than even a 1 mm division on the ruler, so it cannot be measured directly. The trick is simple: measure <b>many of them together</b>. If a pack of 500 sheets is 50 mm thick, one sheet is 50 mm : 500 = <b>0.1 mm</b>.",
+"ru": "Толщина одного листа бумаги меньше даже 1-миллиметрового деления линейки — измерить её напрямую нельзя. Приём простой: измеряем <b>много экземпляров вместе</b>. Если пачка из 500 листов толщиной 50 мм, то один лист: 50 мм : 500 = <b>0,1 мм</b>.",
+"uz": "Bitta qoğoz varağining qalinligi çizğiçning 1 mm li bölimidan ham kiçik — uni töğridan-töğri ölçab bölmaydi. Hiyla oddiy: <b>köp nusxani birga</b> ölçaymiz. 500 varaqli qoğoz töplamining qalinligi 50 mm bölsa, bitta varaq 50 mm : 500 = <b>0,1 mm</b>."
+},
 "475e1f87": {
 "en": "B) The readings are not added — they are subtracted.",
 "ru": "B) Показания не складывают — их вычитают.",
@@ -579,6 +774,21 @@
 "ru": "Плотно складываем много листов (например, 100), измеряем толщину пачки и делим на число листов.",
 "uz": "Köp varaqni (masalan, 100 ta) ziç taxlab, töplam qalinligini ölçaymiz va varaqlar soniga bölamiz."
 },
+"4980912b": {
+"en": "eye too high: reads too much",
+"ru": "глаз выше: отсчёт завышен",
+"uz": "köz yuqorida: ortiq öqiladi"
+},
+"49830887": {
+"en": "Fig. 6. The length of a curve (for example, a road on a map) = the length of a thread laid along it.",
+"ru": "Рис. 6. Длина кривой (например, дороги на карте) = длина нити, уложенной вдоль неё.",
+"uz": "6-rasm. Egri çiziq (masalan, xaritadagi yöl) uzunligi = şu çiziq böylab yotqizilgan ip uzunligi."
+},
+"4a3c0891": {
+"en": "Unit of volume",
+"ru": "Единица объёма",
+"uz": "Hajm birligi"
+},
 "4b1b753d": {
 "en": "Getting to know the International System of Units (SI).",
 "ru": "Знакомство с Международной системой единиц (СИ).",
@@ -588,6 +798,11 @@
 "en": "<b>b)</b> What are “a thousand metres” and “a thousandth of a metre” called, and what are their symbols?",
 "ru": "<b>b)</b> Как называются и обозначаются «тысяча метров» и «тысячная доля метра»?",
 "uz": "<b>b)</b> «Ming metr» va «metrning mingdan bir uluşi» qanday nomlanadi va belgilanadi?"
+},
+"4bc058c0": {
+"en": "In cubic metres",
+"ru": "В кубических метрах",
+"uz": "Kubik metrda"
 },
 "4bcdd926": {
 "en": "<b>Why must your eye look straight at the scale when measuring?</b> — If you look at an angle, the reading shifts (parallax error).",
@@ -599,15 +814,15 @@
 "ru": "Сначала определите, что дано и что нужно найти: найти нужно объём дерева.",
 "uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — yoğoç hajmi."
 },
+"4c5564e1": {
+"en": "Fig. 5. Thin objects: 500 sheets are 50 mm thick, so one sheet is 50 mm : 500 = 0.1 mm. A wire’s diameter is found the same way.",
+"ru": "Рис. 5. Тонкие тела: толщина 500 листов 50 мм, одного листа 50 мм : 500 = 0,1 мм. Диаметр проволоки находят так же.",
+"uz": "5-rasm. Yupqa jismlar: 500 varaq qalinligi 50 mm, bitta varaq 50 mm : 500 = 0,1 mm. Sim diametri ham şu usulda topiladi."
+},
 "4cb62af5": {
 "en": "Practice task",
 "ru": "Практическое задание",
 "uz": "Amaliy vazifa"
-},
-"4cec806d": {
-"en": "If an irregular object is completely immersed in water, it pushes aside a volume of water equal to its own volume, so the level rises. Volume of the object = final reading − initial reading. An object that floats is immersed together with a heavy weight (a sinker), and the sinker's own volume is subtracted.",
-"ru": "Если тело неправильной формы полностью погрузить в воду, оно вытеснит воду, равную своему объёму: уровень поднимется. Объём тела = конечный отсчёт − начальный отсчёт. Тело, которое плавает, погружают вместе с тяжёлым грузом (грузилом) и вычитают собственный объём груза.",
-"uz": "Notöğri şakldagi jismni suvga töliq botirsak, u öz hajmiga teng suvni siqib çiqaradi: sath kötariladi. Jism hajmi = keyingi körsatiş − boşlanğiç körsatiş. Suvda suzadigan jismni esa oğir yuk (çöktirgiç) bilan birga botirib, yukning öz hajmini ayirib taşlaymiz."
 },
 "4d548ece": {
 "en": "<b>Choose the law or formula.</b> 1 m² = 1 m × 1 m",
@@ -624,6 +839,11 @@
 "ru": "В мензурке отсчёт берут по нижней части мениска, расположив глаз на уровне мениска. Цена деления = (разность двух соседних оцифрованных отметок) : (число делений между ними).",
 "uz": "Menzurkada körsatiş meniskning pastki qismi böyiça, közni menisk sathiga keltirib olinadi. Bölim qiymati = (ikki raqamli belgi orasidagi farq) : (bölimlar soni)."
 },
+"4fb999ce": {
+"en": "<b>Volume</b> is the amount of space an object takes up. To find the volume of a rectangular object such as a matchbox, a brick or an aquarium, measure its three dimensions — length <i>a</i>, width <i>b</i> and height <i>c</i> — and multiply them: \\(V = a \\cdot b \\cdot c\\).",
+"ru": "<b>Объём</b> — часть пространства, которую занимает тело. Чтобы найти объём прямоугольного тела — спичечного коробка, кирпича или аквариума, — измеряем три размера: длину <i>a</i>, ширину <i>b</i> и высоту <i>c</i> — и перемножаем их: \\(V = a \\cdot b \\cdot c\\).",
+"uz": "<b>Hajm</b> — jism egallagan fazo miqdori. Gugurt qutisi, ğişt yoki akvarium kabi töğri burçakli jismning hajmini topiş uçun uçta ölçamni — uzunlik <i>a</i>, en <i>b</i> va balandlik <i>c</i> ni ölçab, köpaytiramiz: \\(V = a \\cdot b \\cdot c\\)."
+},
 "4fc0394b": {
 "en": "Consolidation",
 "ru": "Закрепление",
@@ -634,15 +854,35 @@
 "ru": "D) 1 см³",
 "uz": "D) 1 cm³"
 },
+"5103d4a2": {
+"en": "The error is easy to avoid: put your eye <b>directly above</b> the end of the object. Standing the ruler on its edge also helps: then the scale marks touch the object.",
+"ru": "Избавиться от ошибки легко: располагаем глаз <b>прямо над</b> концом тела. Помогает и то, что линейку ставят на ребро: тогда штрихи шкалы касаются тела.",
+"uz": "Xatodan qutuliş oson: közni jism uçining <b>tik ustiga</b> keltiramiz. Çizğiçni qirrasi bilan qöyiş ham yordam beradi: şunda şkala çiziqlari jismga tegib turadi."
+},
+"51533d3d": {
+"en": "Why multiply? Cut the block into 1 cm cubes: one layer holds \\(a \\cdot b\\) cubes, and there are \\(c\\) layers. Each cube is <b>1 cubic centimetre (1 cm³)</b>. All three dimensions must be in the same unit: in centimetres the volume comes out in cm³, in metres in m³.",
+"ru": "Почему перемножаем? Разрежем тело на кубики со стороной 1 см: в одном слое \\(a \\cdot b\\) кубиков, слоёв \\(c\\). Каждый кубик — <b>1 кубический сантиметр (1 см³)</b>. Все три размера должны быть в одних единицах: в сантиметрах — объём выйдет в см³, в метрах — в м³.",
+"uz": "Nega köpaytiramiz? Jismni 1 cm li kubçalarga bölib çiqaylik: bir qatlamda \\(a \\cdot b\\) ta kubça, qatlamlar soni \\(c\\) ta. Har bir kubça — <b>1 kubik santimetr (1 cm³)</b>. Uçala ölçam bir xil birlikda bölişi şart: santimetrda bölsa, hajm cm³ da, metrda bölsa — m³ da çiqadi."
+},
 "51c31ad1": {
 "en": "Focus",
 "ru": "Сосредоточьтесь",
 "uz": "Diqqatingizni jamlang"
 },
+"524dc1d3": {
+"en": "<b>Volume</b> — the amount of space an object takes up; SI unit m³",
+"ru": "<b>Объём</b> — часть пространства, которую занимает тело; единица СИ — м³",
+"uz": "<b>Hajm</b> — jism egallagan fazo miqdori; SI birligi m³"
+},
 "52b247b6": {
 "en": "<span class=\"num\">7</span>Common mistakes",
 "ru": "<span class=\"num\">7</span>Типичные ошибки",
 "uz": "<span class=\"num\">7</span>Tipik xatolar"
+},
+"53017596": {
+"en": "An object that floats: using a sinker",
+"ru": "Тело, плавающее в воде: с грузилом",
+"uz": "Suvda suzuvçi jism: çöktirgiç bilan"
 },
 "53c859e7": {
 "en": "The relationship you need: 1 m² = 1 m × 1 m.",
@@ -654,6 +894,11 @@
 "ru": "<b>Подставьте числа с единицами.</b> 100 см × 100 см = 10 000 см²",
 "uz": "<b>Sonlarni birliklari bilan qöying.</b> 100 cm × 100 cm = 10 000 cm²"
 },
+"5453ef0a": {
+"en": "<b>Try it</b>Use a thread to measure the route from your home to school on a map, then use the map scale to find the real distance.",
+"ru": "<b>Попробуйте</b>Измерьте нитью на карте путь от дома до школы и с помощью масштаба карты найдите настоящее расстояние.",
+"uz": "<b>Sinab köring</b>Xaritada uyingizdan maktabgaça bölgan yölni ip bilan ölçang va xarita masştabi yordamida haqiqiy masofani toping."
+},
 "54e87fef": {
 "en": "Step 2: Volume of a liquid in a measuring cylinder",
 "ru": "Пункт 2: Объём жидкости в мензурке",
@@ -663,6 +908,26 @@
 "en": "D) The cylinder has its own scale; measuring the height does not give the volume.",
 "ru": "D) У мензурки есть своя шкала; измерение высоты не даёт объёма.",
 "uz": "D) Menzurkaning öz şkalasi bor; balandlikni ölçaş hajmni bermaydi."
+},
+"56fe3647": {
+"en": "0.000 001 m",
+"ru": "0,000 001 м",
+"uz": "0,000 001 m"
+},
+"5707f183": {
+"en": "Rule: line the start of the object up exactly with the <b>zero mark</b>. If the zero cannot be seen, start from any whole mark (for example, 1 cm) and subtract the starting reading from the final one: 8.3 cm − 1.0 cm = 7.3 cm.",
+"ru": "Правило: начало тела совмещают точно с <b>нулевой отметкой</b>. Если ноль не виден, тело можно приложить к любой целой отметке (например, к 1 см) — тогда из конечного отсчёта вычитают начальный: 8,3 см − 1,0 см = 7,3 см.",
+"uz": "Qoida: jism boşi aniq <b>nol belgisiga</b> töğrilanadi. Nol körinmasa, jismni istalgan butun belgidan (masalan, 1 cm dan) boşlaş mumkin — u holda oxirgi körsatişdan boşlanğiç körsatiş ayiriladi: 8,3 cm − 1,0 cm = 7,3 cm."
+},
+"57ef1289": {
+"en": "V₁ = 50 ml",
+"ru": "V₁ = 50 мл",
+"uz": "V₁ = 50 ml"
+},
+"57f17e53": {
+"en": "1) the wood floats",
+"ru": "1) дерево плавает",
+"uz": "1) yoğoç suzadi"
 },
 "57fd6be8": {
 "en": "8. Aziz measured a pencil from the zero mark and got 14.2 cm. Malika put the end of the pencil at the 0.5 cm mark and read 14.7 cm at the other end. Which conclusion is correct? <span class=\"lvl\">analysis</span>",
@@ -674,10 +939,20 @@
 "ru": "Нужная связь: 1 м = 100 см.",
 "uz": "Kerakli boğlaniş: 1 m = 100 cm."
 },
+"59106634": {
+"en": "<b>Try it</b>Close one eye and hold a finger upright in front of your face. Look with your left eye, then your right: the finger “jumps” against the things behind it. That is parallax too.",
+"ru": "<b>Попробуйте</b>Закройте один глаз и держите палец вертикально перед лицом. Посмотрите поочерёдно левым и правым глазом: палец «прыгает» относительно предметов позади. Это тоже параллакс.",
+"uz": "<b>Sinab köring</b>Bir közingizni yumib, barmoğingizni yuzingiz oldida tik tuting. Navbat bilan çap va öng közingiz bilan qarang: barmoq orqadagi narsalarga nisbatan «sakraydi». Bu ham paralaks."
+},
 "59204540": {
 "en": "Workbook, p. 9, Exercise 1.1, 3",
 "ru": "Рабочая тетрадь, с. 9, упражнение 1.1, 3",
 "uz": "Maşq kitobi, 9-bet, 1.1-maşq, 3"
+},
+"592ff626": {
+"en": "There are three rules for a correct reading: 1) the cylinder stands on a level table; 2) your eye is <b>level with</b> the meniscus; 3) you read from the <b>bottom</b> of the meniscus. To find the scale division, divide the difference between two neighbouring numbered marks by the number of divisions between them.",
+"ru": "Для верного отсчёта есть три правила: 1) мензурка стоит на ровном столе; 2) глаз находится <b>на уровне</b> мениска; 3) отсчёт берут по <b>нижней</b> части мениска. Чтобы найти цену деления, разность двух соседних оцифрованных отметок делят на число делений между ними.",
+"uz": "Töğri öqiş uçun uç qoida bor: 1) menzurka tekis stolda tursin; 2) köz menisk bilan <b>bir sathda</b> bölsin; 3) körsatiş meniskning <b>pastki</b> qismi böyiça olinsin. Bölim qiymatini topiş uçun ikki raqamli belgi farqini ular orasidagi bölimlar soniga bölamiz."
 },
 "5948f285": {
 "en": "The relationship you need: V = abc.",
@@ -749,6 +1024,11 @@
 "ru": "<b>Утверждение:</b> «Даже если тело плавает в воде, его объём можно прямо измерить этим же способом».",
 "uz": "<b>Fikr:</b> «Jism suvda suzsa ham, uning hajmini xuddi şu usulda töğridan-töğri ölçaş mumkin.»"
 },
+"5cfa971f": {
+"en": "0.1 m",
+"ru": "0,1 м",
+"uz": "0,1 m"
+},
 "5d53c8a1": {
 "en": "<b>Choose the law or formula.</b> l = L/N",
 "ru": "<b>Выберите закон или формулу.</b> l = L/N",
@@ -779,6 +1059,11 @@
 "ru": "<b>Утверждение:</b> «В мензурке объём нужно отсчитывать по самой верхней части мениска (у стенки)».",
 "uz": "<b>Fikr:</b> «Menzurkada hajmni meniskning eng yuqori (devor yonidagi) qismidan öqiş kerak.»"
 },
+"602e1e0f": {
+"en": "mm",
+"ru": "мм",
+"uz": "mm"
+},
 "60bad102": {
 "en": "finding the volume of an irregular object by the displacement method",
 "ru": "нахождение объёма тела неправильной формы методом вытеснения",
@@ -789,10 +1074,20 @@
 "ru": "C) 0,001 см³",
 "uz": "C) 0,001 cm³"
 },
+"60ead5d4": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"varaq\" href=\"#model3d\">▶ Try it in the 3D model: scene 2</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"varaq\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 2</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"varaq\" href=\"#model3d\">▶ 3D modelda sinab köring: 2-sahna</a>"
+},
 "61209d57": {
 "en": "Interactive model: measuring length and volume (3D)",
 "ru": "Интерактивная модель: измерение длины и объёма (3D)",
 "uz": "Interaktiv model: uzunlik va hajmni ölçaş (3D)"
+},
+"6143474b": {
+"en": "2) straighten it and measure with a ruler",
+"ru": "2) выпрямляем нить и измеряем линейкой",
+"uz": "2) ipni töğrilab, çizğiçda ölçaymiz"
 },
 "6147f9b9": {
 "en": "<b>What you need to find.</b> the number of litres",
@@ -809,25 +1104,35 @@
 "ru": "Перевод единиц площади.",
 "uz": "Yuza birliklarini ötkaziş."
 },
-"630446eb": {
-"en": "Thin objects",
-"ru": "Тонкие предметы",
-"uz": "Yupqa jismlar"
-},
 "6396ea5e": {
 "en": "7. A block measures 5 cm, 4 cm and 2 cm. What is its volume? <span class=\"lvl\">application</span>",
 "ru": "7. Размеры бруска 5 см, 4 см и 2 см. Каков его объём? <span class=\"lvl\">применение</span>",
 "uz": "7. Brusokning ölçamlari 5 cm, 4 cm va 2 cm. Uning hajmi qança? <span class=\"lvl\">qöllaş</span>"
+},
+"63e20f30": {
+"en": "smallest division = 1 mm",
+"ru": "наименьшее деление = 1 мм",
+"uz": "eng kiçik bölim = 1 mm"
 },
 "64161d20": {
 "en": "<span lang=\"en\">… volume by displacement …</span>",
 "ru": "<span lang=\"en\">… volume by displacement …</span>",
 "uz": "<span lang=\"en\">… volume by displacement …</span>"
 },
+"641cdb3a": {
+"en": "dm",
+"ru": "дм",
+"uz": "dm"
+},
 "64276ce9": {
 "en": "<b>Check the units (SI).</b> 0.297 m = 29.7 cm; 50.0 mm = 5.00 cm",
 "ru": "<b>Проверьте единицы (СИ).</b> 0,297 м = 29,7 см; 50,0 мм = 5,00 см",
 "uz": "<b>Birliklarni tekşiring (SI).</b> 0,297 m = 29,7 cm; 50,0 mm = 5,00 cm"
+},
+"6429a72d": {
+"en": "cm",
+"ru": "см",
+"uz": "cm"
 },
 "648c3523": {
 "en": "D) Immerse the sinker alone first, then together with the wood, and take the difference between the readings",
@@ -843,11 +1148,6 @@
 "en": "<b>Substitute the numbers with their units.</b> S = 6 × 350² = 6 × 122 500 = 735 000 cm²",
 "ru": "<b>Подставьте числа с единицами.</b> S = 6 × 350² = 6 × 122 500 = 735 000 см²",
 "uz": "<b>Sonlarni birliklari bilan qöying.</b> S = 6 × 350² = 6 × 122 500 = 735 000 cm²"
-},
-"669e0c60": {
-"en": "The thickness of a single sheet of paper is smaller than one division of the ruler. So we measure many sheets together (for example, 500) and divide the result by the number of sheets. In the same way, to find the diameter of a wire, we wind it tightly around a pencil and divide the length of the row of turns by the number of turns.",
-"ru": "Толщина одного листа бумаги меньше даже деления линейки. Поэтому мы измеряем сразу много листов (например, 500) и делим результат на число листов. Точно так же, чтобы найти диаметр проволоки, её плотно наматывают на карандаш и делят длину ряда витков на число витков.",
-"uz": "Bitta qoğoz varaği qalinligi çizğiçning bölimidan ham kiçik. Şuning uçun köp varaqni (masalan, 500 tasini) birga ölçab, natijani varaqlar soniga bölamiz. Xuddi şunday, simning diametrini topiş uçun uni qalamga ziç örab, öramlar qatorining uzunligini öramlar soniga bölamiz."
 },
 "67aceedc": {
 "en": "Finds the thickness of a thin object by measuring many of them (application)",
@@ -879,10 +1179,10 @@
 "ru": "<b>Правила</b>Искусственный интеллект (ИИ) — помощник, которого обязательно нужно проверять. Сверяйте каждое его число и формулу с учебником или 3D-моделью.",
 "uz": "<b>Qoidalar</b>Sun’iy intellekt (SI) — tekşirilişi şart bölgan yordamçi. U bergan har bir son va formulani darslik yoki 3D model bilan soliştiring."
 },
-"6a5598db": {
-"en": "<a href=\"#test\">Check-up test</a>",
-"ru": "<a href=\"#test\">Контрольный тест</a>",
-"uz": "<a href=\"#test\">Nazorat testi</a>"
+"6a691d91": {
+"en": "a = 8 cm",
+"ru": "a = 8 см",
+"uz": "a = 8 cm"
 },
 "6aaee9c6": {
 "en": "<b>How many millilitres are there in 1 litre?</b> — 1000 ml (1 l = 1 dm³ = 1000 cm³).",
@@ -893,6 +1193,16 @@
 "en": "B) Only two of the dimensions were multiplied.",
 "ru": "B) Перемножены только два размера.",
 "uz": "B) Faqat ikki ölçam köpaytirilgan."
+},
+"6be39be0": {
+"en": "9.4 cm",
+"ru": "9,4 см",
+"uz": "9,4 cm"
+},
+"6c2055c7": {
+"en": "µm",
+"ru": "мкм",
+"uz": "µm"
 },
 "6cabc9f9": {
 "en": "Is the end of the wire exactly at the zero mark? Which millimetre line is the other end closest to? Is the value on the label the same as your reading?",
@@ -909,11 +1219,6 @@
 "ru": "<b>Запишите, что дано.</b> L = 354 мм; N = 4",
 "uz": "<b>Berilganlarni yozing.</b> L = 354 mm; N = 4"
 },
-"6ddc2e6f": {
-"en": "Volume",
-"ru": "Объём",
-"uz": "Hajm"
-},
 "6de330e2": {
 "en": "A) 11 cm³",
 "ru": "A) 11 см³",
@@ -923,6 +1228,11 @@
 "en": "<b>Calculate and round.</b> Answer: <b>735 000 cm²</b>",
 "ru": "<b>Вычислите и округлите.</b> Ответ: <b>735 000 см²</b>",
 "uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>735 000 cm²</b>"
+},
+"6e7b61d0": {
+"en": "10 cm",
+"ru": "10 см",
+"uz": "10 cm"
 },
 "6f034d6f": {
 "en": "2. How many cm³ are there in 1 ml? <span class=\"lvl\">knowledge</span>",
@@ -969,6 +1279,11 @@
 "ru": "<b>Выразите неизвестное.</b> Формула уже записана относительно неизвестного.",
 "uz": "<b>Noma’lumni ifodalang.</b> Formula noma’lumga nisbatan yozilgan."
 },
+"75e613b8": {
+"en": "1 m³",
+"ru": "1 м³",
+"uz": "1 m³"
+},
 "7696aa13": {
 "en": "D) to 1 m",
 "ru": "D) до 1 м",
@@ -984,6 +1299,11 @@
 "ru": "C) глядя сверху наискось",
 "uz": "C) yuqoridan qiya qarab"
 },
+"7862cdba": {
+"en": "Volume of a rectangular block",
+"ru": "Объём прямоугольного тела",
+"uz": "Töğri burçakli jism hajmi"
+},
 "7989571f": {
 "en": "<b>Check the units (SI).</b> The units match — no conversion is needed.",
 "ru": "<b>Проверьте единицы (СИ).</b> Единицы согласованы — переводить не нужно.",
@@ -994,15 +1314,15 @@
 "ru": "<b>Подставьте числа с единицами.</b> 50,0 : 500 = 0,100 мм",
 "uz": "<b>Sonlarni birliklari bilan qöying.</b> 50,0 : 500 = 0,100 mm"
 },
+"79942da1": {
+"en": "Right: from the zero mark",
+"ru": "Верно: от нулевой отметки",
+"uz": "Töğri: nol belgisidan"
+},
 "79d0ed22": {
 "en": "<b>Substitute the numbers with their units.</b> 70 − 50 = 20 cm³",
 "ru": "<b>Подставьте числа с единицами.</b> 70 − 50 = 20 см³",
 "uz": "<b>Sonlarni birliklari bilan qöying.</b> 70 − 50 = 20 cm³"
-},
-"7a13b7e1": {
-"en": "<a href=\"#blits\">Quick-fire questions</a>",
-"ru": "<a href=\"#blits\">Блиц-опрос</a>",
-"uz": "<a href=\"#blits\">Blits-sörov</a>"
 },
 "7b10876d": {
 "en": "Correct answer: <b>B</b>. Both measurements give the same length: 14.2 cm.",
@@ -1023,6 +1343,11 @@
 "en": "<span class=\"num\">4</span>Lesson steps (3) — with the 3D model",
 "ru": "<span class=\"num\">4</span>Пункты плана (3) — с 3D-моделью",
 "uz": "<span class=\"num\">4</span>Reja bandlari (3 ta) — 3D model bilan"
+},
+"7d444e66": {
+"en": "Volume of a liquid: measuring cylinder and meniscus",
+"ru": "Объём жидкости: мензурка и мениск",
+"uz": "Suyuqlik hajmi: menzurka va menisk"
 },
 "7dadd18f": {
 "en": "<span lang=\"en\">BIPM. The International System of Units (SI Brochure). 9th ed. — 2019.</span>",
@@ -1049,6 +1374,11 @@
 "ru": "У многих линеек нулевая отметка находится чуть дальше от края; если мерить от края, результат получится на 1–3 мм меньше.",
 "uz": "Ko‘p chizg‘ichlarda nol chizig‘i chetidan biroz ichkarida bo‘ladi; chetidan o‘lchasak, natija 1–3 mm kichik chiqadi."
 },
+"7ffc7f7b": {
+"en": "Start from the zero mark",
+"ru": "Начинайте с нулевой отметки",
+"uz": "Nol belgisidan boşlang"
+},
 "800e6ab9": {
 "en": "A) at the bottom of the meniscus, with the eye level with the meniscus",
 "ru": "A) по нижней части мениска, глаз на уровне мениска",
@@ -1074,10 +1404,20 @@
 "ru": "<b>Что нужно найти.</b> число м² в 1 км²",
 "uz": "<b>Nimani topiş kerak.</b> 1 km² dagi m² soni"
 },
+"822f2c3a": {
+"en": "Why measure accurately?",
+"ru": "Зачем нужно точно измерять?",
+"uz": "Nega aniq ölçaş kerak?"
+},
 "82a36632": {
 "en": "A) This is the final reading: you need to subtract the starting volume.",
 "ru": "A) Это конечный отсчёт: нужно вычесть начальный объём.",
 "uz": "A) Bu keyingi körsatiş: boşlanğiç hajmni ayiriş kerak."
+},
+"84388ef0": {
+"en": "3) steel + wood",
+"ru": "3) сталь + дерево",
+"uz": "3) pölat + yoğoç"
 },
 "84bce942": {
 "en": "First decide what is given and what you need to find: you need the number of m² in 1 km².",
@@ -1094,6 +1434,11 @@
 "ru": "1.2. Плотность",
 "uz": "1.2. Ziçlik"
 },
+"85be7891": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"suzuvchi\" href=\"#model3d\">▶ Try it in the 3D model: scene 7</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"suzuvchi\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 7</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"suzuvchi\" href=\"#model3d\">▶ 3D modelda sinab köring: 7-sahna</a>"
+},
 "85d1929a": {
 "en": "it does not change",
 "ru": "не изменится",
@@ -1104,15 +1449,30 @@
 "ru": "Вычислите среднее значение длины окружности трубы. — ответ",
 "uz": "Quvur aylanasi uzunligining örtaça qiymatini hisoblang. — javob"
 },
+"8653ad53": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"menzurka\" href=\"#model3d\">▶ Try it in the 3D model: scene 5</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"menzurka\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 5</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"menzurka\" href=\"#model3d\">▶ 3D modelda sinab köring: 5-sahna</a>"
+},
 "87e79c31": {
 "en": "<b>Calibration</b> — adjusting the readings of an instrument to match a standard",
 "ru": "<b>Калибровка</b> — согласование показаний прибора с эталоном",
 "uz": "<b>Kalibrlaş</b> — asbob körsatişini standartga moslaş"
 },
-"8852fb66": {
-"en": "Measuring with a ruler",
-"ru": "Измерение линейкой",
-"uz": "Çizğiç bilan ölçaş"
+"88baa07a": {
+"en": "V = V₂ − V₁ = 62 ml − 50 ml = 12 cm³",
+"ru": "V = V₂ − V₁ = 62 мл − 50 мл = 12 см³",
+"uz": "V = V₂ − V₁ = 62 ml − 50 ml = 12 cm³"
+},
+"8976cc85": {
+"en": "The diameter of a thin wire is found the same way: wind it tightly (with no gaps) around a pencil, measure the length of the row of turns and divide by the number of turns. The more items you measure, the more accurate the thickness of one, because the measuring error is shared among all of them.",
+"ru": "Так же находят диаметр тонкой проволоки: плотно (без зазоров) наматываем её на карандаш, измеряем длину ряда витков и делим на число витков. Чем больше экземпляров, тем точнее толщина одного, ведь ошибка измерения тоже делится на все.",
+"uz": "Ingiçka simning diametri ham şunday topiladi: simni qalamga ziç (oraliqsiz) öraymiz, öramlar qatori uzunligini ölçab, öramlar soniga bölamiz. Nusxa qança köp bölsa, bitta nusxaning qalinligi şunça aniq çiqadi, çunki ölçaş xatosi ham ularning hammasiga bölinadi."
+},
+"89ba3713": {
+"en": "1000 m",
+"ru": "1000 м",
+"uz": "1000 m"
 },
 "8a3e351e": {
 "en": "5. How many cm² are there in 1 m²? <span class=\"lvl\">application</span>",
@@ -1133,6 +1493,26 @@
 "en": "Textbook, p. 16, Question 1",
 "ru": "Учебник, с. 16, вопрос 1",
 "uz": "Darslik, 16-bet, 1-savol"
+},
+"8bb2eb7c": {
+"en": "1 cubic decimetre (dm³) = 1 litre (l)",
+"ru": "1 кубический дециметр (дм³) = 1 литр (л)",
+"uz": "1 kubik detsimetr (dm³) = 1 litr (l)"
+},
+"8c1e76c1": {
+"en": "= 1000 cm³ = 1 litre",
+"ru": "= 1000 см³ = 1 литр",
+"uz": "= 1000 cm³ = 1 litr"
+},
+"8c4a9c84": {
+"en": "0.000 001 m³",
+"ru": "0,000 001 м³",
+"uz": "0,000 001 m³"
+},
+"8cc80004": {
+"en": "So that scientists understand one another, the <b>International System of Units (SI)</b> was adopted. In it the unit of length is the <b>metre (m)</b> and the unit of volume is the <b>cubic metre (m³)</b>. In everyday life, units made from them are handier: a notebook is measured in centimetres, the distance between cities in kilometres, a dose of medicine in millilitres.",
+"ru": "Чтобы учёные понимали друг друга, принята <b>Международная система единиц (СИ)</b>. В ней единица длины — <b>метр (м)</b>, единица объёма — <b>кубический метр (м³)</b>. В жизни удобны производные единицы: размер тетради — в сантиметрах, расстояние между городами — в километрах, доза лекарства — в миллилитрах.",
+"uz": "Olimlar bir-birini tuşunişi uçun <b>Xalqaro birliklar sistemasi (SI)</b> qabul qilingan. Unda uzunlik birligi — <b>metr (m)</b>, hajm birligi — <b>kubik metr (m³)</b>. Kundalik hayotda ulardan hosil bölgan birliklar qulay: daftar ölçami santimetrda, şaharlar orasidagi masofa kilometrda, dori miqdori millilitrda."
 },
 "8ce77e5c": {
 "en": "Answer to the practice task and how it is written: 0.91 ± 0.01 mm",
@@ -1159,6 +1539,11 @@
 "ru": "Камень имеет неправильную форму — его объём линейкой не найти. Что же делать?",
 "uz": "Toşning şakli notöğri — uning hajmini çizğiç bilan topa olmaymiz. Unda nima qilamiz?"
 },
+"8f873eb8": {
+"en": "Wood or cork floats: only part of it goes under, so it displaces less water than its own volume. To put it completely under water we use a heavy object — a <b>sinker</b> (for example, a steel block).",
+"ru": "Дерево или пробка плавают в воде: погружается лишь их часть, значит, вытесненной воды меньше их объёма. Чтобы погрузить их полностью, используем тяжёлое тело — <b>грузило</b> (например, стальной брусок).",
+"uz": "Yoğoç yoki pökak suvda suzadi: uning faqat bir qismi botadi, demak siqib çiqargan suv uning hajmidan kam. Uni töliq botiriş uçun oğir jism — <b>çöktirgiç</b> (masalan, pölat brusok) dan foydalanamiz."
+},
 "905be37c": {
 "en": "<b>b)</b> Find the volume of the cube in mm³.",
 "ru": "<b>b)</b> Найдите объём куба в мм³.",
@@ -1179,6 +1564,16 @@
 "ru": "Задания F7-B01-M01-T01…T03",
 "uz": "Topşiriqlar F7-B01-M01-T01…T03"
 },
+"9184f47b": {
+"en": "Units of length and volume",
+"ru": "Единицы длины и объёма",
+"uz": "Uzunlik va hajm birliklari"
+},
+"91e87165": {
+"en": "0.01 m",
+"ru": "0,01 м",
+"uz": "0,01 m"
+},
 "922423a9": {
 "en": "4. When a stone is immersed, the level rises from 30 cm³ to 45 cm³. What is the volume of the stone? <span class=\"lvl\">application</span>",
 "ru": "4. При погружении камня уровень поднялся с 30 см³ до 45 см³. Каков объём камня? <span class=\"lvl\">применение</span>",
@@ -1193,6 +1588,11 @@
 "en": "Why must your eye look straight at the scale when measuring?",
 "ru": "Почему при измерении нужно смотреть на шкалу перпендикулярно?",
 "uz": "Nima uçun ölçaşda köz şkalaga tik qaraşi kerak?"
+},
+"92be54fd": {
+"en": "1 cubic metre (m³)",
+"ru": "1 кубический метр (м³)",
+"uz": "1 kubik metr (m³)"
 },
 "933a1e1e": {
 "en": "Use the readings in the figure to find the volume of the wood (sample values: V₁ = 50 cm³, V₂ = 70 cm³). — answer",
@@ -1209,15 +1609,15 @@
 "ru": "«Чем больше цифр в результате, тем он точнее».",
 "uz": "«Natijani qança köp raqam bilan yozsam, şunça aniq böladi.»"
 },
-"93c7b54c": {
-"en": "<a href=\"#noaniqlik\">Measurement uncertainty</a>",
-"ru": "<a href=\"#noaniqlik\">Погрешность измерения</a>",
-"uz": "<a href=\"#noaniqlik\">Ölçaş noaniqligi</a>"
+"93cd5c72": {
+"en": "Fig. 8. The eye is level with the meniscus and the reading is taken from its bottom: 52 ml.",
+"ru": "Рис. 8. Глаз на уровне мениска, отсчёт берут по нижней части мениска: 52 мл.",
+"uz": "8-rasm. Menzurkada köz menisk sathida turadi, körsatiş meniskning pastki qismi böyiça olinadi: 52 ml."
 },
-"95948ac4": {
-"en": "<a href=\"#xatolar\">Common mistakes</a>",
-"ru": "<a href=\"#xatolar\">Типичные ошибки</a>",
-"uz": "<a href=\"#xatolar\">Tipik xatolar</a>"
+"9424351e": {
+"en": "How accurate is a ruler?",
+"ru": "Точность линейки",
+"uz": "Çizğiçning aniqligi"
 },
 "96f31860": {
 "en": "<b>How do you find the value of one division on a ruler?</b> — Divide the difference between two neighbouring numbered marks by the number of divisions between them.",
@@ -1239,6 +1639,11 @@
 "ru": "Ученики пишут 1–2 предложения в ответ на вопрос «Что я узнал сегодня?». Рабочая тетрадь, упражнение 1.1. Дома: обмотайте карандаш ниткой 10 раз и найдите длину окружности карандаша.",
 "uz": "Öquvçilar «Bugun nimani bilib oldim?» savoliga 1–2 gap yozadi. Maşq kitobi 1.1-maşq. Uyda: qalamga ipni 10 marta örab, qalam aylanasi uzunligini toping."
 },
+"98371c96": {
+"en": "20 turns = 18 mm",
+"ru": "20 витков = 18 мм",
+"uz": "20 öram = 18 mm"
+},
 "984515f3": {
 "en": "For water, the reading is taken at the bottom of the meniscus, with your eye level with it.",
 "ru": "Для воды отсчёт берут по нижней части мениска, расположив глаз на уровне мениска.",
@@ -1249,6 +1654,11 @@
 "ru": "C) Отсчитать можно, но ошибка в 1 см³ — это 20 процентов от 5 см³.",
 "uz": "C) Öqisa böladi, lekin 1 cm³ xato 5 cm³ ning 20 foizi."
 },
+"9adcd6c1": {
+"en": "Unit of length",
+"ru": "Единица длины",
+"uz": "Uzunlik birligi"
+},
 "9ae4964d": {
 "en": "<span lang=\"en\">Describe the use of rulers and measuring cylinders to find a length or a volume</span>",
 "ru": "<span lang=\"en\">Describe the use of rulers and measuring cylinders to find a length or a volume</span>",
@@ -1258,6 +1668,11 @@
 "en": "The question relies on a figure in the book (Figure 1.8 (the cylinder readings)); the data you need have been added to the wording.",
 "ru": "Условие опирается на рисунок в книге (рис. 1.8 (показания мензурок)); нужные данные дописаны в условие.",
 "uz": "Şart kitobdagi rasmga tayanadi (1.8-rasm (menzurkalar körsatişi)); kerakli ma’lumotlar şartga yozib qöyildi."
+},
+"9c79046b": {
+"en": "Wrong: from the end of the ruler",
+"ru": "Ошибка: от края линейки",
+"uz": "Xato: çizğiç çetidan"
 },
 "9cab47d0": {
 "en": "The relationship you need: d = D/N.",
@@ -1299,6 +1714,16 @@
 "ru": "Правильный ответ: <b>A</b>. d = 18 мм : 20 = 0,9 мм.",
 "uz": "Töğri javob: <b>A</b>. d = 18 mm : 20 = 0,9 mm."
 },
+"a07d6100": {
+"en": "V₁ = 60 ml",
+"ru": "V₁ = 60 мл",
+"uz": "V₁ = 60 ml"
+},
+"a2a10263": {
+"en": "d = 18 mm : 20 = 0.9 mm",
+"ru": "d = 18 мм : 20 = 0,9 мм",
+"uz": "d = 18 mm : 20 = 0,9 mm"
+},
 "a2af4817": {
 "en": "Put in the numbers: V = …",
 "ru": "Подставьте числа: V = …",
@@ -1308,6 +1733,11 @@
 "en": "<span class=\"rid\">F7-B01-M01-R3</span>Step 3. The displacement method",
 "ru": "<span class=\"rid\">F7-B01-M01-R3</span>Пункт 3. Метод вытеснения",
 "uz": "<span class=\"rid\">F7-B01-M01-R3</span>3-band. Siqib çiqariş usuli"
+},
+"a30423fe": {
+"en": "V₂ = 85 ml",
+"ru": "V₂ = 85 мл",
+"uz": "V₂ = 85 ml"
 },
 "a3261ecf": {
 "en": "<b>What you need to find.</b> the total surface area S",
@@ -1324,6 +1754,11 @@
 "ru": "C) 10 000 см²",
 "uz": "C) 10 000 cm²"
 },
+"a3e8dcc4": {
+"en": "stone",
+"ru": "камень",
+"uz": "toş"
+},
 "a46709ea": {
 "en": "Textbook, p. 29, Review question 5",
 "ru": "Учебник, с. 29, контрольный вопрос 5",
@@ -1339,10 +1774,20 @@
 "ru": "Итог и домашнее задание",
 "uz": "Yakun va uy vazifasi"
 },
+"a716beec": {
+"en": "Fig. 9. Displacement method: the submerged stone displaces its own volume of water, and the level rises by 12 ml.",
+"ru": "Рис. 9. Способ вытеснения: погружённый камень вытесняет объём воды, равный своему, уровень поднимается на 12 мл.",
+"uz": "9-rasm. Siqib çiqariş usuli: botgan toş öz hajmiga teng suvni siqib çiqaradi, sath 12 ml ga kötariladi."
+},
 "a78c2800": {
 "en": "by the mass of the stone",
 "ru": "на массу камня",
 "uz": "toş massasiça"
+},
+"a7d8fca0": {
+"en": "This process is calibration",
+"ru": "Этот процесс — калибровка",
+"uz": "Bu jarayon — kalibrlaş"
 },
 "a7e56509": {
 "en": "<b>a)</b> How thick is one sheet?",
@@ -1359,10 +1804,40 @@
 "ru": "<b>Запишите, что дано.</b> 1 м = 100 см",
 "uz": "<b>Berilganlarni yozing.</b> 1 m = 100 cm"
 },
+"a9608282": {
+"en": "<b>Did you know?</b>A human hair is about 0.05–0.1 mm thick, that is 50–100 micrometres. You can estimate it the same way: lay 20 hairs side by side on a pencil and measure them.",
+"ru": "<b>Знаете ли вы?</b>Толщина человеческого волоса примерно 0,05–0,1 мм, то есть 50–100 микрометров. Её тоже можно оценить этим способом: уложите 20 волосков рядом на карандаш и измерьте.",
+"uz": "<b>Bilasizmi?</b>Odam soçining yöğonligi taxminan 0,05–0,1 mm, ya’ni 50–100 mikrometr. Uni ham şu usul bilan baholaş mumkin: 20 ta soçni qalamga yonma-yon tizib ölçang."
+},
 "aa37b99c": {
 "en": "<a href=\"#masalalar\">Tasks</a>",
 "ru": "<a href=\"#masalalar\">Задания</a>",
 "uz": "<a href=\"#masalalar\">Topşiriqlar</a>"
+},
+"aa60fb8a": {
+"en": "The scale is compared with the standard: all marks match ✓",
+"ru": "Шкалу прибора сравнивают со стандартом: все отметки совпали ✓",
+"uz": "Asbob şkalasi standart bilan soliştiriladi: hamma belgilar mos keldi ✓"
+},
+"aa7b2133": {
+"en": "Very thin objects: the 500-sheet method",
+"ru": "Очень тонкие тела: способ 500 листов",
+"uz": "Juda yupqa jismlar: 500 varaq usuli"
+},
+"aac8d551": {
+"en": "h = 50 mm",
+"ru": "h = 50 мм",
+"uz": "h = 50 mm"
+},
+"aad811cc": {
+"en": "Standard: exactly 10 cm",
+"ru": "Стандарт (эталон): ровно 10 см",
+"uz": "Standart (etalon): aniq 10 cm"
+},
+"abf8ef4f": {
+"en": "Look closely at a school ruler: each centimetre is divided into 10 small divisions. The smallest division is <b>1 mm</b>. This is the ruler’s <b>scale division</b>, and it sets the precision of the measurement: we write the result to the nearest millimetre, because the ruler shows nothing smaller.",
+"ru": "Рассмотрите школьную линейку поближе: каждый сантиметр разделён на 10 маленьких делений. Самое маленькое деление — <b>1 мм</b>. Это <b>цена деления</b> линейки, и она определяет точность измерения: результат записываем до миллиметра, более мелкие доли линейка не показывает.",
+"uz": "Maktab çizğiçini yaqindan qarang: har santimetr 10 ta kiçik bölimga ajratilgan. Eng kiçik bölim — <b>1 mm</b>. Bu çizğiçning <b>bölim qiymati</b> va u ölçaş aniqligini belgilaydi: natijani millimetrgaça yozamiz, undan mayda qismlarni çizğiç körsatmaydi."
 },
 "ada334cd": {
 "en": "A) 10 cm³ is 10 ml.",
@@ -1384,10 +1859,25 @@
 "ru": "D) любая — результат будет одинаковым",
 "uz": "D) istalgani — natija bir xil"
 },
+"af709305": {
+"en": "1 decimetre (dm)",
+"ru": "1 дециметр (дм)",
+"uz": "1 detsimetr (dm)"
+},
 "b1864cdf": {
 "en": "C) 100 cm³, smallest division 1 cm³",
 "ru": "C) на 100 см³, цена деления 1 см³",
 "uz": "C) 100 cm³ li, bölim qiymati 1 cm³"
+},
+"b1f8d28a": {
+"en": "To measure is to compare a quantity with a reference quantity of the same kind. So that results agree all over the world, instruments are made to match one <b>standard</b>. In the factory, every ruler scale is compared with the standard and its marks are corrected — this is called <b>calibration</b>.",
+"ru": "Измерить — значит сравнить величину с образцовой величиной того же рода. Чтобы во всём мире получались одинаковые результаты, приборы делают по одному <b>стандарту</b>. На заводе шкалу каждой линейки сравнивают со стандартом и исправляют отметки — это называется <b>калибровкой</b>.",
+"uz": "Ölçaş — kattalikni şu turdagi namunaviy kattalik bilan soliştiriş. Butun dunyoda bir xil natija çiqişi uçun asboblar bitta <b>standart</b>ga moslab yasaladi. Zavodda har bir çizğiç şkalasi standart bilan soliştiriladi va belgilar töğrilanadi — bu <b>kalibrlaş</b> deyiladi."
+},
+"b292e3ad": {
+"en": "(50 − 40) : 10 = 1 ml",
+"ru": "(50 − 40) : 10 = 1 мл",
+"uz": "(50 − 40) : 10 = 1 ml"
 },
 "b29a6795": {
 "en": "A) The length unit was not squared: it is 100 × 100, not 100.",
@@ -1398,11 +1888,6 @@
 "en": "\\(1\\ \\text{l} = 1\\ \\text{dm}^3,\\quad 1\\ \\text{ml} = 1\\ \\text{cm}^3\\)",
 "ru": "\\(1\\ \\text{л} = 1\\ \\text{дм}^3,\\quad 1\\ \\text{мл} = 1\\ \\text{см}^3\\)",
 "uz": "\\(1\\ \\text{l} = 1\\ \\text{dm}^3,\\quad 1\\ \\text{ml} = 1\\ \\text{cm}^3\\)"
-},
-"b37b1422": {
-"en": "<a href=\"#adabiyot\">References</a>",
-"ru": "<a href=\"#adabiyot\">Литература</a>",
-"uz": "<a href=\"#adabiyot\">Adabiyotlar</a>"
 },
 "b3ed97bd": {
 "en": "A) to 1 cm",
@@ -1434,10 +1919,20 @@
 "ru": "Вступление",
 "uz": "Kiriş"
 },
+"b77c0493": {
+"en": "1 dm³ = 10 · 10 · 10 cm³",
+"ru": "1 дм³ = 10 · 10 · 10 см³",
+"uz": "1 dm³ = 10 · 10 · 10 cm³"
+},
 "b879bfb8": {
 "en": "C) Weigh the wood on a balance",
 "ru": "C) Взвесить дерево на весах",
 "uz": "C) Yoğoçni tarozida tortamiz"
+},
+"b88df41a": {
+"en": "+12 ml",
+"ru": "+12 мл",
+"uz": "+12 ml"
 },
 "b8cc094d": {
 "en": "First decide what is given and what you need to find: you need the number of litres.",
@@ -1448,6 +1943,11 @@
 "en": "B) at the top edge of the meniscus, next to the wall",
 "ru": "B) по верхнему краю мениска, у стенки",
 "uz": "B) meniskning yuqori qirrasidan, devor yonidan"
+},
+"ba262bd8": {
+"en": "How to read it: first count the whole centimetres, then the millimetres after them. For example, if the pencil tip is on the 3rd millimetre mark after 7, the length is <b>7.3 cm = 73 mm</b>. Always write the result <b>with its unit</b>: not “7.3” but “7.3 cm”.",
+"ru": "Порядок отсчёта: сначала считаем целые сантиметры, затем миллиметры после них. Например, если кончик карандаша стоит на 3-м миллиметровом штрихе после 7, длина равна <b>7,3 см = 73 мм</b>. Результат всегда записывают <b>с единицей</b>: не «7,3», а «7,3 см».",
+"uz": "Uzunlikni öqiş tartibi: avval butun santimetrlarni, söng ulardan keyingi millimetrlarni sanaymiz. Masalan, qalam uçi 7 dan keyingi 3-millimetr çiziğida tursa, uzunlik <b>7,3 cm = 73 mm</b>. Natija doim <b>birligi bilan</b> yoziladi: «7,3» emas, «7,3 cm»."
 },
 "ba2cf5cc": {
 "en": "First decide what is given and what you need to find: you need the number of cm² in 1 m².",
@@ -1479,6 +1979,11 @@
 "ru": "Погружённое тело вытесняет воду, равную своему объёму.",
 "uz": "Botgan jism o‘z hajmiga teng suvni siqib chiqaradi."
 },
+"bf1b63d0": {
+"en": "object",
+"ru": "тело",
+"uz": "jism"
+},
 "bf66ec41": {
 "en": "The result is written to the precision of the instrument’s smallest division: with a ruler, 7.3 cm, not 7.3125 cm.",
 "ru": "Результат записывают с точностью до цены деления прибора: линейкой — 7,3 см, а не 7,3125 см.",
@@ -1489,15 +1994,30 @@
 "ru": "Пункт 1: Длина проволоки и линейка",
 "uz": "1-band: Çizğiç bilan sim uzunligi"
 },
+"bfe71fb8": {
+"en": "<span class=\"num\">2</span>Theory",
+"ru": "<span class=\"num\">2</span>Теория",
+"uz": "<span class=\"num\">2</span>Nazariya"
+},
 "c01d9380": {
 "en": "The relationship you need: l = L/N.",
 "ru": "Нужная связь: l = L/N.",
 "uz": "Kerakli boğlaniş: l = L/N."
 },
+"c027ad03": {
+"en": "eye level with the meniscus ✓",
+"ru": "глаз на уровне мениска ✓",
+"uz": "köz menisk sathida ✓"
+},
 "c0473594": {
 "en": "D) 30 cm³",
 "ru": "D) 30 см³",
 "uz": "D) 30 cm³"
+},
+"c103d41a": {
+"en": "In metres",
+"ru": "В метрах",
+"uz": "Metrda"
 },
 "c1e96bb7": {
 "en": "B) 75 cm³",
@@ -1514,10 +2034,20 @@
 "ru": "<a href=\"#kirish\">Что я узнаю сегодня?</a>",
 "uz": "<a href=\"#kirish\">Bugun nimani bilib olaman?</a>"
 },
+"c33b225b": {
+"en": "bottom of meniscus:",
+"ru": "низ мениска:",
+"uz": "menisk pasti:"
+},
 "c3e53ce1": {
 "en": "The relationship you need: 1 l = 1 dm³; 1 m³ = 10 × 10 × 10 dm³.",
 "ru": "Нужная связь: 1 л = 1 дм³; 1 м³ = 10 × 10 × 10 дм³.",
 "uz": "Kerakli boğlaniş: 1 l = 1 dm³; 1 m³ = 10 × 10 × 10 dm³."
+},
+"c442a7e4": {
+"en": "scale division:",
+"ru": "цена деления:",
+"uz": "bölim qiymati:"
 },
 "c472b8ed": {
 "en": "7.3 cm",
@@ -1553,6 +2083,11 @@
 "en": "Do the unit conversions match the textbook: 1 ml = 1 cm³, 1 m² = 10 000 cm²?",
 "ru": "Совпадают ли переводы единиц с учебником: 1 мл = 1 см³, 1 м² = 10 000 см²?",
 "uz": "Ötkazişlar darslik bilan mosmi: 1 ml = 1 cm³, 1 m² = 10 000 cm²?"
+},
+"c772ac8c": {
+"en": "c = 3 cm",
+"ru": "c = 3 см",
+"uz": "c = 3 cm"
 },
 "c7734853": {
 "en": "C) The number is right, but the unit of volume is cm³.",
@@ -1654,6 +2189,11 @@
 "ru": "3D-модель, сцена 2; намотка проволоки на карандаш",
 "uz": "3D model, 2-sahna; qalamga sim öraş"
 },
+"cef9ae8a": {
+"en": "1 metre (m)",
+"ru": "1 метр (м)",
+"uz": "1 metr (m)"
+},
 "cf016688": {
 "en": "C) An average is only taken from measurements made by the correct method.",
 "ru": "C) Среднее берут только из измерений, сделанных правильным способом.",
@@ -1684,6 +2224,11 @@
 "ru": "<span class=\"rid\">F7-B01-M01-R1</span>Пункт 1. Длина проволоки и линейка",
 "uz": "<span class=\"rid\">F7-B01-M01-R1</span>1-band. Çizğiç bilan sim uzunligi"
 },
+"d2abc357": {
+"en": "First lower only the sinker into the cylinder and write down the reading \\(V_1\\). Then tie the sinker to the wood, put both completely under water and read \\(V_2\\). The difference is the volume of the wood alone: \\(V = V_2 - V_1\\). Do not push it down with a finger: the part of the finger under water displaces water too.",
+"ru": "Сначала погружаем в мензурку только грузило и записываем отсчёт \\(V_1\\). Затем привязываем грузило к дереву, погружаем оба тела полностью и читаем \\(V_2\\). Разность — это объём одного дерева: \\(V = V_2 - V_1\\). Притапливать пальцем нельзя: погружённая часть пальца тоже вытесняет воду.",
+"uz": "Avval menzurkaga faqat çöktirgiçni botirib, körsatiş \\(V_1\\) ni yozamiz. Söng çöktirgiçni yoğoçga boğlab, ikkalasini birga töliq botiramiz va \\(V_2\\) ni öqiymiz. Ayirma faqat yoğoçning hajmi: \\(V = V_2 - V_1\\). Barmoq bilan bosib botiriş yaramaydi: barmoqning botgan qismi ham suvni siqib çiqaradi."
+},
 "d4869d0d": {
 "en": "By the end of the lesson I will:",
 "ru": "К концу урока я:",
@@ -1713,6 +2258,11 @@
 "en": "<a class=\"secondary btn\" href=\"masalalar.html?mavzu=1.1\">Open in the all-tasks section →</a>",
 "ru": "<a class=\"secondary btn\" href=\"masalalar.html?mavzu=1.1\">Открыть в разделе всех заданий →</a>",
 "uz": "<a class=\"secondary btn\" href=\"masalalar.html?mavzu=1.1\">Barça topşiriqlar bölimida oçiş →</a>"
+},
+"d66a4791": {
+"en": "V(wood) = V₂ − V₁ = 85 ml − 60 ml = 25 cm³",
+"ru": "V(дерево) = V₂ − V₁ = 85 мл − 60 мл = 25 см³",
+"uz": "V(yoğoç) = V₂ − V₁ = 85 ml − 60 ml = 25 cm³"
 },
 "d717ef3c": {
 "en": "A) The dimensions are multiplied, not added.",
@@ -1809,6 +2359,11 @@
 "ru": "число и единица, например: 12,5",
 "uz": "son va birlik, masalan: 12,5"
 },
+"de2569b3": {
+"en": "1 micrometre (µm)",
+"ru": "1 микрометр (мкм)",
+"uz": "1 mikrometr (µm)"
+},
 "de7b7c85": {
 "en": "<b>Check the answer.</b> A cube has 6 square faces.",
 "ru": "<b>Проверьте ответ.</b> Куб состоит из 6 квадратных граней.",
@@ -1889,10 +2444,20 @@
 "ru": "C) Весы измеряют массу, а не объём.",
 "uz": "C) Tarozi massani ölçaydi, hajmni emas."
 },
+"e53e0b29": {
+"en": "Length of a curved line: using a thread",
+"ru": "Длина кривой линии: с помощью нити",
+"uz": "Egri çiziq uzunligi: ip yordamida"
+},
 "e60f4f4e": {
 "en": "<b>What you need to find.</b> the volume V",
 "ru": "<b>Что нужно найти.</b> объём V",
 "uz": "<b>Nimani topiş kerak.</b> hajm V"
+},
+"e6e22fd1": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"chizgich\" href=\"#model3d\">▶ Try it in the 3D model: scene 1</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"chizgich\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 1</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"chizgich\" href=\"#model3d\">▶ 3D modelda sinab köring: 1-sahna</a>"
 },
 "e72fd4a8": {
 "en": "B) to 1 mm (0.1 cm)",
@@ -1904,6 +2469,11 @@
 "ru": "<b>Вычислите и округлите.</b> Ответ: <b>1 × 10^6</b>",
 "uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>1 × 10^6</b>"
 },
+"e8665fbe": {
+"en": "eye too low: reads too little",
+"ru": "глаз ниже: отсчёт занижен",
+"uz": "köz pastda: kam öqiladi"
+},
 "e878bf91": {
 "en": "<b>What you need to find.</b> the number of centimetres",
 "ru": "<b>Что нужно найти.</b> число сантиметров",
@@ -1914,10 +2484,20 @@
 "ru": "Сложное задание",
 "uz": "Murakkab vazifa"
 },
+"ec7f5084": {
+"en": "0.001 m³",
+"ru": "0,001 м³",
+"uz": "0,001 m³"
+},
 "ee5ac5e3": {
 "en": "C) to 0.01 mm",
 "ru": "C) до 0,01 мм",
 "uz": "C) 0,01 mm gaça"
+},
+"ef4e9e9f": {
+"en": "Eight scenes in textbook order: ruler (zero mark and parallax), thin sheets, curved line (thread), volume of a block, measuring cylinder (meniscus), displacement method, floating object and units (1 m³ = 1000 l). In each scene, take the reading through the magnifier yourself and check your answer.",
+"ru": "Восемь сцен в порядке учебника: линейка (нулевая отметка и параллакс), тонкие листы, кривая линия (нить), объём бруска, мензурка (мениск), способ вытеснения, плавающее тело и единицы (1 м³ = 1000 л). В каждой сцене снимите отсчёт через лупу сами и проверьте ответ.",
+"uz": "Sakkiz sahna darslik ketma-ketligida: çizğiç (nol belgisi va paralaks), yupqa varaqlar, egri çiziq (ip), brusok hajmi, menzurka (menisk), siqib çiqariş usuli, suzuvçi jism va birliklar (1 m³ = 1000 l). Har sahnada körsatişni lupadan özingiz öqing va javobni tekşiring."
 },
 "ef6d6fd2": {
 "en": "Workbook Exercise 1.1. At home: wind a thread 10 times around a pencil and find the pencil’s circumference.",
@@ -1929,6 +2509,11 @@
 "ru": "<span class=\"atag aniq\">точный ответ</span> Укажите и единицу измерения.",
 "uz": "<span class=\"atag aniq\">aniq javob</span> Birlikni ham yozing."
 },
+"f00d91d6": {
+"en": "Fig. 7. One layer of the block holds 8 · 5 = 40 cubic centimetres, and there are 3 layers: 120 cm³.",
+"ru": "Рис. 7. В одном слое бруска 8 · 5 = 40 кубических сантиметров, слоёв 3: 120 см³.",
+"uz": "7-rasm. Brusokning bir qatlamida 8 · 5 = 40 ta kubik santimetr, 3 ta qatlam: 120 cm³."
+},
 "f05e038e": {
 "en": "A) 10 cm³, smallest division 0.2 cm³",
 "ru": "A) на 10 см³, цена деления 0,2 см³",
@@ -1938,6 +2523,16 @@
 "en": "the same",
 "ru": "такой же",
 "uz": "bir xil"
+},
+"f16a01e1": {
+"en": "500 sheets of paper",
+"ru": "500 листов бумаги",
+"uz": "500 varaq qoğoz"
+},
+"f1b55332": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"birlik\" href=\"#model3d\">▶ Try it in the 3D model: scene 8</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"birlik\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 8</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"birlik\" href=\"#model3d\">▶ 3D modelda sinab köring: 8-sahna</a>"
 },
 "f1f323b3": {
 "en": "Correct answer: <b>A</b>. The eye is level with the meniscus and the reading is taken at its bottom.",
@@ -1954,6 +2549,11 @@
 "ru": "Образовательный результат → деятельность → оценивание",
 "uz": "Ta’lim natijasi → faoliyat → baholaş"
 },
+"f28fcac0": {
+"en": "<b>Measuring volume</b><b>Volume</b> — the amount of space an object takes up; SI unit m³<br/><b>Meniscus</b> — the curved top surface of a liquid in a container<br/><b>Displacement method</b> — finding volume from how far the liquid level rises when an object is put in<br/><b>Immersion</b> — putting an object completely under a liquid",
+"ru": "<b>Измерение объёма</b><b>Объём</b> — часть пространства, которую занимает тело; единица СИ — м³<br/><b>Мениск</b> — изогнутая верхняя поверхность жидкости в сосуде<br/><b>Способ вытеснения</b> — нахождение объёма по подъёму уровня жидкости при погружении тела<br/><b>Погружение</b> — полное опускание тела в жидкость",
+"uz": "<b>Hajmni ölçaş</b><b>Hajm</b> — jism egallagan fazo miqdori; SI birligi m³<br/><b>Menisk</b> — idişdagi suyuqlikning egilgan ustki sirti<br/><b>Siqib çiqariş usuli</b> — jism botirilganda suyuqlik sathining kötarilişi böyiça hajmni topiş<br/><b>Botiriş</b> — jismni suyuqlikka töliq tuşiriş"
+},
 "f31eb3c5": {
 "en": "<b>a)</b> How many cm² are there in 1 m²?",
 "ru": "<b>a)</b> Сколько см² в 1 м²?",
@@ -1969,10 +2569,20 @@
 "ru": "<a href=\"#reja\">Пункты плана (3D)</a>",
 "uz": "<a href=\"#reja\">Reja bandlari (3D)</a>"
 },
+"f41e89f9": {
+"en": "Steps: 1) pour enough water into the cylinder to cover the object without overflowing and read \\(V_1\\); 2) tie the object to a thread and lower it slowly until it is fully under water (so nothing splashes out); 3) read the new level \\(V_2\\). The volume of the object is \\(V = V_2 - V_1\\).",
+"ru": "Порядок: 1) наливаем в мензурку столько воды, чтобы тело покрылось, но вода не перелилась, и читаем \\(V_1\\); 2) привязав тело к нити, медленно полностью погружаем его (чтобы не было брызг); 3) читаем новый отсчёт \\(V_2\\). Объём тела: \\(V = V_2 - V_1\\).",
+"uz": "Tartib: 1) menzurkaga jismni yopadigan, lekin toşib ketmaydigan miqdorda suv quyamiz va \\(V_1\\) ni öqiymiz; 2) jismni ipga boğlab, sekin töliq botiramiz (saçratmaslik uçun); 3) yangi körsatiş \\(V_2\\) ni öqiymiz. Jism hajmi: \\(V = V_2 - V_1\\)."
+},
 "f4264d41": {
 "en": "<a class=\"secondary btn\" href=\"mashq-1-1.html\">Exercise 1.1: key terms, formulae, reminders →</a>",
 "ru": "<a class=\"secondary btn\" href=\"mashq-1-1.html\">Упражнение 1.1: ключевые понятия, формулы, памятка →</a>",
 "uz": "<a class=\"secondary btn\" href=\"mashq-1-1.html\">1.1-maşq: tayanç tuşunçalar, formulalar, eslatma →</a>"
+},
+"f52af790": {
+"en": "Keep your eye straight: parallax",
+"ru": "Держите глаз прямо: параллакс",
+"uz": "Közni tik tuting: paralaks"
 },
 "f5dc096f": {
 "en": "<b>Choose the law or formula.</b> V = V₂ − V₁",
@@ -1989,10 +2599,20 @@
 "ru": "Источник: учебник, с. 14; рабочая тетрадь — упражнение 1.1 (с. 8–9). Объяснения написаны нашими словами.",
 "uz": "Manba: darslik 14-bet; maşq kitobi — 1.1-maşq (8–9-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan."
 },
+"f7b904d0": {
+"en": "Fig. 3. The end of a worn ruler lies before the zero mark. Measuring from the end gives a result that is too small.",
+"ru": "Рис. 3. Край старой линейки находится перед нулевой отметкой. Если мерить от края, результат получится меньше.",
+"uz": "3-rasm. Eskirgan çizğiçning çeti nol belgisidan oldinda. Çetidan ölçasak, natija kiçik çiqadi."
+},
 "f7bd1277": {
 "en": "“Measurement uncertainty” section: measure a pencil 5 times",
 "ru": "Раздел «Погрешность измерения»: измерить карандаш 5 раз",
 "uz": "«Ölçaş noaniqligi» bölimi: qalamni 5 marta ölçaş"
+},
+"f7c7f82b": {
+"en": "V₂ = 62 ml",
+"ru": "V₂ = 62 мл",
+"uz": "V₂ = 62 ml"
 },
 "f7dd5c7d": {
 "en": "<b>Calculate and round.</b> Answer: <b>20 cm³</b>",
@@ -2008,6 +2628,11 @@
 "en": "50.0 mm ÷ 500 = 0.1 mm.",
 "ru": "50,0 мм : 500 = 0,1 мм.",
 "uz": "50,0 mm : 500 = 0,1 mm."
+},
+"f8496451": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"egri\" href=\"#model3d\">▶ Try it in the 3D model: scene 3</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"egri\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 3</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"egri\" href=\"#model3d\">▶ 3D modelda sinab köring: 3-sahna</a>"
 },
 "f871a5da": {
 "en": "find the thickness of a very thin object by measuring many of them together.",

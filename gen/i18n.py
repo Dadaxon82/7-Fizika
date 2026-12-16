@@ -23,7 +23,7 @@ META = ("description", "og:title", "og:description")
 # ovoz o'qimaydigan joylar (navigatsiya, tugmalar, yorliqlar, mundarija…)
 NOVOICE = ("header", "footer", "nav", "button", "summary", ".crumbs", ".chips", ".toc", ".pager", ".mh", ".step-nav", ".steps7",
            ".v3", ".ans-row", ".lab-modes", ".mfilter", ".mcount", ".eyebrow", ".hero-tools", ".m3d-bar", ".rid", ".badge", ".skip-link",
-           ".prompt-box", ".novoice", "label.lbl", ".tw.lt", "select", ".quiz .actions", ".quiz-result", "a.btn")
+           ".prompt-box", ".novoice", "label.lbl", ".tw.lt", "select", "svg", ".quiz .actions", ".quiz-result", "a.btn")
 
 
 def fnv(s):
@@ -131,6 +131,11 @@ class Page:
                 continue
             if c.name == "pre" and c.find_parent(class_="prompt-box") is not None:  # nusxalanadigan SI so‘rovi ham tarjima qilinadi
                 c["data-i"] = self._add(inner(c))
+                continue
+            if c.name == "svg":  # rasm yorliqlari ham tarjima qilinadi
+                for tx in c.find_all("text"):
+                    if has_words(tx.get_text()):
+                        tx["data-i"] = self._add(inner(tx))
                 continue
             if c.name in SKIP:
                 continue

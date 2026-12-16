@@ -1,10 +1,10 @@
 {
 "pages": {
 "mavzu-1-1.html": {
-"n": 495,
-"ru": 495,
-"en": 495,
-"voice": 366
+"n": 625,
+"ru": 625,
+"en": 625,
+"voice": 432
 },
 "mavzu-1-2.html": {
 "n": 515,
@@ -187,10 +187,10 @@
 "voice": 499
 },
 "mashq-1-1.html": {
-"n": 161,
-"ru": 133,
-"en": 133,
-"voice": 105
+"n": 163,
+"ru": 135,
+"en": 135,
+"voice": 107
 },
 "mashq-1-2.html": {
 "n": 163,
@@ -373,10 +373,10 @@
 "voice": 44
 },
 "glossariy.html": {
-"n": 173,
+"n": 175,
 "ru": 47,
 "en": 47,
-"voice": 145
+"voice": 147
 },
 "formulalar.html": {
 "n": 144,
@@ -385,10 +385,10 @@
 "voice": 108
 },
 "indeks.html": {
-"n": 173,
+"n": 175,
 "ru": 47,
 "en": 47,
-"voice": 170
+"voice": 172
 },
 "minnatdorlik.html": {
 "n": 38,

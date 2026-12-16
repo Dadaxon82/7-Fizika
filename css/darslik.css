@@ -333,3 +333,12 @@ body.has-player .footer { padding-bottom:6rem; }
 @media (max-width:560px){ .f7-player { gap:.2rem; padding:.35rem .4rem; max-width:calc(100vw - 16px); } .f7-player button { width:40px; height:40px; } .f7-player button.main { width:46px; height:46px; } }
 @media (prefers-reduced-motion: reduce){ .voice-btn.on { animation:none; } .reading { transition:none; } }
 h1, h2, h3, .doc p, .doc li, .t td, .t th { overflow-wrap:break-word; hyphens:auto; }
+/* 1.1 nazariyasi: o‘zimiz chizgan rasmlar va 3D havolalari */
+.fig { margin:1rem 0; padding:.7rem .7rem .55rem; border:1px solid var(--line); border-radius:14px; background:#0a1427; }
+.fig svg { display:block; width:100%; height:auto; max-height:320px; }
+.fig svg text { fill:#dbe7f7; font:500 13px Inter,Arial,sans-serif; } .fig svg text.b { font-weight:700; font-size:14px; } .fig svg text.sm { font-size:12px; }
+.fig svg text.rn { fill:#1c1c22; font-size:11px; font-weight:600; }
+.fig figcaption { margin-top:.45rem; color:var(--muted); font-size:.84rem; }
+.m3d-go { margin:.4rem 0 1rem; } .m3d-go a.btn { font-size:.85rem; padding:.45rem .8rem; }
+table.birlik { max-width:560px; }
+[data-theme="light"] .fig { background:#f8fafc; } [data-theme="light"] .fig svg text { fill:#0f172a; } [data-theme="light"] .fig svg text.rn { fill:#1c1c22; }

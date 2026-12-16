@@ -1,9 +1,10 @@
 /* «Interaktiv model: uzunlik va hajmni o‘lchash (3D)» — 1.1-mavzu.
-   Yetti sahna bitta 3D olamda (1 birlik = 1 cm):
+   Sakkiz sahna bitta 3D olamda (1 birlik = 1 cm):
    1 chizg‘ich (nol belgisi, paralaks) · 2 yupqa varaqlar (500 varaq) · 3 egri chiziq (ip bilan) · 4 brusok hajmi V = abc ·
-   5 menzurka (menisk, bo‘lim qiymati) · 6 siqib chiqarish usuli (tosh) · 7 suzuvchi jism (cho‘ktirgich bilan).
+   5 menzurka (menisk, bo‘lim qiymati) · 6 siqib chiqarish usuli (tosh) · 7 suzuvchi jism (cho‘ktirgich bilan) ·
+   8 birliklar (1 m³ ni 1000 ta litr kub bilan to‘ldirish, birlik o‘tkazish).
    O‘lchash haqiqiy geometriyadan: ko‘rsatish lupa (ikkinchi kamera, ko‘z holatidan) orqali o‘qiladi, javob tekshiriladi.
-   Ota sahifadan postMessage: {m3d:'tour'} — ovozli namoyish, {m3d:'stop'} — to‘xtatish. */
+   Ota sahifadan postMessage: {m3d:'tour'} — ovozli namoyish, {m3d:'stop'} — to‘xtatish, {m3d:'scene', s:'menzurka'} — sahnani ochish. */
 (() => {
   'use strict';
   const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
@@ -15,8 +16,8 @@
   const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const rnd = (a, b, st) => { const v = a + Math.random() * (b - a); return st ? Math.round(v / st) * st : v; };
 
-  const SCN = ['chizgich', 'varaq', 'egri', 'brusok', 'menzurka', 'siqib', 'suzuvchi'];
-  const NAMES = ['1 · Chizg‘ich', '2 · Yupqa varaqlar', '3 · Egri chiziq', '4 · Brusok hajmi', '5 · Menzurka', '6 · Siqib chiqarish', '7 · Suzuvchi jism'];
+  const SCN = ['chizgich', 'varaq', 'egri', 'brusok', 'menzurka', 'siqib', 'suzuvchi', 'birlik'];
+  const NAMES = ['1 · Chizg‘ich', '2 · Yupqa varaqlar', '3 · Egri chiziq', '4 · Brusok hajmi', '5 · Menzurka', '6 · Siqib chiqarish', '7 · Suzuvchi jism', '8 · Birliklar'];
   const P = { slow: 1 };
   const S1 = { L: 12.7, eye: 0, edge: false };
   const S2 = { N: 500, t: .1 };
@@ -25,7 +26,8 @@
   const S5 = { cap: 100, V: 63.4, eye: 0 };
   const S6 = { V1: 50, Vs: 12, d: 0, run: false, dir: 1 };
   const S7 = { V1: 45, hw: 3.5, ph: 0, from: 0, u: 1, rd: [null, null, null, null] };
-  const OBJ = { S1, S2, S3, S4, S5, S6, S7 };
+  const S8 = { u: 0, run: false, foc: 0, task: 0, X: 2.5 };
+  const OBJ = { S1, S2, S3, S4, S5, S6, S7, S8 };
   let SCENE = 0, paused = false, READY = false;
 
   // ---------------- three.js ----------------
@@ -57,7 +59,7 @@
     const fl = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), std(0x0b1426, { roughness: 1 })); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; scene.add(fl);
     const g1 = new THREE.GridHelper(400, 80, 0x22365a, 0x16243f); g1.position.y = .01; scene.add(g1);
     G.forEach(g => scene.add(g));
-    build1(); build2(); build3(); build4(); build5(); build6(); build7();
+    build1(); build2(); build3(); build4(); build5(); build6(); build7(); build8();
     resize(); new ResizeObserver(resize).observe(stage);
     bindOrbit();
   }
@@ -89,7 +91,7 @@
     el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
     el.addEventListener('wheel', e => { e.preventDefault(); zoom(e.deltaY > 0 ? 1.1 : 1 / 1.1); }, { passive: false });
   }
-  function zoom(k) { fly = null; CAM.r = clamp(CAM.r * k, 3, 200); }
+  function zoom(k) { fly = null; CAM.r = clamp(CAM.r * k, 3, SCENE === 7 ? 420 : 200); }
   function camUpdate() {
     if (fly) {
       const u = clamp((performance.now() / 1000 - fly.t0) / 1.3, 0, 1), e = u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
@@ -101,7 +103,7 @@
     camera.lookAt(CAM.t);
   }
   const FR = [[V3(13, 0, 1), 30, .05, .95], [V3(8, 3, -6), 52, .55, 1.12], [V3(10, 0, 0), 34, .05, .82], [V3(5, 2, -2), 30, .7, 1.05],
-    [V3(0, 9, 0), 32, .2, 1.32], [V3(0, 9, 0), 32, .2, 1.32], [V3(0, 9, 0), 32, .2, 1.32]];
+    [V3(0, 9, 0), 32, .2, 1.32], [V3(0, 9, 0), 32, .2, 1.32], [V3(0, 9, 0), 32, .2, 1.32], [V3(62, 38, -45), 250, .7, 1.12]];
   function frame(i) {
     const [t, r, th, ph] = FR[i], k = innerWidth < 760 ? 1.3 : 1;
     let tth = th; while (tth - CAM.th > Math.PI) tth -= 2 * Math.PI; while (CAM.th - tth > Math.PI) tth += 2 * Math.PI;
@@ -354,6 +356,43 @@
     if (S7.u >= 1) S7.rd[S7.ph] = J7.read;
   }
 
+  // ---------------- 8-sahna: birliklar (1 m³ = 1000 l) ----------------
+  // kub burchagi koordinata boshida: x 0…100, y 0…100, z −100…0 (1 birlik = 1 cm)
+  const J8 = {};
+  function build8() {
+    const g = G[7];
+    const box = new THREE.BoxGeometry(100, 100, 100); box.translate(50, 50, -50);
+    g.add(new THREE.Mesh(box, new THREE.MeshStandardMaterial({ color: 0x9fd4ff, transparent: true, opacity: .07, depthWrite: false, side: THREE.DoubleSide })));
+    g.add(new THREE.LineSegments(new THREE.EdgesGeometry(box), new THREE.LineBasicMaterial({ color: 0x5fe8ff })));
+    const cg = new THREE.BoxGeometry(9.4, 9.4, 9.4);
+    J8.L = new THREE.InstancedMesh(cg, new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: .25, metalness: .05, transparent: true, opacity: .82 }), 1000);
+    const m = new THREE.Matrix4();
+    for (let i = 0; i < 1000; i++) { m.makeTranslation(5 + (i % 10) * 10, 5 + Math.floor(i / 100) * 10, -5 - (Math.floor(i / 10) % 10) * 10); J8.L.setMatrixAt(i, m); }
+    J8.L.count = 0; g.add(J8.L);
+    // 1 m li chizg‘ich old qirra bo‘ylab
+    const r = makeRuler(100, { w: 4, th: .8 }); r.position.set(0, .8, 6); g.add(r);
+    // 1 litrli sut paketi (7 × 7 × 20,4 cm ≈ 1000 cm³) va 1 cm³ qand
+    const cv = document.createElement('canvas'); cv.width = 128; cv.height = 360; const x = cv.getContext('2d');
+    x.fillStyle = '#f8fafc'; x.fillRect(0, 0, 128, 360); x.fillStyle = '#2563eb'; x.fillRect(0, 200, 128, 160);
+    x.fillStyle = '#fff'; x.font = '700 54px Inter, Arial'; x.textAlign = 'center'; x.fillText('1 l', 64, 290);
+    const pk = cast(new THREE.Mesh(new THREE.BoxGeometry(7, 20.4, 7), new THREE.MeshStandardMaterial({ map: new THREE.CanvasTexture(cv), roughness: .5 })));
+    pk.position.set(118, 10.2, 2); g.add(pk);
+    const qd = cast(new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), std(0xffffff, { roughness: .9 }))); qd.position.set(132, .5, 4); g.add(qd);
+  }
+  const FOC8 = [[V3(62, 38, -45), 250, .7, 1.12], [V3(118, 10, 2), 48, .5, 1.15], [V3(132, .5, 4), 7, .45, 1.05]];
+  function upd8() { J8.L.count = Math.min(1000, Math.floor(1000 * S8.u * S8.u)); J8.L.instanceMatrix.needsUpdate = true; }
+  // birlik o‘tkazish topshiriqlari: [savol, javob, birlik, qoida]
+  const TASK8 = [
+    X => [`${fx(X)} l necha cm³?`, X * 1000, 'cm³', '1 l = 1 dm³ = 1000 cm³: litrni 1000 ga ko‘paytiring.', [.2, 3, .1]],
+    X => [`${f(X, 0)} ml necha litr?`, X / 1000, 'l', '1 l = 1000 ml: millilitrni 1000 ga bo‘ling.', [50, 950, 50]],
+    X => [`${fx(X)} m³ necha litr?`, X * 1000, 'l', '1 m³ = 1000 dm³ = 1000 l.', [.2, 5, .1]],
+    X => [`${f(X, 0)} mm necha santimetr?`, X / 10, 'cm', '1 cm = 10 mm: millimetrni 10 ga bo‘ling.', [5, 95, 1]],
+    X => [`${fx(X)} km necha metr?`, X * 1000, 'm', '1 km = 1000 m.', [.5, 9.5, .5]],
+    X => [`${f(X, 0)} cm necha metr?`, X / 100, 'm', '1 m = 100 cm: santimetrni 100 ga bo‘ling.', [5, 250, 5]]];
+  const T8 = () => TASK8[S8.task](S8.X);
+  function fx(X) { return f(X, Math.abs(X - Math.round(X)) < 1e-9 ? 0 : 1); }
+  function new8() { S8.task = (S8.task + 1 + Math.floor(Math.random() * (TASK8.length - 1))) % TASK8.length; const [a, b, st] = TASK8[S8.task](1)[4]; S8.X = rnd(a, b, st); }
+
   // ---------------- lupa (ko‘z holatidan ko‘rinish) ----------------
   function lupaPose() {
     if (SCENE === 0) { const t = V3(r1(), .6, -.1), a = S1.eye * Math.PI / 180; return { t, p: V3(t.x + 7 * Math.sin(a), t.y + 7 * Math.cos(a), t.z + .6), up: V3(0, 0, -1), name: 'Lupa · ko‘z uchi ustida' }; }
@@ -375,6 +414,7 @@
       case 3: return { q: 'Brusok hajmi V necha cm³?', u: 'cm³', v: S4.a * S4.b * S4.c, tol: Math.max(.05, S4.a * S4.b * S4.c * .005), d: 1, hint: 'V = a · b · c. Uchala o‘lchamni ko‘paytiring.' };
       case 4: return { q: 'Menzurkadagi suv hajmi necha ml?', u: 'ml', v: S5.V, tol: J5.c.div * .75, d: J5.c.div < 1 ? 1 : 0, hint: `Bo‘lim qiymati = ${f(J5.c.div, J5.c.div < 1 ? 1 : 0)} ml. Ko‘zni menisk sathiga keltiring (ko‘z balandligi 0) va meniskning pastki qismi bo‘yicha o‘qing.` };
       case 5: return S6.d < .999 ? { q: 'Avval «Toshni botirish» tugmasini bosing.', u: 'ml', v: S6.Vs, tol: 1, d: 0, lock: true, hint: 'Tosh botishidan oldingi va keyingi ko‘rsatishni yozib oling.' } : { q: 'Tosh hajmi necha cm³?', u: 'cm³', v: J6.read - S6.V1, tol: 1, d: 0, hint: `V = V₂ − V₁. Boshlang‘ich ko‘rsatish V₁ = ${f(S6.V1, 0)} ml edi; lupadan V₂ ni o‘qing (1 ml = 1 cm³).` };
+      case 7: { const [q, v, u, h] = T8(); return { q, u, v, tol: Math.abs(v) * 1e-6 + 1e-9, d: 3, hint: h }; }
       default: return S7.ph < 3 || S7.u < 1 ? { q: 'Barcha bosqichlarni o‘ting (4-bosqichgacha).', u: 'cm³', v: Vwd(), tol: 1, d: 0, lock: true, hint: 'Har bosqichda menzurka ko‘rsatishini yozib oling.' } : { q: 'Yog‘och bo‘lagining hajmi necha cm³?', u: 'cm³', v: S7.rd[3] - S7.rd[2], tol: 1.5, d: 0, hint: 'V = V₃ − V₂: cho‘ktirgich bilan birga botgandagi ko‘rsatishdan faqat cho‘ktirgich botgandagisini ayiring.' };
     }
   }
@@ -394,6 +434,7 @@
       case 3: { const V = S4.a * S4.b * S4.c; return `${f(V, 1)} cm³ = ${f(V, 1)} ml = ${f(V / 1000, 4)} l = ${f(V / 1e6, 6)} m³.`; }
       case 4: return `Menzurka ko‘rsatishi ${f(S5.V, 2)} ml; bo‘lim qiymati ${f(J5.c.div, 1)} ml bo‘lgani uchun javob shu aniqlikda yoziladi.`;
       case 5: return `Tosh hajmi (aniq): ${f(S6.Vs, 1)} cm³.`;
+      case 7: return T8()[3];
       default: return `Yog‘och hajmi (aniq): ${f(Vwd(), 1)} cm³. Suzib turganda u faqat ${f(J7.rho * Vwd(), 1)} cm³ suvni siqib chiqaradi — shuning uchun cho‘ktirgich kerak.`;
     }
   }
@@ -439,13 +480,18 @@
       <div class="fml">${AL(`V<sub>jism</sub> = V₂ − V₁`)}</div>
       <div class="card"><h4>${AL(`Tajriba`)}</h4>${slider('s6v', 'Boshlang‘ich suv V₁', 30, 60, 1, 'S6', 'V1', 'ml')}
       <button class="go" type="button" data-go>${AL(S6.d > .5 ? '↑ Toshni chiqarish' : '▼ Toshni botirish')}</button><button class="go sec" type="button" data-new>${AL('⟳ Boshqa tosh')}</button>${slowSeg()}</div>`;
+    else if (SCENE === 7) h = `<div class="kicker">${AL(`8-sahna · birliklar`)}</div><h2>${AL(`1 m³ da necha litr?`)}</h2>
+      <p>${AL(`Shaffof kubning qirrasi 1 m = 10 dm. Uni 1 litrli (1 dm³) kublar bilan to‘ldiramiz: bir qatlamda 10 · 10 = 100 ta, qatlamlar 10 ta — jami 1000 ta. Yonida 1 litrli sut paketi va 1 cm³ li qand bor: qand paketga 1000 marta sig‘adi.`)}</p>
+      <div class="fml">${AL(`1 m³ = 1000 l · 1 l = 1000 cm³`)}</div>
+      <div class="card"><h4>${AL(`Kamera`)}</h4><div class="seg">${['1 m³', '1 l', '1 cm³'].map((t, i) => `<button type="button" class="btn${S8.foc === i ? ' on' : ''}" data-foc="${i}">${AL(t)}</button>`).join('')}</div>
+      <button class="go" type="button" data-go>${AL(S8.u >= 1 ? '↺ Kubni bo‘shatish' : S8.run ? '⏸ To‘xtatish' : '▶ 1 m³ ni litr kublar bilan to‘ldirish')}</button><button class="go sec" type="button" data-new>${AL('⟳ Boshqa topshiriq')}</button>${slowSeg()}</div>`;
     else h = `<div class="kicker">${AL(`7-sahna · suvda suzuvchi jism`)}</div><h2>${AL(`Cho‘ktirgich bilan o‘lchash`)}</h2>
       <p>${AL(`Yog‘och suvda suzadi va to‘liq botmaydi — siqib chiqargan suv uning hajmidan kam. Shuning uchun uni og‘ir <b>cho‘ktirgich</b> (po‘lat brusok) bilan birga botiramiz va cho‘ktirgichning o‘z hajmini ayiramiz.`)}</p>
       <div class="fml">${AL(`V<sub>yog‘och</sub> = V₃ − V₂`)}</div>
       <div class="card"><h4>${AL(`Bosqichlar`)}</h4>${slider('s7v', 'Boshlang‘ich suv V₁', 40, 60, 1, 'S7', 'V1', 'ml')}${slider('s7h', 'Yog‘och balandligi', 2, 4.5, .1, 'S7', 'hw', 'cm')}
       <table class="u" style="margin-top:8px">${['1) faqat suv: V₁', '2) yog‘och suzib turibdi', '3) po‘lat botgan: V₂', '4) po‘lat + yog‘och: V₃'].map((t, i) => `<tr${S7.ph === i ? ' style="color:#f5c45e"' : ''}><td>${AL(t)}</td><td>${S7.rd[i] == null ? '—' : f(Math.round(S7.rd[i]), 0) + ' ' + AL('ml')}</td></tr>`).join('')}</table>
       <button class="go" type="button" data-go>${AL(S7.ph < 3 ? '▶ Keyingi bosqich' : '↺ Boshidan')}</button>${slowSeg()}</div>`;
-    el.innerHTML = h + askCard() + UNITS() + `<p class="note">${AL(`Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–7 sahna, Probel — boshlash, R — qaytadan, F — to‘liq ekran.`)}</p>`;
+    el.innerHTML = h + askCard() + UNITS() + `<p class="note">${AL(`Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–8 sahna, Probel — boshlash, R — qaytadan, F — to‘liq ekran.`)}</p>`;
     $$('input[type=range]', el).forEach(e => e.oninput = () => {
       const v = +e.value; OBJ[e.dataset.o][e.dataset.k] = v; $('#' + e.id + 'V').textContent = f(v, dec(+e.step)) + (e.dataset.u ? ' ' + AL(e.dataset.u) : '');
       onParam(e.dataset.o, e.dataset.k);
@@ -453,6 +499,7 @@
     $$('[data-slow]', el).forEach(b => b.onclick = () => { P.slow = +b.dataset.slow; renderPanel(); });
     $$('[data-edge]', el).forEach(b => b.onclick = () => { S1.edge = b.dataset.edge === 'true'; upd1(); renderPanel(); });
     $$('[data-cap]', el).forEach(b => b.onclick = () => { S5.cap = +b.dataset.cap; set5cap(); renderPanel(); });
+    $$('[data-foc]', el).forEach(b => b.onclick = () => { S8.foc = +b.dataset.foc; focus8(); renderPanel(); });
     const g = $('[data-go]', el); if (g) g.onclick = go;
     const n = $('[data-new]', el); if (n) n.onclick = () => { renew(); renderPanel(); };
     const ag = $('#ansGo'); if (ag) { ag.onclick = check; $('#ansIn').onkeydown = e => { if (e.key === 'Enter') check(); }; }
@@ -468,11 +515,14 @@
     else if (SCENE === 1) { S2.t = rnd(.07, .13, .001); upd2(); }
     else if (SCENE === 4) { S5.V = rnd(S5.cap * .15, S5.cap * .92); upd5(); }
     else if (SCENE === 5) { S6.Vs = rnd(5, 15, .1); S6.d = 0; S6.run = false; upd6(); }
+    else if (SCENE === 7) new8();
   }
+  function focus8() { const [t, r, th, ph] = FOC8[S8.foc]; fly = { t0: performance.now() / 1000, ft: CAM.t.clone(), tt: t, fr: CAM.r, tr: r * (innerWidth < 760 ? 1.3 : 1), fth: CAM.th, tth: th, fph: CAM.ph, tph: ph }; }
   function go() {
     paused = false;
     if (SCENE === 2) { S3.dir = S3.u > .5 ? -1 : 1; S3.run = true; }
     else if (SCENE === 5) { S6.dir = S6.d > .5 ? -1 : 1; S6.run = true; }
+    else if (SCENE === 7) { if (S8.u >= 1) { S8.u = 0; S8.run = false; upd8(); } else S8.run = !S8.run; }
     else if (SCENE === 6) { const nx = S7.ph < 3 ? S7.ph + 1 : 0; if (nx === 0) S7.rd = [null, null, null, null]; S7.from = S7.ph; S7.ph = nx; S7.u = 0; }
     renderPanel();
   }
@@ -480,6 +530,7 @@
     if (SCENE === 2) { S3.u = 0; S3.run = false; upd3(); }
     else if (SCENE === 5) { S6.d = 0; S6.run = false; upd6(); }
     else if (SCENE === 6) { S7.ph = 0; S7.from = 0; S7.u = 1; S7.rd = [null, null, null, null]; upd7(); }
+    else if (SCENE === 7) { S8.u = 0; S8.run = false; upd8(); }
     renderPanel();
   }
 
@@ -488,6 +539,7 @@
     if (paused) return; const k = dt * P.slow;
     if (SCENE === 2 && S3.run) { S3.u = clamp(S3.u + S3.dir * k / 2.4, 0, 1); upd3(); if (S3.u <= 0 || S3.u >= 1) { S3.run = false; renderPanel(); } }
     if (SCENE === 5 && S6.run) { S6.d = clamp(S6.d + S6.dir * k / 3, 0, 1); upd6(); if (S6.d <= 0 || S6.d >= 1) { S6.run = false; renderPanel(); } }
+    if (SCENE === 7 && S8.run) { S8.u = clamp(S8.u + k / 9, 0, 1); upd8(); if (S8.u >= 1) { S8.run = false; renderPanel(); } }
     if (SCENE === 6 && S7.u < 1) { S7.u = clamp(S7.u + k / 1.8, 0, 1); upd7(); if (S7.u >= 1) renderPanel(); }
   }
   function draw() {
@@ -512,11 +564,16 @@
     } else if (SCENE === 5) {
       label('f_s', 'tosh', w, J6.stone.position.clone().add(V3(1.8, 0, 0)));
       hud(`<div class="k">Siqib chiqarish usuli</div>V₁ = <b>${f(S6.V1, 0)} ml</b> · hozirgi ko‘rsatish V = <b>?</b> (lupadan) · botgan qismi: <b>${f(J6.sub / S6.Vs * 100, 0)} %</b>`);
+    } else if (SCENE === 7) {
+      const n = J8.L.count;
+      label('h_m', '1 m³', c, V3(50, 106, -50)); label('h_l', '1 l = 1 dm³', y, V3(118, 24, 2)); label('h_c', '1 cm³ = 1 ml', w, V3(132, 2.4, 4)); label('h_r', '1 m = 100 cm', w, V3(50, 3, 10));
+      hud(`<div class="k">Hajm birliklari · 1 m³ = 1000 l</div>Kubga joylandi: <b>${n}</b> ta litr kub = <b>${n}</b> l = <b>${f(n / 1000, 3)}</b> m³<br>Qatlamlar: <b>${Math.floor(n / 100)}</b> ta to‘liq (har birida 100 l)`);
     } else {
       label('g_s', 'po‘lat', w, J7.steel.position.clone().add(V3(1.7, 0, 0))); label('g_w', 'yog‘och', y, J7.wood.position.clone().add(V3(1.9, 0, 0)));
       hud(`<div class="k">Suzuvchi jism · cho‘ktirgich bilan</div>${['Menzurkada faqat suv.', 'Yog‘och suzmoqda: uning faqat bir qismi botgan!', 'Faqat po‘lat cho‘ktirgich botgan.', 'Po‘lat va yog‘och birga to‘liq botgan.'][S7.ph]} Ko‘rsatish (1 ml gacha): <b>${f(J7.read, 0)} ml</b>`);
     }
   }
+  const FOGF = () => SCENE === 7 ? 1400 : 520;
   function render() {
     const W = stage.clientWidth, H = stage.clientHeight;
     renderer.setScissorTest(false); renderer.setViewport(0, 0, W, H); renderer.clear(); renderer.render(scene, camera);
@@ -527,7 +584,7 @@
     lupaCam.aspect = w / h; lupaCam.up.copy(lp.up); lupaCam.position.copy(lp.p); lupaCam.lookAt(lp.t); lupaCam.updateProjectionMatrix();
     STARS.visible = false; scene.fog.far = 1e5;
     renderer.setScissorTest(true); renderer.setScissor(x, y, w, h); renderer.setViewport(x, y, w, h); renderer.clear(); renderer.render(scene, lupaCam);
-    renderer.setScissorTest(false); STARS.visible = true; scene.fog.far = 520;
+    renderer.setScissorTest(false); STARS.visible = true; scene.fog.far = FOGF();
   }
   let last = 0;
   function animate() {
@@ -536,11 +593,11 @@
   }
 
   // ---------------- boshqaruv ----------------
-  const PRE = ['a_', 'b_', 'c_', 'd_', 'e_', 'f_', 'g_'];
+  const PRE = ['a_', 'b_', 'c_', 'd_', 'e_', 'f_', 'g_', 'h_'];
   function setScene(i) {
     SCENE = i; G.forEach((g, k) => g.visible = k === i); hideLabels(PRE[i]);
     $$('#scenes .btn').forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', k === i); });
-    frame(i); paused = false; renderPanel();
+    scene.fog.near = i === 7 ? 420 : 120; scene.fog.far = FOGF(); frame(i); paused = false; renderPanel();
   }
   function toggleFull() { const d = document; if (d.fullscreenElement) d.exitFullscreen && d.exitFullscreen(); else (d.documentElement.requestFullscreen || d.documentElement.webkitRequestFullscreen || (() => { })).call(d.documentElement); }
   function bindUI() {
@@ -551,8 +608,8 @@
     addEventListener('keydown', e => {
       if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.nodeName) && e.target.type !== 'range') return;
       const k = e.key;
-      if (k >= '1' && k <= '7') setScene(+k - 1); else if (k === 'f' || k === 'F') toggleFull(); else if (k === 'r' || k === 'R') reset();
-      else if (k === ' ' && e.target.nodeName !== 'BUTTON') { e.preventDefault(); if ([2, 5, 6].includes(SCENE)) { if (S3.run || S6.run || (SCENE === 6 && S7.u < 1)) paused = !paused; else go(); } }
+      if (k >= '1' && k <= '8') setScene(+k - 1); else if (k === 'f' || k === 'F') toggleFull(); else if (k === 'r' || k === 'R') reset();
+      else if (k === ' ' && e.target.nodeName !== 'BUTTON') { e.preventDefault(); if ([2, 5, 6, 7].includes(SCENE)) { if (S3.run || S6.run || (SCENE === 6 && S7.u < 1)) paused = !paused; else go(); } }
     });
   }
 
@@ -572,12 +629,14 @@
   const TOUR = [
     [0, () => { S1.edge = false; S1.eye = 0; S1.L = 12.7; upd1(); }, 'Chizg‘ich bilan uzunlikni o‘lchaymiz. Qalam boshi nol belgisiga qo‘yilgan, ko‘z shkalaga tik qaraydi. Lupada uchining qarshisida 12 santimetr va 7 millimetr: 12,7 santimetr.'],
     [0, () => { S1.eye = 35; }, 'Endi ko‘zni qiya tuting. Lupadagi ko‘rsatish siljiydi — bu paralaks xatosi. Shuning uchun shkalaga doim tik qaraymiz.'],
+    [0, () => { S1.eye = 0; S1.edge = true; upd1(); }, 'Endi qalamni chizg‘ich chetidan qo‘ydik. Chet nol belgisidan oldinda, shuning uchun natija haqiqiydan kichik chiqadi. Jism boshi doim nol belgisiga qo‘yiladi.'],
     [1, () => { S2.N = 500; S2.t = .1; upd2(); }, 'Bitta varaq juda yupqa. 500 varaqni birga o‘lchaymiz: 5 santimetr, ya’ni 50 millimetr. 50 ni 500 ga bo‘lsak, bitta varaq 0,1 millimetr chiqadi.'],
     [2, () => { S3.u = 0; upd3(); go(); }, 'Egri chiziq uzunligini ip bilan o‘lchaymiz: ipni chiziq bo‘ylab yotqizib, so‘ng to‘g‘rilab chizg‘ichga qo‘yamiz.'],
     [3, () => { }, 'Brusokning hajmi uning uzunligi, eni va balandligi ko‘paytmasiga teng: V teng a ko‘paytirilgan b ko‘paytirilgan c.'],
     [4, () => { S5.eye = 0; }, 'Menzurkada suv sirti botiq — bu menisk. Ko‘zni menisk sathiga keltirib, uning pastki qismi bo‘yicha o‘qiymiz.'],
     [5, () => { S6.d = 0; upd6(); go(); }, 'Noto‘g‘ri shakldagi toshni suvga botiramiz. Sath ko‘tariladi. Tosh hajmi keyingi va boshlang‘ich ko‘rsatishlar ayirmasiga teng.'],
-    [6, () => { reset(); go(); }, 'Yog‘och suvda suzadi, shuning uchun uni po‘lat cho‘ktirgich bilan birga botiramiz va cho‘ktirgichning hajmini ayiramiz.']
+    [6, () => { reset(); go(); }, 'Yog‘och suvda suzadi, shuning uchun uni po‘lat cho‘ktirgich bilan birga botiramiz va cho‘ktirgichning hajmini ayiramiz.'],
+    [7, () => { S8.u = 0; S8.run = true; upd8(); }, 'Bir kubik metrni bir litrli kublar bilan to‘ldiramiz. Bir qatlamda yuzta kub, qatlamlar o‘nta: jami ming litr. Demak, bir kubik metr ming litrga, bir litr esa ming kubik santimetrga teng.']
   ];
   async function tour() {
     const id = ++tourId;
@@ -599,12 +658,13 @@
     if (e.source !== window.parent || (location.origin !== 'null' && e.origin !== location.origin)) return;
     const d = e.data; if (!d || typeof d !== 'object') return;
     if (d.m3d === 'tour' && READY) tour(); else if (d.m3d === 'stop') stopTour();
+    else if (d.m3d === 'scene' && READY && SCN.includes(d.s)) { stopTour(); setScene(SCN.indexOf(d.s)); }
   });
 
   function init() {
     try {
       if (!window.THREE) throw new Error('three.js yuklanmadi');
-      initThree(); bindUI(); upd1(); upd2(); upd3geom(); upd4(); upd5(); upd6(); upd7();
+      initThree(); bindUI(); upd1(); upd2(); upd3geom(); upd4(); upd5(); upd6(); upd7(); upd8();
       const want = SCN.indexOf(decodeURIComponent((location.hash || '').slice(1)));
       const i = want >= 0 ? want : 0, [t, r, th, ph] = FR[i];
       CAM.t.copy(t); CAM.r = r * 1.8; CAM.th = th - .8; CAM.ph = .7; setScene(i);
@@ -613,6 +673,7 @@
     }
     $('#loader').style.opacity = 0; setTimeout(() => { const l = $('#loader'); if (l) l.remove(); }, 900);
     last = performance.now() / 1000; animate(); READY = true;
+    addEventListener('hashchange', () => { const i = SCN.indexOf(decodeURIComponent(location.hash.slice(1))); if (i >= 0) setScene(i); });
     if (window.parent !== window) try { window.parent.postMessage({ m3d: 'ready' }, location.origin === 'null' ? '*' : location.origin); } catch (e) { }
   }
   (window.F7I ? F7I.ready : Promise.resolve()).then(init);
