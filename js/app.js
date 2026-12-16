@@ -8,7 +8,405 @@
   const AL = window.YAF_ALIF || { A: s => s, toOld: s => s, toNew: s => s };
   const A = AL.A;
   const html = document.documentElement;
-  const LANG = html.dataset.tl || 'uz';
+  let LANG = html.dataset.tl || 'uz';
+  try { LANG = localStorage.getItem('fizika7-lang') || LANG; } catch {}
+  if (!['uz','ru','en'].includes(LANG)) LANG = 'uz';
+  const queryLang = new URLSearchParams(location.search).get('lang');
+  if (['uz','ru','en'].includes(queryLang)) LANG = queryLang;
+  html.lang = LANG === 'uz' ? 'uz-Latn' : LANG;
+  html.classList.toggle('alif-old', LANG !== 'uz');
+  html.dataset.tl = LANG;
+  // Shared by all generated pages, including old bookmarks.
+  const tr = (uz, en, ru) => LANG === 'ru' ? ru : LANG === 'en' ? en : A(uz);
+  const protect = el => { el.translate = false; el.classList.add('notranslate'); el.lang = LANG; };
+  const put = (el, value) => {
+    if (!el) return;
+    el.textContent = value;
+    protect(el);
+  };
+  const titles = {
+  "1.1": [
+    "Measuring length and volume",
+    "Измерение длины и объёма",
+    "Uzunlik va hajmni o‘lchash"
+  ],
+  "1.2": [
+    "Density",
+    "Плотность",
+    "Zichlik",
+    [
+      "Divide mass by volume. A block of 60 grams occupying 20 cubic centimetres has a density of 3 grams per cubic centimetre.",
+      "Разделите массу на объём. Брусок массой 60 граммов и объёмом 20 кубических сантиметров имеет плотность 3 грамма на кубический сантиметр."
+    ]
+  ],
+  "1.3": [
+    "Measuring time",
+    "Измерение времени",
+    "Vaqtni o‘lchash",
+    [
+      "Time 20 complete swings of a pendulum. Divide the elapsed time by 20 to find the period.",
+      "Измерьте время 20 полных колебаний маятника. Разделите его на 20, чтобы найти период."
+    ]
+  ],
+  "2.1": [
+    "Speed",
+    "Скорость",
+    "Tezlik",
+    [
+      "Divide total distance by total time, including stops, to find average speed.",
+      "Чтобы найти среднюю скорость, разделите весь путь на всё время, включая остановки."
+    ]
+  ],
+  "2.2": [
+    "Distance–time graphs",
+    "Графики зависимости пути от времени",
+    "Masofa-vaqt grafiklari",
+    [
+      "A steeper distance–time graph means greater speed. A horizontal segment shows a stop.",
+      "Чем круче график пути от времени, тем больше скорость. Горизонтальный участок означает остановку."
+    ]
+  ],
+  "2.3": [
+    "Understanding acceleration",
+    "Что такое ускорение",
+    "Tezlanishni tushunish",
+    [
+      "Acceleration describes how velocity changes with time. A change of direction counts even if speed stays constant.",
+      "Ускорение показывает, как меняется вектор скорости со временем. Изменение направления тоже означает ускорение."
+    ]
+  ],
+  "2.4": [
+    "Calculating speed and acceleration",
+    "Расчёт скорости и ускорения",
+    "Tezlik va tezlanishni hisoblash",
+    [
+      "A bicycle speeds up from 2 to 8 metres per second in 3 seconds. Its average acceleration is 2 metres per second squared.",
+      "За 3 секунды скорость велосипеда выросла с 2 до 8 метров в секунду. Среднее ускорение равно 2 метрам в секунду за секунду."
+    ]
+  ],
+  "3.1": [
+    "Overcoming gravity",
+    "Преодоление силы тяжести",
+    "Tortishish kuchini yengish",
+    [
+      "A book resting on a table has two balanced forces acting on it. Gravity pulls down and the table pushes up.",
+      "На лежащую книгу действуют две уравновешенные силы. Сила тяжести направлена вниз, а сила реакции стола вверх."
+    ]
+  ],
+  "3.2": [
+    "Mass, weight and gravity",
+    "Масса, сила тяжести и гравитация",
+    "Massa, og‘irlik kuchi va gravitatsiya",
+    [
+      "Mass stays the same on the Moon. The gravitational force on an object is about one sixth of that on Earth.",
+      "На Луне масса тела сохраняется. Сила тяжести примерно в шесть раз меньше, чем на Земле."
+    ]
+  ],
+  "3.3": [
+    "Falling and turning",
+    "Падение и поворот",
+    "Tushish va burilish",
+    [
+      "A falling ball speeds up. A ball moving in a circle changes direction. Both motions involve acceleration.",
+      "Падающий мяч набирает скорость. Мяч на окружности меняет направление. В обоих случаях есть ускорение."
+    ]
+  ],
+  "3.4": [
+    "Force, mass and acceleration",
+    "Сила, масса и ускорение",
+    "Kuch, massa va tezlanish",
+    [
+      "Divide the net force by the mass to find acceleration. With the same force, doubling the mass halves the acceleration.",
+      "Разделите равнодействующую сил на массу. Если при той же силе удвоить массу, ускорение уменьшится вдвое."
+    ]
+  ],
+  "3.5": [
+    "Momentum",
+    "Импульс тела",
+    "Impuls",
+    [
+      "Momentum is mass times velocity. Two identical carts moving in opposite directions at equal speeds have zero total momentum.",
+      "Импульс равен произведению массы на скорость. Суммарный импульс двух одинаковых тележек с равными по модулю противоположными скоростями равен нулю."
+    ]
+  ],
+  "3.6": [
+    "Scalars and vectors",
+    "Скалярные и векторные величины",
+    "Skalyar va vektor kattaliklar haqida ma’lumot",
+    [
+      "A scalar has magnitude. A vector also has direction. Compare the distance walked with the displacement from the starting point.",
+      "У скалярной величины есть числовое значение, а у вектора ещё и направление. Сравните пройденный путь с перемещением."
+    ]
+  ],
+  "4.1": [
+    "Moment of a force",
+    "Момент силы",
+    "Kuch momenti",
+    [
+      "Push a door near the hinge and then near the handle. The same perpendicular force produces a larger turning effect farther from the hinge.",
+      "Толкните дверь у петли, затем у ручки. При той же перпендикулярной силе момент больше вдали от петли."
+    ]
+  ],
+  "4.2": [
+    "Calculating moments",
+    "Расчёт моментов сил",
+    "Momentlarni hisoblash",
+    [
+      "Multiply force by the perpendicular distance from the pivot to its line of action. For rotational equilibrium, opposing moments balance.",
+      "Умножьте силу на расстояние по перпендикуляру от оси до линии действия силы. В равновесии противоположные моменты уравновешены."
+    ]
+  ],
+  "4.3": [
+    "Stable equilibrium and centre of gravity",
+    "Устойчивое равновесие и центр тяжести",
+    "Barqaror muvozanat va og‘irlik markazi",
+    [
+      "A wide base and a low centre of gravity make a box harder to tip over. Try changing each separately.",
+      "Широкая опора и низкий центр тяжести повышают устойчивость коробки. Меняйте эти параметры по одному."
+    ]
+  ],
+  "5.1": [
+    "Forces acting on solids",
+    "Силы, действующие на твёрдые тела",
+    "Qattiq jismlarga ta’sir qiluvchi kuchlar",
+    [
+      "Forces can stretch, compress or bend a solid. Observe whether its original shape returns when the force is removed.",
+      "Силы могут растягивать, сжимать или изгибать тело. Проверьте, восстановится ли форма после снятия нагрузки."
+    ]
+  ],
+  "5.2": [
+    "Stretching springs",
+    "Растяжение пружин",
+    "Prujinalarni cho‘zish",
+    [
+      "Measure a spring before and after loading it. The difference in length is the extension.",
+      "Измерьте длину пружины до и после нагрузки. Разность длин равна удлинению."
+    ]
+  ],
+  "5.3": [
+    "Limit of proportionality and spring constant",
+    "Предел пропорциональности и жёсткость",
+    "Proporsionallik chegarasi va bikrlik",
+    [
+      "Within the proportional limit, divide the force by the extension in metres to find the spring constant in newtons per metre.",
+      "В пределах пропорциональности разделите силу на удлинение в метрах. Получите жёсткость в ньютонах на метр."
+    ]
+  ],
+  "5.4": [
+    "Pressure",
+    "Давление",
+    "Bosim",
+    [
+      "For a fixed normal force, a larger contact area means less pressure. This is why wide skis help on snow.",
+      "При той же силе, перпендикулярной опоре, увеличение площади уменьшает давление. Поэтому широкие лыжи помогают на снегу."
+    ]
+  ],
+  "5.5": [
+    "Calculating pressure",
+    "Расчёт давления",
+    "Bosimni hisoblash",
+    [
+      "Divide the normal force in newtons by area in square metres. The result is pressure in pascals.",
+      "Разделите перпендикулярную силу в ньютонах на площадь в квадратных метрах. Получите давление в паскалях."
+    ]
+  ],
+  "6.1": [
+    "Forms of energy",
+    "Виды энергии",
+    "Energiyaning turlari",
+    [
+      "A moving ball has kinetic energy. Raising it increases the gravitational potential energy of the ball and Earth.",
+      "У движущегося мяча есть кинетическая энергия. При подъёме растёт потенциальная энергия взаимодействия мяча и Земли."
+    ]
+  ],
+  "6.2": [
+    "Energy transfer",
+    "Передача энергии",
+    "Energiyani uzatish",
+    [
+      "Rub your hands together. Mechanical work increases their internal energy and they feel warmer.",
+      "Потрите ладони. Механическая работа увеличивает их внутреннюю энергию, и ладони нагреваются."
+    ]
+  ],
+  "6.3": [
+    "Conservation of energy",
+    "Закон сохранения энергии",
+    "Energiyaning saqlanish qonuni",
+    [
+      "In an isolated system total energy stays constant. Track where the energy goes as a pendulum slows down.",
+      "Полная энергия изолированной системы сохраняется. Проследите, куда переходит энергия при затухании колебаний маятника."
+    ]
+  ],
+  "6.4": [
+    "Calculating energy",
+    "Расчёт энергии",
+    "Energiyani hisoblash",
+    [
+      "Kinetic energy depends on the square of speed. At the same mass, doubling speed makes kinetic energy four times larger.",
+      "Кинетическая энергия зависит от квадрата скорости. При той же массе удвоение скорости увеличивает энергию в четыре раза."
+    ]
+  ],
+  "7.1": [
+    "The energy we use",
+    "Энергия, которую мы используем",
+    "Biz foydalanadigan energiya",
+    [
+      "Trace electricity back to its source. Compare how quickly sunlight and fossil fuels become available again.",
+      "Проследите путь электричества до источника. Сравните сроки возобновления солнечной энергии и запасов ископаемого топлива."
+    ]
+  ],
+  "7.2": [
+    "Solar energy",
+    "Солнечная энергия",
+    "Quyosh energiyasi",
+    [
+      "A solar cell converts light into electrical energy. Keep the lamp fixed and change the angle of the panel.",
+      "Фотоэлемент преобразует свет в электрическую энергию. Не перемещая лампу, меняйте наклон панели."
+    ]
+  ],
+  "8.1": [
+    "Doing work",
+    "Совершение работы",
+    "Ish bajarish",
+    [
+      "A force does mechanical work when it has a component along the displacement. A stationary bag has no displacement.",
+      "Сила совершает механическую работу, если у неё есть составляющая вдоль перемещения. У неподвижной сумки перемещение равно нулю."
+    ]
+  ],
+  "8.2": [
+    "Calculating work",
+    "Расчёт работы",
+    "Bajarilgan ishni hisoblash",
+    [
+      "A force of 10 newtons acting along a displacement of 3 metres does 30 joules of work.",
+      "Сила в 10 ньютонов, направленная вдоль перемещения в 3 метра, совершает работу в 30 джоулей."
+    ]
+  ],
+  "8.3": [
+    "Power",
+    "Мощность",
+    "Quvvat",
+    [
+      "Power measures how fast work is done. Doing the same work in half the time requires twice the average power.",
+      "Мощность показывает, как быстро совершается работа. Та же работа за половину времени требует вдвое большей средней мощности."
+    ]
+  ],
+  "8.4": [
+    "Calculating power",
+    "Расчёт мощности",
+    "Quvvatni hisoblash",
+    [
+      "Divide work in joules by time in seconds. A motor doing 600 joules of work in 3 seconds delivers an average of 200 watts.",
+      "Разделите работу в джоулях на время в секундах. Если двигатель совершил работу в 600 джоулей за 3 секунды, его средняя мощность равна 200 ваттам."
+    ]
+  ]
+};
+  const dictionary = {
+    'FIZIKA · 7-SINF':['PHYSICS · GRADE 7','ФИЗИКА · 7 КЛАСС'],
+    'Kuzat, o‘lcha, tushuntir · interaktiv 3D darslik':['Observe, measure, explain · interactive 3D textbook','Наблюдай, измеряй, объясняй · интерактивный 3D-учебник'],
+    'Bosh sahifa':['Home','Главная'], 'Mavzular':['Topics','Темы'],
+    '3D laboratoriya':['3D laboratory','3D-лаборатория'], 'Masalalar':['Problems','Задачи'],
+    'Natijalarim':['My results','Мои результаты'], 'O‘qituvchi uchun':['For teachers','Учителю'],
+    'Darslik haqida':['About','Об учебнике'], 'Mundarija':['Contents','Содержание'],
+    'Bugun nimani bilib olaman?':['What will I learn today?','Что я сегодня узнаю?'],
+    'Nazariya':['Theory','Теория'], 'Interaktiv model (3D)':['Interactive 3D model','Интерактивная 3D-модель'],
+    'Reja bandlari (3D)':['3D activities','Задания в 3D'], 'Test':['Quiz','Тест'],
+    'Topshiriqlar':['Exercises','Задания'], 'Laboratoriya':['Laboratory','Лаборатория'],
+    'Dars oxirida men:':['By the end of this lesson I can','К концу урока я смогу'],
+    'Tayanch tushunchalar':['Key terms','Основные понятия'], 'Asosiy formulalar':['Key equations','Основные формулы'],
+    'Qisqacha nazariya':['Theory in brief','Краткая теория'], 'Bilimingizni tekshiring':['Check your understanding','Проверьте себя'],
+    'Tekshirish':['Check','Проверить'], 'Qayta boshlash':['Reset','Начать заново'],
+    'To‘g‘ri javob:':['Correct answer:','Верный ответ:'],
+    'To‘liq oynada ochish ↗':['Open in a new tab ↗','Открыть в новой вкладке ↗'],
+    '1-bob':['Chapter 1','Глава 1'], '1-BOB · O‘lchashlarni bajarish':['CHAPTER 1 · MEASUREMENT','ГЛАВА 1 · ИЗМЕРЕНИЯ'],
+    'Chizg‘ich va menzurka bilan qanday qilib aniq o‘lchash mumkin?':['How can you measure accurately with a ruler and a measuring cylinder?','Как точно измерять линейкой и мензуркой?'],
+    'Interaktiv model: uzunlik va hajmni o‘lchash (3D)':['Interactive 3D model of length and volume','Интерактивная 3D-модель измерения длины и объёма'],
+    'Darslik, 14-bet':['Textbook, p. 14','Учебник, с. 14'],
+    'Mashq kitobi: 1.1-mashq (8–9-betlar)':['Workbook 1.1, pp. 8–9','Рабочая тетрадь, упр. 1.1, с. 8–9'],
+    '1.1-mashq: tayanch tushunchalar, formulalar, eslatma →':['Exercise 1.1 · terms, equations and tips →','Упражнение 1.1 · понятия, формулы и подсказки →']
+  };
+  const measurement = !!document.querySelector('#model3d iframe.m3d');
+  if (measurement) {
+    const uz = ['Hajm uzunlik, kenglik va balandlik ko‘paytmasiga teng.', 'Jism hajmi oxirgi va dastlabki hajmlar ayirmasiga teng.', 'Bir litr bir kub detsimetrga teng. Bir millilitr bir kub santimetrga teng.'];
+    $$('#kirish .formula').forEach((el,i)=>{ if(uz[i]) { protect(el); el.dataset.speech = uz[i]; } });
+  }
+  function localize() {
+    if (LANG === 'uz') return;
+    const pick = pair => pair[LANG === 'en' ? 0 : 1];
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (w.nextNode()) {
+      const node = w.currentNode, el = node.parentElement;
+      if (el.closest('script,style,.notranslate,code,.formula')) continue;
+      const key = node.data.trim(), pair = Object.hasOwn(dictionary,key) && dictionary[key];
+      if (pair) {
+        node.data = node.data.replace(key,pick(pair));
+        if (!el.children.length || el.matches('h2')) protect(el);
+      }
+    }
+    for (const el of $$('.page-hero h1, a[href^="mavzu-"]')) {
+      const match = el.textContent.trim().match(/^(\d+\.\d+)\.?\s+(.+)$/);
+      if (!match || !titles[match[1]] || match[2] !== titles[match[1]][2]) continue;
+      put(el,match[1]+'. '+pick(titles[match[1]]));
+      if (el.tagName === 'H1' && titles[match[1]][3]) {
+        const intro = document.createElement('p');
+        intro.id = 'f7-intro';
+        intro.className = 'lead';
+        put(intro,pick(titles[match[1]][3]));
+        el.after(intro);
+      }
+      if (el.tagName === 'H1') document.title = el.textContent+' — '+pick(dictionary['FIZIKA · 7-SINF']);
+    }
+    if ($('.hero7 h1')) put($('.hero7 h1'),pick(['Physics 7. Observe, measure, explain','Физика 7. Наблюдай, измеряй, объясняй']));
+    if (!measurement) return;
+    const fill = (selector, pairs) => {
+      const nodes = $$(selector);
+      if (nodes.length === pairs.length) nodes.forEach((el,i) => put(el,pick(pairs[i])));
+    };
+    const spoken = [
+      ['Volume equals length times width times height.', 'Объём равен произведению длины, ширины и высоты.'],
+      ['The volume of the object equals the final volume minus the initial volume.', 'Объём тела равен конечному объёму минус начальный объём.'],
+      ['One litre equals one cubic decimetre. One millilitre equals one cubic centimetre.', 'Один литр равен одному кубическому дециметру. Один миллилитр равен одному кубическому сантиметру.']
+    ];
+    $$('#kirish .formula').forEach((el,i)=>{ if(spoken[i]) el.dataset.speech = pick(spoken[i]); });
+    fill('#kirish li', [
+      ['Measure length to the nearest scale division and record the unit.','Измерить длину с точностью до деления шкалы и указать единицу.'],
+      ['Read a meniscus and find the volume of an irregular solid by displacement.','Снять показание по мениску и найти объём тела неправильной формы методом вытеснения.'],
+      ['Estimate the thickness of one sheet by measuring a stack.','Определить толщину листа, измерив стопку.'],
+      ['Standard — a reference used for comparison.','Эталон — образец для сравнения измерений.'],
+      ['Precision — how closely repeated measurements agree.','Прецизионность — близость результатов повторных измерений.'],
+      ['Calibration — comparing instrument readings with a known standard.','Калибровка — сопоставление показаний прибора с эталоном.'],
+      ['Meniscus — the curved surface of a liquid in a container.','Мениск — искривлённая поверхность жидкости в сосуде.'],
+      ['Displacement — finding volume from the rise in the liquid level.','Метод вытеснения — определение объёма по подъёму уровня жидкости.']
+    ]);
+    put($('#kirish p.muted'),pick(['Textbook p. 14 and workbook exercise 1.1, pp. 8–9. Explanations are paraphrased.','Учебник, с. 14. Рабочая тетрадь, упр. 1.1, с. 8–9. Объяснения даны своими словами.']));
+    fill('#nazariya h3, #nazariya p',[
+      ['Using a ruler','Измерение линейкой'],
+      ['Find the smallest division, usually one millimetre. Lay the object along the ruler with one end at zero. Look straight down at the scale. Looking from the side shifts the apparent reading. To measure a curve, lay a thread along it, straighten the thread and measure it.','Найдите цену деления, обычно один миллиметр. Положите предмет вдоль линейки, совместив его край с нулём. Смотрите на шкалу перпендикулярно. При взгляде сбоку показание кажется смещённым. Чтобы измерить кривую, уложите вдоль неё нить, распрямите нить и измерьте её.'],
+      ['Thin objects','Тонкие предметы'],
+      ['A sheet is thinner than one scale division. Measure a stack of 500 sheets and divide its thickness by 500. To find the diameter of a wire, wind it tightly around a pencil with no gaps. Divide the width of the coil by the number of turns.','Толщина листа меньше цены деления. Измерьте стопку из 500 листов и разделите её толщину на 500. Чтобы найти диаметр проволоки, намотайте её на карандаш без зазоров и разделите ширину намотки на число витков.'],
+      ['Volume','Объём'],
+      ['Multiply the length, width and height of a rectangular block. For water, read the bottom of the meniscus at eye level. For five cubic centimetres, a ten cubic centimetre cylinder with fine divisions is a better choice than a one litre cylinder with coarse divisions.','Перемножьте длину, ширину и высоту прямоугольного бруска. Объём воды отсчитывайте по нижней точке мениска на уровне глаз. Для пяти кубических сантиметров лучше выбрать мензурку на десять кубических сантиметров с мелкими делениями, чем литровый цилиндр с крупными.'],
+      ['Water displacement','Вытеснение воды'],
+      ['Immerse a stone completely. Subtract the initial reading from the final reading to find its volume. For a floating object, first immerse a sinker alone, then immerse both together. The difference between these two readings gives the volume of the object.','Полностью погрузите камень. Чтобы найти его объём, вычтите начальное показание из конечного. Для плавающего тела сначала погрузите одно грузило, затем грузило вместе с телом. Разность показаний равна объёму тела.']
+    ]);
+    put($('#model3d p'),pick(['Explore seven scenes with a ruler, paper, thread, a block, a measuring cylinder, a stone and a floating object. Read the magnified scale and check your answer.','Исследуйте семь сцен с линейкой, бумагой, нитью, бруском, мензуркой, камнем и плавающим телом. Снимите показание под лупой и проверьте ответ.']));
+    fill('#test .q p',[
+      ['1. The smallest division is 1 mm. How precisely should you record the length?','1. Цена деления линейки 1 мм. С какой точностью записать длину?'],
+      ['2. How many cubic centimetres are in 1 ml?','2. Сколько кубических сантиметров в 1 мл?'],
+      ['3. Where do you read the water level?','3. Где отсчитывают уровень воды в мензурке?'],
+      ['4. The reading rises from 30 to 45 cm³. What is the volume of the object?','4. Показание выросло с 30 до 45 см³. Каков объём тела?'],
+      ['5. How many litres are in 1 m³?','5. Сколько литров в 1 м³?']
+    ]);
+    fill('#test .q:nth-child(3) label span',[
+      ['A) Anywhere','A) В любом месте'],['B) Bottom of the meniscus','B) Внизу мениска'],
+      ['C) At the wall','C) У стенки'],['D) Top of the meniscus','D) Вверху мениска']
+    ]);
+    for (const [i,pair] of [[0,['Record to the smallest division.','Запишите с точностью до деления.']],[2,['Read the bottom at eye level.','Смотрите на нижнюю точку мениска на уровне глаз.']]]) {
+      const fb = $$('#test .fb')[i];
+      if (fb) fb.lastChild.textContent = '. '+pick(pair);
+    }
+  }
+
   // «Harakatni kamaytirish» (prefers-reduced-motion) yoqilgan bo'lsa, sahifa sakramasdan aylantiriladi
   const SMOOTH = () => (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
 
@@ -28,12 +426,41 @@
   const setCookie = v => {
     const exp = v ? '' : '; expires=Thu, 01 Jan 1970 00:00:00 GMT';
     const val = v ? `/uz/${v}` : '';
-    document.cookie = `googtrans=${val}; path=/${exp}`;
-    document.cookie = `googtrans=${val}; path=/; domain=${location.hostname}${exp}`;
+    const path = location.pathname.slice(0,location.pathname.lastIndexOf('/')+1);
+    try { document.cookie = `googtrans=${val}; path=${path}${exp}; SameSite=Lax`; } catch {}
   };
+  setCookie(LANG === 'uz' ? '' : LANG);
+  if (LANG !== 'uz') { revertAlphabet(); localize(); }
+  const host = $('.page-hero .container, .hero7 .container > div');
+  if (host && !$('.voice-btn[data-read]')) {
+    const box = document.createElement('div');
+    box.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-top:1rem';
+    protect(box);
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'voice-btn';
+    button.dataset.read = $$('.doc-sec[id]').filter(el => !['oqituvchi','test','masalalar','ish','reja'].includes(el.id)).map(el=>el.id).join(',');
+    button.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M15 8q4 4 0 8m3-11q7 7 0 14"/></svg><span></span>';
+    $('span',button).textContent = tr('Tinglash','Listen','Слушать');
+    const speed = document.createElement('select');
+    speed.style.cssText='min-height:42px;padding:0 .7rem;border-radius:1rem;background:var(--panel);color:var(--text);border:1px solid var(--muted)';
+    speed.setAttribute('aria-label',tr('O‘qish tezligi','Playback speed','Скорость чтения'));
+    for (const rate of [0.75,1,1.25,1.5]) speed.add(new Option(rate+'×',rate,false,rate===1));
+    speed.onchange = () => { rate = Number(speed.value); if (TTS.el) TTS.el.playbackRate = rate; };
+    box.append(button,speed);
+    host.append(box);
+  }
+  let rate = 1;
   $$('.lang-switch button').forEach(b => {
     b.setAttribute('aria-pressed', String(b.dataset.lang === LANG));
-    b.addEventListener('click', () => { const l = b.dataset.lang; if (l === LANG) return; setCookie(l === 'uz' ? '' : l); location.reload(); });
+    b.addEventListener('click', () => {
+      const l = b.dataset.lang;
+      if (l === LANG) return;
+      try { localStorage.setItem('fizika7-lang',l); } catch {}
+      setCookie(l === 'uz' ? '' : l);
+      const next = new URL(location.href);
+      next.searchParams.set('lang',l);
+      location.assign(next.href); });
   });
 
   function revertAlphabet() {
@@ -47,11 +474,11 @@
 
   function startTranslate() {
     if (LANG === 'uz') return;
-    revertAlphabet();
+    $$('.formula,.katex').forEach(protect);
     const holder = document.createElement('div'); holder.id = 'gt-el'; document.body.appendChild(holder);
     window.gtInit = () => { try { new google.translate.TranslateElement({ pageLanguage: 'uz', includedLanguages: 'en,ru', autoDisplay: false }, 'gt-el'); } catch (e) { /* tarmoq yo'q */ } };
     const s = document.createElement('script'); s.src = 'https://translate.google.com/translate_a/element.js?cb=gtInit'; s.async = true;
-    s.onerror = () => toast('Tarjima xizmatiga ulanib bo‘lmadi. Internet aloqasini tekshiring.');
+    s.onerror = () => toast(tr('', 'Translation service unavailable. Some sections remain in Uzbek.', 'Перевод недоступен. Часть текста останется на узбекском языке.'));
     document.body.appendChild(s);
   }
 
@@ -86,6 +513,10 @@
       const qs = $$('.q', qz); let ok = 0, ans = 0;
       qs.forEach(q => { q.classList.remove('right', 'wrong'); const sel = $('input:checked', q); if (!sel) return; ans++; const r = sel.value === q.dataset.a; if (r) ok++; q.classList.add(r ? 'right' : 'wrong'); });
       const out = $('.quiz-result', qz);
+      if (LANG !== 'uz') {
+        put(out,tr('',`Answered ${ans}/${qs.length} · Correct ${ok}/${qs.length}`,`Ответов ${ans}/${qs.length} · Верно ${ok}/${qs.length}`));
+        return;
+      }
       out.textContent = ans < qs.length ? A(`Javob berilgan: ${ans}/${qs.length}. To‘g‘ri: ${ok} ta.`) : A(`Natija: ${ok}/${qs.length} (${Math.round(ok / qs.length * 100)}%)`);
     });
     $('[data-reset-quiz]', qz)?.addEventListener('click', () => { $$('.q', qz).forEach(q => q.classList.remove('right', 'wrong')); $$('input', qz).forEach(i => { i.checked = false; }); $('.quiz-result', qz).textContent = ''; });
@@ -144,8 +575,10 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
   const getVoices = () => new Promise(res => {
     if (!synth) return res([]);
     const v = synth.getVoices(); if (v.length) return res(v);
-    const h = () => { synth.removeEventListener('voiceschanged', h); res(synth.getVoices()); };
-    synth.addEventListener('voiceschanged', h); setTimeout(() => res(synth.getVoices()), 1500);
+    const h = () => { if (!synth.getVoices().length) return; clearTimeout(timer); finish(); };
+    const finish = () => { synth.removeEventListener('voiceschanged', h); res(synth.getVoices()); };
+    const timer = setTimeout(finish,1500);
+    synth.addEventListener('voiceschanged', h);
   });
   const rank = v => (/Natural|Online|Neural/i.test(v.name) ? 2 : 0) + (/Google|Microsoft/i.test(v.name) ? 1 : 0);
   async function pickVoice(lang) {
@@ -153,7 +586,7 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
     const by = p => vs.filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(p)).sort((a, b) => rank(b) - rank(a))[0];
     let v = by(lang);
     if (v) return { v, mode: 'native' };
-    if (lang === 'uz') { v = by('tr'); if (v) return { v, mode: 'tr' }; }
+
     return { v: null, mode: 'none' };
   }
   function chunks(text) {
@@ -178,7 +611,7 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
       await new Promise(res => {
         const u = new SpeechSynthesisUtterance(c);
         u.lang = v ? v.lang : (mode === 'tr' ? 'tr-TR' : BCP[LANG]); if (v) u.voice = v;
-        u.rate = LANG === 'uz' ? 0.95 : 1; u.onend = u.onerror = () => res();
+        u.rate = rate * (LANG === 'uz' ? 0.95 : 1); u.onend = u.onerror = () => res();
         synth.speak(u);
         const guard = setTimeout(res, 30000 + c.length * 120); u.addEventListener('end', () => clearTimeout(guard));
       });
@@ -271,6 +704,8 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
     return out.filter(x => x !== '\u0001').join(' ').replace(/\s+([,.])/g, '$1').replace(/\s{2,}/g, ' ').replace(/(\d) , (\d)/g, '$1,$2').trim();
   }
   function textOf(el) {
+    if (el.dataset.speech) return el.dataset.speech;
+
     let t = '';
     el.childNodes.forEach(n => {
       if (n.nodeType === 3) t += n.nodeValue;
@@ -353,10 +788,11 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
     const a = audioEl();
     return new Promise(res => {
       let fin = false; const done = r => { if (fin) return; fin = true; clearInterval(h); a.onended = a.onerror = null; res(r); };
+      a.finishPrevious?.(); a.finishPrevious = () => done('stop');
       if (!resume || !a.src.endsWith(url)) { a.src = url; a.currentTime = 0; }
       a.onended = () => done('end'); a.onerror = () => done('err');
       const h = setInterval(() => { if (sid !== session) { a.pause(); done('stop'); } }, 100);
-      const p = a.play(); if (p && p.catch) p.catch(() => done('err'));
+      a.playbackRate = rate; const p = a.play(); if (p && p.catch) p.catch(() => done('err'));
     });
   }
   function audioStop() { if (TTS.el) { TTS.el.pause(); } TTS.bi = -1; }
@@ -385,29 +821,32 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
   function collectBlocks() {
     const b = RD.btn; if (!b) return [];
     const secs = (b.dataset.read || '').split(',').map(id => document.getElementById(id)).filter(Boolean);
-    const title = $('.page-hero h1'); const out = title ? [title] : [];
-    secs.forEach(sec => $$('h2, h3, p, li, tr, .katex-display', sec).forEach(el => {
+    const title = $('.page-hero h1,.hero7 h1'); const out = title ? [title] : [];
+    if ($('#f7-intro')) out.push($('#f7-intro'));
+    secs.forEach(sec => $$('h2, h3, p, li, tr, .formula, .katex-display', sec).forEach(el => {
       if (el.closest('.sim-box,.quiz,.prompt-box,.tour-bar,.tour-cap,.vh')) return;
-      if (el.matches('.katex-display') && el.closest('p,li')) return;
+      if (el.matches('.katex-display') && el.closest('p,li,.formula')) return;
       if (el.matches('p,li,h3') && el.parentElement.closest('li,td')) return;
       if (el.matches('tr') && el.querySelector('th')) return;
+      if (el.matches('p') && el.querySelector('a.btn')) return;
+      if (el.closest('details:not([open]),[hidden]') || !textOf(el)) return;
       out.push(el);
     }));
     return out;
   }
   function heroLabel() {
     const sp = RD.btn && $('span', RD.btn); if (!sp) return;
-    sp.textContent = A(RD.state === 'playing' ? 'Pauza' : RD.state === 'paused' ? 'Davom etish' : (RD.btn.dataset.label || 'Tinglash'));
+    sp.textContent = RD.state === 'playing' ? tr('Pauza','Pause','Пауза') : RD.state === 'paused' ? tr('Davom etish','Resume','Продолжить') : RD.btn.dataset.label;
     RD.btn.classList.toggle('on', RD.state === 'playing');
   }
   function ensureBar() {
     if (RD.bar) return RD.bar;
-    const bar = document.createElement('div'); bar.className = 'yaf-player'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', A('Ovozli o‘qish boshqaruvi'));
-    bar.innerHTML = `<button type="button" data-p="prev" title="${A('Oldingi xatboshi')}" aria-label="${A('Oldingi xatboshi')}">${ICON.prev}</button>`
-      + `<button type="button" data-p="toggle" class="main" title="${A('Pauza / davom etish')}" aria-label="${A('Pauza / davom etish')}">${ICON.pause}</button>`
-      + `<button type="button" data-p="next" title="${A('Keyingi xatboshi')}" aria-label="${A('Keyingi xatboshi')}">${ICON.next}</button>`
-      + `<button type="button" data-p="stop" title="${A('To‘xtatish')}" aria-label="${A('To‘xtatish')}">${ICON.stop}</button>`
-      + `<span class="info"><b class="pos notranslate"></b><span class="hint">${A('Istalgan xatboshini bosing — o‘sha joydan o‘qiladi')}</span></span>`;
+    const bar = document.createElement('div'); bar.className = 'yaf-player'; protect(bar); bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', tr('Ovozli o‘qish boshqaruvi','Audio controls','Управление чтением'));
+    bar.innerHTML = `<button type="button" data-p="prev" title="${tr('Oldingi xatboshi','Previous paragraph','Предыдущий абзац')}" aria-label="${tr('Oldingi xatboshi','Previous paragraph','Предыдущий абзац')}">${ICON.prev}</button>`
+      + `<button type="button" data-p="toggle" class="main" title="${tr('Pauza / davom etish','Pause or resume','Пауза или продолжение')}" aria-label="${tr('Pauza / davom etish','Pause or resume','Пауза или продолжение')}">${ICON.pause}</button>`
+      + `<button type="button" data-p="next" title="${tr('Keyingi xatboshi','Next paragraph','Следующий абзац')}" aria-label="${tr('Keyingi xatboshi','Next paragraph','Следующий абзац')}">${ICON.next}</button>`
+      + `<button type="button" data-p="stop" title="${tr('To‘xtatish','Stop','Остановить')}" aria-label="${tr('To‘xtatish','Stop','Остановить')}">${ICON.stop}</button>`
+      + `<span class="info"><b class="pos notranslate"></b><span class="hint">${tr('Istalgan xatboshini bosing — o‘sha joydan o‘qiladi','Select a paragraph to read from there','Нажмите абзац, чтобы начать с него')}</span></span>`;
     bar.addEventListener('click', e => {
       const k = e.target.closest('[data-p]')?.dataset.p; if (!k) return;
       if (k === 'toggle') (RD.state === 'playing' ? readerPause() : readLoop());
@@ -427,47 +866,60 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
   function mark(el) { $$('.reading').forEach(e => e.classList.remove('reading')); if (el) { el.classList.add('reading'); el.scrollIntoView({ behavior: SMOOTH(), block: 'center' }); } }
   async function sayChunk(text, v, mode, sid) {
     if (sid !== session) return;
-    if (!synth) { await sleepR(Math.min(text.length * 60, 12000), sid); return; }
-    if (!v && !(synth.getVoices() || []).length) { await sleepR(Math.min(text.length * 60, 12000), sid); return; }
+    if (!synth || !v) { missingVoice(); return; }
     await new Promise(res => {
       const u = new SpeechSynthesisUtterance(text);
       u.lang = v ? v.lang : (mode === 'tr' ? 'tr-TR' : BCP[LANG]); if (v) u.voice = v;
-      u.rate = LANG === 'uz' ? 0.95 : 1;
-      const guard = setTimeout(res, 30000 + text.length * 120);
-      u.onend = u.onerror = () => { clearTimeout(guard); res(); };
+      u.rate = rate * (LANG === 'uz' ? 0.95 : 1);
+      const guard = setTimeout(() => { if (sid === session) missingVoice(); res(); }, 30000 + text.length * 120);
+      u.onend = () => { clearTimeout(guard); res(); };
+      u.onerror = () => { if (sid === session) missingVoice(); u.onend(); };
       synth.speak(u);
     });
   }
   const sleepR = (ms, sid) => new Promise(r => { const t0 = Date.now(); const h = setInterval(() => { if (sid !== session || Date.now() - t0 >= ms) { clearInterval(h); r(); } }, 100); });
+  function missingVoice() {
+    readerStop();
+    toast(tr('O‘zbekcha ovoz mavjud emas. Qurilmaga o‘zbekcha ovoz o‘rnating.', 'English narration unavailable. Enable an English voice on your device.', 'Озвучивание недоступно. Включите русский голос на устройстве.'));
+  }
   async function readLoop() {
-    if (!synth && LANG !== 'uz') { toast(A('Bu brauzer ovozli o‘qishni qo‘llab-quvvatlamaydi. Chrome, Edge yoki Safari’dan foydalaning.')); return; }
+    window.dispatchEvent(new Event('f7-stop-tour'));
     if (!RD.blocks.length) RD.blocks = collectBlocks();
     if (RD.bi >= RD.blocks.length) { RD.bi = 0; RD.ci = 0; }
     session++; synth?.cancel(); const sid = session;
     RD.state = 'playing'; updateBar();
     const { v, mode } = await pickVoice(LANG);
     await ttsReady;
-    if (LANG === 'uz' && mode !== 'native' && !warned && !TTS.set.size) {
-      warned = true;
-      toast(A(mode === 'tr' ? 'Qurilmada o‘zbekcha ovoz topilmadi — vaqtincha turkcha ovoz ishlatilmoqda. O‘zbekcha tabiiy ovozlar (Madina, Sardor) Microsoft Edge brauzerida mavjud.' : 'Qurilmada o‘zbekcha ovoz topilmadi. Microsoft Edge brauzerida o‘zbekcha tabiiy ovozlar (Madina, Sardor) mavjud.'), 11000);
-    }
+    if (sid !== session) return;
     while (RD.bi < RD.blocks.length) {
       if (sid !== session) return;
       const el = RD.blocks[RD.bi]; mark(el); updateBar();
+      if (LANG !== 'uz' && !el.dataset.speech && !el.closest('[translate="no"]') && !el.querySelector('font') && !html.matches('.translated-ltr,.translated-rtl')) {
+        readerStop();
+        toast(tr('','Translation is not ready. Check your connection.','Перевод ещё не готов. Проверьте подключение.'));
+        return;
+      }
       const raw = textOf(el);
       if (LANG === 'uz') {
         const url = await mp3For(uzSpeech(raw));
         if (sid !== session) return;
         if (url) {
-          const nx = RD.blocks[RD.bi + 1]; if (nx) mp3For(uzSpeech(textOf(nx))).then(prefetch);
-          const r = await playMp3(url, sid, TTS.bi === RD.bi); TTS.bi = RD.bi;
+          const nx = RD.blocks[RD.bi + 1]; if (nx) mp3For(uzSpeech(textOf(nx))).then(url => url && prefetch(url));
+          const resume = TTS.bi === RD.bi;
+          TTS.bi = RD.bi;
+          const r = await playMp3(url, sid, resume);
           if (sid !== session) return;
           if (r !== 'err') { RD.ci = 0; RD.bi++; TTS.bi = -1; continue; }
         }
       }
       let t = raw; if (LANG === 'uz' && mode === 'native') t = uzSpeech(t);
       const cs = chunks(t);
-      for (; RD.ci < cs.length; RD.ci++) { if (sid !== session) return; await sayChunk(cs[RD.ci], v, mode, sid); }
+      while (RD.ci < cs.length) {
+        if (sid !== session) return;
+        await sayChunk(cs[RD.ci], v, mode, sid);
+        if (sid !== session) return;
+        RD.ci++;
+      }
       if (sid !== session) return;
       RD.ci = 0; RD.bi++;
     }
@@ -491,8 +943,8 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
       else { stopAll(); RD.blocks = collectBlocks(); RD.bi = 0; RD.ci = 0; readLoop(); }
     });
     // Istalgan xatboshidan o'qish: xatboshini bosing → "Shu yerdan o'qish"
-    const chip = document.createElement('button'); chip.type = 'button'; chip.className = 'yaf-here'; chip.hidden = true;
-    chip.innerHTML = `${ICON.play}<span>${A('Shu yerdan o‘qish')}</span>`; document.body.appendChild(chip); RD.chip = chip;
+    const chip = document.createElement('button'); chip.type = 'button'; chip.className = 'yaf-here'; protect(chip); chip.hidden = true;
+    chip.innerHTML = `${ICON.play}<span>${tr('Shu yerdan o‘qish','Read from here','Читать отсюда')}</span>`; document.body.appendChild(chip); RD.chip = chip;
     let target = -1;
     document.addEventListener('click', e => {
       if (e.target.closest('.yaf-here,.yaf-player')) return;
@@ -500,7 +952,7 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
       if (e.target.closest('a,button,input,select,label,summary,textarea,.sim-box,.quiz')) return;
       if (String(window.getSelection?.() || '').length > 2) return;
       if (!RD.blocks.length) RD.blocks = collectBlocks();
-      const el = e.target.closest('h1, h2, h3, p, li, tr, .katex-display');
+      const el = e.target.closest('h1, h2, h3, p, li, tr, .formula, .katex-display');
       let i = el ? RD.blocks.indexOf(el) : -1;
       if (i < 0 && el) i = RD.blocks.findIndex(b => b.contains(el) || el.contains(b));
       if (i < 0) return;
@@ -515,6 +967,8 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
       if (RD.state === 'idle') { stopAll(); RD.blocks = collectBlocks(); }
       RD.bi = target; RD.ci = 0; TTS.bi = -1; readLoop();
     });
+    window.addEventListener('f7-stop-reading',readerStop);
+    window.addEventListener('pagehide',readerStop);
     window.addEventListener('keydown', e => { if (e.key === 'Escape' && RD.state !== 'idle') readerStop(); });
   }
 
@@ -544,7 +998,7 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
       stopAll(); const sid = session;
       const wrap = b.closest('.sim-wrap'), box = $('.sim-box', wrap), cap = $('.tour-cap', wrap), list = document.getElementById(b.dataset.tour);
       if (!box || !list) return;
-      b.classList.add('on'); box.classList.add('touring'); const sp = $('span', b); if (sp) sp.textContent = A('To‘xtatish');
+      b.classList.add('on'); box.classList.add('touring'); const sp = $('span', b); if (sp) sp.textContent = tr('To‘xtatish','Stop','Остановить');
       box.scrollIntoView({ behavior: SMOOTH(), block: 'center' }); await sleep(500);
       for (const li of $$('li', list)) {
         if (sid !== session) return;
@@ -583,7 +1037,7 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
       stopAll(); const sid = session;
       const box = b.closest('.sim3d'), frame = box && $('iframe', box), cap = box && $('.tour-cap', box), list = document.getElementById(b.dataset.tour3d);
       if (!frame || !cap || !list) return;
-      b.classList.add('on'); box.classList.add('touring'); const sp = $('span', b); if (sp) sp.textContent = A('To‘xtatish');
+      b.classList.add('on'); box.classList.add('touring'); const sp = $('span', b); if (sp) sp.textContent = tr('To‘xtatish','Stop','Остановить');
       frame.loading = 'eager';
       (box.querySelector('.sim3d-stage') || frame).scrollIntoView({ behavior: SMOOTH(), block: 'center' });
       cap.textContent = A('3D model yuklanmoqda…');
@@ -621,6 +1075,7 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
     dock.innerHTML = top.innerHTML;
     dock.classList.toggle('on', top.classList.contains('on'));
     dock.title = (top.querySelector('span')?.textContent || '').trim();
+    dock.setAttribute('aria-label',dock.title);
   };
   sync();
   new MutationObserver(sync).observe(top, { attributes: true, childList: true, subtree: true, characterData: true });

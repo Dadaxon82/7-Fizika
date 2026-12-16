@@ -354,11 +354,60 @@
 (() => {
   document.querySelectorAll('[data-m3d-tour]').forEach(b => {
     const fr = b.closest('section').querySelector('iframe.m3d'); let on = false;
-    const lbl = b.querySelector('span'), A = s => window.YAF_ALIF ? YAF_ALIF.A(s) : s;
-    b.addEventListener('click', () => {
-      on = !on; lbl.textContent = A(on ? 'Namoyishni to‘xtatish' : 'Ovozli namoyish');
-      fr.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      fr.contentWindow && fr.contentWindow.postMessage({ m3d: on ? 'tour' : 'stop' }, location.origin === 'null' ? '*' : location.origin);
+    const lbl = b.querySelector('span');
+    let ready = false, sent = false;
+    const unavailable = () => {
+      on = false; update();
+      status.textContent = ({ru:'3D-модель недоступна. Проверьте WebGL.',en:'3D model unavailable. Check WebGL.'})[document.documentElement.dataset.tl] || '3D model ochilmadi. WebGL sozlamalarini tekshiring.';
+    };
+    const labels = {
+      uz: ['Ovozli namoyish','Namoyishni to‘xtatish','Ovoz mavjud emas. Matnli namoyish davom etadi.'],
+      ru: ['Аудиогид','Остановить показ','Голос недоступен. Показ продолжится с субтитрами.'],
+      en: ['Audio tour','Stop tour','Voice unavailable. The tour will continue with captions.']
+    };
+    const status = document.createElement('span');
+    status.setAttribute('role','status');
+    b.after(status);
+    b.translate = status.translate = false;
+    const update = () => {
+      const lang = document.documentElement.dataset.tl || 'uz';
+      lbl.textContent = labels[lang][Number(on)];
+      b.classList.toggle('on',on);
+      b.setAttribute('aria-pressed',String(on));
+    };
+    document.addEventListener('DOMContentLoaded',update);
+    function toggle(active) {
+      on = active;
+      status.textContent = '';
+      update();
+      if (on) {
+        window.dispatchEvent(new Event('f7-stop-reading'));
+        fr.scrollIntoView({behavior:'auto',block:'center'});
+      }
+      if (on && !ready) {
+        fr.loading = 'eager';
+        setTimeout(()=>{ if (on && !ready) unavailable(); },12000);
+        return;
+      }
+      sent = on;
+      fr.contentWindow?.postMessage({m3d:on?'tour':'stop'},location.origin==='null'?'*':location.origin);
+    }
+    window.addEventListener('message',e=>{
+      if (e.source !== fr.contentWindow || e.origin !== location.origin) return;
+      if (e.data?.m3d === 'ready') {
+        ready = true;
+        if (on && !sent) toggle(true);
+      }
+      if (e.data?.m3d === 'unavailable') unavailable();
+      if (e.data?.m3d === 'finished') { on = false; update(); status.textContent = ''; }
+      if (on && e.data?.m3d === 'captions') status.textContent = labels[document.documentElement.dataset.tl || 'uz'][2];
     });
+    function detectReady() {
+      try { if (fr.contentDocument?.querySelector('#scenes button')) { ready = true; if (on && !sent) toggle(true); } } catch {}
+    }
+    detectReady();
+    fr.addEventListener('load',detectReady);
+    window.addEventListener('f7-stop-tour',()=>{ if(on) toggle(false); });
+    b.addEventListener('click',()=>toggle(!on));
   });
 })();
