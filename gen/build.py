@@ -330,9 +330,8 @@ def topic_page(t, prev, nxt):
         S_.append(sec("adabiyot", "", "Adabiyotlar", ul(X_["adab"]).replace("<ul", "<ul class=\"novoice\"", 1)))
     S_.append(sec("oqituvchi", str(n), "O‘qituvchi uchun", teacher_plan(t) + (teacher_x(t) if X_ else "") + (f'<h3>Uy vazifasi</h3><p>{t["uy"]}</p>' if t["uy"] else "")))
     S_ = [re.sub(r'<h2>(<span class="num">[^<]*</span>)?', f'<h2><span class="num">{i}</span>', x, count=1) for i, x in enumerate(S_, 1)]
-    toc = [("kirish", "Bugun nimani bilib olaman?"), ("nazariya", "Nazariya")] + ([("model3d", "Interaktiv model (3D)")] if M3 else []) + [("reja", "Reja bandlari (3D)")]
-    toc += [("noaniqlik", "O‘lchash noaniqligi"), ("si", "Sun’iy intellekt"), ("xatolar", "Tipik xatolar"), ("test", "Nazorat testi"), ("blits", "Blits-so‘rov")] if X_ else [("test", "Test")]
-    toc += [("masalalar", "Topshiriqlar")] + ([("lab", "Laboratoriya")] if labs else []) + ([("adabiyot", "Adabiyotlar")] if X_ else []) + [("oqituvchi", "O‘qituvchi uchun")]
+    # Mundarija — foydalanuvchi talabi bilan eski ko‘rinishda (7 band); yangi bo‘limlar sahifada qoladi
+    toc = [("kirish", "Bugun nimani bilib olaman?"), ("nazariya", "Nazariya")] + ([("model3d", "Interaktiv model (3D)")] if M3 else []) + [("reja", "Reja bandlari (3D)"), ("test", "Test"), ("masalalar", "Topshiriqlar")] + ([("lab", "Laboratoriya")] if labs else []) + [("oqituvchi", "O‘qituvchi uchun")]
     pg = pager((prev["file"], f"{prev['n']}. {prev['title']}") if prev else None, (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else None)
     return page(f"{t['n']}. {t['title']}", strip_tags(t["savol"]), "index.html#mavzular", hero_ + doc(toc, S_, pg), three=True)
 
