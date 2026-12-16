@@ -11,6 +11,8 @@
   let LANG = html.dataset.tl || 'uz';
   try { LANG = localStorage.getItem('fizika7-lang') || LANG; } catch {}
   if (!['uz','ru','en'].includes(LANG)) LANG = 'uz';
+  const queryLang = new URLSearchParams(location.search).get('lang');
+  if (['uz','ru','en'].includes(queryLang)) LANG = queryLang;
   html.lang = LANG === 'uz' ? 'uz-Latn' : LANG;
   html.classList.toggle('alif-old', LANG !== 'uz');
   html.dataset.tl = LANG;
@@ -323,7 +325,8 @@
     'Mashq kitobi: 1.1-mashq (8–9-betlar)':['Workbook 1.1, pp. 8–9','Рабочая тетрадь, упр. 1.1, с. 8–9'],
     '1.1-mashq: tayanch tushunchalar, formulalar, eslatma →':['Exercise 1.1 · terms, equations and tips →','Упражнение 1.1 · понятия, формулы и подсказки →']
   };
-  if (location.pathname.endsWith('/mavzu-1-1.html')) {
+  const measurement = !!document.querySelector('#model3d iframe.m3d');
+  if (measurement) {
     const uz = ['Hajm uzunlik, kenglik va balandlik ko‘paytmasiga teng.', 'Jism hajmi oxirgi va dastlabki hajmlar ayirmasiga teng.', 'Bir litr bir kub detsimetrga teng. Bir millilitr bir kub santimetrga teng.'];
     $$('#kirish .formula').forEach((el,i)=>{ if(uz[i]) { protect(el); el.dataset.speech = uz[i]; } });
   }
@@ -353,7 +356,8 @@
       }
       if (el.tagName === 'H1') document.title = el.textContent+' — '+pick(dictionary['FIZIKA · 7-SINF']);
     }
-    if (!location.pathname.endsWith('/mavzu-1-1.html')) return;
+    if ($('.hero7 h1')) put($('.hero7 h1'),pick(['Physics 7. Observe, measure, explain','Физика 7. Наблюдай, измеряй, объясняй']));
+    if (!measurement) return;
     const fill = (selector, pairs) => {
       const nodes = $$(selector);
       if (nodes.length === pairs.length) nodes.forEach((el,i) => put(el,pick(pairs[i])));
@@ -423,7 +427,7 @@
     const exp = v ? '' : '; expires=Thu, 01 Jan 1970 00:00:00 GMT';
     const val = v ? `/uz/${v}` : '';
     const path = location.pathname.slice(0,location.pathname.lastIndexOf('/')+1);
-    document.cookie = `googtrans=${val}; path=${path}${exp}; SameSite=Lax`;
+    try { document.cookie = `googtrans=${val}; path=${path}${exp}; SameSite=Lax`; } catch {}
   };
   setCookie(LANG === 'uz' ? '' : LANG);
   if (LANG !== 'uz') { revertAlphabet(); localize(); }
@@ -449,7 +453,14 @@
   let rate = 1;
   $$('.lang-switch button').forEach(b => {
     b.setAttribute('aria-pressed', String(b.dataset.lang === LANG));
-    b.addEventListener('click', () => { const l = b.dataset.lang; if (l === LANG) return; try { localStorage.setItem('fizika7-lang',l); } catch {} setCookie(l === 'uz' ? '' : l); location.reload(); });
+    b.addEventListener('click', () => {
+      const l = b.dataset.lang;
+      if (l === LANG) return;
+      try { localStorage.setItem('fizika7-lang',l); } catch {}
+      setCookie(l === 'uz' ? '' : l);
+      const next = new URL(location.href);
+      next.searchParams.set('lang',l);
+      location.assign(next.href); });
   });
 
   function revertAlphabet() {
@@ -860,7 +871,7 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
       const u = new SpeechSynthesisUtterance(text);
       u.lang = v ? v.lang : (mode === 'tr' ? 'tr-TR' : BCP[LANG]); if (v) u.voice = v;
       u.rate = rate * (LANG === 'uz' ? 0.95 : 1);
-      const guard = setTimeout(res, 30000 + text.length * 120);
+      const guard = setTimeout(() => { if (sid === session) missingVoice(); res(); }, 30000 + text.length * 120);
       u.onend = () => { clearTimeout(guard); res(); };
       u.onerror = () => { if (sid === session) missingVoice(); u.onend(); };
       synth.speak(u);
@@ -883,7 +894,7 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
     while (RD.bi < RD.blocks.length) {
       if (sid !== session) return;
       const el = RD.blocks[RD.bi]; mark(el); updateBar();
-      if (LANG !== 'uz' && !el.closest('[translate="no"]') && !el.querySelector('font') && !html.matches('.translated-ltr,.translated-rtl')) {
+      if (LANG !== 'uz' && !el.dataset.speech && !el.closest('[translate="no"]') && !el.querySelector('font') && !html.matches('.translated-ltr,.translated-rtl')) {
         readerStop();
         toast(tr('','Translation is not ready. Check your connection.','Перевод ещё не готов. Проверьте подключение.'));
         return;
@@ -894,14 +905,21 @@ Cheklovlar: formulalarni LaTeX’da yoz; har bir son qiymatni manba yoki hisob b
         if (sid !== session) return;
         if (url) {
           const nx = RD.blocks[RD.bi + 1]; if (nx) mp3For(uzSpeech(textOf(nx))).then(url => url && prefetch(url));
-          const r = await playMp3(url, sid, TTS.bi === RD.bi); TTS.bi = RD.bi;
+          const resume = TTS.bi === RD.bi;
+          TTS.bi = RD.bi;
+          const r = await playMp3(url, sid, resume);
           if (sid !== session) return;
           if (r !== 'err') { RD.ci = 0; RD.bi++; TTS.bi = -1; continue; }
         }
       }
       let t = raw; if (LANG === 'uz' && mode === 'native') t = uzSpeech(t);
       const cs = chunks(t);
-      for (; RD.ci < cs.length; RD.ci++) { if (sid !== session) return; await sayChunk(cs[RD.ci], v, mode, sid); }
+      while (RD.ci < cs.length) {
+        if (sid !== session) return;
+        await sayChunk(cs[RD.ci], v, mode, sid);
+        if (sid !== session) return;
+        RD.ci++;
+      }
       if (sid !== session) return;
       RD.ci = 0; RD.bi++;
     }

@@ -11,12 +11,21 @@
   const OLD = s => window.YAF_ALIF && YAF_ALIF.toOld ? YAF_ALIF.toOld(String(s)) : String(s);
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const f = (v, d = 1) => { let s = (+v).toFixed(d); if (/^-0(\.0*)?$/.test(s)) s = s.slice(1); return s.replace('.', ',').replace('-', '−'); };
-  const num = s => parseFloat(String(s).replace(/\s/g, '').replace(',', '.').replace('−', '-'));
+  const num = value => {
+    const text = String(value).trim().replace(',', '.').replace('−', '-');
+    return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(text) ? Number(text) : NaN;
+  };
   const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const rnd = (a, b, st) => { const v = a + Math.random() * (b - a); return st ? Math.round(v / st) * st : v; };
 
   const SCN = ['chizgich', 'varaq', 'egri', 'brusok', 'menzurka', 'siqib', 'suzuvchi'];
-  const lang = document.cookie.match(/googtrans=\/uz\/(ru|en)/)?.[1] || 'uz';
+  let lang = 'uz';
+  try { lang = localStorage.getItem('fizika7-lang') || document.cookie.match(/googtrans=\/uz\/(ru|en)/)?.[1] || lang; } catch {}
+  try {
+    const outer = parent !== window ? parent.document.documentElement.dataset.tl : null;
+    lang = new URLSearchParams(location.search).get('lang') || outer || lang;
+  } catch {}
+  if (!['uz','en','ru'].includes(lang)) lang = 'uz';
   const names = {
     en: ['Ruler','Thin sheets','Curved line','Block volume','Measuring cylinder','Displacement','Floating object'],
     ru: ['Линейка','Тонкие листы','Кривая линия','Объём бруска','Мензурка','Вытеснение','Плавающее тело']
@@ -386,6 +395,15 @@
   function check() {
     const q = Q(), inp = $('#ansIn'), fb = $('#ansFb'); if (!inp || q.lock) return;
     const a = num(inp.value);
+    if (lang !== 'uz') {
+      const en = lang === 'en';
+      const ok = Math.abs(a - q.v) <= q.tol + 1e-9;
+      fb.className = 'fb ' + (!Number.isFinite(a) ? 'hint' : ok ? 'ok' : 'no');
+      fb.textContent = !Number.isFinite(a) ? (en ? 'Enter a number, for example 12.7.' : 'Введите число, например 12,7.') :
+        ok ? (en ? 'Correct! ' : 'Верно! ') + f(q.v,q.d) + ' ' + q.u :
+        (en ? 'Try again. Check the scale and the units.' : 'Попробуйте ещё раз. Проверьте шкалу и единицы.');
+      return;
+    }
     if (!isFinite(a)) { fb.className = 'fb hint'; fb.textContent = AL('Son kiriting (masalan, 12,7).'); return; }
     const ok = Math.abs(a - q.v) <= q.tol + 1e-9;
     fb.className = 'fb ' + (ok ? 'ok' : 'no');
@@ -461,6 +479,27 @@
     $$('[data-cap]', el).forEach(b => b.onclick = () => { S5.cap = +b.dataset.cap; set5cap(); renderPanel(); });
     const g = $('[data-go]', el); if (g) g.onclick = go;
     const n = $('[data-new]', el); if (n) n.onclick = () => { renew(); renderPanel(); };
+    if (lang !== 'uz') {
+      const en = lang === 'en';
+      const q = Q();
+      const tasks = en ?
+        ['Pencil length in centimetres?', 'Stack thickness in millimetres?', 'Length of the curve in centimetres?', 'Block volume in cubic centimetres?', 'Water volume in millilitres?', 'Stone volume in cubic centimetres?', 'Wood volume in cubic centimetres?'] :
+        ['Длина карандаша в сантиметрах?', 'Толщина стопки в миллиметрах?', 'Длина кривой в сантиметрах?', 'Объём бруска в кубических сантиметрах?', 'Объём воды в миллилитрах?', 'Объём камня в кубических сантиметрах?', 'Объём дерева в кубических сантиметрах?'];
+      const task = q.lock ? (en ? 'Complete the steps first.' : 'Сначала выполните все шаги.') : tasks[SCENE];
+      const title = $('h2',el);
+      if (title) title.textContent = names[lang][SCENE];
+      const input = $('#ansIn');
+      if (input) {
+        input.placeholder = (en ? 'Answer, ' : 'Ответ, ') + q.u;
+        input.setAttribute('aria-label',task);
+        $('#ansGo').textContent = en ? 'Check' : 'Проверить';
+      }
+      for (const p of $$('p',el)) if (p.textContent === AL(q.q)) p.textContent = task;
+      if (n) n.textContent = en ? 'New example' : 'Новый пример';
+      if (g) g.textContent = SCENE === 6 ? (en ? 'Next step' : 'Следующий шаг') :
+        SCENE === 5 ? (en ? 'Move stone' : 'Переместить камень') : (en ? 'Move thread' : 'Переместить нить');
+    }
+    if (g && SCENE === 6) g.disabled = S7.u < 1;
     const ag = $('#ansGo'); if (ag) { ag.onclick = check; $('#ansIn').onkeydown = e => { if (e.key === 'Enter') check(); }; }
     viewOffset();
   }
@@ -479,7 +518,7 @@
     paused = false;
     if (SCENE === 2) { S3.dir = S3.u > .5 ? -1 : 1; S3.run = true; }
     else if (SCENE === 5) { S6.dir = S6.d > .5 ? -1 : 1; S6.run = true; }
-    else if (SCENE === 6) { const nx = S7.ph < 3 ? S7.ph + 1 : 0; if (nx === 0) S7.rd = [null, null, null, null]; S7.from = S7.ph; S7.ph = nx; S7.u = 0; }
+    else if (SCENE === 6) { if (S7.u < 1) return; const nx = S7.ph < 3 ? S7.ph + 1 : 0; if (nx === 0) S7.rd = [null, null, null, null]; S7.from = S7.ph; S7.ph = nx; S7.u = 0; }
     renderPanel();
   }
   function reset() {
@@ -558,7 +597,7 @@
       if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.nodeName) && e.target.type !== 'range') return;
       const k = e.key;
       if (k >= '1' && k <= '7') setScene(+k - 1); else if (k === 'f' || k === 'F') toggleFull(); else if (k === 'r' || k === 'R') reset();
-      else if (k === ' ' && e.target.nodeName !== 'BUTTON') { e.preventDefault(); if ([2, 5, 6].includes(SCENE)) { if (S3.run || S6.run || (SCENE === 6 && S7.u < 1)) paused = !paused; else go(); } }
+      else if (k === ' ' && e.target.nodeName !== 'BUTTON') { e.preventDefault(); if ([2, 5, 6].includes(SCENE)) { if ((SCENE === 2 && S3.run) || (SCENE === 5 && S6.run) || (SCENE === 6 && S7.u < 1)) paused = !paused; else go(); } }
     });
   }
 
@@ -616,8 +655,27 @@
   ];
   async function tour() {
     const id = ++tourId;
-    try { for (const [i,[s, fn, t]] of TOUR.entries()) { if (id !== tourId) return; setScene(s); fn(); renderPanel(); await wait(900); await say(scripts[lang]?.[i] || t, id); await wait(600); } } catch (e) { /* to‘xtatildi */ }
-    if (id === tourId) { caption(''); tell('finished'); }
+    const advanceWood = () => {
+      if (id !== tourId || SCENE !== 6 || S7.ph >= 3) return;
+      if (S7.u >= 1) go();
+      setTimeout(advanceWood,200);
+    };
+    try {
+      for (const [i,[sceneIndex, prepare, text]] of TOUR.entries()) {
+        if (id !== tourId) return;
+        setScene(sceneIndex);
+        prepare();
+        renderPanel();
+        if (sceneIndex === 6) setTimeout(advanceWood,200);
+        await wait(900);
+        await say(scripts[lang]?.[i] || text, id);
+        await wait(600);
+      }
+    } catch (error) {
+      console.error(error);
+      if (id === tourId) { stopTour(); tell('unavailable'); }
+    }
+    if (id === tourId) { tourId++; caption(''); tell('finished'); }
   }
   function stopTour() { tourId++; caption(''); if (window.speechSynthesis) speechSynthesis.cancel(); }
   addEventListener('message', e => {
@@ -634,7 +692,7 @@
       const i = want >= 0 ? want : 0, [t, r, th, ph] = FR[i];
       CAM.t.copy(t); CAM.r = r * 1.8; CAM.th = th - .8; CAM.ph = .7; setScene(i);
     } catch (err) {
-      console.error(err); const L = $('#loader'); L.textContent = AL('3D modelni ishga tushirib bo‘lmadi. Brauzeringiz WebGL’ni qo‘llab-quvvatlashini tekshiring.'); return;
+      tell('unavailable'); console.error(err); const L = $('#loader'); L.textContent = AL('3D modelni ishga tushirib bo‘lmadi. Brauzeringiz WebGL’ni qo‘llab-quvvatlashini tekshiring.'); return;
     }
     $('#loader').style.opacity = 0; setTimeout(() => { const l = $('#loader'); if (l) l.remove(); }, 900);
     last = performance.now() / 1000; animate(); READY = true;
