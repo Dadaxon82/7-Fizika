@@ -8,9 +8,10 @@ from common import *
 from alifbo import html_to_new
 from mashq import M as MASHQ
 import i18n
+import mashq11
 
 PAGES = []  # i18n.Page — tarjima birliklari va ovoz bloklari
-FULL = {"mavzu-1-1.html", "model-1-1.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
+FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 BOBLAR = []
@@ -162,10 +163,11 @@ def hints(s):
 
 def tol_note(s):
     """Javob turi: aniq — faqat aniq son; taqribiy — ruxsat etilgan farq ko‘rsatiladi."""
+    bir = " Faqat sonni yozing." if s.get("ans") and not any(u for _, u in s["ans"]) else " Birlikni ham yozing."
     if s.get("aniq"):
-        return '<span class="u"><span class="atag aniq">aniq javob</span> Birlikni ham yozing.</span>'
+        return f'<span class="u"><span class="atag aniq">aniq javob</span>{bir}</span>'
     tag = '<span class="atag">taqribiy</span> ' if s.get("aniq") is False else ""
-    return f'<span class="u">{tag}Ruxsat etilgan farq ±{round(s["tol"]*100)} %. Birlikni ham yozing.</span>'
+    return f'<span class="u">{tag}Ruxsat etilgan farq ±{round(s["tol"]*100)} %.{bir}</span>'
 
 
 def problem_card(p, h="h3"):
@@ -177,7 +179,7 @@ def problem_card(p, h="h3"):
         lab = f"<b>{s['l']})</b> " if s["l"] else ""
         if s["ans"]:
             units = sorted({u for _, u in s["ans"]})
-            ph = "son va birlik, masalan: 12,5 " + (units[0] or "")
+            ph = ("son va birlik, masalan: 12,5 " + units[0]) if units[0] else "faqat son, masalan: 100"
             inputs = "".join(f'<div class="ans-row"><input type="text" inputmode="decimal" autocomplete="off" aria-label="{esc(strip_tags(s["q"]))} — javob{(" " + str(k + 1)) if len(s["ans"]) > 1 else ""}" placeholder="{esc(ph)}"></div>' for k in range(len(s["ans"])))
             hs = hints(s)
             body = (f'{inputs}<div class="ans-row"><button class="primary" type="button" data-check-ans>Tekshirish</button>'
@@ -349,7 +351,9 @@ def mashq_page(t, nxt):
     xato = [r["xato"] for r in t["reja"] if not r["xato"][1]]
     hero_ = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], t["n"]), (None, f"{t['n']}-mashq")],
                  f"{t['bob']}-BOB · {B['title']}", f"{t['n']}-mashq", f"«{t['title']}» mavzusi bo‘yicha mashq: tayanch tushunchalar, asosiy formulalar va eslatmalar.",
-                 [("c", f"{t['id']}-MASHQ"), ("a", f"Mashq kitobi: {t['wb']}"), ("g", f"{len(probs)} ta topshiriq")])
+                 [("c", f"{t['id']}-MASHQ"), ("a", f"Mashq kitobi: {t['wb']}"), ("g", f"{len(probs)} ta topshiriq")], read=t["n"] == "1.1")
+    if t["n"] == "1.1":
+        return mashq11_page(t, nxt, m, probs, xato, hero_)
     S_ = [sec("maqsad", "1", "Ushbu mashqda", ul(m["maq"])),
           sec("tushuncha", "2", "Tayanch tushunchalar", ul([f"<b>{a}</b> — {b}" for a, b in t["terms"]])),
           sec("formula", "3", "Asosiy formulalar", "".join(f'<div class="formula">{f}</div>' for f in t["formula"])),
@@ -360,6 +364,21 @@ def mashq_page(t, nxt):
     toc = [("maqsad", "Ushbu mashqda"), ("tushuncha", "Tayanch tushunchalar"), ("formula", "Asosiy formulalar"), ("eslatma", "Eslatma"), ("masalalar", "Topshiriqlar")]
     pg = pager((t["file"], f"{t['n']}. {t['title']}"), (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else ("qoshimcha.html", "Qo‘shimcha ma’lumotlar"))
     return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: tayanch tushunchalar, asosiy formulalar, eslatma", "index.html#mavzular", hero_ + doc(toc, S_, pg))
+
+
+def mashq11_page(t, nxt, m, probs, xato, hero_):
+    """1.1-mashq: boyitilgan sahifa (gen/mashq11.py) — har topshiriq oldidan tushuntirish va rasmlar, 3D model, mundarijada barcha bo‘limlar."""
+    M3 = MODELS.get(t["n"])
+    mod = (f"Interaktiv model: {M3[1]} (3D)",
+           f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="fullscreen"></iframe></div>'
+           f'<div class="m3d-bar"><button class="voice-btn" type="button" data-m3d-tour>{SPEAKER}<span>Ovozli namoyish</span></button><a class="secondary btn" href="{M3[0]}" target="_blank" rel="noopener">To‘liq oynada ochish ↗</a></div>') if M3 else None
+    S = mashq11.sections(t, probs, mod, problem_card)
+    S.append(("eslatma", "Eslatma", ul(m["es"]) + (f'<h3>Ko‘p uchraydigan xatolar</h3>' + ul([f"<s>{a}</s> — {b}" for a, _, b in xato]) if xato else "")))
+    S_ = [sec(i, str(k), h, b) for k, (i, h, b) in enumerate(S, 1)]
+    toc = [(i, h) for i, h, _ in S]
+    pg = pager((t["file"], f"{t['n']}. {t['title']}"), (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else ("qoshimcha.html", "Qo‘shimcha ma’lumotlar"))
+    d = doc(toc, S_, pg).replace("<ol>", '<ol class="raqam">', 1)
+    return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: SI birliklari, yuza va hajm birliklarini o‘tkazish, kub sirti va hajmi", "index.html#mavzular", hero_ + d, three=True)
 
 
 # ---------------- Yakuniy bo'limlar ----------------

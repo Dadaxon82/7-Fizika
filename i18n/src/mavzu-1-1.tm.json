@@ -84,6 +84,11 @@
 "ru": "1 километр (км)",
 "uz": "1 kilometr (km)"
 },
+"08993598": {
+"en": "<span class=\"atag aniq\">exact answer</span> Write the number only.",
+"ru": "<span class=\"atag aniq\">точный ответ</span> Запишите только число.",
+"uz": "<span class=\"atag aniq\">aniq javob</span> Faqat sonni yozing."
+},
 "09ca7acb": {
 "en": "The water level in a measuring cylinder rose from 50 cm³ to 62 cm³. What is the volume of the object?",
 "ru": "Уровень воды в мензурке поднялся с 50 см³ до 62 см³. Каков объём тела?",
@@ -1949,6 +1954,11 @@
 "ru": "1 дм³ = 10 · 10 · 10 см³",
 "uz": "1 dm³ = 10 · 10 · 10 cm³"
 },
+"b7c89404": {
+"en": "number only, e.g. 100",
+"ru": "только число, например: 100",
+"uz": "faqat son, masalan: 100"
+},
 "b879bfb8": {
 "en": "C) Weigh the wood on a balance",
 "ru": "C) Взвесить дерево на весах",
@@ -2268,6 +2278,11 @@
 "en": "First lower only the sinker into the cylinder and write down the reading \\(V_1\\). Then tie the sinker to the wood, put both completely under water and read \\(V_2\\). The difference is the volume of the wood alone: \\(V = V_2 - V_1\\). Do not push it down with a finger: the part of the finger under water displaces water too.",
 "ru": "Сначала погружаем в мензурку только грузило и записываем отсчёт \\(V_1\\). Затем привязываем грузило к дереву, погружаем оба тела полностью и читаем \\(V_2\\). Разность — это объём одного дерева: \\(V = V_2 - V_1\\). Притапливать пальцем нельзя: погружённая часть пальца тоже вытесняет воду.",
 "uz": "Avval menzurkaga faqat çöktirgiçni botirib, körsatiş \\(V_1\\) ni yozamiz. Söng çöktirgiçni yoğoçga boğlab, ikkalasini birga töliq botiramiz va \\(V_2\\) ni öqiymiz. Ayirma faqat yoğoçning hajmi: \\(V = V_2 - V_1\\). Barmoq bilan bosib botiriş yaramaydi: barmoqning botgan qismi ham suvni siqib çiqaradi."
+},
+"d2f860e9": {
+"en": "<b>Substitute the numbers with their units.</b> V = 3500³ = 42 875 000 000 mm³ = 4.2875 × 10¹⁰ mm³",
+"ru": "<b>Подставьте числа с единицами.</b> V = 3500³ = 42 875 000 000 мм³ = 4,2875 × 10¹⁰ мм³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> V = 3500³ = 42 875 000 000 mm³ = 4,2875 × 10¹⁰ mm³"
 },
 "d4869d0d": {
 "en": "By the end of the lesson I will:",
