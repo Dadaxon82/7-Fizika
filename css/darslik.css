@@ -342,3 +342,6 @@ h1, h2, h3, .doc p, .doc li, .t td, .t th { overflow-wrap:break-word; hyphens:au
 .m3d-go { margin:.4rem 0 1rem; } .m3d-go a.btn { font-size:.85rem; padding:.45rem .8rem; }
 table.birlik { max-width:560px; }
 [data-theme="light"] .fig { background:#f8fafc; } [data-theme="light"] .fig svg text { fill:#0f172a; } [data-theme="light"] .fig svg text.rn { fill:#1c1c22; }
+.toc ol.toc-sub { margin:.1rem 0 .3rem .7rem; padding-left:.4rem; border-left:1px solid var(--line); }
+.toc ol.toc-sub li a { font-size:.74rem; padding:.26rem .5rem; }
+.doc-sec h3[id] { scroll-margin-top:90px; }

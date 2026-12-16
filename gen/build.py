@@ -301,7 +301,9 @@ def topic_page(t, prev, nxt):
                   + (f'<h3>Asosiy formulalar</h3>' + "".join(f'<div class="formula">{f}</div>' for f in t["formula"]) if t["formula"] else "")
                   + f'<p class="muted" style="font-size:.85rem">Manba: darslik {t["bet"]}-bet; mashq kitobi — {t["wb"]}. Tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>'
                   + (f'<p><a class="secondary btn" href="{t["mfile"]}">{t["n"]}-mashq: tayanch tushunchalar, formulalar, eslatma →</a></p>' if t["mfile"] else "")))
-    S_.append(sec("nazariya", "2", "Nazariya" if len(t["th"]) > 6 else "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"])))
+    boy = len(t["th"]) > 6  # batafsil nazariya: har bo‘lim mundarijada alohida
+    S_.append(sec("nazariya", "2", "Nazariya" if boy else "Qisqacha nazariya", "".join(f'<h3{f" id=\'n{k + 1}\'" if boy else ""}>{h}</h3>{x}' for k, (h, x) in enumerate(t["th"]))))
+    nsub = [(f"n{k + 1}", h) for k, (h, _) in enumerate(t["th"])] if boy else None
     M3 = MODELS.get(t["n"])
     if M3:
         S_.append(sec("model3d", "", f"Interaktiv model: {M3[1]} (3D)",
@@ -331,7 +333,7 @@ def topic_page(t, prev, nxt):
     S_.append(sec("oqituvchi", str(n), "O‘qituvchi uchun", teacher_plan(t) + (teacher_x(t) if X_ else "") + (f'<h3>Uy vazifasi</h3><p>{t["uy"]}</p>' if t["uy"] else "")))
     S_ = [re.sub(r'<h2>(<span class="num">[^<]*</span>)?', f'<h2><span class="num">{i}</span>', x, count=1) for i, x in enumerate(S_, 1)]
     # Mundarija — foydalanuvchi talabi bilan eski ko‘rinishda (7 band); yangi bo‘limlar sahifada qoladi
-    toc = [("kirish", "Bugun nimani bilib olaman?"), ("nazariya", "Nazariya")] + ([("model3d", "Interaktiv model (3D)")] if M3 else []) + [("reja", "Reja bandlari (3D)"), ("test", "Test"), ("masalalar", "Topshiriqlar")] + ([("lab", "Laboratoriya")] if labs else []) + [("oqituvchi", "O‘qituvchi uchun")]
+    toc = [("kirish", "Bugun nimani bilib olaman?"), ("nazariya", "Nazariya", nsub)] + ([("model3d", "Interaktiv model (3D)")] if M3 else []) + [("reja", "Reja bandlari (3D)"), ("test", "Test"), ("masalalar", "Topshiriqlar")] + ([("lab", "Laboratoriya")] if labs else []) + [("oqituvchi", "O‘qituvchi uchun")]
     pg = pager((prev["file"], f"{prev['n']}. {prev['title']}") if prev else None, (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else None)
     return page(f"{t['n']}. {t['title']}", strip_tags(t["savol"]), "index.html#mavzular", hero_ + doc(toc, S_, pg), three=True)
 
