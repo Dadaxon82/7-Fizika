@@ -19,11 +19,6 @@
 "ru": "<b>Запишите, что дано.</b> 29,7 см × 21,0 см × 5,00 см",
 "uz": "<b>Berilganlarni yozing.</b> 29,7 cm × 21,0 cm × 5,00 cm"
 },
-"009088a2": {
-"en": "<a href=\"#n8\">Volume of a liquid: measuring cylinder and meniscus</a>",
-"ru": "<a href=\"#n8\">Объём жидкости: мензурка и мениск</a>",
-"uz": "<a href=\"#n8\">Suyuqlik hajmi: menzurka va menisk</a>"
-},
 "009f3592": {
 "en": "B) There is no such factor: 100 × 100 = 10 000.",
 "ru": "B) Такого множителя нет: 100 × 100 = 10 000.",
@@ -54,10 +49,10 @@
 "ru": "<b>Если глаз выше уровня мениска, каким окажется отсчитанный объём по сравнению с настоящим?</b>",
 "uz": "<b>Köz menisk sathidan yuqorida bölsa, öqilgan hajm haqiqiyga nisbatan qanday çiqadi?</b>"
 },
-"0465c5d8": {
-"en": "<a href=\"#n2\">How accurate is a ruler?</a>",
-"ru": "<a href=\"#n2\">Точность линейки</a>",
-"uz": "<a href=\"#n2\">Çizğiçning aniqligi</a>"
+"052e8dd5": {
+"en": "<a href=\"#reja\">Lesson steps (3) — with the 3D model</a>",
+"ru": "<a href=\"#reja\">Пункты плана (3) — с 3D-моделью</a>",
+"uz": "<a href=\"#reja\">Reja bandlari (3 ta) — 3D model bilan</a>"
 },
 "05663e8b": {
 "en": "<b>Calculate and round.</b> Answer: <b>88.5 mm</b>",
@@ -354,11 +349,6 @@
 "ru": "Сколько миллилитров в 1 литре?",
 "uz": "1 litrda neça millilitr bor?"
 },
-"1f2191cf": {
-"en": "<a href=\"#n11\">Units of length and volume</a>",
-"ru": "<a href=\"#n11\">Единицы длины и объёма</a>",
-"uz": "<a href=\"#n11\">Uzunlik va hajm birliklari</a>"
-},
 "1f73eac8": {
 "en": "<span class=\"num\">8</span>Check-up test (10 questions)",
 "ru": "<span class=\"num\">8</span>Контрольный тест (10 вопросов)",
@@ -454,16 +444,6 @@
 "ru": "D) Это слишком грубо: карандаш метрами не измеришь.",
 "uz": "D) Bu juda qöpol: metr bilan qalamni ölçab bölmaydi."
 },
-"29a31270": {
-"en": "<a href=\"#n9\">Displacement method</a>",
-"ru": "<a href=\"#n9\">Метод вытеснения</a>",
-"uz": "<a href=\"#n9\">Siqib çiqariş usuli</a>"
-},
-"29c646cc": {
-"en": "<a href=\"#n4\">Keep your eye straight: parallax</a>",
-"ru": "<a href=\"#n4\">Держите глаз прямо: параллакс</a>",
-"uz": "<a href=\"#n4\">Közni tik tuting: paralaks</a>"
-},
 "2af39dac": {
 "en": "C) 15 cm³",
 "ru": "C) 15 см³",
@@ -554,11 +534,6 @@
 "ru": "Подставьте числа: 1000 м × 1000 м = …",
 "uz": "Sonlarni qöying: 1000 m × 1000 m = …"
 },
-"3302c74f": {
-"en": "<a href=\"#n10\">An object that floats: using a sinker</a>",
-"ru": "<a href=\"#n10\">Тело, плавающее в воде: с грузилом</a>",
-"uz": "<a href=\"#n10\">Suvda suzuvçi jism: çöktirgiç bilan</a>"
-},
 "337aa3af": {
 "en": "10. A piece of wood floats in water. How do we correctly find its volume by the displacement method? <span class=\"lvl\">analysis</span>",
 "ru": "10. Кусок дерева плавает в воде. Как правильно найти его объём методом вытеснения? <span class=\"lvl\">анализ</span>",
@@ -568,11 +543,6 @@
 "en": "A) 100 cm²",
 "ru": "A) 100 см²",
 "uz": "A) 100 cm²"
-},
-"34880647": {
-"en": "<a href=\"#model3d\">Interactive model (3D)</a>",
-"ru": "<a href=\"#model3d\">Интерактивная модель (3D)</a>",
-"uz": "<a href=\"#model3d\">Interaktiv model (3D)</a>"
 },
 "353798a2": {
 "en": "Chapter 1",
@@ -603,11 +573,6 @@
 "en": "In the “Object” list, choose “Immersed in water”, then change the volume of the object. Read the scale before and after immersing it.",
 "ru": "В списке «Тело» выберите «Погружено в воду», затем меняйте объём тела. Снимите показания до и после погружения.",
 "uz": "«Jism» röyxatida «Suvga botirilgan»ni tanlang, söng jism hajmini özgartiring. Körsatişni botirişdan oldin va keyin öqing."
-},
-"399d70d5": {
-"en": "<a href=\"#n12\">Key terms</a>",
-"ru": "<a href=\"#n12\">Ключевые понятия</a>",
-"uz": "<a href=\"#n12\">Tayanç tuşunçalar</a>"
 },
 "39a049ee": {
 "en": "<b>Write down what is given.</b> a = 3.50 m = 350 cm",
@@ -774,11 +739,6 @@
 "ru": "B) Край у стенки выше — объём получится завышенным.",
 "uz": "B) Devor yonidagi qirra yuqoriroq — hajm ortiqça çiqadi."
 },
-"46d70603": {
-"en": "<a href=\"#n7\">Volume of a rectangular block</a>",
-"ru": "<a href=\"#n7\">Объём прямоугольного тела</a>",
-"uz": "<a href=\"#n7\">Töğri burçakli jism hajmi</a>"
-},
 "470be04e": {
 "en": "A single sheet of paper is thinner than even a 1 mm division on the ruler, so it cannot be measured directly. The trick is simple: measure <b>many of them together</b>. If a pack of 500 sheets is 50 mm thick, one sheet is 50 mm : 500 = <b>0.1 mm</b>.",
 "ru": "Толщина одного листа бумаги меньше даже 1-миллиметрового деления линейки — измерить её напрямую нельзя. Приём простой: измеряем <b>много экземпляров вместе</b>. Если пачка из 500 листов толщиной 50 мм, то один лист: 50 мм : 500 = <b>0,1 мм</b>.",
@@ -888,11 +848,6 @@
 "en": "Consolidation",
 "ru": "Закрепление",
 "uz": "Mustahkamlaş"
-},
-"5054f8b2": {
-"en": "<a href=\"#n5\">Very thin objects: the 500-sheet method</a>",
-"ru": "<a href=\"#n5\">Очень тонкие тела: способ 500 листов</a>",
-"uz": "<a href=\"#n5\">Juda yupqa jismlar: 500 varaq usuli</a>"
 },
 "50fc7be4": {
 "en": "D) 1 cm³",
@@ -1028,11 +983,6 @@
 "en": "<b>Write down what is given.</b> V₁ = 50 cm³; V₂ = 70 cm³",
 "ru": "<b>Запишите, что дано.</b> V₁ = 50 см³; V₂ = 70 см³",
 "uz": "<b>Berilganlarni yozing.</b> V₁ = 50 cm³; V₂ = 70 cm³"
-},
-"59fca02a": {
-"en": "Theory",
-"ru": "Теория",
-"uz": "Nazariya"
 },
 "5b51ba48": {
 "en": "<b>Write down what is given.</b> a = 3.50 m = 3500 mm",
@@ -1294,6 +1244,11 @@
 "ru": "<b>Вычислите и округлите.</b> Ответ: <b>3 118,5 см³</b>",
 "uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>3 118,5 cm³</b>"
 },
+"6f146a16": {
+"en": "<a href=\"#test\">Check-up test (10 questions)</a>",
+"ru": "<a href=\"#test\">Контрольный тест (10 вопросов)</a>",
+"uz": "<a href=\"#test\">Nazorat testi (10 savol)</a>"
+},
 "6f5d042c": {
 "en": "<b>ii)</b> Calculate the average circumference of the pipe.",
 "ru": "<b>ii)</b> Вычислите среднее значение длины окружности трубы.",
@@ -1328,11 +1283,6 @@
 "en": "<b>Rearrange for the unknown.</b> The formula is already written for the unknown.",
 "ru": "<b>Выразите неизвестное.</b> Формула уже записана относительно неизвестного.",
 "uz": "<b>Noma’lumni ifodalang.</b> Formula noma’lumga nisbatan yozilgan."
-},
-"753d6fdb": {
-"en": "<a href=\"#n6\">Length of a curved line: using a thread</a>",
-"ru": "<a href=\"#n6\">Длина кривой линии: с помощью нити</a>",
-"uz": "<a href=\"#n6\">Egri çiziq uzunligi: ip yordamida</a>"
 },
 "75e613b8": {
 "en": "1 m³",
@@ -1378,6 +1328,11 @@
 "en": "<b>Substitute the numbers with their units.</b> 70 − 50 = 20 cm³",
 "ru": "<b>Подставьте числа с единицами.</b> 70 − 50 = 20 см³",
 "uz": "<b>Sonlarni birliklari bilan qöying.</b> 70 − 50 = 20 cm³"
+},
+"7a13b7e1": {
+"en": "<a href=\"#blits\">Quick-fire questions</a>",
+"ru": "<a href=\"#blits\">Блиц-опрос</a>",
+"uz": "<a href=\"#blits\">Blits-sörov</a>"
 },
 "7b10876d": {
 "en": "Correct answer: <b>B</b>. Both measurements give the same length: 14.2 cm.",
@@ -1664,6 +1619,11 @@
 "ru": "«Чем больше цифр в результате, тем он точнее».",
 "uz": "«Natijani qança köp raqam bilan yozsam, şunça aniq böladi.»"
 },
+"93c7b54c": {
+"en": "<a href=\"#noaniqlik\">Measurement uncertainty</a>",
+"ru": "<a href=\"#noaniqlik\">Погрешность измерения</a>",
+"uz": "<a href=\"#noaniqlik\">Ölçaş noaniqligi</a>"
+},
 "93cd5c72": {
 "en": "Fig. 8. The eye is level with the meniscus and the reading is taken from its bottom: 52 ml.",
 "ru": "Рис. 8. Глаз на уровне мениска, отсчёт берут по нижней части мениска: 52 мл.",
@@ -1673,6 +1633,11 @@
 "en": "How accurate is a ruler?",
 "ru": "Точность линейки",
 "uz": "Çizğiçning aniqligi"
+},
+"95948ac4": {
+"en": "<a href=\"#xatolar\">Common mistakes</a>",
+"ru": "<a href=\"#xatolar\">Типичные ошибки</a>",
+"uz": "<a href=\"#xatolar\">Tipik xatolar</a>"
 },
 "96f31860": {
 "en": "<b>How do you find the value of one division on a ruler?</b> — Divide the difference between two neighbouring numbered marks by the number of divisions between them.",
@@ -1909,11 +1874,6 @@
 "ru": "B) Малика не вычла начальный отсчёт: длина 14,7 − 0,5 = 14,2 см",
 "uz": "B) Malika boşlanğiç körsatişni ayirmagan: uzunlik 14,7 − 0,5 = 14,2 cm"
 },
-"aec4ddf0": {
-"en": "<a href=\"#n3\">Start from the zero mark</a>",
-"ru": "<a href=\"#n3\">Начинайте с нулевой отметки</a>",
-"uz": "<a href=\"#n3\">Nol belgisidan boşlang</a>"
-},
 "af2f9c27": {
 "en": "D) any of them — the result is the same",
 "ru": "D) любая — результат будет одинаковым",
@@ -1948,6 +1908,11 @@
 "en": "\\(1\\ \\text{l} = 1\\ \\text{dm}^3,\\quad 1\\ \\text{ml} = 1\\ \\text{cm}^3\\)",
 "ru": "\\(1\\ \\text{л} = 1\\ \\text{дм}^3,\\quad 1\\ \\text{мл} = 1\\ \\text{см}^3\\)",
 "uz": "\\(1\\ \\text{l} = 1\\ \\text{dm}^3,\\quad 1\\ \\text{ml} = 1\\ \\text{cm}^3\\)"
+},
+"b37b1422": {
+"en": "<a href=\"#adabiyot\">References</a>",
+"ru": "<a href=\"#adabiyot\">Литература</a>",
+"uz": "<a href=\"#adabiyot\">Adabiyotlar</a>"
 },
 "b3ed97bd": {
 "en": "A) to 1 cm",
@@ -1999,6 +1964,11 @@
 "ru": "Сначала определите, что дано и что нужно найти: найти нужно число литров.",
 "uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — litrlar soni."
 },
+"b9ef1c32": {
+"en": "<a href=\"#si\">Working with artificial intelligence</a>",
+"ru": "<a href=\"#si\">Работа с искусственным интеллектом</a>",
+"uz": "<a href=\"#si\">Sun’iy intellekt bilan işlaş</a>"
+},
 "ba22bee4": {
 "en": "B) at the top edge of the meniscus, next to the wall",
 "ru": "B) по верхнему краю мениска, у стенки",
@@ -2038,6 +2008,11 @@
 "en": "An immersed object displaces a volume of water equal to its own volume.",
 "ru": "Погружённое тело вытесняет воду, равную своему объёму.",
 "uz": "Botgan jism o‘z hajmiga teng suvni siqib chiqaradi."
+},
+"be83d359": {
+"en": "<a href=\"#model3d\">Interactive model: measuring length and volume (3D)</a>",
+"ru": "<a href=\"#model3d\">Интерактивная модель: измерение длины и объёма (3D)</a>",
+"uz": "<a href=\"#model3d\">Interaktiv model: uzunlik va hajmni ölçaş (3D)</a>"
 },
 "bf1b63d0": {
 "en": "object",
@@ -2173,6 +2148,11 @@
 "en": "<span class=\"num\">12</span>For teachers",
 "ru": "<span class=\"num\">12</span>Учителю",
 "uz": "<span class=\"num\">12</span>Öqituvçi uçun"
+},
+"c9195183": {
+"en": "<a href=\"#masalalar\">Tasks (7)</a>",
+"ru": "<a href=\"#masalalar\">Задания (7)</a>",
+"uz": "<a href=\"#masalalar\">Topşiriqlar (7 ta)</a>"
 },
 "c9483d4d": {
 "en": "For water, the reading is taken at the bottom of the meniscus.",
@@ -2393,11 +2373,6 @@
 "en": "“It’s fine to look at the ruler at an angle, from the side.”",
 "ru": "«Можно смотреть на линейку сбоку, наискось».",
 "uz": "«Çizğiçga yon tomondan qiya qarasam ham böladi.»"
-},
-"dbf4ce2b": {
-"en": "<a href=\"#n1\">Why measure accurately?</a>",
-"ru": "<a href=\"#n1\">Зачем нужно точно измерять?</a>",
-"uz": "<a href=\"#n1\">Nega aniq ölçaş kerak?</a>"
 },
 "dc3d2a8f": {
 "en": "How would you work out the thickness of one sheet?",

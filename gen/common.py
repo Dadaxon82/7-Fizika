@@ -95,8 +95,7 @@ def sec(sid, num, title, body, cls=""):
 
 
 def doc(toc, sections, pager=""):
-    sub = lambda s: f'<ol class="toc-sub">{"".join(f"<li><a href=\'#{i}\'>{n}</a></li>" for i, n in s)}</ol>' if s else ""
-    t = "".join(f'<li><a href="#{e[0]}">{e[1]}</a>{sub(e[2] if len(e) > 2 else None)}</li>' for e in toc)
+    t = "".join(f'<li><a href="#{i}">{n}</a></li>' for i, n in toc)
     return f"""<div class="container doc-layout"><aside class="toc" aria-label="Sahifa mundarijasi"><h2>Mundarija</h2><ol>{t}</ol></aside><div class="doc">{''.join(sections)}{pager}</div></div>
 """
 
