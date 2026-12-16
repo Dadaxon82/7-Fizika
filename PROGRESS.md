@@ -1,0 +1,33 @@
+# Uch tilli va ovozli darslik — ish holati
+
+Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qisman, ✗ qilinmagan, — kerak emas.
+
+## Qanday ishlaydi (qisqa)
+
+- Sayt generatordan chiqadi: `python3 -W error gen/build.py .` (HTML qo‘lda tahrirlanmaydi).
+- Generator har sahifadagi matn bo‘laklariga `data-i` (o‘zbekcha matn xeshi) qo‘yadi va `i18n/<sahifa>.{uz,ru,en}.json` yozadi.
+- Tarjimalar manbai: `i18n/src/*.tm.json` (sahifa matni), `i18n/src/ui.tsv` (JS matnlari), `glossary.json` (atamalar),
+  `i18n/src/talaffuz.json` (talaffuz). Yetishmagan tarjimalar ro‘yxati: `i18n/src/_todo.json` (faqat to‘liq sahifalar uchun).
+- Til, pleyer va ovoz — bitta umumiy modul `js/f7.js`.
+- Ovoz: `tools/ovoz.py` (qo‘llanma: `tools/OVOZ.md`). Kalit faqat muhit o‘zgaruvchisida yoki `.env` da.
+
+## Sahifalar
+
+| Sahifa | Matn (UZ) | Tarjima RU/EN | Ovoz matni | MP3 | Brauzerda tekshiruv |
+|---|---|---|---|---|---|
+| mavzu-1-1 | ✓ boyitildi | ✓ 500/500 | ✓ 338 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
+| model-1-1 (3D) | ✓ | ✓ 8/8 + 3D matnlari | ✓ 8 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
+| qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
+| annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
+
+## Pilotda tekshirilgan (Playwright, Chromium)
+
+- UZ→RU→EN→UZ: sahifa qayta yuklanmaydi, yozilgan javob saqlanadi, 3D iframe tili ham almashadi, `<html lang>` yangilanadi; `?lang=en` havolasi ishlaydi; til boshqa sahifaga o‘tganda saqlanadi.
+- RU va EN da tarjimasiz qolgan JS matni: 0 (barcha 3D sahnalar, tekshiruv xabarlari, pleyer bosib ko‘rildi).
+- 1 m = ? cm: 100 qabul, 99 va 101 rad etiladi. «0,91 mm», «0.91 mm», «0,91 мм» — uchalasi qabul.
+- Eski `localStorage` natijalari ochiladi. Konsolda xato yo‘q. 360 va 1280 px da gorizontal siljish yo‘q (uch tilda).
+- Sonlar uch tilda bir xil (avtomatik solishtiruv).
+
+## Keyingi qadam
+
+Foydalanuvchi pilotni ko‘rib chiqishi: matn sifati, ovoz namunalari (kalit bo‘lgach), ayol/erkak ovoz tanlovi. Shundan so‘ng C bosqich: boblar bo‘yicha, har bobdan keyin alohida commit.

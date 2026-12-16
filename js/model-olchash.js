@@ -10,7 +10,7 @@
   const AL = s => window.YAF_ALIF ? YAF_ALIF.A(String(s)) : String(s);
   const OLD = s => window.YAF_ALIF && YAF_ALIF.toOld ? YAF_ALIF.toOld(String(s)) : String(s);
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-  const f = (v, d = 1) => { let s = (+v).toFixed(d); if (/^-0(\.0*)?$/.test(s)) s = s.slice(1); return s.replace('.', ',').replace('-', '−'); };
+  const f = (v, d = 1) => { let s = (+v).toFixed(d); if (/^-0(\.0*)?$/.test(s)) s = s.slice(1); s = s.replace('-', '−'); return window.F7I && F7I.lang === 'en' ? s : s.replace('.', ','); };
   const num = s => parseFloat(String(s).replace(/\s/g, '').replace(',', '.').replace('−', '-'));
   const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
   const rnd = (a, b, st) => { const v = a + Math.random() * (b - a); return st ? Math.round(v / st) * st : v; };
@@ -400,55 +400,54 @@
 
   // ---------------- panel ----------------
   const dec = st => st < 1 ? (st < .1 ? 2 : 1) : 0;
-  function slider(id, lab, min, max, step, o, key, unit) { const v = OBJ[o][key]; return `<label class="lbl" for="${id}">${lab}<b id="${id}V">${f(v, dec(step))}${unit ? ' ' + unit : ''}</b></label><input type="range" id="${id}" min="${min}" max="${max}" step="${step}" value="${v}" data-o="${o}" data-k="${key}" data-u="${unit}">`; }
-  const slowSeg = () => `<div class="lbl" style="margin-top:10px">Animatsiya tezligi</div><div class="seg">${[[.25, '×0,25'], [.5, '×0,5'], [1, '×1']].map(([v, t]) => `<button type="button" class="btn${P.slow === v ? ' on' : ''}" data-slow="${v}">${t}</button>`).join('')}</div>`;
-  const UNITS = `<div class="card"><details><summary>Uzunlik va hajm birliklari</summary><table class="u" style="margin-top:8px">
-    <tr><td>1 kilometr (km)</td><td>1000 m</td></tr><tr><td>1 metr (m)</td><td>1 m</td></tr><tr><td>1 detsimetr (dm)</td><td>0,1 m</td></tr><tr><td>1 santimetr (cm)</td><td>0,01 m</td></tr>
-    <tr><td>1 millimetr (mm)</td><td>0,001 m</td></tr><tr><td>1 mikrometr (µm)</td><td>0,000 001 m</td></tr>
-    <tr><td>1 m³</td><td>1000 dm³ = 1000 l</td></tr><tr><td>1 dm³ = 1 litr (l)</td><td>1000 cm³</td></tr><tr><td>1 cm³ = 1 millilitr (ml)</td><td>0,000 001 m³</td></tr></table></details></div>`;
+  function slider(id, lab, min, max, step, o, key, unit) { const v = OBJ[o][key]; return `<label class="lbl" for="${id}">${AL(lab)}<b id="${id}V">${f(v, dec(step))}${unit ? ' ' + AL(unit) : ''}</b></label><input type="range" id="${id}" min="${min}" max="${max}" step="${step}" value="${v}" data-o="${o}" data-k="${key}" data-u="${unit}">`; }
+  const slowSeg = () => `<div class="lbl" style="margin-top:10px">${AL('Animatsiya tezligi')}</div><div class="seg">${[[.25, '×0,25'], [.5, '×0,5'], [1, '×1']].map(([v, t]) => `<button type="button" class="btn${P.slow === v ? ' on' : ''}" data-slow="${v}">${f(v, 2).replace(/0+$/, '').replace(/[,.]$/, '')}×</button>`).join('')}</div>`;
+  const UNITS = () => `<div class="card"><details><summary>${AL('Uzunlik va hajm birliklari')}</summary><table class="u" style="margin-top:8px">${[
+    ['1 kilometr (km)', '1000 m'], ['1 metr (m)', '1 m'], ['1 detsimetr (dm)', '0,1 m'], ['1 santimetr (cm)', '0,01 m'], ['1 millimetr (mm)', '0,001 m'], ['1 mikrometr (µm)', '0,000 001 m'],
+    ['1 m³', '1000 dm³ = 1000 l'], ['1 dm³ = 1 litr (l)', '1000 cm³'], ['1 cm³ = 1 millilitr (ml)', '0,000 001 m³']].map(([a, b]) => `<tr><td>${AL(a)}</td><td>${AL(b)}</td></tr>`).join('')}</table></details></div>`;
   function askCard() {
     const q = Q();
-    return `<div class="card"><h4>O‘zingiz o‘lchang</h4><p style="margin-top:0">${q.q}</p>${q.lock ? '' : `<div class="ans"><input id="ansIn" inputmode="decimal" autocomplete="off" aria-label="${q.q}" placeholder="javob, ${q.u}"><button class="btn" type="button" id="ansGo">Tekshirish</button></div>`}<div class="fb" id="ansFb" aria-live="polite"></div></div>`;
+    return `<div class="card"><h4>${AL('O‘zingiz o‘lchang')}</h4><p style="margin-top:0">${AL(q.q)}</p>${q.lock ? '' : `<div class="ans"><input id="ansIn" inputmode="decimal" autocomplete="off" aria-label="${AL(q.q)}" placeholder="${AL('javob')}, ${AL(q.u)}"><button class="btn" type="button" id="ansGo">${AL('Tekshirish')}</button></div>`}<div class="fb" id="ansFb" aria-live="polite"></div></div>`;
   }
   function renderPanel() {
     const el = $('#side'); let h = '';
-    if (SCENE === 0) h = `<div class="kicker">1-sahna · uzunlikni o‘lchash</div><h2>Chizg‘ich bilan o‘lchash</h2>
-      <p>Chizg‘ichning eng kichik bo‘limi 1 mm — bu uning <b>aniqligi</b>. Jism boshi <b>nol belgisiga</b> to‘g‘ri kelishi, ko‘z esa shkalaga <b>tik</b> qarashi kerak. Ko‘z qiya bo‘lsa, ko‘rsatish siljiydi (paralaks).</p>
-      <div class="fml">natija = ko‘rsatish ± 0,5 mm</div>
-      <div class="card"><h4>Jism va ko‘z</h4><div class="seg">${[[false, 'Nol belgisidan'], [true, 'Chizg‘ich chetidan']].map(([k, t]) => `<button type="button" class="btn${S1.edge === k ? ' on' : ''}" data-edge="${k}">${t}</button>`).join('')}</div>
-      ${slider('s1eye', 'Ko‘z burchagi (tikdan og‘ish)', -45, 45, 1, 'S1', 'eye', '°')}<button class="go" type="button" data-new>⟳ Boshqa qalam</button></div>`;
-    else if (SCENE === 1) h = `<div class="kicker">2-sahna · yupqa jismlar</div><h2>500 varaq qog‘oz</h2>
-      <p>Bitta varaq chizg‘ichning 1 mm li bo‘limidan ham yupqa. Shuning uchun ko‘p varaqni birga o‘lchab, natijani varaqlar soniga bo‘lamiz. Simning diametri ham shunday topiladi: qalamga zich o‘ralgan o‘ramlar qatori o‘lchanadi.</p>
-      <div class="fml">d = h : N</div>
-      <div class="card"><h4>To‘plam</h4>${slider('s2n', 'Varaqlar soni N', 100, 500, 50, 'S2', 'N', 'ta')}<button class="go" type="button" data-new>⟳ Boshqa qog‘oz turi</button></div>`;
-    else if (SCENE === 2) h = `<div class="kicker">3-sahna · egri chiziq uzunligi</div><h2>Ip yordamida o‘lchash</h2>
-      <p>Egri chiziqni chizg‘ich bilan to‘g‘ridan-to‘g‘ri o‘lchab bo‘lmaydi. Ipni chiziq bo‘ylab yotqizamiz, boshini belgilaymiz, so‘ng ipni to‘g‘rilab chizg‘ichga qo‘yamiz.</p>
-      <div class="fml">egri chiziq uzunligi = ip uzunligi</div>
-      <div class="card"><h4>Chiziq shakli</h4>${slider('s3a', 'Egilish (amplituda)', .5, 3, .1, 'S3', 'amp', 'cm')}${slider('s3k', 'To‘lqinlar soni', 1, 4, .5, 'S3', 'k', '')}
-      <button class="go" type="button" data-go>${S3.u > .5 ? '↺ Ipni chiziqqa qaytarish' : '▶ Ipni to‘g‘rilash'}</button>${slowSeg()}</div>`;
-    else if (SCENE === 3) h = `<div class="kicker">4-sahna · hajm</div><h2>To‘g‘ri burchakli brusok</h2>
-      <p>Brusokning hajmi uchta o‘lchami — uzunligi, eni va balandligi ko‘paytmasiga teng. Har bir katak 1 cm × 1 cm: bir qatlamdagi kubchalar sonini qatlamlar soniga ko‘paytirish ham shu natijani beradi.</p>
-      <div class="fml">V = a · b · c</div>
-      <div class="card"><h4>O‘lchamlar</h4>${slider('s4a', 'Uzunligi a', 2, 15, .5, 'S4', 'a', 'cm')}${slider('s4b', 'Eni b', 2, 10, .5, 'S4', 'b', 'cm')}${slider('s4c', 'Balandligi c', 1, 8, .5, 'S4', 'c', 'cm')}</div>`;
-    else if (SCENE === 4) h = `<div class="kicker">5-sahna · suyuqlik hajmi</div><h2>Menzurka</h2>
-      <p>Suyuqlik sirti devor yonida ko‘tarilib, botiq <b>menisk</b> hosil qiladi. Ko‘zni menisk sathiga keltirib, ko‘rsatishni meniskning <b>pastki</b> qismi bo‘yicha olamiz. Menzurka hajmga mos tanlanadi: kichik menzurkaning bo‘lim qiymati kichik — o‘lchash aniqroq.</p>
-      <div class="fml">bo‘lim qiymati = (ikki raqam farqi) : (bo‘limlar soni)</div>
-      <div class="card"><h4>Menzurka</h4><div class="seg">${[10, 50, 100, 250].map(k => `<button type="button" class="btn${S5.cap === k ? ' on' : ''}" data-cap="${k}">${k} ml</button>`).join('')}</div>
-      ${slider('s5e', 'Ko‘z balandligi (meniskka nisbatan)', -3, 3, .1, 'S5', 'eye', 'cm')}<button class="go" type="button" data-new>⟳ Boshqa miqdor suv</button></div>`;
-    else if (SCENE === 5) h = `<div class="kicker">6-sahna · siqib chiqarish usuli</div><h2>Noto‘g‘ri shakldagi jism</h2>
-      <p>Toshning shakli noto‘g‘ri — uni chizg‘ich bilan o‘lchab bo‘lmaydi. Tosh suvga to‘liq botganda o‘z hajmiga teng suvni siqib chiqaradi: sath ko‘tariladi.</p>
-      <div class="fml">V<sub>jism</sub> = V₂ − V₁</div>
-      <div class="card"><h4>Tajriba</h4>${slider('s6v', 'Boshlang‘ich suv V₁', 30, 60, 1, 'S6', 'V1', 'ml')}
-      <button class="go" type="button" data-go>${S6.d > .5 ? '↑ Toshni chiqarish' : '▼ Toshni botirish'}</button><button class="go sec" type="button" data-new>⟳ Boshqa tosh</button>${slowSeg()}</div>`;
-    else h = `<div class="kicker">7-sahna · suvda suzuvchi jism</div><h2>Cho‘ktirgich bilan o‘lchash</h2>
-      <p>Yog‘och suvda suzadi va to‘liq botmaydi — siqib chiqargan suv uning hajmidan kam. Shuning uchun uni og‘ir <b>cho‘ktirgich</b> (po‘lat brusok) bilan birga botiramiz va cho‘ktirgichning o‘z hajmini ayiramiz.</p>
-      <div class="fml">V<sub>yog‘och</sub> = V₃ − V₂</div>
-      <div class="card"><h4>Bosqichlar</h4>${slider('s7v', 'Boshlang‘ich suv V₁', 40, 60, 1, 'S7', 'V1', 'ml')}${slider('s7h', 'Yog‘och balandligi', 2, 4.5, .1, 'S7', 'hw', 'cm')}
-      <table class="u" style="margin-top:8px">${['1) faqat suv: V₁', '2) yog‘och suzib turibdi', '3) po‘lat botgan: V₂', '4) po‘lat + yog‘och: V₃'].map((t, i) => `<tr${S7.ph === i ? ' style="color:#f5c45e"' : ''}><td>${t}</td><td>${S7.rd[i] == null ? '—' : f(Math.round(S7.rd[i]), 0) + ' ml'}</td></tr>`).join('')}</table>
-      <button class="go" type="button" data-go>${S7.ph < 3 ? '▶ Keyingi bosqich' : '↺ Boshidan'}</button>${slowSeg()}</div>`;
-    el.innerHTML = AL(h + askCard() + UNITS + `<p class="note">Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–7 sahna, Probel — boshlash, R — qaytadan, F — to‘liq ekran.</p>`);
+    if (SCENE === 0) h = `<div class="kicker">${AL(`1-sahna · uzunlikni o‘lchash`)}</div><h2>${AL(`Chizg‘ich bilan o‘lchash`)}</h2>
+      <p>${AL(`Chizg‘ichning eng kichik bo‘limi 1 mm — bu uning <b>aniqligi</b>. Jism boshi <b>nol belgisiga</b> to‘g‘ri kelishi, ko‘z esa shkalaga <b>tik</b> qarashi kerak. Ko‘z qiya bo‘lsa, ko‘rsatish siljiydi (paralaks).`)}</p>
+      <div class="fml">${AL(`natija = ko‘rsatish ± 0,5 mm`)}</div>
+      <div class="card"><h4>${AL(`Jism va ko‘z`)}</h4><div class="seg">${[[false, 'Nol belgisidan'], [true, 'Chizg‘ich chetidan']].map(([k, t]) => `<button type="button" class="btn${S1.edge === k ? ' on' : ''}" data-edge="${k}">${AL(t)}</button>`).join('')}</div>
+      ${slider('s1eye', 'Ko‘z burchagi (tikdan og‘ish)', -45, 45, 1, 'S1', 'eye', '°')}<button class="go" type="button" data-new>${AL('⟳ Boshqa qalam')}</button></div>`;
+    else if (SCENE === 1) h = `<div class="kicker">${AL(`2-sahna · yupqa jismlar`)}</div><h2>${AL(`500 varaq qog‘oz`)}</h2>
+      <p>${AL(`Bitta varaq chizg‘ichning 1 mm li bo‘limidan ham yupqa. Shuning uchun ko‘p varaqni birga o‘lchab, natijani varaqlar soniga bo‘lamiz. Simning diametri ham shunday topiladi: qalamga zich o‘ralgan o‘ramlar qatori o‘lchanadi.`)}</p>
+      <div class="fml">${AL(`d = h : N`)}</div>
+      <div class="card"><h4>${AL(`To‘plam`)}</h4>${slider('s2n', 'Varaqlar soni N', 100, 500, 50, 'S2', 'N', 'ta')}<button class="go" type="button" data-new>${AL('⟳ Boshqa qog‘oz turi')}</button></div>`;
+    else if (SCENE === 2) h = `<div class="kicker">${AL(`3-sahna · egri chiziq uzunligi`)}</div><h2>${AL(`Ip yordamida o‘lchash`)}</h2>
+      <p>${AL(`Egri chiziqni chizg‘ich bilan to‘g‘ridan-to‘g‘ri o‘lchab bo‘lmaydi. Ipni chiziq bo‘ylab yotqizamiz, boshini belgilaymiz, so‘ng ipni to‘g‘rilab chizg‘ichga qo‘yamiz.`)}</p>
+      <div class="fml">${AL(`egri chiziq uzunligi = ip uzunligi`)}</div>
+      <div class="card"><h4>${AL(`Chiziq shakli`)}</h4>${slider('s3a', 'Egilish (amplituda)', .5, 3, .1, 'S3', 'amp', 'cm')}${slider('s3k', 'To‘lqinlar soni', 1, 4, .5, 'S3', 'k', '')}
+      <button class="go" type="button" data-go>${AL(S3.u > .5 ? '↺ Ipni chiziqqa qaytarish' : '▶ Ipni to‘g‘rilash')}</button>${slowSeg()}</div>`;
+    else if (SCENE === 3) h = `<div class="kicker">${AL(`4-sahna · hajm`)}</div><h2>${AL(`To‘g‘ri burchakli brusok`)}</h2>
+      <p>${AL(`Brusokning hajmi uchta o‘lchami — uzunligi, eni va balandligi ko‘paytmasiga teng. Har bir katak 1 cm × 1 cm: bir qatlamdagi kubchalar sonini qatlamlar soniga ko‘paytirish ham shu natijani beradi.`)}</p>
+      <div class="fml">${AL(`V = a · b · c`)}</div>
+      <div class="card"><h4>${AL(`O‘lchamlar`)}</h4>${slider('s4a', 'Uzunligi a', 2, 15, .5, 'S4', 'a', 'cm')}${slider('s4b', 'Eni b', 2, 10, .5, 'S4', 'b', 'cm')}${slider('s4c', 'Balandligi c', 1, 8, .5, 'S4', 'c', 'cm')}</div>`;
+    else if (SCENE === 4) h = `<div class="kicker">${AL(`5-sahna · suyuqlik hajmi`)}</div><h2>${AL(`Menzurka`)}</h2>
+      <p>${AL(`Suyuqlik sirti devor yonida ko‘tarilib, botiq <b>menisk</b> hosil qiladi. Ko‘zni menisk sathiga keltirib, ko‘rsatishni meniskning <b>pastki</b> qismi bo‘yicha olamiz. Menzurka hajmga mos tanlanadi: kichik menzurkaning bo‘lim qiymati kichik — o‘lchash aniqroq.`)}</p>
+      <div class="fml">${AL(`bo‘lim qiymati = (ikki raqam farqi) : (bo‘limlar soni)`)}</div>
+      <div class="card"><h4>${AL(`Menzurka`)}</h4><div class="seg">${[10, 50, 100, 250].map(k => `<button type="button" class="btn${S5.cap === k ? ' on' : ''}" data-cap="${k}">${k} ${AL('ml')}</button>`).join('')}</div>
+      ${slider('s5e', 'Ko‘z balandligi (meniskka nisbatan)', -3, 3, .1, 'S5', 'eye', 'cm')}<button class="go" type="button" data-new>${AL('⟳ Boshqa miqdor suv')}</button></div>`;
+    else if (SCENE === 5) h = `<div class="kicker">${AL(`6-sahna · siqib chiqarish usuli`)}</div><h2>${AL(`Noto‘g‘ri shakldagi jism`)}</h2>
+      <p>${AL(`Toshning shakli noto‘g‘ri — uni chizg‘ich bilan o‘lchab bo‘lmaydi. Tosh suvga to‘liq botganda o‘z hajmiga teng suvni siqib chiqaradi: sath ko‘tariladi.`)}</p>
+      <div class="fml">${AL(`V<sub>jism</sub> = V₂ − V₁`)}</div>
+      <div class="card"><h4>${AL(`Tajriba`)}</h4>${slider('s6v', 'Boshlang‘ich suv V₁', 30, 60, 1, 'S6', 'V1', 'ml')}
+      <button class="go" type="button" data-go>${AL(S6.d > .5 ? '↑ Toshni chiqarish' : '▼ Toshni botirish')}</button><button class="go sec" type="button" data-new>${AL('⟳ Boshqa tosh')}</button>${slowSeg()}</div>`;
+    else h = `<div class="kicker">${AL(`7-sahna · suvda suzuvchi jism`)}</div><h2>${AL(`Cho‘ktirgich bilan o‘lchash`)}</h2>
+      <p>${AL(`Yog‘och suvda suzadi va to‘liq botmaydi — siqib chiqargan suv uning hajmidan kam. Shuning uchun uni og‘ir <b>cho‘ktirgich</b> (po‘lat brusok) bilan birga botiramiz va cho‘ktirgichning o‘z hajmini ayiramiz.`)}</p>
+      <div class="fml">${AL(`V<sub>yog‘och</sub> = V₃ − V₂`)}</div>
+      <div class="card"><h4>${AL(`Bosqichlar`)}</h4>${slider('s7v', 'Boshlang‘ich suv V₁', 40, 60, 1, 'S7', 'V1', 'ml')}${slider('s7h', 'Yog‘och balandligi', 2, 4.5, .1, 'S7', 'hw', 'cm')}
+      <table class="u" style="margin-top:8px">${['1) faqat suv: V₁', '2) yog‘och suzib turibdi', '3) po‘lat botgan: V₂', '4) po‘lat + yog‘och: V₃'].map((t, i) => `<tr${S7.ph === i ? ' style="color:#f5c45e"' : ''}><td>${AL(t)}</td><td>${S7.rd[i] == null ? '—' : f(Math.round(S7.rd[i]), 0) + ' ' + AL('ml')}</td></tr>`).join('')}</table>
+      <button class="go" type="button" data-go>${AL(S7.ph < 3 ? '▶ Keyingi bosqich' : '↺ Boshidan')}</button>${slowSeg()}</div>`;
+    el.innerHTML = h + askCard() + UNITS() + `<p class="note">${AL(`Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–7 sahna, Probel — boshlash, R — qaytadan, F — to‘liq ekran.`)}</p>`;
     $$('input[type=range]', el).forEach(e => e.oninput = () => {
-      const v = +e.value; OBJ[e.dataset.o][e.dataset.k] = v; $('#' + e.id + 'V').textContent = AL(f(v, dec(+e.step)) + (e.dataset.u ? ' ' + e.dataset.u : ''));
+      const v = +e.value; OBJ[e.dataset.o][e.dataset.k] = v; $('#' + e.id + 'V').textContent = f(v, dec(+e.step)) + (e.dataset.u ? ' ' + AL(e.dataset.u) : '');
       onParam(e.dataset.o, e.dataset.k);
     });
     $$('[data-slow]', el).forEach(b => b.onclick = () => { P.slow = +b.dataset.slow; renderPanel(); });
@@ -560,13 +559,15 @@
   // ---------------- ovozli namoyish ----------------
   let tourId = 0;
   const wait = ms => new Promise(r => setTimeout(r, ms));
-  function caption(t) { const c = $('#cap'); if (!t) { c.style.display = 'none'; return; } c.style.display = 'block'; c.textContent = AL(t); }
+  function caption(t) { const c = $('#cap'); c._t = t; if (!t) { c.style.display = 'none'; return; } c.style.display = 'block'; c.textContent = AL(t); }
+  // Ovoz: umumiy modul (js/f7.js) — oldindan yaratilgan MP3 (audio/model-1-1/<til>/), bo'lmasa o'sha tildagi qurilma ovozi; subtitr doim chiqadi
   async function say(t, id) {
-    caption(t); const s = window.speechSynthesis, ms = Math.max(2500, t.length * 62);
-    if (!s) return wait(ms);
-    const vs = s.getVoices(), v = vs.find(x => /^uz/i.test(x.lang)) || vs.find(x => /^tr/i.test(x.lang));
-    if (!v) return wait(ms);
-    return new Promise(res => { const u = new SpeechSynthesisUtterance(OLD(AL(t))); u.voice = v; u.lang = v.lang; u.rate = .95; u.onend = u.onerror = res; s.cancel(); s.speak(u); setTimeout(res, ms * 2.5); }).then(() => { if (id !== tourId) throw 0; });
+    caption(t); const t0 = performance.now();
+    const r = window.F7V ? await F7V.say(t, 'model-1-1') : 'none';
+    if (id !== tourId) throw 0;
+    const rest = Math.max(2500, AL(t).length * 62) - (performance.now() - t0);
+    if (r !== 'end' && rest > 0) await wait(rest);
+    if (id !== tourId) throw 0;
   }
   const TOUR = [
     [0, () => { S1.edge = false; S1.eye = 0; S1.L = 12.7; upd1(); }, 'Chizg‘ich bilan uzunlikni o‘lchaymiz. Qalam boshi nol belgisiga qo‘yilgan, ko‘z shkalaga tik qaraydi. Lupada uchining qarshisida 12 santimetr va 7 millimetr: 12,7 santimetr.'],
@@ -581,9 +582,19 @@
   async function tour() {
     const id = ++tourId;
     try { for (const [s, fn, t] of TOUR) { if (id !== tourId) return; setScene(s); fn(); renderPanel(); await wait(900); await say(t, id); await wait(600); } } catch (e) { /* to‘xtatildi */ }
-    if (id === tourId) caption('');
+    if (id === tourId) { caption(''); tourEnd(); }
   }
-  function stopTour() { tourId++; caption(''); if (window.speechSynthesis) speechSynthesis.cancel(); }
+  const tourEnd = () => { if (window.parent !== window) try { window.parent.postMessage({ m3d: 'tourend' }, location.origin === 'null' ? '*' : location.origin); } catch (e) { } };
+  function stopTour() { tourId++; caption(''); if (window.F7V) F7V.stop(); }
+  addEventListener('f7:voice', () => { if (tourId) { stopTour(); tourEnd(); } });
+  // til almashsa: sahna nomlari, panel, HUD, yorliqlar va lupa yozuvi yangi tilda
+  addEventListener('f7:lang', () => {
+    if (!READY) return;
+    $$('#scenes .btn').forEach((b, i) => { b.textContent = AL(NAMES[i]); });
+    renderer.domElement.setAttribute('aria-label', AL('3D sahna: sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring'));
+    $('#hud')._h = null; const sp = $('#lupa span'); if (sp) sp._n = null;
+    renderPanel(); const c = $('#cap'); if (c.style.display === 'block' && c._t) c.textContent = AL(c._t);
+  });
   addEventListener('message', e => {
     if (e.source !== window.parent || (location.origin !== 'null' && e.origin !== location.origin)) return;
     const d = e.data; if (!d || typeof d !== 'object') return;
@@ -604,5 +615,5 @@
     last = performance.now() / 1000; animate(); READY = true;
     if (window.parent !== window) try { window.parent.postMessage({ m3d: 'ready' }, location.origin === 'null' ? '*' : location.origin); } catch (e) { }
   }
-  init();
+  (window.F7I ? F7I.ready : Promise.resolve()).then(init);
 })();

@@ -317,3 +317,19 @@ body.has-player .footer { padding-bottom:6rem; }
 @media (max-width:700px) { .sim3d-solo .sim3d-stage { aspect-ratio:3/4; } }
 @media print { .sim3d-stage, .sim3d-scenes, .sim3d-actions { display:none!important; } }
 
+/* ---- Uch tilli qatlam va pleyer (js/f7.js) ---- */
+.f7-notice { margin:1rem auto; max-width:1100px; padding:.6rem .9rem; border-radius:10px; border:1px solid #f59e0b88; background:#f59e0b14; font-size:.88rem; }
+.quiz .lvl, .atag { display:inline-block; margin-left:.35rem; padding:.05rem .45rem; border-radius:999px; border:1px solid #64748b88; font-size:.7rem; font-weight:600; vertical-align:middle; color:inherit; opacity:.85; }
+.atag { margin:0 .35rem 0 0; }
+.atag.aniq { border-color:#22d3ee99; }
+.quiz .fb p { margin:.2rem 0; }
+.quiz .fb .ow { opacity:.9; }
+.f7-player .rate { display:flex; align-items:center; }
+.f7-player .rate .sr, .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.f7-player select { height:36px; border-radius:999px; border:1px solid #334155; background:#0f1d36; color:#e2e8f0; padding:0 .4rem; font:600 .8rem Inter,sans-serif; }
+[data-theme="light"] .f7-player select { background:#f1f5f9; color:#0f172a; border-color:#cbd5e1; }
+.f7-player .tm { color:#94a3b8; font:600 .72rem 'JetBrains Mono',monospace; }
+.f7-player button:focus-visible, .f7-player select:focus-visible, .lang-switch button:focus-visible, .yaf-here:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
+@media (max-width:560px){ .f7-player { gap:.2rem; padding:.35rem .4rem; max-width:calc(100vw - 16px); } .f7-player button { width:40px; height:40px; } .f7-player button.main { width:46px; height:46px; } }
+@media (prefers-reduced-motion: reduce){ .voice-btn.on { animation:none; } .reading { transition:none; } }
+h1, h2, h3, .doc p, .doc li, .t td, .t th { overflow-wrap:break-word; hyphens:auto; }

@@ -1,11 +1,11 @@
 ﻿ID,Manba,Bet,Kitobdagi raqam,Bob,Mavzu,Daraja,Turi,Band,Savol,Javob,Ruxsat
 F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,a,Uzunlik va hajmning SI dagi birligi (nomi va belgisi) qanday?,namuna: Uzunlik — metr (m); hajm — metr kub (m³).,—
 F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,b,«Ming metr» va «metrning mingdan bir ulushi» qanday nomlanadi va belgilanadi?,namuna: Ming metr — kilometr (km); metrning mingdan bir ulushi — millimetr (mm).,—
-F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,d1,1 metrda necha santimetr bor?,100,±2 %
-F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,d2,1 metr kubda necha litr bor?,1 000,±2 %
-F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,a,1 m² da necha cm² bor?,10 000,±2 %
-F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,b,1 km² da necha m² bor?,1 × 10^6,±2 %
-F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,a,Kub sirtining yuzasini cm² da toping.,735 000 cm²,±2 %
+F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,d1,1 metrda necha santimetr bor?,100,±0 %
+F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,d2,1 metr kubda necha litr bor?,1 000,±0 %
+F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,a,1 m² da necha cm² bor?,10 000,±0 %
+F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,b,1 km² da necha m² bor?,1 × 10^6,±0 %
+F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,a,Kub sirtining yuzasini cm² da toping.,735 000 cm²,±0 %
 F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,b,Kub hajmini mm³ da toping.,"4,2875 × 10^10 mm³",±2 %
 F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a1,Simob zichligini g/cm³ da ifodalang.,"13,5 g/cm³",±2 %
 F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a2,Po‘kak zichligini g/cm³ da ifodalang.,"0,25 g/cm³",±2 %
@@ -23,8 +23,8 @@ F7-B01-M03-T01,Mashq kitobi,13,"1.3-mashq, 1–3",1,1.3,Diqqat,tajriba,3,"Misol:
 F7-B01-M03-T02,Mashq kitobi,14,"1.3-mashq, 4",1,1.3,Murakkab,tajriba,,"Mashqni tavsiflang, natijalarni yozing. Galiley fikriga qo‘shilasizmi: vaqtni o‘lchashda puls emas, mayatnik ishonchliroqmi?","namuna: Mashqdan keyin puls tezlashadi va asta-sekin tiklanadi — davri o‘zgarmas emas. Mayatnik davri esa (kichik burchaklarda) o‘zgarmaydi, shuning uchun vaqt o‘lchagichi sifatida ishonchliroq.",—
 F7-B01-M02-T07,Darslik,18,1.1-masala yechish namunasi,1,1.2,Namuna,hisob,,Spirtning zichligini toping.,"0,79 g/cm³",±2 %
 F7-B01-M01-T04,Darslik,16,1-savol,1,1.1,Savol,hisob,a,Jarayonni yozma ravishda ifodalang.,"namuna: 1) Suvga faqat cho‘ktirgichni botirib, sathni o‘qiymiz (V₁). 2) Yog‘ochni cho‘ktirgichga bog‘lab, ikkalasini to‘liq botiramiz (V₂). 3) Yog‘och hajmi V = V₂ − V₁.",—
-F7-B01-M01-T04,Darslik,16,1-savol,1,1.1,Savol,hisob,b,"Rasmdagi ko‘rsatishlar bo‘yicha yog‘och hajmini toping (namuna: V₁ = 50 cm³, V₂ = 70 cm³).",20 cm³,±2 %
-F7-B01-M01-T05,Darslik,16,2-savol,1,1.1,Savol,hisob,a,Bitta varaqning qalinligi qancha?,"0,1 mm",±2 %
+F7-B01-M01-T04,Darslik,16,1-savol,1,1.1,Savol,hisob,b,"Rasmdagi ko‘rsatishlar bo‘yicha yog‘och hajmini toping (namuna: V₁ = 50 cm³, V₂ = 70 cm³).",20 cm³,±0 %
+F7-B01-M01-T05,Darslik,16,2-savol,1,1.1,Savol,hisob,a,Bitta varaqning qalinligi qancha?,"0,1 mm",±0 %
 F7-B01-M01-T05,Darslik,16,2-savol,1,1.1,Savol,hisob,b,Qog‘oz to‘plamining hajmi necha cm³?,"3 118,5 cm³",±2 %
 F7-B01-M02-T08,Darslik,18,3-savol,1,1.2,Savol,hisob,a,G‘isht o‘lchamlarini metrda ifodalang (uzunligini yozing).,"0,215 m",±2 %
 F7-B01-M02-T08,Darslik,18,3-savol,1,1.2,Savol,hisob,b,G‘isht hajmini hisoblang.,"0,00143 m³",±2 %

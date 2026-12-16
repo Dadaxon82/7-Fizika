@@ -32,11 +32,13 @@ def Y(b, t, f, q, si=None, ifo=None, tek=None, g=None):
     return dict(b=b, t=t, f=f, q=q, si=si, ifo=ifo, tek=tek, g=g)
 
 
-def S(l, q, ans=None, sol=None, model=None, tol=TOL):
-    """Topshiriqning bandi. ans — (son, birlik) yoki ularning ro‘yxati (bir nechta javob); model — sifat javob namunasi."""
+def S(l, q, ans=None, sol=None, model=None, tol=TOL, aniq=None):
+    """Topshiriqning bandi. ans — (son, birlik) yoki ularning ro‘yxati (bir nechta javob); model — sifat javob namunasi.
+    aniq=True — aniq javobli savol (birlik o‘tkazish, sanoq, ta’rifiy qiymat): faqat aniq son qabul qilinadi (tol = 0);
+    aniq=False — taqribiy (o‘lchash, yaxlitlash): ±tol; None — hali turi belgilanmagan (eski ±2 % qoidasi)."""
     if ans is not None and not isinstance(ans, list):
         ans = [ans]
-    return dict(l=l, q=q, ans=ans, sol=sol, model=model, tol=tol)
+    return dict(l=l, q=q, ans=ans, sol=sol, model=model, tol=0 if aniq else tol, aniq=aniq)
 
 
 def Q(src, ref, bet, topic, daraja, cond, subs, tur="hisob", fig=None, extra=False):

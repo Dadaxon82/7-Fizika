@@ -29,9 +29,9 @@ INTL = {
 }
 INTL = {k: f'<span lang="en">{v}</span>' for k, v in INTL.items()}
 
-HEAD_JS = r"""<script>(function(){var d=document.documentElement;try{d.dataset.theme=localStorage.getItem('yaf-theme')||'light';}catch(e){d.dataset.theme='light';}var m=document.cookie.match(/googtrans=\/uz\/(ru|en)/);if(m){d.classList.add('alif-old');d.dataset.tl=m[1];}})();</script>"""
+HEAD_JS = r"""<script>(function(){var d=document.documentElement,l=null,m=null;try{d.dataset.theme=localStorage.getItem('yaf-theme')||'light';}catch(e){d.dataset.theme='light';}try{m=location.search.match(/[?&]lang=(uz|ru|en)\b/);l=m?m[1]:localStorage.getItem('f7-lang');if(m)localStorage.setItem('f7-lang',l);}catch(e){}if(l==='ru'||l==='en'){d.dataset.lang=l;d.lang=l;d.classList.add('i18n-wait');}else d.dataset.lang='uz';document.cookie='googtrans=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT';})();</script><style>html.i18n-wait body{visibility:hidden}</style>"""
 esc = _h.escape
-V = "38"  # kesh versiyasi
+V = "39"  # kesh versiyasi
 
 
 def head(title, desc, katex=True, extra_css=True, body_cls=""):
@@ -72,7 +72,7 @@ def header(active=""):
 
 def footer(sims=False, three=False):
     return f"""<footer class="footer"><div class="container">{SITE} — 7-sinf o‘quvchilari uchun interaktiv elektron darslik · © 2026 · Muallif: <a href="index.html#muallif">{AUTHOR}</a> · Litsenziya: <a rel="license noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a></div></footer>
-{'<script src="js/sims.js?v=' + V + '" defer></script>' if sims else ''}{'<script src="vendor/three/three.min.js" defer></script><script src="js/lab3d.js?v=' + V + '" defer></script><script src="js/sahna.js?v=' + V + '" defer></script>' if three else ''}<script src="js/darslik7.js?v={V}" defer></script>
+{'<script src="js/sims.js?v=' + V + '" defer></script>' if sims else ''}{'<script src="vendor/three/three.min.js" defer></script><script src="js/lab3d.js?v=' + V + '" defer></script><script src="js/sahna.js?v=' + V + '" defer></script>' if three else ''}<script src="js/f7.js?v={V}" defer></script><script src="js/darslik7.js?v={V}" defer></script>
 <script src="js/app.js?v={V}" defer></script>
 </body></html>
 """
@@ -84,7 +84,7 @@ SPEAKER = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 def hero(crumbs, badge, title, lead="", chips=(), read=None):
     cr = " / ".join(f'<a href="{h}">{t}</a>' if h else f"<span>{t}</span>" for h, t in crumbs)
     ch = "".join(f'<span class="chip {cls}">{t}</span>' for cls, t in chips)
-    tools = f'<div class="hero-tools"><button class="voice-btn" type="button" data-read="{read}" aria-label="Mavzuni ovozli tinglash">{SPEAKER}<span>Tinglash</span></button></div>' if read else ""
+    tools = f'<div class="hero-tools"><button class="voice-btn" type="button" data-f7-listen aria-label="Mavzuni ovozli tinglash">{SPEAKER}<span>Tinglash</span></button></div>' if read else ""
     return f"""<section class="page-hero"><div class="container">{tools}<nav class="crumbs" aria-label="Yo‘l">{cr}</nav><div class="eyebrow" style="margin-top:1rem">{badge}</div><h1>{title}</h1>{f'<p class="lead">{lead}</p>' if lead else ''}<div class="chips">{ch}</div></div></section>
 """
 
