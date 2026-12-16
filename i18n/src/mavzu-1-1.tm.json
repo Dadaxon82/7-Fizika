@@ -49,6 +49,11 @@
 "ru": "<b>Если глаз выше уровня мениска, каким окажется отсчитанный объём по сравнению с настоящим?</b>",
 "uz": "<b>Köz menisk sathidan yuqorida bölsa, öqilgan hajm haqiqiyga nisbatan qanday çiqadi?</b>"
 },
+"052e8dd5": {
+"en": "<a href=\"#reja\">Lesson steps (3) — with the 3D model</a>",
+"ru": "<a href=\"#reja\">Пункты плана (3) — с 3D-моделью</a>",
+"uz": "<a href=\"#reja\">Reja bandlari (3 ta) — 3D model bilan</a>"
+},
 "05663e8b": {
 "en": "<b>Calculate and round.</b> Answer: <b>88.5 mm</b>",
 "ru": "<b>Вычислите и округлите.</b> Ответ: <b>88,5 мм</b>",
@@ -538,11 +543,6 @@
 "en": "A) 100 cm²",
 "ru": "A) 100 см²",
 "uz": "A) 100 cm²"
-},
-"34880647": {
-"en": "<a href=\"#model3d\">Interactive model (3D)</a>",
-"ru": "<a href=\"#model3d\">Интерактивная модель (3D)</a>",
-"uz": "<a href=\"#model3d\">Interaktiv model (3D)</a>"
 },
 "353798a2": {
 "en": "Chapter 1",
@@ -1244,6 +1244,11 @@
 "ru": "<b>Вычислите и округлите.</b> Ответ: <b>3 118,5 см³</b>",
 "uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>3 118,5 cm³</b>"
 },
+"6f146a16": {
+"en": "<a href=\"#test\">Check-up test (10 questions)</a>",
+"ru": "<a href=\"#test\">Контрольный тест (10 вопросов)</a>",
+"uz": "<a href=\"#test\">Nazorat testi (10 savol)</a>"
+},
 "6f5d042c": {
 "en": "<b>ii)</b> Calculate the average circumference of the pipe.",
 "ru": "<b>ii)</b> Вычислите среднее значение длины окружности трубы.",
@@ -1323,6 +1328,11 @@
 "en": "<b>Substitute the numbers with their units.</b> 70 − 50 = 20 cm³",
 "ru": "<b>Подставьте числа с единицами.</b> 70 − 50 = 20 см³",
 "uz": "<b>Sonlarni birliklari bilan qöying.</b> 70 − 50 = 20 cm³"
+},
+"7a13b7e1": {
+"en": "<a href=\"#blits\">Quick-fire questions</a>",
+"ru": "<a href=\"#blits\">Блиц-опрос</a>",
+"uz": "<a href=\"#blits\">Blits-sörov</a>"
 },
 "7b10876d": {
 "en": "Correct answer: <b>B</b>. Both measurements give the same length: 14.2 cm.",
@@ -1609,6 +1619,11 @@
 "ru": "«Чем больше цифр в результате, тем он точнее».",
 "uz": "«Natijani qança köp raqam bilan yozsam, şunça aniq böladi.»"
 },
+"93c7b54c": {
+"en": "<a href=\"#noaniqlik\">Measurement uncertainty</a>",
+"ru": "<a href=\"#noaniqlik\">Погрешность измерения</a>",
+"uz": "<a href=\"#noaniqlik\">Ölçaş noaniqligi</a>"
+},
 "93cd5c72": {
 "en": "Fig. 8. The eye is level with the meniscus and the reading is taken from its bottom: 52 ml.",
 "ru": "Рис. 8. Глаз на уровне мениска, отсчёт берут по нижней части мениска: 52 мл.",
@@ -1618,6 +1633,11 @@
 "en": "How accurate is a ruler?",
 "ru": "Точность линейки",
 "uz": "Çizğiçning aniqligi"
+},
+"95948ac4": {
+"en": "<a href=\"#xatolar\">Common mistakes</a>",
+"ru": "<a href=\"#xatolar\">Типичные ошибки</a>",
+"uz": "<a href=\"#xatolar\">Tipik xatolar</a>"
 },
 "96f31860": {
 "en": "<b>How do you find the value of one division on a ruler?</b> — Divide the difference between two neighbouring numbered marks by the number of divisions between them.",
@@ -1889,6 +1909,11 @@
 "ru": "\\(1\\ \\text{л} = 1\\ \\text{дм}^3,\\quad 1\\ \\text{мл} = 1\\ \\text{см}^3\\)",
 "uz": "\\(1\\ \\text{l} = 1\\ \\text{dm}^3,\\quad 1\\ \\text{ml} = 1\\ \\text{cm}^3\\)"
 },
+"b37b1422": {
+"en": "<a href=\"#adabiyot\">References</a>",
+"ru": "<a href=\"#adabiyot\">Литература</a>",
+"uz": "<a href=\"#adabiyot\">Adabiyotlar</a>"
+},
 "b3ed97bd": {
 "en": "A) to 1 cm",
 "ru": "A) до 1 см",
@@ -1939,6 +1964,11 @@
 "ru": "Сначала определите, что дано и что нужно найти: найти нужно число литров.",
 "uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — litrlar soni."
 },
+"b9ef1c32": {
+"en": "<a href=\"#si\">Working with artificial intelligence</a>",
+"ru": "<a href=\"#si\">Работа с искусственным интеллектом</a>",
+"uz": "<a href=\"#si\">Sun’iy intellekt bilan işlaş</a>"
+},
 "ba22bee4": {
 "en": "B) at the top edge of the meniscus, next to the wall",
 "ru": "B) по верхнему краю мениска, у стенки",
@@ -1978,6 +2008,11 @@
 "en": "An immersed object displaces a volume of water equal to its own volume.",
 "ru": "Погружённое тело вытесняет воду, равную своему объёму.",
 "uz": "Botgan jism o‘z hajmiga teng suvni siqib chiqaradi."
+},
+"be83d359": {
+"en": "<a href=\"#model3d\">Interactive model: measuring length and volume (3D)</a>",
+"ru": "<a href=\"#model3d\">Интерактивная модель: измерение длины и объёма (3D)</a>",
+"uz": "<a href=\"#model3d\">Interaktiv model: uzunlik va hajmni ölçaş (3D)</a>"
 },
 "bf1b63d0": {
 "en": "object",
@@ -2113,6 +2148,11 @@
 "en": "<span class=\"num\">12</span>For teachers",
 "ru": "<span class=\"num\">12</span>Учителю",
 "uz": "<span class=\"num\">12</span>Öqituvçi uçun"
+},
+"c9195183": {
+"en": "<a href=\"#masalalar\">Tasks (7)</a>",
+"ru": "<a href=\"#masalalar\">Задания (7)</a>",
+"uz": "<a href=\"#masalalar\">Topşiriqlar (7 ta)</a>"
 },
 "c9483d4d": {
 "en": "For water, the reading is taken at the bottom of the meniscus.",
