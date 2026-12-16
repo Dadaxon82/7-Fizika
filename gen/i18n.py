@@ -23,7 +23,7 @@ META = ("description", "og:title", "og:description")
 # ovoz o'qimaydigan joylar (navigatsiya, tugmalar, yorliqlar, mundarija…)
 NOVOICE = ("header", "footer", "nav", "button", "summary", ".crumbs", ".chips", ".toc", ".pager", ".mh", ".step-nav", ".steps7",
            ".v3", ".ans-row", ".lab-modes", ".mfilter", ".mcount", ".eyebrow", ".hero-tools", ".m3d-bar", ".rid", ".badge", ".skip-link",
-           ".prompt-box", ".novoice", "label.lbl", ".tw.lt", "select", "svg", ".quiz .actions", ".quiz-result", "a.btn")
+           ".prompt-box", ".novoice", "label.lbl", ".tw.lt", "select", "svg", ".m3d-go", ".quiz .actions", ".quiz-result", "a.btn")
 
 
 def fnv(s):

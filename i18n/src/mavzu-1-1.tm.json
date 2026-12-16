@@ -124,11 +124,6 @@
 "ru": "Учебник, с. 14",
 "uz": "Darslik, 14-bet"
 },
-"0db166d8": {
-"en": "<b>Did you know?</b>Today the metre is defined using the speed of light: in a vacuum, light travels 1 m in 1/299 792 458 of a second. That is why the metre is the same in every laboratory.",
-"ru": "<b>Знаете ли вы?</b>Сегодня метр определяют через скорость света: в вакууме свет проходит 1 м за 1/299 792 458 долю секунды. Поэтому метр одинаков в любой лаборатории.",
-"uz": "<b>Bilasizmi?</b>Bugun metr yoruğlik tezligi orqali aniqlanadi: yoruğlik vakuumda 1 m masofani sekundning 1/299 792 458 qismida bosib ötadi. Şuning uçun metr har qanday laboratoriyada bir xil."
-},
 "0db7048c": {
 "en": "52 ml ✓",
 "ru": "52 мл ✓",
@@ -759,6 +754,11 @@
 "ru": "Рабочая тетрадь: упражнение 1.1 (с. 8–9)",
 "uz": "Maşq kitobi: 1.1-maşq (8–9-betlar)"
 },
+"4915e006": {
+"en": "<b>Measuring volume</b><b>Volume</b> — the amount of space an object takes up; its SI unit is the cubic metre (m³)<br/><b>Meniscus</b> — the curved top surface of a liquid in a container<br/><b>Displacement method</b> — finding volume from how far the liquid level rises when an object is put in<br/><b>Immersion</b> — putting an object completely under a liquid",
+"ru": "<b>Измерение объёма</b><b>Объём</b> — часть пространства, которую занимает тело; единица СИ — кубический метр (м³)<br/><b>Мениск</b> — изогнутая верхняя поверхность жидкости в сосуде<br/><b>Способ вытеснения</b> — нахождение объёма по подъёму уровня жидкости при погружении тела<br/><b>Погружение</b> — полное опускание тела в жидкость",
+"uz": "<b>Hajmni ölçaş</b><b>Hajm</b> — jism egallagan fazo miqdori; SI dagi birligi — kubik metr (m³)<br/><b>Menisk</b> — idişdagi suyuqlikning egilgan ustki sirti<br/><b>Siqib çiqariş usuli</b> — jism botirilganda suyuqlik sathining kötarilişi böyiça hajmni topiş<br/><b>Botiriş</b> — jismni suyuqlikka töliq tuşiriş"
+},
 "4952d2ab": {
 "en": "C) The conversion is the wrong way round: 1 ml equals 1 cm³.",
 "ru": "C) Единицы переведены наоборот: 1 мл = 1 см³.",
@@ -839,11 +839,6 @@
 "ru": "В мензурке отсчёт берут по нижней части мениска, расположив глаз на уровне мениска. Цена деления = (разность двух соседних оцифрованных отметок) : (число делений между ними).",
 "uz": "Menzurkada körsatiş meniskning pastki qismi böyiça, közni menisk sathiga keltirib olinadi. Bölim qiymati = (ikki raqamli belgi orasidagi farq) : (bölimlar soni)."
 },
-"4fb999ce": {
-"en": "<b>Volume</b> is the amount of space an object takes up. To find the volume of a rectangular object such as a matchbox, a brick or an aquarium, measure its three dimensions — length <i>a</i>, width <i>b</i> and height <i>c</i> — and multiply them: \\(V = a \\cdot b \\cdot c\\).",
-"ru": "<b>Объём</b> — часть пространства, которую занимает тело. Чтобы найти объём прямоугольного тела — спичечного коробка, кирпича или аквариума, — измеряем три размера: длину <i>a</i>, ширину <i>b</i> и высоту <i>c</i> — и перемножаем их: \\(V = a \\cdot b \\cdot c\\).",
-"uz": "<b>Hajm</b> — jism egallagan fazo miqdori. Gugurt qutisi, ğişt yoki akvarium kabi töğri burçakli jismning hajmini topiş uçun uçta ölçamni — uzunlik <i>a</i>, en <i>b</i> va balandlik <i>c</i> ni ölçab, köpaytiramiz: \\(V = a \\cdot b \\cdot c\\)."
-},
 "4fc0394b": {
 "en": "Consolidation",
 "ru": "Закрепление",
@@ -868,11 +863,6 @@
 "en": "Focus",
 "ru": "Сосредоточьтесь",
 "uz": "Diqqatingizni jamlang"
-},
-"524dc1d3": {
-"en": "<b>Volume</b> — the amount of space an object takes up; SI unit m³",
-"ru": "<b>Объём</b> — часть пространства, которую занимает тело; единица СИ — м³",
-"uz": "<b>Hajm</b> — jism egallagan fazo miqdori; SI birligi m³"
 },
 "52b247b6": {
 "en": "<span class=\"num\">7</span>Common mistakes",
@@ -916,7 +906,7 @@
 },
 "5707f183": {
 "en": "Rule: line the start of the object up exactly with the <b>zero mark</b>. If the zero cannot be seen, start from any whole mark (for example, 1 cm) and subtract the starting reading from the final one: 8.3 cm − 1.0 cm = 7.3 cm.",
-"ru": "Правило: начало тела совмещают точно с <b>нулевой отметкой</b>. Если ноль не виден, тело можно приложить к любой целой отметке (например, к 1 см) — тогда из конечного отсчёта вычитают начальный: 8,3 см − 1,0 см = 7,3 см.",
+"ru": "Правило: начало тела совмещают точно с <b>нулевой отметкой</b>. Если ноль не виден, тело можно приложить к любой целой отметке (например, 1 см) — тогда из конечного отсчёта вычитают начальный: 8,3 см − 1,0 см = 7,3 см.",
 "uz": "Qoida: jism boşi aniq <b>nol belgisiga</b> töğrilanadi. Nol körinmasa, jismni istalgan butun belgidan (masalan, 1 cm dan) boşlaş mumkin — u holda oxirgi körsatişdan boşlanğiç körsatiş ayiriladi: 8,3 cm − 1,0 cm = 7,3 cm."
 },
 "57ef1289": {
@@ -1269,6 +1259,11 @@
 "ru": "B) Это общая ширина 20 витков.",
 "uz": "B) Bu 20 ta öramning umumiy kengligi."
 },
+"71b8a489": {
+"en": "<b>Volume</b> is the amount of space an object takes up. To find the volume of a rectangular object such as a matchbox, a brick or an aquarium, measure its three dimensions — length <i>a</i>, width <i>b</i> and height <i>c</i> — and multiply them: \\(V = a \\cdot b \\cdot c\\).",
+"ru": "<b>Объём</b> — часть пространства, которую занимает тело. Чтобы найти объём прямоугольного тела — спичечного коробка, кирпича или аквариума, — измеряем три размера: длину <i>a</i>, ширину <i>b</i> и высоту <i>c</i> — и перемножаем их: \\(V = a \\cdot b \\cdot c\\).",
+"uz": "<b>Hajm</b> — jism egallagan fazo miqdori. Gugurt qutisi, ğişt yoki akvarium kabi töğri burçakli jismning hajmini topiş uçun uçta ölçamini ölçab — uzunlik <i>a</i>, en <i>b</i> va balandlik <i>c</i> — ularni köpaytiramiz: \\(V = a \\cdot b \\cdot c\\)."
+},
 "74833986": {
 "en": "A) Drop the wood into the water and read the change in level",
 "ru": "A) Бросить дерево в воду и отсчитать изменение уровня",
@@ -1283,6 +1278,11 @@
 "en": "<b>Rearrange for the unknown.</b> The formula is already written for the unknown.",
 "ru": "<b>Выразите неизвестное.</b> Формула уже записана относительно неизвестного.",
 "uz": "<b>Noma’lumni ifodalang.</b> Formula noma’lumga nisbatan yozilgan."
+},
+"754da131": {
+"en": "<b>Volume</b> — the amount of space an object takes up; its SI unit is the cubic metre (m³)",
+"ru": "<b>Объём</b> — часть пространства, которую занимает тело; единица СИ — кубический метр (м³)",
+"uz": "<b>Hajm</b> — jism egallagan fazo miqdori; SI dagi birligi — kubik metr (m³)"
 },
 "75e613b8": {
 "en": "1 m³",
@@ -2384,6 +2384,11 @@
 "ru": "объяснение",
 "uz": "tuşuntiriş"
 },
+"dd44758b": {
+"en": "<b>Did you know?</b>Today the metre is defined using the speed of light: in a vacuum, light travels exactly 299 792 458 m in 1 second. That is why the metre is the same in every laboratory.",
+"ru": "<b>Знаете ли вы?</b>Сегодня метр определяют через скорость света: в вакууме свет за 1 секунду проходит ровно 299 792 458 м. Поэтому метр одинаков в любой лаборатории.",
+"uz": "<b>Bilasizmi?</b>Bugun metr yoruğlik tezligi orqali aniqlanadi: yoruğlik vakuumda 1 sekundda roppa-rosa 299 792 458 m masofani bosib ötadi. Şuning uçun metr har qanday laboratoriyada bir xil."
+},
 "dd62dd26": {
 "en": "<span class=\"num\">10</span>Tasks (7)",
 "ru": "<span class=\"num\">10</span>Задания (7)",
@@ -2588,11 +2593,6 @@
 "en": "Learning outcome → activity → assessment",
 "ru": "Образовательный результат → деятельность → оценивание",
 "uz": "Ta’lim natijasi → faoliyat → baholaş"
-},
-"f28fcac0": {
-"en": "<b>Measuring volume</b><b>Volume</b> — the amount of space an object takes up; SI unit m³<br/><b>Meniscus</b> — the curved top surface of a liquid in a container<br/><b>Displacement method</b> — finding volume from how far the liquid level rises when an object is put in<br/><b>Immersion</b> — putting an object completely under a liquid",
-"ru": "<b>Измерение объёма</b><b>Объём</b> — часть пространства, которую занимает тело; единица СИ — м³<br/><b>Мениск</b> — изогнутая верхняя поверхность жидкости в сосуде<br/><b>Способ вытеснения</b> — нахождение объёма по подъёму уровня жидкости при погружении тела<br/><b>Погружение</b> — полное опускание тела в жидкость",
-"uz": "<b>Hajmni ölçaş</b><b>Hajm</b> — jism egallagan fazo miqdori; SI birligi m³<br/><b>Menisk</b> — idişdagi suyuqlikning egilgan ustki sirti<br/><b>Siqib çiqariş usuli</b> — jism botirilganda suyuqlik sathining kötarilişi böyiça hajmni topiş<br/><b>Botiriş</b> — jismni suyuqlikka töliq tuşiriş"
 },
 "f31eb3c5": {
 "en": "<b>a)</b> How many cm² are there in 1 m²?",

@@ -23,7 +23,7 @@ TH11 = [
   "<p>Tikuvchi ko‘ylak bichishdan oldin yelka kengligini, duradgor esa eshik o‘rnatishdan oldin devor o‘yig‘ini o‘lchaydi. Bir necha millimetr xato bo‘lsa, ko‘ylak tor keladi, eshik yopilmaydi. Sport musobaqalarida rekordlar santimetr, hatto millimetr farq bilan qayd etiladi. Fizikada ham har bir tajriba <b>o‘lchashdan</b> boshlanadi.</p>"
   "<p>O‘lchash — kattalikni shu turdagi namunaviy kattalik bilan solishtirish. Butun dunyoda bir xil natija chiqishi uchun asboblar bitta <b>standart</b>ga moslab yasaladi. Zavodda har bir chizg‘ich shkalasi standart bilan solishtiriladi va belgilar to‘g‘rilanadi — bu <b>kalibrlash</b> deyiladi.</p>"
   + f_standart() +
-  bil("Bugun metr yorug‘lik tezligi orqali aniqlanadi: yorug‘lik vakuumda 1 m masofani sekundning 1/299 792 458 qismida bosib o‘tadi. Shuning uchun metr har qanday laboratoriyada bir xil.")),
+  bil("Bugun metr yorug‘lik tezligi orqali aniqlanadi: yorug‘lik vakuumda 1 sekundda roppa-rosa 299 792 458 m masofani bosib o‘tadi. Shuning uchun metr har qanday laboratoriyada bir xil.")),
 
  ("Chizg‘ichning aniqligi",
   "<p>Maktab chizg‘ichini yaqindan qarang: har santimetr 10 ta kichik bo‘limga ajratilgan. Eng kichik bo‘lim — <b>1 mm</b>. Bu chizg‘ichning <b>bo‘lim qiymati</b> va u o‘lchash aniqligini belgilaydi: natijani millimetrgacha yozamiz, undan mayda qismlarni chizg‘ich ko‘rsatmaydi.</p>"
@@ -53,7 +53,7 @@ TH11 = [
   sina("Xaritada uyingizdan maktabgacha bo‘lgan yo‘lni ip bilan o‘lchang va xarita masshtabi yordamida haqiqiy masofani toping.")),
 
  ("To‘g‘ri burchakli jism hajmi",
-  "<p><b>Hajm</b> — jism egallagan fazo miqdori. Gugurt qutisi, g‘isht yoki akvarium kabi to‘g‘ri burchakli jismning hajmini topish uchun uchta o‘lchamni — uzunlik <i>a</i>, en <i>b</i> va balandlik <i>c</i> ni o‘lchab, ko‘paytiramiz: \\(V = a \\cdot b \\cdot c\\).</p>"
+  "<p><b>Hajm</b> — jism egallagan fazo miqdori. Gugurt qutisi, g‘isht yoki akvarium kabi to‘g‘ri burchakli jismning hajmini topish uchun uchta o‘lchamini o‘lchab — uzunlik <i>a</i>, en <i>b</i> va balandlik <i>c</i> — ularni ko‘paytiramiz: \\(V = a \\cdot b \\cdot c\\).</p>"
   "<p>Nega ko‘paytiramiz? Jismni 1 cm li kubchalarga bo‘lib chiqaylik: bir qatlamda \\(a \\cdot b\\) ta kubcha, qatlamlar soni \\(c\\) ta. Har bir kubcha — <b>1 kubik santimetr (1 cm³)</b>. Uchala o‘lcham bir xil birlikda bo‘lishi shart: santimetrda bo‘lsa, hajm cm³ da, metrda bo‘lsa — m³ da chiqadi.</p>"
   + f_brusok() + m3("brusok", 4)),
 
@@ -90,7 +90,7 @@ TH11 = [
   box("Uzunlikni o‘lchash", [("Standart", "boshqa o‘lchovlar solishtiriladigan namunaviy o‘lchov (etalon)"),
                              ("O‘lchash aniqligi", "takroriy o‘lchash natijalarining bir-biriga yaqinligi; asbobning bo‘lim qiymatiga bog‘liq"),
                              ("Kalibrlash", "asbob ko‘rsatishini standartga moslash")])
-  + box("Hajmni o‘lchash", [("Hajm", "jism egallagan fazo miqdori; SI birligi m³"), ("Menisk", "idishdagi suyuqlikning egilgan ustki sirti"),
+  + box("Hajmni o‘lchash", [("Hajm", "jism egallagan fazo miqdori; SI dagi birligi — kubik metr (m³)"), ("Menisk", "idishdagi suyuqlikning egilgan ustki sirti"),
                            ("Siqib chiqarish usuli", "jism botirilganda suyuqlik sathining ko‘tarilishi bo‘yicha hajmni topish"),
                            ("Botirish", "jismni suyuqlikka to‘liq tushirish")])),
 ]

@@ -16,7 +16,18 @@ Kalit bo‘lmasa sayt qurilmaning shu tildagi ovozi bilan o‘qiydi (agar qurilm
 Hajm: 1.1-mavzu pilot ≈ 90 ming belgi (uch til). Butun darslik ≈ 2 mln belgi — F0 ning bir oylik chegarasidan katta,
 shuning uchun yo boblar bo‘yicha bir necha oyda, yo S0 tarifida yaratiladi.
 
-## 2. Kalitni saqlash (repoga TUSHMAYDI)
+## 2. Eng oson yo‘l: GitHub orqali (kompyuterga hech narsa o‘rnatilmaydi)
+
+1. Repoda **Settings → Secrets and variables → Actions → New repository secret**:
+   `AZURE_SPEECH_KEY` (KEY 1) va `AZURE_SPEECH_REGION` (masalan, `westeurope`) qo‘shing.
+2. **Actions → «Ovoz yaratish» → Run workflow**:
+   - avval `buyruq = namuna`: `audio/namuna/` ga har til uchun ayol va erkak ovoz namunasi tushadi, tinglab jinsni tanlang;
+   - so‘ng `buyruq = audio`, `jins = f` yoki `m`: barcha to‘liq tarjima qilingan sahifalar uchun MP3 yaratiladi.
+3. Workflow MP3 va manifestlarni o‘zi commit qiladi, GitHub Pages saytni yangilaydi.
+
+Kalit faqat GitHub sirlarida turadi: repoga, saytga va jurnalga chiqmaydi.
+
+## 2a. Kompyuterda ishga tushirish: kalitni saqlash (repoga TUSHMAYDI)
 
 Loyiha papkasida `.env` fayli yarating (u `.gitignore` da, git uni ko‘rmaydi):
 
@@ -51,5 +62,11 @@ So‘ng `git add audio voice` va commit.
 | Rus | ru-RU-SvetlanaNeural | ru-RU-DmitryNeural |
 | Ingliz (Britaniya) | en-GB-SoniaNeural | en-GB-RyanNeural |
 
-Nomlar rasmiy ro‘yxatdan hali tekshirilmagan: `ovozlar` buyrug‘i ularni Azure ro‘yxati bilan solishtiradi,
+Nomlar ochiq ro‘yxatlarda bor (masalan, json2video.com dagi Azure ovozlari ro‘yxati); `ovozlar` buyrug‘i ularni kalit bilan Azure ning jonli ro‘yxatiga solishtiradi,
 `audio` esa nom topilmasa ishlamaydi. Microsoft qoidasiga ko‘ra sun’iy ovoz ekanligi ochiq aytiladi — pleyerda shu yozuv bor.
+
+## Kalit bo‘lmaganda
+
+Pleyer qurilmaning shu tildagi ovozidan foydalanadi va nomida «Natural», «Neural» yoki «Online» bo‘lgan ovozni afzal ko‘radi.
+Microsoft Edge brauzerida o‘zbek, rus va ingliz tillari uchun shunday tabiiy (onlayn) ovozlar bor, shuning uchun Edge da sahifa
+MP3 siz ham tabiiy ovozda o‘qiladi. Chrome va Safari da o‘zbek ovozi odatda yo‘q.

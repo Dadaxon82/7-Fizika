@@ -9,14 +9,15 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 - Tarjimalar manbai: `i18n/src/*.tm.json` (sahifa matni), `i18n/src/ui.tsv` (JS matnlari), `glossary.json` (atamalar),
   `i18n/src/talaffuz.json` (talaffuz). Yetishmagan tarjimalar ro‘yxati: `i18n/src/_todo.json` (faqat to‘liq sahifalar uchun).
 - Til, pleyer va ovoz — bitta umumiy modul `js/f7.js`.
-- Ovoz: `tools/ovoz.py` (qo‘llanma: `tools/OVOZ.md`). Kalit faqat muhit o‘zgaruvchisida yoki `.env` da.
+- Ovoz: `tools/ovoz.py` (qo‘llanma: `tools/OVOZ.md`). Kalit faqat muhit o‘zgaruvchisida, `.env` da yoki GitHub sirida.
+- MP3 ni GitHub da yaratish: Actions → «Ovoz yaratish» (`.github/workflows/ovoz.yml`), sirlar `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`.
 
 ## Sahifalar
 
 | Sahifa | Matn (UZ) | Tarjima RU/EN | Ovoz matni | MP3 | Brauzerda tekshiruv |
 |---|---|---|---|---|---|
-| mavzu-1-1 | ✓ boyitildi | ✓ 500/500 | ✓ 338 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
-| model-1-1 (3D) | ✓ | ✓ 8/8 + 3D matnlari | ✓ 8 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
+| mavzu-1-1 | ✓ 12 bo‘limli nazariya, 11 rasm, 12 bandli Mundarija | ✓ 630/630 (rasm yorliqlari ham) | ✓ 424 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
+| model-1-1 (3D) | ✓ 8 sahna | ✓ 8/8 + 3D matnlari | ✓ 10 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
 | qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
