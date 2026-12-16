@@ -10,7 +10,8 @@
   L3.S = L3.S || {};
   L3.A = A;
   const H = 1 / 240;                       // fizik qadam, s (model vaqti)
-  const fmt = (v, dp = 2) => (v == null || !isFinite(v)) ? '—' : Number(v).toFixed(dp).replace('.', ',').replace(/^-0(,0+)?$/, '0$1');
+  // o'nli belgi: UZ va RU da vergul, EN da nuqta
+  const fmt = (v, dp = 2) => { if (v == null || !isFinite(v)) return '—'; const s = Number(v).toFixed(dp).replace(/^-0(\.0+)?$/, '0$1'); return window.F7I && F7I.lang === 'en' ? s : s.replace('.', ','); };
   L3.fmt = fmt;
   const h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
   L3.h = h;
@@ -106,6 +107,25 @@
       host.lastChild.append(stage, side);
       host.appendChild(bar);
       this.statusEl = h('p', 'v3-status muted'); this.statusEl.setAttribute('aria-live', 'polite'); host.appendChild(this.statusEl);
+    }
+    // Til almashganda: yozuvlar, boshqaruv va 3D yorliqlar yangi tilda qayta chiziladi (sahna va hisob o'zgarmaydi)
+    relang() {
+      const sc = this.sc, title = this.host.dataset.title || sc.title, hb = this.host.querySelector('.v3-head b');
+      if (hb) hb.innerHTML = A(title);
+      this.stage.setAttribute('aria-label', A(`3D model: ${title}. Kamerani sichqoncha yoki barmoq bilan aylantiring; klaviaturada strelkalar — aylantirish, + va − — yaqinlashtirish, 0 — kamerani tiklash.`));
+      this.stage.querySelectorAll('.v3-cam .v3-btn').forEach((b, i) => { const l = ['Uzoqlashtirish', 'Yaqinlashtirish', 'Kamerani tiklash'][i]; b.title = A(l); b.setAttribute('aria-label', A(l)); });
+      if (this.gEl) this.gEl.setAttribute('aria-label', A('Grafik: ' + ((sc.graph && sc.graph.title) || '')));
+      if (this.iEl) this.iEl.setAttribute('aria-label', A(sc.insetLabel || 'Asbob shkalasi yaqindan'));
+      const bar = this.host.querySelector('.v3-bar');
+      if (bar) {
+        const bs = [...bar.querySelectorAll('button.v3-btn')]; let i = sc.dyn ? 1 : 0;
+        if (sc.dyn) { bs[1].textContent = A('↺ Qayta boshlash'); i = 2; const sp = bar.querySelector('select'); sp.setAttribute('aria-label', A('Model vaqti tezligi')); [...sp.options].forEach((o, j) => { o.textContent = A(['×0,25 (sekin)', '×0,5', '×1 (real)', '×2'][j]); }); }
+        (sc.buttons || []).forEach(([t], j) => { if (bs[i + j]) bs[i + j].textContent = A(t); });
+      }
+      this.ctlEl.innerHTML = ''; this.buildControls();
+      for (const k in this.lbl) this.lbl[k]._t = null;
+      this._st = null; this._rd = null; if (this.nogl) this.nogl.innerHTML = '';
+      this.updTags(); this.updPlay(); this.render(); this.kick();
     }
     updTags() {
       const tags = (typeof this.sc.tags === 'function' ? this.sc.tags(this) : this.sc.tags) || [];
@@ -331,5 +351,7 @@
       c.stroke();
     }
   };
-  document.addEventListener('DOMContentLoaded', () => L3.mount());
+  // tarjima lug'ati yuklangach chiziladi; til almashsa — relang()
+  document.addEventListener('DOMContentLoaded', () => (window.F7I ? F7I.ready : Promise.resolve()).then(() => L3.mount()));
+  addEventListener('f7:lang', () => document.querySelectorAll('.v3-on').forEach(e => e._v && e._v.relang()));
 })();

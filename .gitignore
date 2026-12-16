@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# Ovoz xizmati kaliti — hech qachon repoga tushmasin
+.env
+.env.*

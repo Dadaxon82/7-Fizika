@@ -46,7 +46,7 @@
         c.fillStyle = '#f5e7c4'; c.fillRect(0, 0, W, H); c.strokeStyle = '#3b2a12'; c.fillStyle = '#3b2a12'; c.font = 'bold 40px Inter, sans-serif'; c.textAlign = 'center';
         const px = (W - 80) / 15;
         for (let i = 0; i <= 150; i++) { const x = 40 + i * px / 10, l = i % 10 ? (i % 5 ? 40 : 70) : 110; c.lineWidth = i % 10 ? 3 : 5; c.beginPath(); c.moveTo(x, 0); c.lineTo(x, l); c.stroke(); if (!(i % 10)) c.fillText(i / 10, x, 160); }
-        c.font = '30px Inter, sans-serif'; c.fillText('cm', W - 60, 230);
+        c.font = '30px Inter, sans-serif'; c.fillText(A('cm'), W - 60, 230);
       });
       const rl = g.ruler = new THREE.Group();
       const body = L3.box(15.8 * .1 * S5 * 2, .02, .35, 0xf5e7c4);
@@ -66,7 +66,7 @@
       const st = L3.canvasTex(256, 1024, (c, W, H) => {
         c.clearRect(0, 0, W, H); c.strokeStyle = '#0f172a'; c.fillStyle = '#0f172a'; c.font = 'bold 34px Inter, sans-serif';
         for (let i = 0; i <= 100; i++) { const y = H - 20 - i * (H - 40) / 100, l = i % 10 ? (i % 5 ? 40 : 60) : 90; c.lineWidth = i % 10 ? 3 : 5; c.beginPath(); c.moveTo(0, y); c.lineTo(l, y); c.stroke(); if (!(i % 10) && i) c.fillText(i, 100, y + 12); }
-        c.fillText('cm³', 100, 50);
+        c.fillText(A('cm³'), 100, 50);
       });
       const sp = new THREE.Mesh(new THREE.PlaneGeometry(.22, Hc * (1024 / (1024 - 40)) ), new THREE.MeshBasicMaterial({ map: st, transparent: true }));
       sp.position.set(.11 - .02, .25 + Hc / 2 - .005, R + .02); g.scaleP = sp; mz.add(sp);

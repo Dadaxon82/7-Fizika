@@ -40,8 +40,12 @@
     if (!b) return null;
     return [Math.pow(b[0], p), b[1].map(x => x * p)];
   }
+  // Ruscha yozilgan birliklar (см, мл, м³, кг …) lotinchaga o'tkaziladi
+  const CYR = { 'мм': 'mm', 'см': 'cm', 'дм': 'dm', 'м': 'm', 'км': 'km', 'мкм': 'µm', 'л': 'l', 'мл': 'ml', 'г': 'g', 'кг': 'kg', 'мг': 'mg', 'т': 't', 'с': 's', 'мс': 'ms', 'мин': 'min', 'ч': 'h',
+    'Н': 'N', 'кН': 'kN', 'Дж': 'J', 'кДж': 'kJ', 'МДж': 'MJ', 'Вт': 'W', 'кВт': 'kW', 'МВт': 'MW', 'Па': 'Pa', 'кПа': 'kPa', 'МПа': 'MPa', 'А': 'A', 'мА': 'mA', 'сут': 'sutka', 'год': 'yil', 'раз': 'marta', 'шт': 'ta' };
+  const latin = u => u.replace(/[\u0400-\u04FF]+/g, w => CYR[w] || CYR[w.toLowerCase()] || w);
   function parseUnit(u) {
-    u = (u || '').trim().replace(/\s+/g, ' ').replace(/[·*•⋅]/g, '·').replace(/\s*\/\s*/g, '/').replace(/km\s*\/\s*soat/i, 'km/h');
+    u = latin((u || '').trim()).replace(/\s+/g, ' ').replace(/[·*•⋅]/g, '·').replace(/\s*\/\s*/g, '/').replace(/km\s*\/\s*soat/i, 'km/h');
     if (u === '' || u === 'marta' || u === 'ta' || u === 'dona') return { f: 1, d: [0, 0, 0, 0] };
     if (u === '%' || u === 'foiz') return { f: 1, d: 'pct' };
     if (u === '°' || u === 'gradus' || u === 'deg') return { f: 1, d: 'deg' };
@@ -70,7 +74,8 @@
     if (r.bad) return { ok: false, msg: 'Sonni tanib bo‘lmadi. Masalan: <code>12,5 m/s</code> yoki <code>4,2 × 10^3 J</code>.' };
     const [ev, eu] = exp, U = parseUnit(eu);
     let gu = r.u ? parseUnit(r.u) : null;
-    const close = (a, b) => Math.abs(a - b) <= Math.max(Math.abs(b) * tol, 1e-12);
+    // tol = 0 — aniq javobli savol: faqat aniq son (suzuvchi nuqta xatosi hisobga olinadi)
+    const close = (a, b) => Math.abs(a - b) <= Math.max(Math.abs(b) * (tol || 1e-9), 1e-12);
     if (!r.u && eu && eu !== '%') {
       if (close(r.v, ev)) return { ok: false, msg: `Son to‘g‘ri, lekin birlik yozilmadi. Javobni birligi bilan yozing: <b>${fmt(ev)} ${eu}</b>.`, near: true };
       return { ok: false, msg: `Birlikni ham yozing (bu yerda ${dimName(U.d)} kerak).` };
@@ -86,13 +91,14 @@
     if (close(-inExp, ev) && ev !== 0) return { ok: false, msg: 'Son qiymati to‘g‘ri, lekin ishorasi (yo‘nalishi) noto‘g‘ri. Manfiy ishora nimani bildirishini o‘ylang.' };
     const k = Math.log10(Math.abs(inExp / ev));
     if (isFinite(k) && Math.abs(k - Math.round(k)) < .01 && Math.round(k) !== 0) return { ok: false, msg: `Javob ${fmt(Math.pow(10, Math.abs(Math.round(k))))} marta ${k > 0 ? 'katta' : 'kichik'} chiqdi — birliklarni o‘tkazishni (masalan, cm → m, g → kg, min → s) tekshiring.` };
+    if (!tol && Math.abs(inExp - ev) <= Math.abs(ev) * .03) return { ok: false, msg: 'Bu savolda aniq javob kerak (birlik o‘tkazish yoki sanoq): taxminiy son qabul qilinmaydi.' };
     return { ok: false, msg: 'Hozircha noto‘g‘ri. Hisobni qayta tekshiring yoki «Yordam» tugmasidan foydalaning.' };
   }
   window.F7 = { check, parseUnit, parseAnswer, LS };
 
   // ================= Topshiriq bandlari (masala va «Yangi vaziyat») =================
   function initSub(sub, key) {
-    const exp = JSON.parse(sub.dataset.ans), tol = +sub.dataset.tol || .02;
+    const exp = JSON.parse(sub.dataset.ans), tol = sub.dataset.tol === '0' ? 0 : (+sub.dataset.tol || .02);
     const ins = $$('input[type=text]', sub), fb = $('.fbk', sub);
     const st = key && LS.get(key);
     if (st === 'ok') { sub.classList.add('done'); }
@@ -151,7 +157,7 @@
       if (cur === 4) showTx();
     };
     const showTx = () => {
-      const el = $('.tx-back', r), v = LS.get('tx:' + rid), right = +r.dataset.tx, opts = JSON.parse(r.dataset.txo);
+      const el = $('.tx-back', r), v = LS.get('tx:' + rid), right = +r.dataset.tx, opts = $$('.opt-list label > span', panes[1]).map(s => s.innerHTML);
       el.hidden = false;
       if (v == null) { el.innerHTML = A(`Taxmin saqlanmagan. To‘g‘ri javob: <b>${opts[right]}</b>. ${r.dataset.txe}`); return; }
       el.className = 'fbk tx-back ' + (+v === right ? 'ok' : 'no');
@@ -339,15 +345,18 @@
     $('[data-wipe]')?.addEventListener('click', () => { if (confirm(A('Barcha natijalar o‘chirilsinmi?'))) { LS.keys().forEach(k => localStorage.removeItem(k)); location.reload(); } });
   }
 
-  document.addEventListener('DOMContentLoaded', () => {
+  // lab3d modellari tarjima lug'ati yuklangach chiziladi — laboratoriya shundan keyin ulanadi
+  document.addEventListener('DOMContentLoaded', () => (window.F7I ? F7I.ready : Promise.resolve()).then(() => {
     $$('.reja').forEach(initReja);
     initCards();
+    // mustaqil amaliy topshiriqlar (masalan, «O‘lchash noaniqligi» bo‘limida)
+    $$('.doc-sec > .sub[data-ans]').forEach((s, i) => initSub(s, 'x:' + location.pathname.split('/').pop() + ':' + (s.closest('section')?.id || '') + ':' + i));
     $$('.quiz').forEach(initQuiz);
     const f = $('form.mfilter'); if (f) initFilter(f);
     const lm = $('main[data-lab]'); if (lm) initLab(lm);
     const nb = $('.natija'); if (nb) initNatija(nb);
     $$('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
-  });
+  }));
 })();
 
 /* Interaktiv 3D model (iframe): «Ovozli namoyish» tugmasi modelga buyruq yuboradi */
@@ -355,8 +364,10 @@
   document.querySelectorAll('[data-m3d-tour]').forEach(b => {
     const fr = b.closest('section').querySelector('iframe.m3d'); let on = false;
     const lbl = b.querySelector('span'), A = s => window.YAF_ALIF ? YAF_ALIF.A(s) : s;
+    addEventListener('message', e => { if (e.source === fr.contentWindow && e.data && e.data.m3d === 'tourend') { on = false; lbl.textContent = A('Ovozli namoyish'); b.classList.remove('on'); } });
+    addEventListener('f7:lang', () => { lbl.textContent = A(on ? 'Namoyishni to‘xtatish' : 'Ovozli namoyish'); });
     b.addEventListener('click', () => {
-      on = !on; lbl.textContent = A(on ? 'Namoyishni to‘xtatish' : 'Ovozli namoyish');
+      on = !on; lbl.textContent = A(on ? 'Namoyishni to‘xtatish' : 'Ovozli namoyish'); b.classList.toggle('on', on);
       fr.scrollIntoView({ behavior: 'smooth', block: 'center' });
       fr.contentWindow && fr.contentWindow.postMessage({ m3d: on ? 'tour' : 'stop' }, location.origin === 'null' ? '*' : location.origin);
     });

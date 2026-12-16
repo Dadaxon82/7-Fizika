@@ -1,0 +1,342 @@
+{
+"06abb3e4": {
+"en": "Syllabus point",
+"ru": "Пункт программы",
+"uz": "Dastur bandi"
+},
+"0d004af3": {
+"en": "Rotate the 3D model with the mouse or a finger; on the keyboard: arrow keys, +/−, 0. The sliders can also be operated from the keyboard.",
+"ru": "Вращайте 3D-модель мышью или пальцем; с клавиатуры: стрелки, +/−, 0. Ползунками тоже можно управлять с клавиатуры.",
+"uz": "3D modelni siçqonça/barmoq bilan aylantiring; klaviaturada: strelkalar, +/−, 0. Slayderlar ham klaviaturadan boşqariladi."
+},
+"10551968": {
+"en": "Home",
+"ru": "Главная",
+"uz": "Boş sahifa"
+},
+"125251fa": {
+"en": "Pages",
+"ru": "Страницы",
+"uz": "Sahifalar"
+},
+"1561f148": {
+"en": "4. Observe",
+"ru": "4. Наблюдай",
+"uz": "4. Kuzat"
+},
+"18ae6ed0": {
+"en": "Activity",
+"ru": "Деятельность",
+"uz": "Faoliyat"
+},
+"1965851f": {
+"en": "About the textbook",
+"ru": "Об учебнике",
+"uz": "Darslik haqida"
+},
+"1b5b1070": {
+"en": "Key terms",
+"ru": "Ключевые понятия",
+"uz": "Tayanç tuşunçalar"
+},
+"1e7be5a0": {
+"en": "Contents",
+"ru": "Содержание",
+"uz": "Mundarija"
+},
+"1f657a60": {
+"en": "In this textbook",
+"ru": "В учебнике",
+"uz": "Darslikda"
+},
+"2140e4e4": {
+"en": "Page contents",
+"ru": "Содержание страницы",
+"uz": "Sahifa mundarijasi"
+},
+"21ba5e3e": {
+"en": "Compare with the model answer",
+"ru": "Сравнить с образцом ответа",
+"uz": "Namuna javob bilan soliştiriş"
+},
+"22704eca": {
+"en": "Minutes",
+"ru": "Минуты",
+"uz": "Daqiqa"
+},
+"235c956b": {
+"en": "Official wording (in English)",
+"ru": "Официальный текст (на английском)",
+"uz": "Rasmiy matn (ingliz tilida)"
+},
+"282e5d1f": {
+"en": "I’ll think again",
+"ru": "Подумаю ещё",
+"uz": "Qayta öylab köraman"
+},
+"2fccd7a3": {
+"en": "Problems",
+"ru": "Задачи",
+"uz": "Masalalar"
+},
+"30d56702": {
+"en": "Key formulae",
+"ru": "Основные формулы",
+"uz": "Asosiy formulalar"
+},
+"37905eb0": {
+"en": "Til / Язык / Language",
+"ru": "Til / Язык / Language",
+"uz": "Til / Язык / Language"
+},
+"3b620f39": {
+"en": "My observation",
+"ru": "Моё наблюдение",
+"uz": "Kuzatuvim"
+},
+"3b9bbdad": {
+"en": "I’ll solve it myself",
+"ru": "Решу сам",
+"uz": "Özim yeçaman"
+},
+"3d6f0e28": {
+"en": "For teachers",
+"ru": "Учителю",
+"uz": "Öqituvçi uçun"
+},
+"3dcbf8ed": {
+"en": "Misconception",
+"ru": "Неверное представление",
+"uz": "Notöğri tasavvur"
+},
+"404ca8b9": {
+"en": "Loading the 3D model… (JavaScript and WebGL are required)",
+"ru": "3D-модель загружается… (нужны JavaScript и WebGL)",
+"uz": "3D model yuklanmoqda… (JavaScript va WebGL kerak)"
+},
+"53472f22": {
+"en": "Open menu",
+"ru": "Открыть меню",
+"uz": "Menyuni oçiş"
+},
+"54f88c29": {
+"en": "Next →",
+"ru": "Далее →",
+"uz": "Keyingi →"
+},
+"554c4885": {
+"en": "← Previous stage",
+"ru": "← Предыдущий шаг",
+"uz": "← Oldingi qadam"
+},
+"556c32d1": {
+"en": "Listen to this topic",
+"ru": "Прослушать тему",
+"uz": "Mavzuni ovozli tinglaş"
+},
+"564dbf6e": {
+"en": "Observe, measure, explain · an interactive 3D textbook",
+"ru": "Наблюдай, измеряй, объясняй · интерактивный 3D-учебник",
+"uz": "Kuzat, ölça, tuşuntir · interaktiv 3D darslik"
+},
+"5857df33": {
+"en": "Main navigation",
+"ru": "Основная навигация",
+"uz": "Asosiy navigatsiya"
+},
+"5fa91a66": {
+"en": "2. Predict",
+"ru": "2. Предположи",
+"uz": "2. Taxmin qil"
+},
+"60d2c37f": {
+"en": "Show me how to solve it",
+"ru": "Изучу способ решения",
+"uz": "Yeçiş usulini örganaman"
+},
+"60f862a3": {
+"en": "1. Get curious",
+"ru": "1. Заинтересуйся",
+"uz": "1. Qiziqtir"
+},
+"6e52959c": {
+"en": "Homework",
+"ru": "Домашнее задание",
+"uz": "Uy vazifasi"
+},
+"71e3a30b": {
+"en": "Solution",
+"ru": "Решение",
+"uz": "Yeçim"
+},
+"7ad42830": {
+"en": "PHYSICS · GRADE 7",
+"ru": "ФИЗИКА · 7 КЛАСС",
+"uz": "FIZIKA · 7-SINF"
+},
+"7c6e18ea": {
+"en": "Listen",
+"ru": "Слушать",
+"uz": "Tinglaş"
+},
+"7e1814ab": {
+"en": "How to solve it (8 steps)",
+"ru": "Способ решения (8 шагов)",
+"uz": "Yeçiş usuli (8 bosqiç)"
+},
+"8c994fef": {
+"en": "My results",
+"ru": "Мои результаты",
+"uz": "Natijalarim"
+},
+"8d1e9ead": {
+"en": "Topics",
+"ru": "Темы",
+"uz": "Mavzular"
+},
+"8fb95521": {
+"en": "Briefly write down what you noticed",
+"ru": "Кратко запишите, что вы заметили",
+"uz": "Kuzatganingizni qisqa yozing"
+},
+"924b0df3": {
+"en": "Physics 7 — an interactive e-textbook for Grade 7 students · © 2026 · Author: <a href=\"index.html#muallif\">D. J. Meliqoziyev</a> · Licence: <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\" rel=\"license noopener\" target=\"_blank\">CC BY-NC-SA 4.0</a>",
+"ru": "Физика 7 — интерактивный электронный учебник для учащихся 7 класса · © 2026 · Автор: <a href=\"index.html#muallif\">Меликузиев Д. Ж.</a> · Лицензия: <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\" rel=\"license noopener\" target=\"_blank\">CC BY-NC-SA 4.0</a>",
+"uz": "Fizika 7 — 7-sinf öquvçilari uçun interaktiv elektron darslik · © 2026 · Muallif: <a href=\"index.html#muallif\">Meliqöziyev D.J.</a> · Litsenziya: <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/\" rel=\"license noopener\" target=\"_blank\">CC BY-NC-SA 4.0</a>"
+},
+"95705c35": {
+"en": "5. Explain",
+"ru": "5. Объясни",
+"uz": "5. Tuşuntir"
+},
+"993bf275": {
+"en": "Save my prediction",
+"ru": "Сохранить предположение",
+"uz": "Taxminimni saqlaş"
+},
+"a5cd680f": {
+"en": "Breadcrumb",
+"ru": "Навигационная цепочка",
+"uz": "Yöl"
+},
+"a688decb": {
+"en": "Correct idea",
+"ru": "Правильное понимание",
+"uz": "Töğri tuşunça"
+},
+"a7c4aaa6": {
+"en": "Assessment",
+"ru": "Оценивание",
+"uz": "Baholaş"
+},
+"aaea996b": {
+"en": "Answer",
+"ru": "Ответ",
+"uz": "Javob"
+},
+"af1974fd": {
+"en": "Switch between day and night mode",
+"ru": "Переключить дневной и ночной режим",
+"uz": "Kun va tun rejimini almaştiriş"
+},
+"b15023af": {
+"en": "Start again",
+"ru": "Начать заново",
+"uz": "Qayta boşlaş"
+},
+"b77e4fe2": {
+"en": "True",
+"ru": "Верно",
+"uz": "Töğri"
+},
+"b8938324": {
+"en": "My answer matches",
+"ru": "Мой ответ совпадает",
+"uz": "Javobim mos"
+},
+"b94bd915": {
+"en": "3D laboratory",
+"ru": "3D-лаборатория",
+"uz": "3D laboratoriya"
+},
+"c0ec8236": {
+"en": "3. Do it",
+"ru": "3. Выполни",
+"uz": "3. Bajar"
+},
+"cc1ca8de": {
+"en": "Learning outcome",
+"ru": "Образовательный результат",
+"uz": "Ta’lim natijasi"
+},
+"cd85e2cd": {
+"en": "Narrated demo",
+"ru": "Озвученная демонстрация",
+"uz": "Ovozli namoyiş"
+},
+"d93fd3f1": {
+"en": "Next stage →",
+"ru": "Следующий шаг →",
+"uz": "Keyingi qadam →"
+},
+"e157eef3": {
+"en": "Stage",
+"ru": "Этап",
+"uz": "Bosqiç"
+},
+"e181cfd1": {
+"en": "Learning stages",
+"ru": "Шаги изучения",
+"uz": "Örganiş qadamlari"
+},
+"e351cf92": {
+"en": "Checklist for checking an answer",
+"ru": "Чек-лист проверки ответа",
+"uz": "Javobni tekşiriş röyxati"
+},
+"e77c7ddf": {
+"en": "Check",
+"ru": "Проверить",
+"uz": "Tekşiriş"
+},
+"e865798b": {
+"en": "Skip to main content",
+"ru": "Перейти к основному содержанию",
+"uz": "Asosiy mazmunga ötiş"
+},
+"ea4c0ad5": {
+"en": "Open full screen ↗",
+"ru": "Открыть на весь экран ↗",
+"uz": "Töliq oynada oçiş ↗"
+},
+"eae336e3": {
+"en": "6. Check the mistake",
+"ru": "6. Найди ошибку",
+"uz": "6. Xatoni tekşir"
+},
+"eb6f97fe": {
+"en": "7. Apply it to a new situation",
+"ru": "7. Примени в новой ситуации",
+"uz": "7. Yangi vaziyatda qölla"
+},
+"f3029ec2": {
+"en": "Your answer",
+"ru": "Ваш ответ",
+"uz": "Javobingiz"
+},
+"f57e6ca1": {
+"en": "Copy",
+"ru": "Копировать",
+"uz": "Nusxalaş"
+},
+"f588b4ab": {
+"en": "False",
+"ru": "Неверно",
+"uz": "Notöğri"
+},
+"ff0ed637": {
+"en": "Day / night mode",
+"ru": "Дневной / ночной режим",
+"uz": "Kun / tun rejimi"
+}
+}

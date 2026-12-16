@@ -1,0 +1,287 @@
+# Skript (JS) matnlari: o‘zbekcha manba (eski yozuvda, JS dagidek) <TAB> русский <TAB> English
+# {#} — son (tilga moslab yoziladi: RU 3,5 / EN 3.5); {*} — ichki matn (o‘zi ham tarjima qilinadi); tarjimada tartibni o‘zgartirish uchun {1}, {2}…
+# --- umumiy pleyer va til (js/f7.js) ---
+Tinglash	Слушать	Listen
+Mavzuni ovozli tinglash	Прослушать тему	Listen to this topic
+Shu yerdan o‘qish	Читать отсюда	Read from here
+Ovozli o‘qish boshqaruvi	Управление озвучиванием	Read-aloud controls
+Oldingi xatboshi	Предыдущий абзац	Previous paragraph
+Keyingi xatboshi	Следующий абзац	Next paragraph
+To‘xtatish	Остановить	Stop
+Pauza	Пауза	Pause
+Davom etish	Продолжить	Resume
+Tezlik	Скорость	Speed
+O‘qish tezligi	Скорость чтения	Reading speed
+Sintetik (sun’iy intellekt) ovoz. Istalgan xatboshini bosing — o‘sha joydan o‘qiladi.	Синтезированный голос (искусственный интеллект). Нажмите на любой абзац — чтение начнётся с него.	Synthetic (AI-generated) voice. Click any paragraph to start reading from there.
+Bu bo‘lak uchun audio hali tayyorlanmagan va qurilmada shu tildagi ovoz yo‘q. Matnni o‘qib chiqing yoki boshqa brauzerda (masalan, Microsoft Edge) oching.	Для этого фрагмента аудио ещё не готово, а на устройстве нет голоса на этом языке. Прочитайте текст сами или откройте страницу в другом браузере (например, Microsoft Edge).	Audio for this part is not ready yet, and this device has no voice for this language. Please read the text, or open the page in another browser (for example, Microsoft Edge).
+Bu sahifa hali to‘liq tarjima qilinmagan: tarjima qilinmagan qismlar o‘zbekcha ko‘rsatiladi.	Эта страница переведена ещё не полностью: непереведённые части показаны на узбекском языке.	This page is not fully translated yet: untranslated parts are shown in Uzbek.
+# --- app.js ---
+Nusxalandi ✓	Скопировано ✓	Copied ✓
+Qo‘lda belgilang	Выделите вручную	Select it manually
+Javob berilgan: {#}/{#}. To‘g‘ri: {#} ta.	Отвечено: {#}/{#}. Верно: {#}.	Answered: {#}/{#}. Correct: {#}.
+Natija: {#}/{#} ({#}%)	Результат: {#}/{#} ({#} %)	Score: {#}/{#} ({#}%)
+{#} ta natija	Найдено: {#}	{#} results
+# --- darslik7.js: javobni tekshirish ---
+To‘g‘ri!	Верно!	Correct!
+To‘g‘ri! ({#} {*} = {#} {*})	Верно! ({#} {*} = {#} {*})	Correct! ({#} {*} = {#} {*})
+Javob kiritilmadi. Bo‘sh javob nol deb hisoblanmaydi.	Ответ не введён. Пустой ответ не считается нулём.	No answer entered. An empty answer does not count as zero.
+Sonni tanib bo‘lmadi. Masalan: <code>12,5 m/s</code> yoki <code>4,2 × 10^3 J</code>.	Не удалось распознать число. Например: <code>12,5 м/с</code> или <code>4,2 × 10^3 Дж</code>.	The number could not be recognised. For example: <code>12.5 m/s</code> or <code>4.2 × 10^3 J</code>.
+Son to‘g‘ri, lekin birlik yozilmadi. Javobni birligi bilan yozing: <b>{#} {*}</b>.	Число верное, но не указана единица. Запишите ответ с единицей: <b>{#} {*}</b>.	The number is right, but the unit is missing. Write the answer with its unit: <b>{#} {*}</b>.
+Birlikni ham yozing (bu yerda {*} kerak).	Укажите и единицу (здесь нужна единица: {*}).	Include the unit too (here you need {*}).
+«{*}» birligini tanimadim. Masalan: m, cm, km, s, min, h, m/s, km/h, m/s², kg, g, N, J, kJ, W, Pa, kPa, g/cm³, kg/m³, N/m, %.	Не узнаю единицу «{*}». Например: м, см, км, с, мин, ч, м/с, км/ч, м/с², кг, г, Н, Дж, кДж, Вт, Па, кПа, г/см³, кг/м³, Н/м, %.	I don’t recognise the unit “{*}”. For example: m, cm, km, s, min, h, m/s, km/h, m/s², kg, g, N, J, kJ, W, Pa, kPa, g/cm³, kg/m³, N/m, %.
+«{*}» — {*} birligi. Bu yerda {*} kerak. Qaysi kattalikni topayotganingizni tekshiring.	«{*}» — единица: {*}. Здесь нужна единица: {*}. Проверьте, какую величину вы находите.	“{*}” is a unit of {*}. Here you need {*}. Check which quantity you are finding.
+Son qiymati to‘g‘ri, lekin ishorasi (yo‘nalishi) noto‘g‘ri. Manfiy ishora nimani bildirishini o‘ylang.	Модуль числа верный, но знак (направление) неверный. Подумайте, что означает знак «минус».	The size of the number is right, but the sign (direction) is wrong. Think about what a minus sign means.
+Javob {#} marta katta chiqdi — birliklarni o‘tkazishni (masalan, cm → m, g → kg, min → s) tekshiring.	Ответ получился в {#} раз больше — проверьте перевод единиц (например, см → м, г → кг, мин → с).	Your answer is {#} times too big — check the unit conversion (for example, cm → m, g → kg, min → s).
+Javob {#} marta kichik chiqdi — birliklarni o‘tkazishni (masalan, cm → m, g → kg, min → s) tekshiring.	Ответ получился в {#} раз меньше — проверьте перевод единиц (например, см → м, г → кг, мин → с).	Your answer is {#} times too small — check the unit conversion (for example, cm → m, g → kg, min → s).
+Bu savolda aniq javob kerak (birlik o‘tkazish yoki sanoq): taxminiy son qabul qilinmaydi.	Здесь нужен точный ответ (перевод единиц или счёт): приближённое число не принимается.	This question needs an exact answer (a unit conversion or a count): an approximate number is not accepted.
+Hozircha noto‘g‘ri. Hisobni qayta tekshiring yoki «Yordam» tugmasidan foydalaning.	Пока неверно. Проверьте вычисления ещё раз или воспользуйтесь кнопкой «Подсказка».	Not right yet. Check your working again or use the “Hints” button.
+uzunlik (m, cm, km…)	длины (м, см, км…)	length (m, cm, km…)
+hajm (m³, cm³, l…)	объёма (м³, см³, л…)	volume (m³, cm³, l…)
+yuza (m², cm²…)	площади (м², см²…)	area (m², cm²…)
+massa (kg, g)	массы (кг, г)	mass (kg, g)
+vaqt (s, min, h)	времени (с, мин, ч)	time (s, min, h)
+tezlik (m/s, km/h)	скорости (м/с, км/ч)	speed (m/s, km/h)
+o‘lchamsiz son	безразмерное число	a number with no unit
+Yordam ({#}/{#})	Подсказка ({#}/{#})	Hints ({#}/{#})
+Keyingi bosqich →	Следующий шаг →	Next step →
+Belgilandi: javob mos.	Отмечено: ответ совпадает.	Marked: the answer matches.
+Belgilandi: qayta ko‘rib chiqasiz.	Отмечено: вернётесь к этому позже.	Marked: you will look at it again.
+Avval variantlardan birini tanlang.	Сначала выберите один из вариантов.	Choose one of the options first.
+Taxmin saqlandi. Endi 3D modelda tekshiring — natija «Tushuntir» qadamida solishtiriladi.	Предположение сохранено. Теперь проверьте его на 3D-модели — результат сравним на шаге «Объясни».	Prediction saved. Now test it on the 3D model — the result is compared at the “Explain” stage.
+Sizning taxminingiz: <b>{*}</b>. Taxmin tasdiqlandi! {*}	Ваше предположение: <b>{*}</b>. Предположение подтвердилось! {*}	Your prediction: <b>{*}</b>. Your prediction was right! {*}
+Sizning taxminingiz: <b>{*}</b>. To‘g‘ri javob: <b>{*}</b>. {*}	Ваше предположение: <b>{*}</b>. Правильный ответ: <b>{*}</b>. {*}	Your prediction: <b>{*}</b>. Correct answer: <b>{*}</b>. {*}
+Taxmin saqlanmagan. To‘g‘ri javob: <b>{*}</b>. {*}	Предположение не сохранено. Правильный ответ: <b>{*}</b>. {*}	No prediction was saved. Correct answer: <b>{*}</b>. {*}
+To‘g‘ri topdingiz. Bu fikr to‘g‘ri. {*}	Вы правы. Это утверждение верно. {*}	Well done. This claim is true. {*}
+To‘g‘ri topdingiz. Bu fikr noto‘g‘ri. {*}	Вы правы. Это утверждение неверно. {*}	Well done. This claim is false. {*}
+Unday emas. Bu fikr to‘g‘ri. {*}	Не совсем. Это утверждение верно. {*}	Not quite. This claim is true. {*}
+Unday emas. Bu fikr noto‘g‘ri. {*}	Не совсем. Это утверждение неверно. {*}	Not quite. This claim is false. {*}
+Ovozli namoyish	Озвученная демонстрация	Narrated demo
+Namoyishni to‘xtatish	Остановить демонстрацию	Stop the demo
+Barcha natijalar o‘chirilsinmi?	Удалить все результаты?	Delete all results?
+# --- birliklar (javob xabarlari va 3D yorliqlarda) ---
+m	м	m
+cm	см	cm
+mm	мм	mm
+km	км	km
+dm	дм	dm
+kg	кг	kg
+g	г	g
+ml	мл	ml
+l	л	l
+cm³	см³	cm³
+mm³	мм³	mm³
+m³	м³	m³
+dm³	дм³	dm³
+cm²	см²	cm²
+m²	м²	m²
+km²	км²	km²
+cm3	см³	cm³
+s	с	s
+min	мин	min
+{#} cm	{#} см	{#} cm
+{#} mm	{#} мм	{#} mm
+{#} cm³	{#} см³	{#} cm³
+{#} ml	{#} мл	{#} ml
+# --- 3D ko‘rinish (js/lab3d.js) ---
+3D model: {*}. Kamerani sichqoncha yoki barmoq bilan aylantiring; klaviaturada strelkalar — aylantirish, + va − — yaqinlashtirish, 0 — kamerani tiklash.	3D-модель: {*}. Вращайте камеру мышью или пальцем; на клавиатуре: стрелки — вращение, + и − — приближение, 0 — исходный вид.	3D model: {*}. Rotate the camera with the mouse or a finger; on the keyboard: arrow keys rotate, + and − zoom, 0 resets the camera.
+Uzoqlashtirish	Отдалить	Zoom out
+Yaqinlashtirish	Приблизить	Zoom in
+Kamerani tiklash	Сбросить камеру	Reset camera
+Asbob shkalasi yaqindan	Шкала прибора крупно	Instrument scale close-up
+↺ Qayta boshlash	↺ Начать заново	↺ Restart
+Model vaqti tezligi	Скорость времени в модели	Model time speed
+×0,25 (sekin)	×0,25 (медленно)	×0.25 (slow)
+×1 (real)	×1 (реальное время)	×1 (real time)
+▶ Davom etish	▶ Продолжить	▶ Resume
+▶ Boshlash	▶ Старт	▶ Start
+⏸ Pauza	⏸ Пауза	⏸ Pause
+<b>3D ko‘rinish ochilmadi</b> (brauzerda WebGL o‘chirilgan yoki qo‘llab-quvvatlanmaydi). Model hisoblari ishlayveradi: parametrlarni o‘zgartiring, o‘ngdagi sonlar va grafikni kuzating. {*}	<b>3D-вид не открылся</b> (в браузере отключён или не поддерживается WebGL). Расчёты модели продолжают работать: меняйте параметры и следите за числами и графиком справа. {*}	<b>The 3D view could not open</b> (WebGL is turned off or not supported in this browser). The model’s calculations still work: change the settings and watch the numbers and the graph on the right. {*}
+<b>3D ko‘rinish ochilmadi</b> (brauzerda WebGL o‘chirilgan yoki qo‘llab-quvvatlanmaydi). Model hisoblari ishlayveradi: parametrlarni o‘zgartiring, o‘ngdagi sonlar va grafikni kuzating. 	<b>3D-вид не открылся</b> (в браузере отключён или не поддерживается WebGL). Расчёты модели продолжают работать: меняйте параметры и следите за числами и графиком справа.	<b>The 3D view could not open</b> (WebGL is turned off or not supported in this browser). The model’s calculations still work: change the settings and watch the numbers and the graph on the right.
+# --- 3D sahna: o‘lchash (js/sahna.js) ---
+Uzunlik va hajmni o‘lchash	Измерение длины и объёма	Measuring length and volume
+Masshtab o‘zgartirilgan (×5)	Масштаб изменён (×5)	Scale changed (×5)
+Ko‘z shkalaga tik qarashi kerak	Глаз должен смотреть на шкалу перпендикулярно	Look straight at the scale
+Menisk pastki qismi bo‘yicha o‘qiladi	Отсчёт — по нижней части мениска	Read at the bottom of the meniscus
+Rejim	Режим	Mode
+Chizg‘ich: sim uzunligi	Линейка: длина проволоки	Ruler: length of a wire
+Menzurka: siqib chiqarish usuli	Мензурка: метод вытеснения	Measuring cylinder: displacement method
+Sim uzunligi	Длина проволоки	Length of the wire
+Boshlang‘ich suv hajmi	Начальный объём воды	Starting volume of water
+Jism hajmi	Объём тела	Volume of the object
+Jism	Тело	Object
+Suvdan tashqarida	Вне воды	Out of the water
+Suvga botirilgan	Погружено в воду	Immersed in water
+Suv hajmi (jismsiz)	Объём воды (без тела)	Volume of water (without the object)
+Sath ko‘rsatkichi	Отсчёт уровня	Level reading
+Jism hajmi V₁ − V₀	Объём тела V₁ − V₀	Volume of the object V₁ − V₀
+millimetrlarda	в миллиметрах	in millimetres
+Chizg‘ich yaqindan (bo‘lim qiymati 1 mm)	Линейка крупно (цена деления 1 мм)	Ruler close-up (smallest division 1 mm)
+Menzurka shkalasi yaqindan (bo‘lim qiymati 1 cm³; menisk pastini o‘qing)	Шкала мензурки крупно (цена деления 1 см³; отсчёт по низу мениска)	Cylinder scale close-up (smallest division 1 cm³; read the bottom of the meniscus)
+# --- 3D model sahifasi (js/model-olchash.js) ---
+3D sahna: sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring	3D-сцена: вращайте мышью, приближайте колёсиком	3D scene: rotate with the mouse, zoom with the scroll wheel
+3D modelni ishga tushirib bo‘lmadi. Brauzeringiz WebGL’ni qo‘llab-quvvatlashini tekshiring.	Не удалось запустить 3D-модель. Проверьте, поддерживает ли ваш браузер WebGL.	The 3D model could not start. Check that your browser supports WebGL.
+1 · Chizg‘ich	1 · Линейка	1 · Ruler
+2 · Yupqa varaqlar	2 · Тонкие листы	2 · Thin sheets
+3 · Egri chiziq	3 · Кривая линия	3 · Curved line
+4 · Brusok hajmi	4 · Объём бруска	4 · Volume of a block
+5 · Menzurka	5 · Мензурка	5 · Measuring cylinder
+6 · Siqib chiqarish	6 · Вытеснение	6 · Displacement
+7 · Suzuvchi jism	7 · Плавающее тело	7 · Floating object
+Animatsiya tezligi	Скорость анимации	Animation speed
+O‘zingiz o‘lchang	Измерьте сами	Measure it yourself
+javob	ответ	answer
+Tekshirish	Проверить	Check
+Uzunlik va hajm birliklari	Единицы длины и объёма	Units of length and volume
+1 kilometr (km)	1 километр (км)	1 kilometre (km)
+1 metr (m)	1 метр (м)	1 metre (m)
+1 detsimetr (dm)	1 дециметр (дм)	1 decimetre (dm)
+1 santimetr (cm)	1 сантиметр (см)	1 centimetre (cm)
+1 millimetr (mm)	1 миллиметр (мм)	1 millimetre (mm)
+1 mikrometr (µm)	1 микрометр (мкм)	1 micrometre (µm)
+1000 m	1000 м	1000 m
+1 m	1 м	1 m
+0,1 m	0,1 м	0.1 m
+0,01 m	0,01 м	0.01 m
+0,001 m	0,001 м	0.001 m
+0,000 001 m	0,000 001 м	0.000 001 m
+1 m³	1 м³	1 m³
+1000 dm³ = 1000 l	1000 дм³ = 1000 л	1000 dm³ = 1000 l
+1 dm³ = 1 litr (l)	1 дм³ = 1 литр (л)	1 dm³ = 1 litre (l)
+1000 cm³	1000 см³	1000 cm³
+1 cm³ = 1 millilitr (ml)	1 см³ = 1 миллилитр (мл)	1 cm³ = 1 millilitre (ml)
+0,000 001 m³	0,000 001 м³	0.000 001 m³
+Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–7 sahna, Probel — boshlash, R — qaytadan, F — to‘liq ekran.	Вращайте мышью, приближайте колёсиком. Клавиши: 1–7 — сцена, Пробел — старт, R — заново, F — полный экран.	Rotate with the mouse, zoom with the scroll wheel. Keys: 1–7 scene, Space start, R restart, F full screen.
+Son kiriting (masalan, 12,7).	Введите число (например, 12,7).	Enter a number (for example, 12.7).
+To‘g‘ri! {*}	Верно! {*}	Correct! {*}
+Hali emas. {*}	Пока нет. {*}	Not yet. {*}
+1-sahna · uzunlikni o‘lchash	Сцена 1 · измерение длины	Scene 1 · measuring length
+Chizg‘ich bilan o‘lchash	Измерение линейкой	Measuring with a ruler
+Chizg‘ichning eng kichik bo‘limi 1 mm — bu uning <b>aniqligi</b>. Jism boshi <b>nol belgisiga</b> to‘g‘ri kelishi, ko‘z esa shkalaga <b>tik</b> qarashi kerak. Ko‘z qiya bo‘lsa, ko‘rsatish siljiydi (paralaks).	Наименьшее деление линейки 1 мм — это её <b>точность</b>. Начало предмета должно совпадать с <b>нулевой отметкой</b>, а глаз — смотреть на шкалу <b>перпендикулярно</b>. Если смотреть наискось, отсчёт смещается (параллакс).	The smallest division of the ruler is 1 mm — this is its <b>precision</b>. The end of the object must be at the <b>zero mark</b>, and your eye must look <b>straight</b> at the scale. If you look at an angle, the reading shifts (parallax).
+natija = ko‘rsatish ± 0,5 mm	результат = отсчёт ± 0,5 мм	result = reading ± 0.5 mm
+Jism va ko‘z	Предмет и глаз	Object and eye
+Nol belgisidan	От нулевой отметки	From the zero mark
+Chizg‘ich chetidan	От края линейки	From the edge of the ruler
+Ko‘z burchagi (tikdan og‘ish)	Угол взгляда (отклонение от перпендикуляра)	Eye angle (tilt from straight)
+⟳ Boshqa qalam	⟳ Другой карандаш	⟳ Another pencil
+Qalam uzunligi necha santimetr?	Какова длина карандаша в сантиметрах?	How long is the pencil, in centimetres?
+Qalam chizg‘ich chetidan qo‘yilgan: chet nol belgisidan 0,6 cm chapda. Uchidagi ko‘rsatishga 0,6 cm qo‘shing.	Карандаш приложен к краю линейки: край на 0,6 см левее нулевой отметки. Прибавьте 0,6 см к отсчёту у конца карандаша.	The pencil starts at the edge of the ruler: the edge is 0.6 cm to the left of the zero mark. Add 0.6 cm to the reading at the tip.
+Lupada uchining qarshisidagi chiziqni toping: butun santimetrlar + millimetrlar. Ko‘zni tik tuting (ko‘z burchagi 0°).	В лупе найдите штрих напротив кончика: целые сантиметры + миллиметры. Смотрите перпендикулярно (угол взгляда 0°).	In the magnifier, find the line opposite the tip: whole centimetres + millimetres. Keep your eye straight (eye angle 0°).
+Aniqroq qiymat: {#} cm. Chizg‘ich bilan natija {#} mm gacha aniqlikda yoziladi.	Более точное значение: {#} см. С линейкой результат записывают с точностью до {#} мм.	More precise value: {#} cm. With a ruler, the result is written to the nearest {#} mm.
+qalam uchi	кончик карандаша	pencil tip
+nol belgisi	нулевая отметка	zero mark
+chizg‘ich cheti (xato!)	край линейки (ошибка!)	edge of the ruler (wrong!)
+Lupa · ko‘z uchi ustida	Лупа · взгляд над кончиком	Magnifier · eye above the tip
+<div class="k">Uzunlik · chizg‘ich, bo‘lim qiymati 1 mm</div>Ko‘z burchagi <b>{#}°</b> · paralaks siljishi ≈ <b>{#} mm</b><br>Boshlanish: <b>{*}</b>	<div class="k">Длина · линейка, цена деления 1 мм</div>Угол взгляда <b>{#}°</b> · смещение из-за параллакса ≈ <b>{#} мм</b><br>Начало: <b>{*}</b>	<div class="k">Length · ruler, smallest division 1 mm</div>Eye angle <b>{#}°</b> · parallax shift ≈ <b>{#} mm</b><br>Start: <b>{*}</b>
+2-sahna · yupqa jismlar	Сцена 2 · тонкие предметы	Scene 2 · thin objects
+500 varaq qog‘oz	500 листов бумаги	500 sheets of paper
+Bitta varaq chizg‘ichning 1 mm li bo‘limidan ham yupqa. Shuning uchun ko‘p varaqni birga o‘lchab, natijani varaqlar soniga bo‘lamiz. Simning diametri ham shunday topiladi: qalamga zich o‘ralgan o‘ramlar qatori o‘lchanadi.	Один лист тоньше даже деления линейки в 1 мм. Поэтому измеряем сразу много листов и делим результат на их число. Так же находят диаметр проволоки: измеряют ряд витков, плотно намотанных на карандаш.	One sheet is thinner than the ruler’s 1 mm division. So we measure many sheets together and divide the result by the number of sheets. The diameter of a wire is found the same way: measure a row of turns wound tightly around a pencil.
+To‘plam	Пачка	Stack
+Varaqlar soni N	Число листов N	Number of sheets N
+ta	шт.	pcs
+⟳ Boshqa qog‘oz turi	⟳ Другая бумага	⟳ Another kind of paper
+To‘plam qalinligi h necha millimetr?	Какова толщина пачки h в миллиметрах?	How thick is the stack h, in millimetres?
+Lupada to‘plamning ustki qirrasi qarshisidagi chiziqni o‘qing: 1 cm = 10 mm.	В лупе прочитайте штрих напротив верхнего края пачки: 1 см = 10 мм.	In the magnifier, read the line opposite the top edge of the stack: 1 cm = 10 mm.
+Bitta varaq qalinligi d = h : N = {#} mm : {#} = <b>{#} mm</b>. A{#} varaq hajmi: {#} mm × {#} mm × {#} mm ≈ <b>{#} mm³</b>.	Толщина одного листа d = h : N = {#} мм : {#} = <b>{#} мм</b>. Объём листа A{#}: {#} мм × {#} мм × {#} мм ≈ <b>{#} мм³</b>.	Thickness of one sheet d = h ÷ N = {#} mm ÷ {#} = <b>{#} mm</b>. Volume of an A{#} sheet: {#} mm × {#} mm × {#} mm ≈ <b>{#} mm³</b>.
+N = {#} varaq	N = {#} листов	N = {#} sheets
+297 mm × 210 mm	297 мм × 210 мм	297 mm × 210 mm
+<div class="k">Yupqa jism · ko‘p nusxani o‘lchash</div>Varaqlar soni N = <b>{#}</b> · bitta varaq: d = h : N	<div class="k">Тонкий предмет · измерение многих экземпляров</div>Число листов N = <b>{#}</b> · один лист: d = h : N	<div class="k">Thin object · measuring many together</div>Number of sheets N = <b>{#}</b> · one sheet: d = h ÷ N
+Lupa · to‘plam ustki qirrasi	Лупа · верхний край пачки	Magnifier · top edge of the stack
+3-sahna · egri chiziq uzunligi	Сцена 3 · длина кривой линии	Scene 3 · length of a curved line
+Ip yordamida o‘lchash	Измерение с помощью нитки	Measuring with a thread
+Egri chiziqni chizg‘ich bilan to‘g‘ridan-to‘g‘ri o‘lchab bo‘lmaydi. Ipni chiziq bo‘ylab yotqizamiz, boshini belgilaymiz, so‘ng ipni to‘g‘rilab chizg‘ichga qo‘yamiz.	Кривую линию нельзя прямо измерить линейкой. Укладываем нитку вдоль линии, отмечаем её начало, затем выпрямляем нитку и прикладываем к линейке.	A curved line cannot be measured directly with a ruler. We lay a thread along the line, mark its start, then straighten the thread and put it against the ruler.
+egri chiziq uzunligi = ip uzunligi	длина кривой = длина нитки	length of the curve = length of the thread
+Chiziq shakli	Форма линии	Shape of the line
+Egilish (amplituda)	Изгиб (амплитуда)	Bend (amplitude)
+To‘lqinlar soni	Число волн	Number of waves
+▶ Ipni to‘g‘rilash	▶ Выпрямить нитку	▶ Straighten the thread
+↺ Ipni chiziqqa qaytarish	↺ Вернуть нитку на линию	↺ Put the thread back on the line
+Avval «Ipni to‘g‘rilash» tugmasini bosing, so‘ng ip uchidagi ko‘rsatishni o‘qing.	Сначала нажмите «Выпрямить нитку», затем снимите отсчёт у конца нитки.	First press “Straighten the thread”, then read the scale at the end of the thread.
+Ip egri chiziq bo‘ylab yotqizilgan; to‘g‘rilangach, uning uzunligi chizg‘ichda ko‘rinadi.	Нитка уложена вдоль кривой; когда её выпрямят, длина будет видна на линейке.	The thread lies along the curve; once it is straightened, its length shows on the ruler.
+Egri chiziq uzunligi necha santimetr?	Какова длина кривой в сантиметрах?	How long is the curve, in centimetres?
+Ip boshi nol belgisida. Lupada ip uchi qarshisidagi chiziqni o‘qing.	Начало нитки — на нулевой отметке. В лупе прочитайте штрих напротив конца нитки.	The start of the thread is at the zero mark. In the magnifier, read the line opposite the end of the thread.
+Hisoblangan uzunlik: {#} cm.	Расчётная длина: {#} см.	Calculated length: {#} cm.
+ip boshi (nol)	начало нитки (ноль)	start of thread (zero)
+egri chiziq	кривая линия	curved line
+Lupa · ip uchi	Лупа · конец нитки	Magnifier · end of the thread
+<div class="k">Egri chiziq · ip usuli</div>{*}	<div class="k">Кривая линия · способ с ниткой</div>{*}	<div class="k">Curved line · thread method</div>{*}
+Ip to‘g‘rilandi: uchidagi ko‘rsatishni lupadan o‘qing.	Нитка выпрямлена: снимите отсчёт у её конца через лупу.	The thread is straight: read the value at its end in the magnifier.
+Ip chizg‘ichga ko‘chirilmoqda…	Нитку переносят на линейку…	Moving the thread onto the ruler…
+Ip chiziq bo‘ylab yotqizilgan.	Нитка уложена вдоль линии.	The thread lies along the line.
+4-sahna · hajm	Сцена 4 · объём	Scene 4 · volume
+To‘g‘ri burchakli brusok	Прямоугольный брусок	Rectangular block
+Brusokning hajmi uchta o‘lchami — uzunligi, eni va balandligi ko‘paytmasiga teng. Har bir katak 1 cm × 1 cm: bir qatlamdagi kubchalar sonini qatlamlar soniga ko‘paytirish ham shu natijani beradi.	Объём бруска равен произведению трёх его размеров — длины, ширины и высоты. Каждая клетка 1 см × 1 см: если умножить число кубиков в одном слое на число слоёв, получится тот же результат.	The volume of a block equals the product of its three dimensions — length, width and height. Each square is 1 cm × 1 cm: multiplying the number of cubes in one layer by the number of layers gives the same result.
+O‘lchamlar	Размеры	Dimensions
+Uzunligi a	Длина a	Length a
+Eni b	Ширина b	Width b
+Balandligi c	Высота c	Height c
+Brusok hajmi V necha cm³?	Каков объём бруска V в см³?	What is the volume V of the block, in cm³?
+V = a · b · c. Uchala o‘lchamni ko‘paytiring.	V = a · b · c. Перемножьте все три размера.	V = a · b · c. Multiply all three dimensions.
+{#} cm³ = {#} ml = {#} l = {#} m³.	{#} см³ = {#} мл = {#} л = {#} м³.	{#} cm³ = {#} ml = {#} l = {#} m³.
+a = {#} cm	a = {#} см	a = {#} cm
+b = {#} cm	b = {#} см	b = {#} cm
+c = {#} cm	c = {#} см	c = {#} cm
+<div class="k">Hajm · to‘g‘ri burchakli brusok</div>V = a · b · c = {#} · {#} · {#} = <b>?</b> cm³ · {#} cm³ = {#} ml	<div class="k">Объём · прямоугольный брусок</div>V = a · b · c = {#} · {#} · {#} = <b>?</b> см³ · {#} см³ = {#} мл	<div class="k">Volume · rectangular block</div>V = a · b · c = {#} · {#} · {#} = <b>?</b> cm³ · {#} cm³ = {#} ml
+5-sahna · suyuqlik hajmi	Сцена 5 · объём жидкости	Scene 5 · volume of a liquid
+Menzurka	Мензурка	Measuring cylinder
+Suyuqlik sirti devor yonida ko‘tarilib, botiq <b>menisk</b> hosil qiladi. Ko‘zni menisk sathiga keltirib, ko‘rsatishni meniskning <b>pastki</b> qismi bo‘yicha olamiz. Menzurka hajmga mos tanlanadi: kichik menzurkaning bo‘lim qiymati kichik — o‘lchash aniqroq.	У стенок поверхность жидкости поднимается и образует вогнутый <b>мениск</b>. Глаз располагаем на уровне мениска и снимаем отсчёт по его <b>нижней</b> части. Мензурку подбирают под объём: у маленькой мензурки цена деления меньше — измерение точнее.	Next to the walls the liquid surface rises and forms a curved <b>meniscus</b>. We put our eye level with the meniscus and read at its <b>bottom</b>. The cylinder is chosen to suit the volume: a small cylinder has smaller divisions, so the measurement is more precise.
+bo‘lim qiymati = (ikki raqam farqi) : (bo‘limlar soni)	цена деления = (разность двух чисел) : (число делений)	value of one division = (difference between two numbers) ÷ (number of divisions)
+Ko‘z balandligi (meniskka nisbatan)	Высота глаза (относительно мениска)	Eye height (relative to the meniscus)
+⟳ Boshqa miqdor suv	⟳ Другое количество воды	⟳ A different amount of water
+Menzurkadagi suv hajmi necha ml?	Каков объём воды в мензурке в мл?	What volume of water is in the cylinder, in ml?
+Bo‘lim qiymati = {#} ml. Ko‘zni menisk sathiga keltiring (ko‘z balandligi {#}) va meniskning pastki qismi bo‘yicha o‘qing.	Цена деления = {#} мл. Расположите глаз на уровне мениска (высота глаза {#}) и снимите отсчёт по нижней части мениска.	One division = {#} ml. Put your eye level with the meniscus (eye height {#}) and read at the bottom of the meniscus.
+Menzurka ko‘rsatishi {#} ml; bo‘lim qiymati {#} ml bo‘lgani uchun javob shu aniqlikda yoziladi.	Показание мензурки {#} мл; так как цена деления {#} мл, ответ записывают с такой точностью.	The cylinder reads {#} ml; since one division is {#} ml, the answer is written to that precision.
+{#} ml menzurka	мензурка на {#} мл	{#} ml cylinder
+Lupa · menisk (ko‘z balandligi)	Лупа · мениск (высота глаза)	Magnifier · meniscus (eye height)
+<div class="k">Suyuqlik hajmi · menzurka</div>Bo‘lim qiymati <b>{#} ml</b> · ko‘z <b>menisk sathida ✓</b>	<div class="k">Объём жидкости · мензурка</div>Цена деления <b>{#} мл</b> · глаз <b>на уровне мениска ✓</b>	<div class="k">Liquid volume · measuring cylinder</div>One division <b>{#} ml</b> · eye <b>level with the meniscus ✓</b>
+<div class="k">Suyuqlik hajmi · menzurka</div>Bo‘lim qiymati <b>{#} ml</b> · ko‘z <b>yuqorida</b> — ko‘rsatish ortiq o‘qiladi	<div class="k">Объём жидкости · мензурка</div>Цена деления <b>{#} мл</b> · глаз <b>выше</b> — отсчёт завышен	<div class="k">Liquid volume · measuring cylinder</div>One division <b>{#} ml</b> · eye <b>too high</b> — the reading comes out too large
+<div class="k">Suyuqlik hajmi · menzurka</div>Bo‘lim qiymati <b>{#} ml</b> · ko‘z <b>pastda</b> — ko‘rsatish kam o‘qiladi	<div class="k">Объём жидкости · мензурка</div>Цена деления <b>{#} мл</b> · глаз <b>ниже</b> — отсчёт занижен	<div class="k">Liquid volume · measuring cylinder</div>One division <b>{#} ml</b> · eye <b>too low</b> — the reading comes out too small
+6-sahna · siqib chiqarish usuli	Сцена 6 · метод вытеснения	Scene 6 · displacement method
+Noto‘g‘ri shakldagi jism	Тело неправильной формы	An irregular object
+Toshning shakli noto‘g‘ri — uni chizg‘ich bilan o‘lchab bo‘lmaydi. Tosh suvga to‘liq botganda o‘z hajmiga teng suvni siqib chiqaradi: sath ko‘tariladi.	Камень неправильной формы — его не измерить линейкой. Полностью погружённый в воду камень вытесняет воду, равную своему объёму: уровень поднимается.	The stone has an irregular shape, so it cannot be measured with a ruler. When the stone is fully under water, it pushes aside water equal to its own volume: the level rises.
+V<sub>jism</sub> = V₂ − V₁	V<sub>тела</sub> = V₂ − V₁	V<sub>object</sub> = V₂ − V₁
+Tajriba	Опыт	Experiment
+Boshlang‘ich suv V₁	Начальный объём воды V₁	Starting water V₁
+▼ Toshni botirish	▼ Погрузить камень	▼ Lower the stone
+↑ Toshni chiqarish	↑ Вынуть камень	↑ Lift the stone out
+⟳ Boshqa tosh	⟳ Другой камень	⟳ Another stone
+Avval «Toshni botirish» tugmasini bosing.	Сначала нажмите «Погрузить камень».	First press “Lower the stone”.
+Tosh botishidan oldingi va keyingi ko‘rsatishni yozib oling.	Запишите показания до и после погружения камня.	Write down the readings before and after the stone goes in.
+Tosh hajmi necha cm³?	Каков объём камня в см³?	What is the volume of the stone, in cm³?
+V = V₂ − V₁. Boshlang‘ich ko‘rsatish V₁ = {#} ml edi; lupadan V₂ ni o‘qing ({#} ml = {#} cm³).	V = V₂ − V₁. Начальное показание было V₁ = {#} мл; V₂ прочитайте в лупе ({#} мл = {#} см³).	V = V₂ − V₁. The starting reading was V₁ = {#} ml; read V₂ in the magnifier ({#} ml = {#} cm³).
+Tosh hajmi (aniq): {#} cm³.	Объём камня (точно): {#} см³.	Volume of the stone (exact): {#} cm³.
+tosh	камень	stone
+Lupa · menisk	Лупа · мениск	Magnifier · meniscus
+<div class="k">Siqib chiqarish usuli</div>V₁ = <b>{#} ml</b> · hozirgi ko‘rsatish V = <b>?</b> (lupadan) · botgan qismi: <b>{#} %</b>	<div class="k">Метод вытеснения</div>V₁ = <b>{#} мл</b> · текущее показание V = <b>?</b> (в лупе) · погружено: <b>{#} %</b>	<div class="k">Displacement method</div>V₁ = <b>{#} ml</b> · current reading V = <b>?</b> (in the magnifier) · under water: <b>{#}%</b>
+7-sahna · suvda suzuvchi jism	Сцена 7 · тело, плавающее в воде	Scene 7 · an object that floats
+Cho‘ktirgich bilan o‘lchash	Измерение с грузилом	Measuring with a sinker
+Yog‘och suvda suzadi va to‘liq botmaydi — siqib chiqargan suv uning hajmidan kam. Shuning uchun uni og‘ir <b>cho‘ktirgich</b> (po‘lat brusok) bilan birga botiramiz va cho‘ktirgichning o‘z hajmini ayiramiz.	Дерево плавает и не погружается полностью — вытесненной воды меньше, чем его объём. Поэтому погружаем его вместе с тяжёлым <b>грузилом</b> (стальным бруском) и вычитаем собственный объём грузила.	Wood floats and does not go fully under water, so the water it pushes aside is less than its volume. That is why we lower it together with a heavy <b>sinker</b> (a steel block) and subtract the sinker’s own volume.
+V<sub>yog‘och</sub> = V₃ − V₂	V<sub>дерева</sub> = V₃ − V₂	V<sub>wood</sub> = V₃ − V₂
+Bosqichlar	Этапы	Stages
+Yog‘och balandligi	Высота бруска дерева	Height of the wood
+1) faqat suv: V₁	1) только вода: V₁	1) water only: V₁
+2) yog‘och suzib turibdi	2) дерево плавает	2) the wood is floating
+3) po‘lat botgan: V₂	3) погружена сталь: V₂	3) steel under water: V₂
+4) po‘lat + yog‘och: V₃	4) сталь + дерево: V₃	4) steel + wood: V₃
+▶ Keyingi bosqich	▶ Следующий этап	▶ Next stage
+↺ Boshidan	↺ Сначала	↺ From the start
+Barcha bosqichlarni o‘ting (4-bosqichgacha).	Пройдите все этапы (до 4-го).	Go through all the stages (up to stage 4).
+Har bosqichda menzurka ko‘rsatishini yozib oling.	На каждом этапе записывайте показание мензурки.	At each stage, write down the cylinder reading.
+Yog‘och bo‘lagining hajmi necha cm³?	Каков объём куска дерева в см³?	What is the volume of the piece of wood, in cm³?
+V = V₃ − V₂: cho‘ktirgich bilan birga botgandagi ko‘rsatishdan faqat cho‘ktirgich botgandagisini ayiring.	V = V₃ − V₂: из показания с деревом и грузилом вычтите показание только с грузилом.	V = V₃ − V₂: subtract the reading with only the sinker from the reading with the sinker and the wood together.
+Yog‘och hajmi (aniq): {#} cm³. Suzib turganda u faqat {#} cm³ suvni siqib chiqaradi — shuning uchun cho‘ktirgich kerak.	Объём дерева (точно): {#} см³. Плавая, оно вытесняет только {#} см³ воды — поэтому и нужно грузило.	Volume of the wood (exact): {#} cm³. While floating, it pushes aside only {#} cm³ of water — that is why a sinker is needed.
+po‘lat	сталь	steel
+yog‘och	дерево	wood
+<div class="k">Suzuvchi jism · cho‘ktirgich bilan</div>{*} Ko‘rsatish (1 ml gacha): <b>{#} ml</b>	<div class="k">Плавающее тело · с грузилом</div>{*} Показание (с точностью до 1 мл): <b>{#} мл</b>	<div class="k">Floating object · with a sinker</div>{*} Reading (to the nearest 1 ml): <b>{#} ml</b>
+Menzurkada faqat suv.	В мензурке только вода.	Only water in the cylinder.
+Yog‘och suzmoqda: uning faqat bir qismi botgan!	Дерево плавает: погружена только его часть!	The wood is floating: only part of it is under water!
+Faqat po‘lat cho‘ktirgich botgan.	Погружено только стальное грузило.	Only the steel sinker is under water.
+Po‘lat va yog‘och birga to‘liq botgan.	Сталь и дерево полностью погружены вместе.	The steel and the wood are fully under water together.
+# @ovoz model-1-1 — 3D modelning ovozli namoyishi matnlari (ovoz skripti shu bo‘limni o‘qiydi)
+Chizg‘ich bilan uzunlikni o‘lchaymiz. Qalam boshi nol belgisiga qo‘yilgan, ko‘z shkalaga tik qaraydi. Lupada uchining qarshisida 12 santimetr va 7 millimetr: 12,7 santimetr.	Измеряем длину линейкой. Начало карандаша — на нулевой отметке, глаз смотрит на шкалу перпендикулярно. В лупе напротив кончика — 12 сантиметров и 7 миллиметров: 12,7 сантиметра.	We measure a length with a ruler. The end of the pencil is at the zero mark, and the eye looks straight at the scale. In the magnifier, opposite the tip, we see 12 centimetres and 7 millimetres: 12.7 centimetres.
+Endi ko‘zni qiya tuting. Lupadagi ko‘rsatish siljiydi — bu paralaks xatosi. Shuning uchun shkalaga doim tik qaraymiz.	Теперь посмотрим наискось. Показание в лупе смещается — это ошибка параллакса. Поэтому на шкалу всегда смотрим перпендикулярно.	Now tilt your eye. The reading in the magnifier shifts — this is parallax error. That is why we always look straight at the scale.
+Bitta varaq juda yupqa. 500 varaqni birga o‘lchaymiz: 5 santimetr, ya’ni 50 millimetr. 50 ni 500 ga bo‘lsak, bitta varaq 0,1 millimetr chiqadi.	Один лист очень тонкий. Измеряем 500 листов вместе: 5 сантиметров, то есть 50 миллиметров. Разделив 50 на 500, получаем толщину одного листа — 0,1 миллиметра.	One sheet is very thin. We measure 500 sheets together: 5 centimetres, that is, 50 millimetres. Dividing 50 by 500 gives 0.1 millimetres for one sheet.
+Egri chiziq uzunligini ip bilan o‘lchaymiz: ipni chiziq bo‘ylab yotqizib, so‘ng to‘g‘rilab chizg‘ichga qo‘yamiz.	Длину кривой линии измеряем ниткой: укладываем нитку вдоль линии, потом выпрямляем и прикладываем к линейке.	We measure the length of a curved line with a thread: lay the thread along the line, then straighten it and put it against the ruler.
+Brusokning hajmi uning uzunligi, eni va balandligi ko‘paytmasiga teng: V teng a ko‘paytirilgan b ko‘paytirilgan c.	Объём бруска равен произведению его длины, ширины и высоты: V равно a, умноженное на b, умноженное на c.	The volume of a block equals its length times its width times its height: V equals a times b times c.
+Menzurkada suv sirti botiq — bu menisk. Ko‘zni menisk sathiga keltirib, uning pastki qismi bo‘yicha o‘qiymiz.	В мензурке поверхность воды вогнутая — это мениск. Располагаем глаз на уровне мениска и снимаем отсчёт по его нижней части.	In the measuring cylinder the water surface is curved — this is the meniscus. We put our eye level with the meniscus and read at its bottom.
+Noto‘g‘ri shakldagi toshni suvga botiramiz. Sath ko‘tariladi. Tosh hajmi keyingi va boshlang‘ich ko‘rsatishlar ayirmasiga teng.	Погружаем в воду камень неправильной формы. Уровень поднимается. Объём камня равен разности конечного и начального показаний.	We lower a stone of irregular shape into the water. The level rises. The volume of the stone equals the final reading minus the starting reading.
+Yog‘och suvda suzadi, shuning uchun uni po‘lat cho‘ktirgich bilan birga botiramiz va cho‘ktirgichning hajmini ayiramiz.	Дерево плавает в воде, поэтому погружаем его вместе со стальным грузилом и вычитаем объём грузила.	Wood floats in water, so we lower it together with a steel sinker and subtract the sinker’s volume.
