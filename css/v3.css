@@ -33,6 +33,7 @@
 [data-theme="light"] .v3-graph, [data-theme="light"] .v3-inset { background:#fff; }
 .v3-bar { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.6rem; }
 .v3-status { margin:.4rem 0 0; font-size:.85rem; min-height:1.2em; }
+.v3-bar:empty, .v3-status:empty { display:none; }
 .v3-nogl { padding:1rem; color:#e2e8f0; font-size:.9rem; }
 @media (max-width:860px){ .v3-grid { grid-template-columns:1fr; } }
 

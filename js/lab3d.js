@@ -130,7 +130,7 @@
       const grid = new THREE.GridHelper(30, 60, dark ? 0x2a3b57 : 0xb8c6d8, dark ? 0x1c2b44 : 0xc9d5e3); grid.position.y = .001; s.add(grid);
       this.floor = floor; this.grid = grid;
       this.camera = new THREE.PerspectiveCamera(40, W / Hh, .01, 200);
-      const c0 = this.sc.cam || { t: [0, .6, 0], r: 4, th: .5, ph: 1.15 };
+      const c0 = (typeof this.sc.cam === 'function' ? this.sc.cam(this.p) : this.sc.cam) || { t: [0, .6, 0], r: 4, th: .5, ph: 1.15 };
       this.cam0 = Object.assign({}, c0); this.cam = Object.assign({}, c0, { t: c0.t.slice() });
       this.root = new THREE.Group(); s.add(this.root);
       this.sc.build && this.sc.build(this, THREE);
