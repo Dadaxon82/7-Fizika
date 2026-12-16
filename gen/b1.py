@@ -149,7 +149,7 @@ Q("M", "1.1-mashq, 2", 8, "1.1", "Amaliy", "Yuza birliklarini o‘tkazish.",
    S("b", "1 km² da necha m² bor?", (1e6, ""), Y("1 km = 1000 m", "1 km² dagi m² soni", "1 km² = 1 km × 1 km", "1000 m × 1000 m = 1 000 000 m²"), aniq=True)]),
 Q("M", "1.1-mashq, 3", 9, "1.1", "Murakkab", "Kubning qirrasi 3,50 m.",
   [S("a", "Kub sirtining yuzasini cm² da toping.", (735000, "cm²"), Y("a = 3,50 m = 350 cm", "to‘liq sirt yuzasi S", "S = 6a²", "S = 6 × 350² = 6 × 122 500 = 735 000 cm²", si="3,50 m = 350 cm", tek="Kub 6 ta kvadrat yoqdan iborat."), aniq=True),
-   S("b", "Kub hajmini mm³ da toping.", (4.2875e10, "mm³"), Y("a = 3,50 m = 3500 mm", "hajm V", "V = a³", "V = 3500³ = 42 875 000 000 mm³ ≈ 4,29 × 10¹⁰ mm³", si="3,50 m = 3500 mm"), aniq=False)]),
+   S("b", "Kub hajmini mm³ da toping.", (4.2875e10, "mm³"), Y("a = 3,50 m = 3500 mm", "hajm V", "V = a³", "V = 3500³ = 42 875 000 000 mm³ = 4,2875 × 10¹⁰ mm³", si="3,50 m = 3500 mm"), aniq=True)]),
 ]
 # Mashq kitobi 1.2-mashq
 P += [

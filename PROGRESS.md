@@ -17,6 +17,7 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | Sahifa | Matn (UZ) | Tarjima RU/EN | Ovoz matni | MP3 | Brauzerda tekshiruv |
 |---|---|---|---|---|---|
 | mavzu-1-1 | ✓ 12 bo‘limli nazariya, 11 rasm, 12 bandli Mundarija | ✓ 630/630 (rasm yorliqlari ham) | ✓ 424 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
+| mashq-1-1 | ✓ 8 bo‘limli boyitilgan sahifa, 8 rasm, 6 test savoli, 3 topshiriq | ✓ 321/321 | ✓ 186 bo‘lak × 3 til | main ga tushganda | ✓ (2026-12-16) |
 | model-1-1 (3D) | ✓ 8 sahna | ✓ 8/8 + 3D matnlari | ✓ 10 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
 | qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |

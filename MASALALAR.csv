@@ -6,7 +6,7 @@ F7-B01-M01-T01,Mashq kitobi,8,"1.1-mashq, 1",1,1.1,Diqqat,sifat,d2,1 metr kubda 
 F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,a,1 m² da necha cm² bor?,10 000,±0 %
 F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,b,1 km² da necha m² bor?,1 × 10^6,±0 %
 F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,a,Kub sirtining yuzasini cm² da toping.,735 000 cm²,±0 %
-F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,b,Kub hajmini mm³ da toping.,"4,2875 × 10^10 mm³",±2 %
+F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,b,Kub hajmini mm³ da toping.,"4,2875 × 10^10 mm³",±0 %
 F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a1,Simob zichligini g/cm³ da ifodalang.,"13,5 g/cm³",±2 %
 F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a2,Po‘kak zichligini g/cm³ da ifodalang.,"0,25 g/cm³",±2 %
 F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a3,Volfram zichligini g/cm³ da ifodalang.,"19,3 g/cm³",±2 %
