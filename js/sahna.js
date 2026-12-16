@@ -37,7 +37,8 @@
       botir: { l: 'Jism', opts: ['Suvdan tashqarida', 'Suvga botirilgan'] },
     },
     def: { rej: 0, L: 7.3, V0: 50, Vj: 12, botir: 0, ochiq: 1 },
-    cam: { t: [0, .35, 0], r: 2.6, th: .35, ph: 1.05 },
+    // menzurka rejimida butun menzurka (100 cm³ gacha) va stol ko‘rinsin
+    cam: p => p.rej ? { t: [0, .7, 0], r: 2.4, th: .35, ph: 1.34 } : { t: [0, .35, 0], r: 2.6, th: .35, ph: 1.05 },
     build(v) {
       const g = v.o, S5 = .5; // 1 birlik = 20 cm → ×5
       g.k = S5;
@@ -505,7 +506,7 @@
     tags: ['Prujina massasi hisobga olinmagan', 'Chizg‘ich bo‘lim qiymati 1 mm'],
     ctl: { k: { l: 'Bikrlik k', min: 5, max: 80, st: 1, u: 'N/m', dp: 0 }, F: { l: 'Yuklanish F', min: 0, max: 10, st: .5, u: 'N', dp: 1 }, Fc: { l: 'Proporsionallik chegarasi', min: 2, max: 10, st: .5, u: 'N', dp: 1 } },
     def: { k: 25, F: 2, Fc: 6, L0: 25, ochiq: 1 },
-    cam: { t: [0, 1.4, 0], r: 3.4, th: .25, ph: 1.4 },
+    cam: { t: [0, 1.25, 0], r: 4.6, th: .25, ph: 1.4 },
     x: p => (p.F <= p.Fc ? p.F / p.k : p.Fc / p.k + 3 * (p.F - p.Fc) / p.k) * 100, // cm
     build(v) {
       const g = v.o;
@@ -550,7 +551,7 @@
     tags: v => v.p.rej ? ['Atmosfera bosimi alohida hisobga olinadi', 'g = 9,8 N/kg'] : ['Botish chuqurligi bosimga proporsional deb olingan', 'g = 9,8 N/kg'],
     ctl: { rej: { l: 'Rejim', opts: ['Qattiq jism: g‘isht qumda', 'Suyuqlik: chuqurlik bo‘yicha bosim'] }, m: { l: 'G‘isht massasi', min: 1, max: 6, st: .5, u: 'kg', dp: 1 }, yuz: { l: 'Tayanch yog‘i', opts: YUZ.map(y => y[0]) }, suy: { l: 'Suyuqlik', opts: SUY.map(s => s[0] + ' (' + s[1] + ' kg/m³)') }, hc: { l: 'Chuqurlik h', min: 0, max: 2, st: .05, u: 'm', dp: 2 }, atm: { l: 'Atmosfera bosimi', opts: ['Hisobga olinmaydi', 'Qo‘shiladi (100 kPa)'] } },
     def: { rej: 0, m: 2.5, yuz: 0, suy: 0, hc: .8, atm: 0, ochiq: 1 },
-    cam: { t: [0, .7, 0], r: 3.6, th: .4, ph: 1.15 },
+    cam: p => p.rej ? { t: [0, 1.1, 0], r: 4.6, th: .4, ph: 1.25 } : { t: [0, .7, 0], r: 3.6, th: .4, ph: 1.15 },
     p: p => p.rej ? SUY[p.suy][1] * G * p.hc + (p.atm ? 1e5 : 0) : p.m * G / YUZ[p.yuz][1],
     build(v) {
       const g = v.o;
@@ -591,7 +592,7 @@
     ctl: { h: { l: 'Boshlang‘ich balandlik h', min: .5, max: 3, st: .1, u: 'm', dp: 1 }, m: { l: 'Massa m', min: .1, max: 5, st: .1, u: 'kg', dp: 1 }, loss: { l: 'Ishqalanishdagi isrof (butun yo‘lda)', min: 0, max: 50, st: 5, u: '%', dp: 0 } },
     def: { h: 2, m: 1, loss: 0, ochiq: 1 },
     dyn: true, autoplay: true,
-    cam: { t: [0, 1, 0], r: 6, th: .1, ph: 1.25 },
+    cam: { t: [-.2, 1.65, 0], r: 7, th: .1, ph: 1.3 },
     path(p, s) { // s: 0..1 egri qiyalik, 1..2 tekis qism
       const X0 = -2.4, Lx = 2.4, Lf = 2;
       if (s <= 1) { const x = X0 + s * Lx; const y = p.h * (1 - (3 * s * s - 2 * s * s * s)); return [x, y]; }
