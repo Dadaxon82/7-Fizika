@@ -11,10 +11,10 @@ on:
         options: [namuna, audio]
         default: namuna
       jins:
-        description: "audio uchun ovoz: f — ayol, m — erkak"
+        description: "audio uchun ovoz: m — erkak (foydalanuvchi tanlovi), f — ayol"
         type: choice
-        options: [f, m]
-        default: f
+        options: [m, f]
+        default: m
 permissions:
   contents: write
 concurrency: ovoz

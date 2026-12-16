@@ -22,7 +22,7 @@ shuning uchun yo boblar bo‘yicha bir necha oyda, yo S0 tarifida yaratiladi.
    `AZURE_SPEECH_KEY` (KEY 1) va `AZURE_SPEECH_REGION` (masalan, `westeurope`) qo‘shing.
 2. **Actions → «Ovoz yaratish» → Run workflow**:
    - avval `buyruq = namuna`: `audio/namuna/` ga har til uchun ayol va erkak ovoz namunasi tushadi, tinglab jinsni tanlang;
-   - so‘ng `buyruq = audio`, `jins = f` yoki `m`: barcha to‘liq tarjima qilingan sahifalar uchun MP3 yaratiladi.
+   - so‘ng `buyruq = audio`, `jins = m` (tanlangan: erkak ovoz — Sardor, Dmitry, Ryan): barcha to‘liq tarjima qilingan sahifalar uchun MP3 yaratiladi.
 3. Workflow MP3 va manifestlarni o‘zi commit qiladi, GitHub Pages saytni yangilaydi.
 
 Kalit faqat GitHub sirlarida turadi: repoga, saytga va jurnalga chiqmaydi.
