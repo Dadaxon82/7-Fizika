@@ -301,7 +301,7 @@ def topic_page(t, prev, nxt):
                   + (f'<h3>Asosiy formulalar</h3>' + "".join(f'<div class="formula">{f}</div>' for f in t["formula"]) if t["formula"] else "")
                   + f'<p class="muted" style="font-size:.85rem">Manba: darslik {t["bet"]}-bet; mashq kitobi — {t["wb"]}. Tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>'
                   + (f'<p><a class="secondary btn" href="{t["mfile"]}">{t["n"]}-mashq: tayanch tushunchalar, formulalar, eslatma →</a></p>' if t["mfile"] else "")))
-    S_.append(sec("nazariya", "2", "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"])))
+    S_.append(sec("nazariya", "2", "Nazariya" if len(t["th"]) > 6 else "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"])))
     M3 = MODELS.get(t["n"])
     if M3:
         S_.append(sec("model3d", "", f"Interaktiv model: {M3[1]} (3D)",
@@ -455,7 +455,7 @@ def minnatdorlik_page():
 
 
 # ---------------- Interaktiv 3D modellar (alohida sahifa, mavzuga iframe orqali) ----------------
-MODELS = {"1.1": ("model-1-1.html", "uzunlik va hajmni o‘lchash", "Yetti sahna darslik ketma-ketligida: chizg‘ich (nol belgisi va paralaks), yupqa varaqlar, egri chiziq (ip), brusok hajmi, menzurka (menisk), siqib chiqarish usuli va suzuvchi jism. Har sahnada ko‘rsatishni lupadan o‘zingiz o‘qing va javobni tekshiring.", "model-olchash.js")}
+MODELS = {"1.1": ("model-1-1.html", "uzunlik va hajmni o‘lchash", "Sakkiz sahna darslik ketma-ketligida: chizg‘ich (nol belgisi va paralaks), yupqa varaqlar, egri chiziq (ip), brusok hajmi, menzurka (menisk), siqib chiqarish usuli, suzuvchi jism va birliklar (1 m³ = 1000 l). Har sahnada ko‘rsatishni lupadan o‘zingiz o‘qing va javobni tekshiring.", "model-olchash.js")}
 
 
 def model_page(file, title, js):

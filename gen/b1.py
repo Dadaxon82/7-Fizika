@@ -1,5 +1,6 @@
 """1-BOB. O‘lchashlarni bajarish (darslik 11–31-betlar; mashq kitobi 8–14-betlar)."""
 from kitob import R, T, Y, S, Q, LAB
+from nazariya11 import TH11
 
 BOB = dict(n=1, title="O‘lchashlarni bajarish", bet=(11, 31), wb=(8, 14),
            intro="Uzunlik, hajm va vaqtni o‘lchash, zichlikni aniqlash, jismlarning suvda suzishi yoki cho‘kishini oldindan aytish.")
@@ -12,12 +13,10 @@ T("1.1", "Uzunlik va hajmni o‘lchash", 14, "1.1-mashq (8–9-betlar)",
    "juda yupqa jism qalinligini ko‘p nusxasini birga o‘lchab topaman."],
   [("Standart", "boshqa o‘lchovlar solishtiriladigan namunaviy o‘lchov (etalon)"), ("O‘lchash aniqligi", "takroriy o‘lchash natijalarining bir-biriga yaqinligi"),
    ("Kalibrlash", "asbob ko‘rsatishini standartga moslash"), ("Menisk", "idishdagi suyuqlikning egilgan ustki sirti"),
-   ("Siqib chiqarish usuli", "jism botirilganda suyuqlik sathining ko‘tarilishi bo‘yicha hajmni topish")],
+   ("Siqib chiqarish usuli", "jism botirilganda suyuqlik sathining ko‘tarilishi bo‘yicha hajmni topish"),
+   ("Hajm", "jism egallagan fazo miqdori; SI birligi m³"), ("Botirish", "jismni suyuqlikka to‘liq tushirish")],
   [r"\(V = a \cdot b \cdot c\)", r"\(V_\text{jism} = V_1 - V_0\)", r"\(1\ \text{l} = 1\ \text{dm}^3,\quad 1\ \text{ml} = 1\ \text{cm}^3\)"],
-  [("Chizg‘ich bilan o‘lchash", "<p>Chizg‘ichning eng kichik bo‘limi (odatda 1 mm) uning <b>aniqligini</b> belgilaydi. Jism to‘g‘ri va chizg‘ichga tekis yotishi, boshi <b>nol chizig‘iga</b> to‘g‘ri kelishi kerak. Ko‘z shkalaga tik qarashi lozim — qiya qarasangiz, ko‘rsatish siljiydi. Egri chiziq uzunligini ip yotqizib, keyin ipni chizg‘ichda o‘lchab topish mumkin.</p>"),
-   ("Yupqa jismlar", "<p>Bitta qog‘oz varag‘i qalinligi chizg‘ichning bo‘limidan ham kichik. Shuning uchun ko‘p varaqni (masalan, 500 tasini) birga o‘lchab, natijani varaqlar soniga bo‘lamiz. Xuddi shunday, simning diametrini topish uchun uni qalamga zich o‘rab, o‘ramlar qatorining uzunligini o‘ramlar soniga bo‘lamiz.</p>"),
-   ("Hajm", "<p>To‘g‘ri burchakli brusokning hajmi uchta o‘lchamning ko‘paytmasi. Suyuqlik hajmi menzurka (o‘lchov silindri) bilan o‘lchanadi: ko‘z menisk bilan bir sathda bo‘lishi, ko‘rsatish meniskning <b>pastki</b> qismi bo‘yicha olinishi kerak. Menzurka o‘lchanadigan hajmga mos tanlanadi: 5 cm³ ni 1 litrli silindrda emas, 10 cm³ li silindrda aniqroq o‘lchaymiz.</p>"),
-   ("Siqib chiqarish usuli", "<p>Noto‘g‘ri shakldagi jismni suvga to‘liq botirsak, u o‘z hajmiga teng suvni siqib chiqaradi: sath ko‘tariladi. Jism hajmi = keyingi ko‘rsatish − boshlang‘ich ko‘rsatish. Suvda suzadigan jismni esa og‘ir yuk (cho‘ktirgich) bilan birga botirib, yukning o‘z hajmini ayirib tashlaymiz.</p>")],
+  TH11,
   [R("Chizg‘ich bilan sim uzunligi", "olchash", {"rej": 0, "L": 7.3}, "L",
      "Sim bo‘lagi chizg‘ich yonida yotibdi. Uning uzunligini millimetrgacha aniq aytish uchun nimaga e’tibor berish kerak?",
      ("Sim uchi 7- va 8-santimetr chiziqlari orasida, 7 dan keyingi 3-millimetr chizig‘ida turibdi. Uzunlik qancha?", ["7,3 cm", "73 cm", "7,03 cm", "0,73 cm"], 0, "7 cm va yana 3 mm: 7,3 cm = 73 mm."),

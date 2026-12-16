@@ -150,7 +150,7 @@ Uzunlik va hajm birliklari	Единицы длины и объёма	Units of le
 1000 cm³	1000 см³	1000 cm³
 1 cm³ = 1 millilitr (ml)	1 см³ = 1 миллилитр (мл)	1 cm³ = 1 millilitre (ml)
 0,000 001 m³	0,000 001 м³	0.000 001 m³
-Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–7 sahna, Probel — boshlash, R — qaytadan, F — to‘liq ekran.	Вращайте мышью, приближайте колёсиком. Клавиши: 1–7 — сцена, Пробел — старт, R — заново, F — полный экран.	Rotate with the mouse, zoom with the scroll wheel. Keys: 1–7 scene, Space start, R restart, F full screen.
+Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–8 sahna, Probel — boshlash, R — qaytadan, F — to‘liq ekran.	Вращайте мышью, приближайте колёсиком. Клавиши: 1–8 — сцена, Пробел — старт, R — заново, F — полный экран.	Rotate with the mouse, zoom with the scroll wheel. Keys: 1–8 scene, Space start, R restart, F full screen.
 Son kiriting (masalan, 12,7).	Введите число (например, 12,7).	Enter a number (for example, 12.7).
 To‘g‘ri! {*}	Верно! {*}	Correct! {*}
 Hali emas. {*}	Пока нет. {*}	Not yet. {*}
@@ -276,6 +276,34 @@ Menzurkada faqat suv.	В мензурке только вода.	Only water in t
 Yog‘och suzmoqda: uning faqat bir qismi botgan!	Дерево плавает: погружена только его часть!	The wood is floating: only part of it is under water!
 Faqat po‘lat cho‘ktirgich botgan.	Погружено только стальное грузило.	Only the steel sinker is under water.
 Po‘lat va yog‘och birga to‘liq botgan.	Сталь и дерево полностью погружены вместе.	The steel and the wood are fully under water together.
+8 · Birliklar	8 · Единицы	8 · Units
+8-sahna · birliklar	Сцена 8 · единицы	Scene 8 · units
+1 m³ da necha litr?	Сколько литров в 1 м³?	How many litres are in 1 m³?
+Shaffof kubning qirrasi 1 m = 10 dm. Uni 1 litrli (1 dm³) kublar bilan to‘ldiramiz: bir qatlamda 10 · 10 = 100 ta, qatlamlar 10 ta — jami 1000 ta. Yonida 1 litrli sut paketi va 1 cm³ li qand bor: qand paketga 1000 marta sig‘adi.	Ребро прозрачного куба 1 м = 10 дм. Заполняем его кубиками по 1 литру (1 дм³): в одном слое 10 · 10 = 100 штук, слоёв 10 — всего 1000. Рядом литровый пакет молока и кусочек сахара объёмом 1 см³: сахар поместится в пакет 1000 раз.	The edge of the glass cube is 1 m = 10 dm. We fill it with 1-litre (1 dm³) cubes: 10 · 10 = 100 in one layer, 10 layers — 1000 in all. Next to it are a 1-litre milk carton and a 1 cm³ sugar cube: the sugar cube fits into the carton 1000 times.
+1 m³ = 1000 l · 1 l = 1000 cm³	1 м³ = 1000 л · 1 л = 1000 см³	1 m³ = 1000 l · 1 l = 1000 cm³
+Kamera	Камера	Camera
+1 l	1 л	1 l
+1 cm³	1 см³	1 cm³
+▶ 1 m³ ni litr kublar bilan to‘ldirish	▶ Заполнить 1 м³ литровыми кубиками	▶ Fill 1 m³ with litre cubes
+↺ Kubni bo‘shatish	↺ Опустошить куб	↺ Empty the cube
+⏸ To‘xtatish	⏸ Остановить	⏸ Pause
+⟳ Boshqa topshiriq	⟳ Другое задание	⟳ Another task
+{#} l necha cm³?	Сколько см³ в {#} л?	How many cm³ are in {#} l?
+{#} ml necha litr?	Сколько литров в {#} мл?	How many litres are in {#} ml?
+{#} m³ necha litr?	Сколько литров в {#} м³?	How many litres are in {#} m³?
+{#} mm necha santimetr?	Сколько сантиметров в {#} мм?	How many centimetres are in {#} mm?
+{#} km necha metr?	Сколько метров в {#} км?	How many metres are in {#} km?
+{#} cm necha metr?	Сколько метров в {#} см?	How many metres are in {#} cm?
+1 l = 1 dm³ = 1000 cm³: litrni 1000 ga ko‘paytiring.	1 л = 1 дм³ = 1000 см³: умножьте литры на 1000.	1 l = 1 dm³ = 1000 cm³: multiply the litres by 1000.
+1 l = 1000 ml: millilitrni 1000 ga bo‘ling.	1 л = 1000 мл: разделите миллилитры на 1000.	1 l = 1000 ml: divide the millilitres by 1000.
+1 m³ = 1000 dm³ = 1000 l.	1 м³ = 1000 дм³ = 1000 л.	1 m³ = 1000 dm³ = 1000 l.
+1 cm = 10 mm: millimetrni 10 ga bo‘ling.	1 см = 10 мм: разделите миллиметры на 10.	1 cm = 10 mm: divide the millimetres by 10.
+1 km = 1000 m.	1 км = 1000 м.	1 km = 1000 m.
+1 m = 100 cm: santimetrni 100 ga bo‘ling.	1 м = 100 см: разделите сантиметры на 100.	1 m = 100 cm: divide the centimetres by 100.
+1 l = 1 dm³	1 л = 1 дм³	1 l = 1 dm³
+1 cm³ = 1 ml	1 см³ = 1 мл	1 cm³ = 1 ml
+1 m = 100 cm	1 м = 100 см	1 m = 100 cm
+<div class="k">Hajm birliklari · {#} m³ = {#} l</div>Kubga joylandi: <b>{#}</b> ta litr kub = <b>{#}</b> l = <b>{#}</b> m³<br>Qatlamlar: <b>{#}</b> ta to‘liq (har birida {#} l)	<div class="k">Единицы объёма · {#} м³ = {#} л</div>В кубе: <b>{#}</b> литровых кубиков = <b>{#}</b> л = <b>{#}</b> м³<br>Полных слоёв: <b>{#}</b> (в каждом {#} л)	<div class="k">Units of volume · {#} m³ = {#} l</div>In the cube: <b>{#}</b> litre cubes = <b>{#}</b> l = <b>{#}</b> m³<br>Full layers: <b>{#}</b> (each holds {#} l)
 # @ovoz model-1-1 — 3D modelning ovozli namoyishi matnlari (ovoz skripti shu bo‘limni o‘qiydi)
 Chizg‘ich bilan uzunlikni o‘lchaymiz. Qalam boshi nol belgisiga qo‘yilgan, ko‘z shkalaga tik qaraydi. Lupada uchining qarshisida 12 santimetr va 7 millimetr: 12,7 santimetr.	Измеряем длину линейкой. Начало карандаша — на нулевой отметке, глаз смотрит на шкалу перпендикулярно. В лупе напротив кончика — 12 сантиметров и 7 миллиметров: 12,7 сантиметра.	We measure a length with a ruler. The end of the pencil is at the zero mark, and the eye looks straight at the scale. In the magnifier, opposite the tip, we see 12 centimetres and 7 millimetres: 12.7 centimetres.
 Endi ko‘zni qiya tuting. Lupadagi ko‘rsatish siljiydi — bu paralaks xatosi. Shuning uchun shkalaga doim tik qaraymiz.	Теперь посмотрим наискось. Показание в лупе смещается — это ошибка параллакса. Поэтому на шкалу всегда смотрим перпендикулярно.	Now tilt your eye. The reading in the magnifier shifts — this is parallax error. That is why we always look straight at the scale.
@@ -285,3 +313,5 @@ Brusokning hajmi uning uzunligi, eni va balandligi ko‘paytmasiga teng: V teng 
 Menzurkada suv sirti botiq — bu menisk. Ko‘zni menisk sathiga keltirib, uning pastki qismi bo‘yicha o‘qiymiz.	В мензурке поверхность воды вогнутая — это мениск. Располагаем глаз на уровне мениска и снимаем отсчёт по его нижней части.	In the measuring cylinder the water surface is curved — this is the meniscus. We put our eye level with the meniscus and read at its bottom.
 Noto‘g‘ri shakldagi toshni suvga botiramiz. Sath ko‘tariladi. Tosh hajmi keyingi va boshlang‘ich ko‘rsatishlar ayirmasiga teng.	Погружаем в воду камень неправильной формы. Уровень поднимается. Объём камня равен разности конечного и начального показаний.	We lower a stone of irregular shape into the water. The level rises. The volume of the stone equals the final reading minus the starting reading.
 Yog‘och suvda suzadi, shuning uchun uni po‘lat cho‘ktirgich bilan birga botiramiz va cho‘ktirgichning hajmini ayiramiz.	Дерево плавает в воде, поэтому погружаем его вместе со стальным грузилом и вычитаем объём грузила.	Wood floats in water, so we lower it together with a steel sinker and subtract the sinker’s volume.
+Endi qalamni chizg‘ich chetidan qo‘ydik. Chet nol belgisidan oldinda, shuning uchun natija haqiqiydan kichik chiqadi. Jism boshi doim nol belgisiga qo‘yiladi.	Теперь приложим карандаш к краю линейки. Край находится перед нулевой отметкой, поэтому результат получается меньше истинного. Начало тела всегда совмещают с нулевой отметкой.	Now the pencil starts at the end of the ruler. The end lies before the zero mark, so the result comes out smaller than the true length. Always line the start of the object up with the zero mark.
+Bir kubik metrni bir litrli kublar bilan to‘ldiramiz. Bir qatlamda yuzta kub, qatlamlar o‘nta: jami ming litr. Demak, bir kubik metr ming litrga, bir litr esa ming kubik santimetrga teng.	Заполняем один кубический метр литровыми кубиками. В одном слое сто кубиков, слоёв десять: всего тысяча литров. Значит, один кубический метр равен тысяче литров, а один литр — тысяче кубических сантиметров.	We fill one cubic metre with one-litre cubes. There are a hundred cubes in a layer and ten layers: a thousand litres in all. So one cubic metre equals a thousand litres, and one litre equals a thousand cubic centimetres.
