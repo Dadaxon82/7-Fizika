@@ -694,11 +694,6 @@
 "ru": "<b>d1)</b> Сколько сантиметров в 1 метре?",
 "uz": "<b>d1)</b> 1 metrda neça santimetr bor?"
 },
-"5990ff4e": {
-"en": "On many rulers the zero mark is a little way in from the edge; if you measure from the edge, the result comes out 1–3 mm larger.",
-"ru": "У многих линеек нулевая отметка находится чуть дальше от края; если мерить от края, результат получится на 1–3 мм больше.",
-"uz": "Ko‘p chizg‘ichlarda nol chizig‘i chetidan biroz ichkarida bo‘ladi; chetidan o‘lchasak, natija 1–3 mm katta chiqadi."
-},
 "59c4a820": {
 "en": "B) 1000 cm³ = 1 l, not 1 ml.",
 "ru": "B) 1000 см³ = 1 л, а не 1 мл.",
@@ -1048,6 +1043,11 @@
 "en": "Example. The length of a pencil was measured five times: 50, 51, 49, 50, 50 mm. Average: (50 + 51 + 49 + 50 + 50) ÷ 5 = 50 mm. The results differ from the average by at most 1 mm, so the result is written as <b>50 ± 1 mm</b>: the true length lies between 49 mm and 51 mm.",
 "ru": "Пример. Длину карандаша измерили пять раз: 50, 51, 49, 50, 50 мм. Среднее значение: (50 + 51 + 49 + 50 + 50) : 5 = 50 мм. Результаты отличаются от среднего не больше чем на 1 мм, поэтому результат записывают как <b>50 ± 1 мм</b>: настоящая длина лежит между 49 мм и 51 мм.",
 "uz": "Misol. Qalam uzunligi beş marta ölçandi: 50, 51, 49, 50, 50 mm. Örtaça qiymat: (50 + 51 + 49 + 50 + 50) : 5 = 50 mm. Natijalar örtaçadan köpi bilan 1 mm ga farq qiladi, şuning uçun natija <b>50 ± 1 mm</b> deb yoziladi: haqiqiy uzunlik 49 mm bilan 51 mm orasida."
+},
+"7fa9da82": {
+"en": "On many rulers the zero mark is a little way in from the edge; if you measure from the edge, the result comes out 1–3 mm smaller.",
+"ru": "У многих линеек нулевая отметка находится чуть дальше от края; если мерить от края, результат получится на 1–3 мм меньше.",
+"uz": "Ko‘p chizg‘ichlarda nol chizig‘i chetidan biroz ichkarida bo‘ladi; chetidan o‘lchasak, natija 1–3 mm kichik chiqadi."
 },
 "800e6ab9": {
 "en": "A) at the bottom of the meniscus, with the eye level with the meniscus",

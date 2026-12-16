@@ -21,7 +21,7 @@ BASE_LIT = {
     2: "Fizika fanidan 7-sinf taqvim-mavzu rejasi (2026–2027 o‘quv yili, haftasiga 2 soat, 68 soat).",
 }
 INTL = {
-    "cam": "Cambridge Lower Secondary Science Curriculum Framework (0893), Physics strand, Stages 7–9. — Cambridge Assessment International Education, 2018.",
+    "cam": "Cambridge IGCSE Physics 0625 syllabus (for examination in 2029), 1 Motion, forces and energy. — Cambridge International, 2026.",
     "ngss": "NGSS Lead States. Next Generation Science Standards: MS-PS2 (Motion and Stability), MS-PS3 (Energy). — Washington, DC: The National Academies Press, 2013.",
     "pisa": "OECD. PISA 2025 Science Framework. — Paris: OECD Publishing, 2023.",
     "openstax": "OpenStax. Physics (high school). — Houston: Rice University, 2020 (ochiq darslik).",
