@@ -16,7 +16,12 @@
   const rnd = (a, b, st) => { const v = a + Math.random() * (b - a); return st ? Math.round(v / st) * st : v; };
 
   const SCN = ['chizgich', 'varaq', 'egri', 'brusok', 'menzurka', 'siqib', 'suzuvchi'];
-  const NAMES = ['1 · Chizg‘ich', '2 · Yupqa varaqlar', '3 · Egri chiziq', '4 · Brusok hajmi', '5 · Menzurka', '6 · Siqib chiqarish', '7 · Suzuvchi jism'];
+  const lang = document.cookie.match(/googtrans=\/uz\/(ru|en)/)?.[1] || 'uz';
+  const names = {
+    en: ['Ruler','Thin sheets','Curved line','Block volume','Measuring cylinder','Displacement','Floating object'],
+    ru: ['Линейка','Тонкие листы','Кривая линия','Объём бруска','Мензурка','Вытеснение','Плавающее тело']
+  };
+  const NAMES = names[lang]?.map((v,i)=> (i+1)+' · '+v) || ['1 · Chizg‘ich', '2 · Yupqa varaqlar', '3 · Egri chiziq', '4 · Brusok hajmi', '5 · Menzurka', '6 · Siqib chiqarish', '7 · Suzuvchi jism'];
   const P = { slow: 1 };
   const S1 = { L: 12.7, eye: 0, edge: false };
   const S2 = { N: 500, t: .1 };
@@ -545,7 +550,7 @@
   }
   function toggleFull() { const d = document; if (d.fullscreenElement) d.exitFullscreen && d.exitFullscreen(); else (d.documentElement.requestFullscreen || d.documentElement.webkitRequestFullscreen || (() => { })).call(d.documentElement); }
   function bindUI() {
-    $('#scenes').innerHTML = NAMES.map((n, i) => `<button type="button" class="btn" data-s="${i}" aria-pressed="false">${AL(n)}</button>`).join('');
+    $('#scenes').innerHTML = NAMES.map((n, i) => `<button type="button" class="btn" data-s="${i}" aria-pressed="false">${lang === 'uz' ? AL(n) : n}</button>`).join('');
     $$('#scenes .btn').forEach(b => b.onclick = () => setScene(+b.dataset.s));
     $('#full').onclick = toggleFull;
     document.addEventListener('fullscreenchange', () => $('#full').classList.toggle('on', !!document.fullscreenElement));
@@ -558,15 +563,46 @@
   }
 
   // ---------------- ovozli namoyish ----------------
+  const scripts = {
+    en: [
+      'Align the pencil with zero. Look straight at the scale. The tip is at twelve centimetres and seven millimetres, or twelve point seven centimetres.',
+      'Look from the side. The reading appears to move. This is parallax. Look straight at the scale to avoid it.',
+      'Five hundred sheets measure five centimetres, or fifty millimetres. Divide fifty by five hundred. One sheet is a tenth of a millimetre thick.',
+      'Lay a thread along the curve. Straighten it without stretching and measure it with the ruler.',
+      'To find the volume of the block, multiply its length by its width and height.',
+      'The surface of the water curves down in the middle. Read the lowest point of the meniscus at eye level.',
+      'Submerge the stone. The water rises. Subtract the initial reading from the final reading to find the volume of the stone.',
+      'Wood floats. Submerge it with a steel sinker. Subtract the volume of the sinker from the combined volume.'
+    ],
+    ru: [
+      'Совместите начало карандаша с нулём. Смотрите прямо на шкалу. Кончик находится на отметке двенадцать сантиметров и семь миллиметров.',
+      'Посмотрите сбоку. Показание кажется смещённым. Это параллакс. Чтобы избежать ошибки, смотрите перпендикулярно шкале.',
+      'Толщина пятисот листов равна пяти сантиметрам, или пятидесяти миллиметрам. Разделим пятьдесят на пятьсот. Получим одну десятую миллиметра на лист.',
+      'Уложите нить вдоль кривой. Распрямите её, не растягивая, и измерьте линейкой.',
+      'Чтобы найти объём бруска, перемножьте его длину, ширину и высоту.',
+      'Поверхность воды в мензурке вогнута. Отсчитайте показание по нижней точке мениска на уровне глаз.',
+      'Погрузите камень в воду. Уровень поднимется. Вычтите начальное показание из конечного, чтобы найти объём камня.',
+      'Дерево плавает. Погрузите его вместе со стальным грузилом. Из общего объёма вычтите объём грузила.'
+    ]
+  };
+  const tell = m3d => parent.postMessage({m3d}, location.origin === 'null' ? '*' : location.origin);
   let tourId = 0;
   const wait = ms => new Promise(r => setTimeout(r, ms));
-  function caption(t) { const c = $('#cap'); if (!t) { c.style.display = 'none'; return; } c.style.display = 'block'; c.textContent = AL(t); }
+  function caption(t) { const c = $('#cap'); if (!t) { c.style.display = 'none'; return; } c.style.display = 'block'; c.lang = lang; c.textContent = lang === 'uz' ? AL(t) : t; }
   async function say(t, id) {
-    caption(t); const s = window.speechSynthesis, ms = Math.max(2500, t.length * 62);
-    if (!s) return wait(ms);
-    const vs = s.getVoices(), v = vs.find(x => /^uz/i.test(x.lang)) || vs.find(x => /^tr/i.test(x.lang));
-    if (!v) return wait(ms);
-    return new Promise(res => { const u = new SpeechSynthesisUtterance(OLD(AL(t))); u.voice = v; u.lang = v.lang; u.rate = .95; u.onend = u.onerror = res; s.cancel(); s.speak(u); setTimeout(res, ms * 2.5); }).then(() => { if (id !== tourId) throw 0; });
+    if (id !== tourId) return;
+    caption(t);
+    const s = window.speechSynthesis, ms = Math.max(2500,t.length*65);
+    const v = s?.getVoices().find(x => x.lang.toLowerCase().split(/[-_]/)[0] === lang);
+    if (!v) { tell('captions'); return wait(ms); }
+    await new Promise(resolve => {
+      const u = new SpeechSynthesisUtterance(lang === 'uz' ? OLD(t) : t);
+      const timeout = setTimeout(resolve,ms*3);
+      u.voice = v; u.lang = v.lang; u.rate = .95;
+      u.onend = () => { clearTimeout(timeout); resolve(); };
+      u.onerror = () => { if (id === tourId) { tell('captions'); setTimeout(u.onend,ms); } else u.onend(); };
+      s.cancel(); s.speak(u);
+    });
   }
   const TOUR = [
     [0, () => { S1.edge = false; S1.eye = 0; S1.L = 12.7; upd1(); }, 'Chizg‘ich bilan uzunlikni o‘lchaymiz. Qalam boshi nol belgisiga qo‘yilgan, ko‘z shkalaga tik qaraydi. Lupada uchining qarshisida 12 santimetr va 7 millimetr: 12,7 santimetr.'],
@@ -580,14 +616,14 @@
   ];
   async function tour() {
     const id = ++tourId;
-    try { for (const [s, fn, t] of TOUR) { if (id !== tourId) return; setScene(s); fn(); renderPanel(); await wait(900); await say(t, id); await wait(600); } } catch (e) { /* to‘xtatildi */ }
-    if (id === tourId) caption('');
+    try { for (const [i,[s, fn, t]] of TOUR.entries()) { if (id !== tourId) return; setScene(s); fn(); renderPanel(); await wait(900); await say(scripts[lang]?.[i] || t, id); await wait(600); } } catch (e) { /* to‘xtatildi */ }
+    if (id === tourId) { caption(''); tell('finished'); }
   }
   function stopTour() { tourId++; caption(''); if (window.speechSynthesis) speechSynthesis.cancel(); }
   addEventListener('message', e => {
     if (e.source !== window.parent || (location.origin !== 'null' && e.origin !== location.origin)) return;
     const d = e.data; if (!d || typeof d !== 'object') return;
-    if (d.m3d === 'tour' && READY) tour(); else if (d.m3d === 'stop') stopTour();
+    if (d.m3d === 'tour') { if (READY) tour(); else tell('finished'); } else if (d.m3d === 'stop') stopTour();
   });
 
   function init() {
