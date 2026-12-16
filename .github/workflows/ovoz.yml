@@ -1,0 +1,44 @@
+# Tabiiy ovoz (MP3) yaratish: Actions → «Ovoz yaratish» → Run workflow.
+# Kalit faqat GitHub sirlarida (Settings → Secrets and variables → Actions): AZURE_SPEECH_KEY, AZURE_SPEECH_REGION.
+# Kalit repoga ham, saytga ham tushmaydi; tayyor MP3 lar va manifestlar commit qilinadi.
+name: Ovoz yaratish
+on:
+  workflow_dispatch:
+    inputs:
+      buyruq:
+        description: "namuna — har til uchun ayol va erkak ovoz namunasi; audio — sahifalar uchun MP3"
+        type: choice
+        options: [namuna, audio]
+        default: namuna
+      jins:
+        description: "audio uchun ovoz: m — erkak (foydalanuvchi tanlovi), f — ayol"
+        type: choice
+        options: [m, f]
+        default: m
+permissions:
+  contents: write
+concurrency: ovoz
+jobs:
+  ovoz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install beautifulsoup4 && sudo apt-get install -y ffmpeg
+      - name: Ovoz matni va test
+        run: python3 tools/ovoz.py test && python3 tools/ovoz.py matn
+      - name: MP3
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: |
+          if [ "${{ inputs.buyruq }}" = "namuna" ]; then python3 tools/ovoz.py namuna; else python3 tools/ovoz.py audio --jins "${{ inputs.jins }}"; fi
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio voice
+          git diff --cached --quiet || git commit -m "Ovoz: ${{ inputs.buyruq }} (${{ inputs.jins }})"
+          git push

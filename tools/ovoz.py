@@ -206,7 +206,7 @@ RU_ORD_F_PREP = ["", "первой", "второй", "третьей", "четв
                  "одиннадцатой", "двенадцатой"]
 EN_ORD = ["", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth", "eleventh", "twelfth"]
 
-NUM = r"[-−]?\d{1,3}(?:[  ]\d{3})+(?:[.,]\d+)?|[-−]?\d+(?:[.,]\d+)?"
+NUM = r"[-−]?\d{1,3}(?:[  ]\d{3})+(?:[.,]\d+)?|[-−]?\d+(?:[.,]\d+(?:[  ]\d{3})*)?"
 
 
 def parse_num(s, lang):
@@ -295,6 +295,7 @@ def html_to_text(h):
     h = re.sub(r"\\\((.+?)\\\)|\$\$(.+?)\$\$", lambda m: " " + tex_to_plain(m.group(1) or m.group(2)) + " ", h, flags=re.S)
     h = re.sub(r'<span class="lvl">.*?</span>', " ", h)  # «bilish / qo‘llash / tahlil» darajasi o‘qilmaydi
     h = re.sub(r"<br\s*/?>", ". ", h)
+    h = re.sub(r"</(?:b|i|em|strong|span|a|sub|sup|small)>(?=[:;,.!?)])", "", h)  # «<b>birlik</b>:» — tinish belgisidan oldin bo‘shliq qo‘shilmasin
     h = re.sub(r"<[^>]+>", " ", h)
     return re.sub(r"\s+", " ", html.unescape(h)).strip()
 
@@ -344,7 +345,7 @@ def speak_text(h, lang):
             return m.group(0)[: m.start(1) - m.start(0)] + {"uz": uz_ord(uz_int(n)), "ru": ru_int(n), "en": en_int(n)}[lang] + ","
         w = letter(x[0], lang, True) + ((" " + num_words(x[1:], lang)) if x[1:] else "")
         return m.group(0)[: m.start(1) - m.start(0)] + w + ","
-    s = re.sub(r"(?:^|(?<=[\s(]))((?:[a-dA-D]\d?)|i{1,3})\)", lab, s)
+    s = re.sub(r"(?:^|(?<=[\s(]))(?<!,\s)((?:[a-dA-D]\d?)|i{1,3})\)", lab, s)
 
     s = re.sub(r"(?<=\d)([a-zA-Z])(?=[²³])", r" \1", s)  # 6a² → 6 a²
 
@@ -358,7 +359,10 @@ def speak_text(h, lang):
     s = re.sub(r"(?:(" + NUM + r")\s*[×x·]\s*)?(10)(?:\^\{?([-−]?\d+)\}?|([⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+))(?:\s?(" + UNIT_RE + r")(?![\w²³]))?", pw, s)
 
     # 3) Son (yoki oraliq) + birlik / tartib qo‘shimchasi
-    PREP_GEN = {"до", "с", "от", "около", "из"}
+    PREP_GEN = {"до", "с", "от", "около", "из", "после"}
+    s = re.sub(r"\s*\((?:" + UNIT_RE + r")\)", "", s)  # «metr (m)» — qavsdagi birlik belgisi o‘qilmaydi
+    if lang == "en":
+        s = re.sub(r"\b(\d{1,2})(?:st|nd|rd|th)\b", lambda m: EN_ORD[int(m.group(1))] if 0 < int(m.group(1)) < len(EN_ORD) else m.group(0), s)
 
     def nm(m):
         a, b, u, suf = m.group(1), m.group(2), m.group(3), m.group(4)
@@ -631,7 +635,7 @@ def cmd_audio(pages, jins, only_lang=None):
 
 
 SAMPLE = {  # ~30 soniya: 1.1 nazariyasidan bir xatboshi + formula
-    "uz": ("0cf05cbf", "6972dbde"), "ru": ("0cf05cbf", "6972dbde"), "en": ("0cf05cbf", "6972dbde")}
+    "uz": ("abf8ef4f", "6972dbde"), "ru": ("abf8ef4f", "6972dbde"), "en": ("abf8ef4f", "6972dbde")}
 
 
 def cmd_namuna():
@@ -684,6 +688,12 @@ def cmd_test():
         ("1 cm³ ga teng", "uz", "bir santimetr kubga teng"),
         ("$$\\bar{x} = \\dfrac{x_1 + x_2 + \\ldots + x_n}{n}$$", "en", "mean x equals (x one plus x two plus and so on plus x n) divided by n"),
         ("<b>B)</b> 1000 cm³ = 1 l", "en", "B, one thousand cubic centimetres equals one litre"),
+        ("0.000 001 m", "en", "zero point zero zero zero zero zero one metres"),
+        ("with its <b>unit</b>: not 7.3", "en", "with its unit: not seven point three"),
+        ("on the 3rd mark", "en", "on the third mark"),
+        ("(A, C) end", "en", "(A, C) end"),
+        ("1 metr (m)", "uz", "bir metr"),
+        ("после 7", "ru", "после семи"),
     ]
     bad = 0
     for h, l, exp in cases:
@@ -692,6 +702,7 @@ def cmd_test():
             bad += 1
             print(f"✗ [{l}] {h!r}\n   kutilgan: {exp}\n   chiqdi:   {got}")
     assert ssml([("V = ⟦a⟧", 0)], "en", VOICES["en"]["f"]).count("say-as") == 2
+    assert all(k in load(os.path.join(ROOT, "i18n", "mavzu-1-1.uz.json"), {}) for k in SAMPLE["uz"]), "namuna kalitlari sahifada yo‘q"
     print(f"{len(cases) - bad}/{len(cases)} test o‘tdi")
     return bad == 0
 
