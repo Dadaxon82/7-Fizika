@@ -1,0 +1,50 @@
+{
+"voice": "en-GB-RyanNeural",
+"items": {
+"v0f85bc3e": {
+"f": "audio/model-1-2/en/v0f85bc3e.mp3",
+"h": "75b005162185",
+"d": 15.1
+},
+"veeffa31a": {
+"f": "audio/model-1-2/en/veeffa31a.mp3",
+"h": "d28513d7d7c4",
+"d": 18.94
+},
+"v8808fe19": {
+"f": "audio/model-1-2/en/v8808fe19.mp3",
+"h": "f6144b4a3654",
+"d": 12.17
+},
+"v340a4152": {
+"f": "audio/model-1-2/en/v340a4152.mp3",
+"h": "36607e44bbb1",
+"d": 13.75
+},
+"vb4c6ce23": {
+"f": "audio/model-1-2/en/vb4c6ce23.mp3",
+"h": "d989f8ee7907",
+"d": 9.86
+},
+"v66481de0": {
+"f": "audio/model-1-2/en/v66481de0.mp3",
+"h": "f5a9e32af693",
+"d": 6.02
+},
+"v3405c3d7": {
+"f": "audio/model-1-2/en/v3405c3d7.mp3",
+"h": "4dd6949a5305",
+"d": 8.4
+},
+"v6d8554bb": {
+"f": "audio/model-1-2/en/v6d8554bb.mp3",
+"h": "edc0a0cc0a25",
+"d": 15.96
+},
+"vff37bb48": {
+"f": "audio/model-1-2/en/vff37bb48.mp3",
+"h": "3c69b00eb0ea",
+"d": 14.66
+}
+}
+}
