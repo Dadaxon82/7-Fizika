@@ -612,9 +612,9 @@ def _edge(text, name):
                         return fh.read()
             except Exception as e:  # tarmoq uzilishi, 403, NoAudioReceived
                 if i == 5:
-                    raise SystemExit(f"Edge TTS xatosi ({name}): {e}")
+                    raise RuntimeError(f"Edge TTS xatosi ({name}): {e}")
             time.sleep(2 ** i)
-        raise SystemExit(f"Edge TTS bo‘sh audio qaytardi ({name}): {text[:80]!r}")
+        raise RuntimeError(f"Edge TTS bo‘sh audio qaytardi ({name}): {text[:80]!r}")
 
 
 def tts(texts, lang, voice, out_mp3):
@@ -658,6 +658,7 @@ def check_voices(jins):
 
 def cmd_audio(pages, jins, only_lang=None):
     check_voices(jins)
+    failed = []
     for page in pages:
         ch = chunks(page)
         for l in LANGS:
@@ -677,11 +678,27 @@ def cmd_audio(pages, jins, only_lang=None):
                 else:
                     todo.append((cid, parts, hh, rel))
             os.makedirs(os.path.join(ROOT, "audio", page, l), exist_ok=True)
+            def one(x):  # bitta bo‘lakdagi xizmat xatosi butun ishni to‘xtatmasin: qolganlari saqlanadi
+                try:
+                    return tts(x[1], l, voice, os.path.join(ROOT, x[3]))
+                except RuntimeError as e:
+                    return e
             with ThreadPoolExecutor(4) as ex:  # Umumiy-fizika dagidek 4 ta parallel so‘rov
-                for (cid, _, hh, rel), d in zip(todo, ex.map(lambda x: tts(x[1], l, voice, os.path.join(ROOT, x[3])), todo)):
+                res = list(ex.map(one, todo))
+            for k in range(2):  # muvaffaqiyatsizlarini biroz kutib, ketma-ket qayta urinish
+                bad = [i for i, d in enumerate(res) if isinstance(d, Exception)]
+                if not bad:
+                    break
+                time.sleep(30)
+                for i in bad:
+                    res[i] = one(todo[i])
+            for (cid, _, hh, rel), d in zip(todo, res):
+                if isinstance(d, Exception):
+                    failed.append(f"{page}/{l}/{cid}: {d}")
+                else:
                     new[cid] = {"f": rel, "h": hh, "d": d}
             new = {cid: new[cid] for cid, *_ in ch if cid in new}  # tartib saqlanadi
-            made = len(todo)
+            made = sum(1 for d in res if not isinstance(d, Exception))
             for old in set(items) - set(new):  # endi kerak bo‘lmagan fayllar
                 try:
                     os.unlink(os.path.join(ROOT, items[old]["f"]))
@@ -692,6 +709,8 @@ def cmd_audio(pages, jins, only_lang=None):
                 json.dump({"voice": voice[1], "items": new}, fh, ensure_ascii=False, indent=0)
                 fh.write("\n")
             print(f"{page}/{l}: {made} ta yangi, {len(new) - made} ta o‘zgarmagan ({voice[1]})")
+    if failed:  # tayyorlari manifestga yozildi; qolganlari keyingi ishga tushirishda yaratiladi
+        sys.exit(f"{len(failed)} ta bo‘lak yaratilmadi:\n" + "\n".join(failed[:20]))
 
 
 SAMPLE = {  # ~30 soniya: 1.1 nazariyasidan bir xatboshi + formula
