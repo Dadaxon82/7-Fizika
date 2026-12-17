@@ -1,0 +1,3382 @@
+{
+"00032510": {
+"en": "<b>Practical task.</b> The density of an iron bolt was measured three times: 7.86; 7.92; 7.89 g/cm³. Find the mean density.",
+"ru": "<b>Практическое задание.</b> Плотность железного болта измерили три раза: 7,86; 7,92; 7,89 г/см³. Найдите среднюю плотность.",
+"uz": "<b>Amaliy topşiriq.</b> Temir bolt ziçligi uç marta ölçandi: 7,86; 7,92; 7,89 g/cm³. Örtaça ziçlikni toping."
+},
+"0015d52f": {
+"en": "<b>Write down what is given.</b> m = 0.0971 g; V = 0.222 cm³",
+"ru": "<b>Запишите, что дано.</b> m = 0,0971 г; V = 0,222 см³",
+"uz": "<b>Berilganlarni yozing.</b> m = 0,0971 g; V = 0,222 cm³"
+},
+"008c2b9e": {
+"en": "The relationship you need: V = abc; m = ρV.",
+"ru": "Нужная связь: V = abc; m = ρV.",
+"uz": "Kerakli boğlaniş: V = abc; m = ρV."
+},
+"01b0bccc": {
+"en": "density, kg/m³ (logarithmic scale)",
+"ru": "плотность, кг/м³ (логарифмическая шкала)",
+"uz": "ziçlik, kg/m³ (logarifmik şkala)"
+},
+"01d9b243": {
+"en": "<span class=\"rid\">F7-B01-M02-R2</span>Point 2. Float or sink?",
+"ru": "<span class=\"rid\">F7-B01-M02-R2</span>Пункт 2. Плавает или тонет?",
+"uz": "<span class=\"rid\">F7-B01-M02-R2</span>2-band. Suzadimi yoki çökadimi?"
+},
+"03247ff2": {
+"en": "Table 1.1 gives densities in kg/m³: olive oil 920, mercury 13 500, ice 920, diamond 3500, cork 250, chalk 2700, iron 7900, tungsten 19 300, aluminium 2700, gold 19 300.",
+"ru": "В таблице 1.1 плотности веществ даны в кг/м³: оливковое масло 920, ртуть 13 500, лёд 920, алмаз 3500, пробка 250, мел 2700, железо 7900, вольфрам 19 300, алюминий 2700, золото 19 300.",
+"uz": "1.1-jadvalda moddalar ziçligi kg/m³ da berilgan: zaytun moyi 920, simob 13 500, muz 920, olmos 3500, pökak 250, bör 2700, temir 7900, volfram 19 300, alyuminiy 2700, oltin 19 300."
+},
+"0335b7a8": {
+"en": "Put in the numbers: 0.0971 ÷ 0.222 ≈ 0.44 g/cm³ = …",
+"ru": "Подставьте числа: 0,0971 : 0,222 ≈ 0,44 г/см³ = …",
+"uz": "Sonlarni qöying: 0,0971 : 0,222 ≈ 0,44 g/cm³ = …"
+},
+"0361a00f": {
+"en": "\\(\\rho_\\text{object} > \\rho_\\text{water}\\) — the object <b>sinks</b> (stone, iron, saxaul);",
+"ru": "\\(\\rho_\\text{тела} > \\rho_\\text{воды}\\) — тело <b>тонет</b> (камень, железо, саксаул);",
+"uz": "\\(\\rho_\\text{jism} > \\rho_\\text{suv}\\) — jism <b>çökadi</b> (toş, temir, saksovul);"
+},
+"037eaebf": {
+"en": "Correct answer: <b>B</b>. 1 g/cm³ = 1000 kg/m³, so 2.7 × 1000 = 2700.",
+"ru": "Правильный ответ: <b>B</b>. 1 г/см³ = 1000 кг/м³, поэтому 2,7 × 1000 = 2700.",
+"uz": "Töğri javob: <b>B</b>. 1 g/cm³ = 1000 kg/m³, şuning uçun 2,7 × 1000 = 2700."
+},
+"0394d987": {
+"en": "Answer to the practical task and how to write it: 7.89 ± 0.03 g/cm³",
+"ru": "Ответ практического задания и форма записи: 7,89 ± 0,03 г/см³",
+"uz": "Amaliy topşiriq javobi va yozuv şakli: 7,89 ± 0,03 g/cm³"
+},
+"03db77ca": {
+"en": "Four liquids that do not mix were poured into a 100 cm³ cylinder: ethanol — mass 20.00 g, ρ = 0.79 g/cm³; glycerine — 20.00 g, 1.26 g/cm³; olive oil — 25.90 g and 28.80 cm³; turpentine — 30.00 g and 35.30 cm³.",
+"ru": "В цилиндр объёмом 100 см³ налили четыре несмешивающиеся жидкости: этанол — масса 20,00 г, ρ = 0,79 г/см³; глицерин — 20,00 г, 1,26 г/см³; оливковое масло — 25,90 г и 28,80 см³; скипидар — 30,00 г и 35,30 см³.",
+"uz": "100 cm³ li silindrga tört xil aralaşmaydigan suyuqlik quyildi: etanol — massa 20,00 g, ρ = 0,79 g/cm³; glitserin — 20,00 g, 1,26 g/cm³; zaytun moyi — 25,90 g va 28,80 cm³; turpentin — 30,00 g va 35,30 cm³."
+},
+"03f1acbd": {
+"en": "The mass of the Earth is 6 × 10²⁴ kg and its radius is about 6400 km. The volume of a sphere is \\(V = \\tfrac43\\pi r^3\\).",
+"ru": "Масса Земли 6 × 10²⁴ кг, радиус около 6400 км. Объём шара \\(V = \\tfrac43\\pi r^3\\).",
+"uz": "Yerning massasi 6 × 10²⁴ kg, radiusi taxminan 6400 km. Şar hajmi \\(V = \\tfrac43\\pi r^3\\)."
+},
+"041e7f2d": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.899 g/cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,899 г/см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,899 g/cm³</b>"
+},
+"045996c2": {
+"en": "<b>What you need to find.</b> the value in metres",
+"ru": "<b>Что нужно найти.</b> значение в метрах",
+"uz": "<b>Nimani topiş kerak.</b> metrdagi qiymat"
+},
+"056e7ef0": {
+"en": "Figure 3. The density of water in three units. There are 1 000 000 cm³ in 1 m³ but only 1000 g in 1 kg, so the factor is 1000.",
+"ru": "Рисунок 3. Плотность воды в трёх единицах. В 1 м³ — 1 000 000 см³, но в 1 кг всего 1000 г, поэтому множитель равен 1000.",
+"uz": "3-rasm. Suv ziçligi uç xil birlikda. 1 m³ da 1 000 000 cm³ bor, lekin 1 kg da atigi 1000 g, şuning uçun köpaytuvçi 1000."
+},
+"05bda050": {
+"en": "<b>What you need to find.</b> V",
+"ru": "<b>Что нужно найти.</b> V",
+"uz": "<b>Nimani topiş kerak.</b> V"
+},
+"05dae1cc": {
+"en": "<b>a3)</b> Express the density of tungsten in g/cm³.",
+"ru": "<b>a3)</b> Выразите плотность вольфрама в г/см³.",
+"uz": "<b>a3)</b> Volfram ziçligini g/cm³ da ifodalang."
+},
+"06ce1296": {
+"en": "ice · polythene · wood",
+"ru": "лёд · полиэтилен · дерево",
+"uz": "muz · polietilen · yoğoç"
+},
+"07e0160a": {
+"en": "If the balance is not zeroed, we weigh the cylinder first empty and then with the liquid, and take the difference: \\(m = m_2 - m_1\\).",
+"ru": "Если весы не обнулены, взвешиваем мензурку сначала пустой, потом с жидкостью и берём разность: \\(m = m_2 - m_1\\).",
+"uz": "Tarozi nolga keltirilmasa, menzurkani avval böş, keyin suyuqlik bilan tortib, ayirmani olamiz: \\(m = m_2 - m_1\\)."
+},
+"08257869": {
+"en": "Task F7-B01-M02-T06; laboratory assessment criteria",
+"ru": "Задание F7-B01-M02-T06; критерии оценивания лабораторной работы",
+"uz": "Topşiriq F7-B01-M02-T06; laboratoriya baholaş mezonlari"
+},
+"08e3bb9f": {
+"en": "1) empty cylinder, balance at “zero”",
+"ru": "1) пустая мензурка, весы на «нуле»",
+"uz": "1) böş menzurka, tarozi «nol»"
+},
+"09339603": {
+"en": "Not entirely: the non-metal chalk (2700) has the same density as aluminium (2700), and diamond (3500) is denser than aluminium. Many metals are dense, but this rule does not always hold.",
+"ru": "Не полностью: неметалл мел (2700) равен по плотности алюминию (2700), а алмаз (3500) даже плотнее алюминия. Многие металлы плотные, но это правило выполняется не всегда.",
+"uz": "Töliq emas: metallmas bör (2700) alyuminiy (2700) bilan teng, olmos (3500) esa alyuminiydan ziç. Köp metallar ziç bölsa-da, bu qoida har doim bajarilmaydi."
+},
+"09525d01": {
+"en": "<b>Choose the law or formula.</b> 1 m = 1000 mm",
+"ru": "<b>Выберите закон или формулу.</b> 1 м = 1000 мм",
+"uz": "<b>Qonun yoki formulani tanlang.</b> 1 m = 1000 mm"
+},
+"09aa4692": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.00143 m³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,00143 м³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,00143 m³</b>"
+},
+"09fd8866": {
+"en": "Unit of mass",
+"ru": "Единица массы",
+"uz": "Massa birligi"
+},
+"0a05c991": {
+"en": "V = 96 − 60 = 36 cm³; ρ = 93.6 g ÷ 36 cm³ = 2.6 g/cm³",
+"ru": "V = 96 − 60 = 36 см³; ρ = 93,6 г : 36 см³ = 2,6 г/см³",
+"uz": "V = 96 − 60 = 36 cm³; ρ = 93,6 g : 36 cm³ = 2,6 g/cm³"
+},
+"0a57ddf6": {
+"en": "Theory: worked example; 3D model, scenes 1–2",
+"ru": "Теория: пример решения задачи; 3D-модель, сцены 1–2",
+"uz": "Nazariya: masala yeçiş namunasi; 3D model, 1–2-sahnalar"
+},
+"0a7446b0": {
+"en": "<b>What you need to find.</b> the mass of one match",
+"ru": "<b>Что нужно найти.</b> масса одной спички",
+"uz": "<b>Nimani topiş kerak.</b> bitta çöp massasi"
+},
+"0ac565b5": {
+"en": "<b>Problem.</b>A sample of alcohol has a volume of 240 cm³ and a mass of 190.0 g. What is the density of the alcohol?",
+"ru": "<b>Задача.</b>Объём образца спирта 240 см³, масса 190,0 г. Какова плотность спирта?",
+"uz": "<b>Masala.</b>Spirt namunasining hajmi 240 cm³, massasi 190,0 g. Spirtning ziçligi qança?"
+},
+"0bc598eb": {
+"en": "Now the three cubes have the same mass (densities as above).",
+"ru": "Теперь у трёх кубиков одинаковая масса (плотности те же).",
+"uz": "Endi uçta kubning massasi bir xil (ziçliklar yuqoridagidek)."
+},
+"0c2d9945": {
+"en": "1.0 g/cm³",
+"ru": "1,0 г/см³",
+"uz": "1,0 g/cm³"
+},
+"0cc15218": {
+"en": "1 g/cm³ = 1000 kg/m³, so 2.7 g/cm³ = 2700 kg/m³. Check your answer by comparing it with the density of water.",
+"ru": "1 г/см³ = 1000 кг/м³, значит, 2,7 г/см³ = 2700 кг/м³. Проверяйте ответ, сравнивая с плотностью воды.",
+"uz": "1 g/cm³ = 1000 kg/m³, demak 2,7 g/cm³ = 2700 kg/m³. Javobni suv ziçligi bilan soliştirib tekşiring."
+},
+"0d281571": {
+"en": "Fraction under water of a floating object = ρ(object) : ρ(water)",
+"ru": "Погружённая доля плавающего тела = ρ(тела) : ρ(воды)",
+"uz": "Suzayotgan jismning botgan uluşi = ρ(jism) : ρ(suv)"
+},
+"0d891faa": {
+"en": "Put in the numbers: 3500 ÷ 1000 = …",
+"ru": "Подставьте числа: 3500 : 1000 = …",
+"uz": "Sonlarni qöying: 3500 : 1000 = …"
+},
+"0da56ad3": {
+"en": "Express the density of mercury in g/cm³. — answer",
+"ru": "Выразите плотность ртути в г/см³. — ответ",
+"uz": "Simob ziçligini g/cm³ da ifodalang. — javob"
+},
+"0dffcc3c": {
+"en": "Textbook, p. 19, Question 7",
+"ru": "Учебник, с. 19, вопрос 7",
+"uz": "Darslik, 19-bet, 7-savol"
+},
+"0e61aff5": {
+"en": "If the substance is the same, the density is the same; the big cube only has a larger mass and volume.",
+"ru": "Если вещество одно и то же, плотность одинакова; у большого кубика больше только масса и объём.",
+"uz": "Bir xil moddadan bo‘lsa, zichlik bir xil; katta kubning faqat massasi va hajmi katta."
+},
+"0e67c5af": {
+"en": "<b>Step 1. Write down what is given and what you need to find:</b> m = 190.0 g; V = 240 cm³; ρ = ?",
+"ru": "<b>Шаг 1. Запишите, что дано и что нужно найти:</b> m = 190,0 г; V = 240 см³; ρ = ?",
+"uz": "<b>1-bosqiç. Berilganlar va qidirilgan kattalikni yozing:</b> m = 190,0 g; V = 240 cm³; ρ = ?"
+},
+"0e893d60": {
+"en": "A) Ships are built of ordinary steel — its density is about 7900 kg/m³.",
+"ru": "A) Корабли строят из обычной стали — её плотность около 7900 кг/м³.",
+"uz": "A) Kema oddiy pölatdan yasaladi — ziçligi taxminan 7900 kg/m³."
+},
+"0eb189a5": {
+"en": "Correct answer: <b>A</b>. Saxaul is denser than water (1000 kg/m³) — it sinks.",
+"ru": "Правильный ответ: <b>A</b>. Саксаул плотнее воды (1000 кг/м³) — тонет.",
+"uz": "Töğri javob: <b>A</b>. Saksovul suvdan (1000 kg/m³) ziç — çökadi."
+},
+"0f1b257f": {
+"en": "measuring the density of a liquid and of regular and irregular objects (3D model, scenes 2–4; laboratory work F7-L01)",
+"ru": "измерение плотности жидкости, тела правильной и неправильной формы (3D-модель, сцены 2–4; лабораторная работа F7-L01)",
+"uz": "suyuqlik, töğri va notöğri şakldagi jism ziçligini ölçaş (3D model, 2–4-sahnalar; laboratoriya F7-L01)"
+},
+"0f434b74": {
+"en": "An iron ship is hollow — the average density of the whole ship (iron + air) is less than that of water, so it floats.",
+"ru": "Железный корабль внутри полый — средняя плотность всего корабля (железо + воздух) меньше плотности воды, поэтому он плавает.",
+"uz": "Temir kema ichi bo‘sh — butun kemaning o‘rtacha zichligi (temir + havo) suvnikidan kichik, shuning uchun u suzadi."
+},
+"0f90eb2d": {
+"en": "<b>Substitute the numbers with their units.</b> 13 500 ÷ 1000 = 13.5 g/cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 13 500 : 1000 = 13,5 г/см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 13 500 : 1000 = 13,5 g/cm³"
+},
+"1066ddf1": {
+"en": "sinks",
+"ru": "тонет",
+"uz": "çökadi"
+},
+"10989717": {
+"en": "Put in the numbers: 4.2 × 0.23 × 0.23 ≈ 0.222 cm³ = …",
+"ru": "Подставьте числа: 4,2 × 0,23 × 0,23 ≈ 0,222 см³ = …",
+"uz": "Sonlarni qöying: 4,2 × 0,23 × 0,23 ≈ 0,222 cm³ = …"
+},
+"10c93f08": {
+"en": "Measure the mass and the edge of a cube, find its density and identify the substance from the table.",
+"ru": "Измерить массу и ребро кубика, найти его плотность и определить вещество по таблице.",
+"uz": "Kub şaklidagi jismning massasi va qirrasini ölçab, ziçligini topiş va moddani jadval böyiça aniqlaş."
+},
+"10ebf0ff": {
+"en": "C) An object denser than the oil cannot “hover” inside the oil — it goes down.",
+"ru": "C) Тело плотнее масла не может «зависнуть» внутри масла — оно опускается.",
+"uz": "C) Moydan ziç jism moy içida «osilib» tura olmaydi — pastga tuşadi."
+},
+"10f355bb": {
+"en": "V = a³ = 27.0 cm³",
+"ru": "V = a³ = 27,0 см³",
+"uz": "V = a³ = 27,0 cm³"
+},
+"118208a0": {
+"en": "C) 1.84 kg",
+"ru": "C) 1,84 кг",
+"uz": "C) 1,84 kg"
+},
+"11d6e0da": {
+"en": "Yes: their density (≈0.44 g/cm³) is less than that of water (1.0 g/cm³).",
+"ru": "Да: их плотность (≈0,44 г/см³) меньше плотности воды (1,0 г/см³).",
+"uz": "Ha: ziçligi (≈0,44 g/cm³) suvnikidan (1,0 g/cm³) kiçik."
+},
+"121f620b": {
+"en": "ρ = ρ(water):",
+"ru": "ρ = ρ(воды):",
+"uz": "ρ = ρ(suv):"
+},
+"12e71e31": {
+"en": "<b>c)</b> Find the volume of the straightened wire (a cylinder).",
+"ru": "<b>c)</b> Найдите объём выпрямленной проволоки (цилиндра).",
+"uz": "<b>d)</b> Töğrilangan sim (silindr) hajmini toping."
+},
+"12e8e5c0": {
+"en": "Put in the numbers: ≈ 0.90 g/cm³ = …",
+"ru": "Подставьте числа: ≈ 0,90 г/см³ = …",
+"uz": "Sonlarni qöying: ≈ 0,90 g/cm³ = …"
+},
+"1305bb7c": {
+"en": "Find the density of the olive oil. — answer",
+"ru": "Найдите плотность оливкового масла. — ответ",
+"uz": "Zaytun moyining ziçligini toping. — javob"
+},
+"13131c89": {
+"en": "gram (g)",
+"ru": "грамм (г)",
+"uz": "gramm (g)"
+},
+"1378764a": {
+"en": "0.92 × 1000 = 920 kg/m³.",
+"ru": "0,92 × 1000 = 920 кг/м³.",
+"uz": "0,92 × 1000 = 920 kg/m³."
+},
+"1433a13f": {
+"en": "(7.86 + 7.92 + 7.89) ÷ 3 = 23.67 ÷ 3 = 7.89 g/cm³. The largest difference is 0.03 g/cm³, so the result is 7.89 ± 0.03 g/cm³.",
+"ru": "(7,86 + 7,92 + 7,89) : 3 = 23,67 : 3 = 7,89 г/см³. Наибольшее отклонение 0,03 г/см³, результат: 7,89 ± 0,03 г/см³.",
+"uz": "(7,86 + 7,92 + 7,89) : 3 = 23,67 : 3 = 7,89 g/cm³. Eng katta farq 0,03 g/cm³, natija: 7,89 ± 0,03 g/cm³."
+},
+"14946504": {
+"en": "b) silver — it has the smallest density, so for the same mass it has the largest volume.",
+"ru": "b) серебряный — у него наименьшая плотность, значит, при той же массе наибольший объём.",
+"uz": "b) kumuş — ziçligi eng kiçik, demak bir xil massada hajmi eng katta."
+},
+"1502b01d": {
+"en": "Works out the order of layers of liquids that do not mix (analysis)",
+"ru": "Определяет порядок слоёв несмешивающихся жидкостей (анализ)",
+"uz": "Aralaşmaydigan suyuqliklar qatlamlari tartibini aniqlaydi (tahlil)"
+},
+"1519648e": {
+"en": "\\(\\rho_\\text{object} \\lt \\rho_\\text{water}\\) — the object <b>floats</b> (cork, many kinds of wood, ice);",
+"ru": "\\(\\rho_\\text{тела} \\lt \\rho_\\text{воды}\\) — тело <b>плавает</b> (пробка, многие породы дерева, лёд);",
+"uz": "\\(\\rho_\\text{jism} \\lt \\rho_\\text{suv}\\) — jism <b>suzadi</b> (pökak, köp yoğoçlar, muz);"
+},
+"16c00c3c": {
+"en": "First decide what is given and what you need to find: you need the length.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно длину.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — uzunlik."
+},
+"16f719f5": {
+"en": "<b>Statement:</b> “The big cube has a greater density than the small one because it is heavier.”",
+"ru": "<b>Утверждение:</b> «Плотность большого кубика больше, чем маленького, потому что он тяжелее».",
+"uz": "<b>Fikr:</b> «Katta kubning ziçligi kiçik kubnikidan katta, çunki u oğirroq.»"
+},
+"17c43478": {
+"en": "A) Doubling the edge does not affect the density.",
+"ru": "A) Увеличение ребра в 2 раза не влияет на плотность.",
+"uz": "A) Qirra 2 marta ortgani ziçlikka ta’sir qilmaydi."
+},
+"17ca941e": {
+"en": "<b>c)</b> What is the density of the matches?",
+"ru": "<b>c)</b> Какова плотность спичек?",
+"uz": "<b>d)</b> Gugurt çöplarining ziçligi qança?"
+},
+"18090190": {
+"en": "The relationship you need: V = πr²h.",
+"ru": "Нужная связь: V = πr²h.",
+"uz": "Kerakli boğlaniş: V = πr²h."
+},
+"18405182": {
+"en": "First decide what is given and what you need to find: you need V.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно V.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — V."
+},
+"184ee429": {
+"en": "Correct answer: <b>D</b>. It is denser than the oil (it sinks in oil) and less dense than water (it floats on water), so it stops at the boundary.",
+"ru": "Правильный ответ: <b>D</b>. Он плотнее масла (тонет в масле) и менее плотный, чем вода (плавает на воде), — останавливается на границе.",
+"uz": "Töğri javob: <b>D</b>. U moydan ziçroq (moyda çökadi), suvdan siyrakroq (suvda suzadi) — çegarada töxtaydi."
+},
+"18be3186": {
+"en": "<b>Did you know?</b>Saxaul wood is so dense and hard that it is called the “iron tree”. Desert people used it as long-burning firewood. Today saxaul is planted to stop moving sand and to grow forests around the Aral Sea.",
+"ru": "<b>Знаете ли вы?</b>Древесина саксаула настолько плотная и твёрдая, что его называют «железным деревом». Жители пустынь использовали его как долго горящие дрова. А сегодня саксаул сажают, чтобы остановить пески и вырастить леса в Приаралье.",
+"uz": "<b>Bilasizmi?</b>Saksovul yoğoçi şunçalik ziç va qattiqki, uni «temir daraxt» deb ham ataşadi. Çöl aholisi undan uzoq yonadigan ötin sifatida foydalangan. Bugun esa saksovul qumni töxtatib, Orolböyida örmonlar barpo etiş uçun ekilmoqda."
+},
+"18ddc404": {
+"en": "<b>Write down what is given.</b> 250 kg/m³",
+"ru": "<b>Запишите, что дано.</b> 250 кг/м³",
+"uz": "<b>Berilganlarni yozing.</b> 250 kg/m³"
+},
+"19f5b629": {
+"en": "<b>Substitute the numbers with their units.</b> 3.40 ÷ 35 ≈ 0.097 g",
+"ru": "<b>Подставьте числа с единицами.</b> 3,40 : 35 ≈ 0,097 г",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 3,40 : 35 ≈ 0,097 g"
+},
+"19fb1dd5": {
+"en": "1.00 g/cm³",
+"ru": "1,00 г/см³",
+"uz": "1,00 g/cm³"
+},
+"1a126d0e": {
+"en": "<b>Write down what is given.</b> m = 20.00 g; ρ = 0.79 g/cm³",
+"ru": "<b>Запишите, что дано.</b> m = 20,00 г; ρ = 0,79 г/см³",
+"uz": "<b>Berilganlarni yozing.</b> m = 20,00 g; ρ = 0,79 g/cm³"
+},
+"1a373503": {
+"en": "The relationship you need: ρ = m/V; V = 4πr³/3.",
+"ru": "Нужная связь: ρ = m/V; V = 4πr³/3.",
+"uz": "Kerakli boğlaniş: ρ = m/V; V = 4πr³/3."
+},
+"1ab6e168": {
+"en": "1.3. Measuring time",
+"ru": "1.3. Измерение времени",
+"uz": "1.3. Vaqtni ölçaş"
+},
+"1ae3d1ac": {
+"en": "The relationship you need: L = N·l.",
+"ru": "Нужная связь: L = N·l.",
+"uz": "Kerakli boğlaniş: L = N·l."
+},
+"1bb3c11d": {
+"en": "vegetable oil",
+"ru": "растительное масло",
+"uz": "ösimlik moyi"
+},
+"1caef38f": {
+"en": "cubic decimetre (dm³)",
+"ru": "кубический дециметр (дм³)",
+"uz": "kubik detsimetr (dm³)"
+},
+"1ce878c8": {
+"en": "kg/dm³",
+"ru": "кг/дм³",
+"uz": "kg/dm³"
+},
+"1d0af64c": {
+"en": "<b>Choose the law or formula.</b> 1 g/cm³ = 1000 kg/m³",
+"ru": "<b>Выберите закон или формулу.</b> 1 г/см³ = 1000 кг/м³",
+"uz": "<b>Qonun yoki formulani tanlang.</b> 1 g/cm³ = 1000 kg/m³"
+},
+"1d8f8a7d": {
+"en": "<b>Substitute the numbers with their units.</b> ≈ 0.90 g/cm³",
+"ru": "<b>Подставьте числа с единицами.</b> ≈ 0,90 г/см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> ≈ 0,90 g/cm³"
+},
+"1db04d04": {
+"en": "D) pine wood (500 kg/m³)",
+"ru": "D) сосна (500 кг/м³)",
+"uz": "D) qarağay yoğoçi (500 kg/m³)"
+},
+"1e05206e": {
+"en": "<b>Choose the law or formula.</b> d = h/N; r = d/2",
+"ru": "<b>Выберите закон или формулу.</b> d = h/N; r = d/2",
+"uz": "<b>Qonun yoki formulani tanlang.</b> d = h/N; r = d/2"
+},
+"1e812ee1": {
+"en": "calculate density with the formula \\(\\rho = m/V\\) and convert between kg/m³ and g/cm³;",
+"ru": "вычисляю плотность по формуле \\(\\rho = m/V\\), перевожу единицы кг/м³ и г/см³ друг в друга;",
+"uz": "ziçlikni \\(\\rho = m/V\\) formulasi bilan hisoblayman, kg/m³ va g/cm³ birliklarini bir-biriga ötkazaman;"
+},
+"1e8cf6b0": {
+"en": "<b>b)</b> Which metal could it be?",
+"ru": "<b>b)</b> Какой это может быть металл?",
+"uz": "<b>b)</b> Bu qanday metall bölişi mumkin?"
+},
+"1e9e333b": {
+"en": "D) The mass and volume were added.",
+"ru": "D) Массу и объём сложили.",
+"uz": "D) Massa va hajm qöşilgan."
+},
+"1ea9626a": {
+"en": "What is density?",
+"ru": "Что такое плотность?",
+"uz": "Ziçlik nima?"
+},
+"1ea9b66b": {
+"en": "First decide what is given and what you need to find: you need the value in g/cm³.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно значение в г/см³.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — g/cm³ dagi qiymat."
+},
+"1eb9169e": {
+"en": "1 kg",
+"ru": "1 кг",
+"uz": "1 kg"
+},
+"1ed75d9a": {
+"en": "<b>Write down what is given.</b> 215 mm",
+"ru": "<b>Запишите, что дано.</b> 215 мм",
+"uz": "<b>Berilganlarni yozing.</b> 215 mm"
+},
+"1fde12bd": {
+"en": "Textbook, p. 18, Question 3",
+"ru": "Учебник, с. 18, вопрос 3",
+"uz": "Darslik, 18-bet, 3-savol"
+},
+"20079bf0": {
+"en": "All three cubes have the same volume: V = 100 cm³",
+"ru": "Объём всех трёх кубиков одинаков: V = 100 см³",
+"uz": "Uçala kubning hajmi bir xil: V = 100 cm³"
+},
+"20115080": {
+"en": "<b>Statement:</b> “Any object made of iron sinks in water.”",
+"ru": "<b>Утверждение:</b> «Любой предмет из железа тонет в воде».",
+"uz": "<b>Fikr:</b> «Temirdan yasalgan har qanday buyum suvda çökadi.»"
+},
+"205d0ed2": {
+"en": "A student wrote in their notebook: “The table shows that metals are denser than non-metals.”",
+"ru": "Ученик написал в тетради: «Таблица показывает, что металлы плотнее неметаллов».",
+"uz": "Öquvçi daftariga: «Jadval metallar metallmaslardan ziçroq ekanini körsatadi», deb yozdi."
+},
+"208ac999": {
+"en": "Textbook, p. 19, Question 4",
+"ru": "Учебник, с. 19, вопрос 4",
+"uz": "Darslik, 19-bet, 4-savol"
+},
+"20b6d795": {
+"en": "First decide what is given and what you need to find: you need the volume of one pin.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно объём одной кнопки.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — bitta mix hajmi."
+},
+"210314d4": {
+"en": "What happens if we pour honey, water, vegetable oil and paraffin into one container?",
+"ru": "Что будет, если налить в один сосуд мёд, воду, растительное масло и керосин?",
+"uz": "Asal, suv, ösimlik moyi va kerosinni bitta idişga quysak, nima böladi?"
+},
+"213b36d4": {
+"en": "Workbook, Exercise 1.2: complete Table 1.1, tasks 4 and 5.",
+"ru": "Рабочая тетрадь, упражнение 1.2: заполните таблицу 1.1, задания 4 и 5.",
+"uz": "Maşq kitobi 1.2-maşq: 1.1-jadvalni töldiring, 4- va 5-topşiriqlar."
+},
+"21bef6ca": {
+"en": "C) Ice is slightly less dense than water — it floats (like an iceberg).",
+"ru": "C) Лёд немного менее плотный, чем вода, — плавает (как айсберг).",
+"uz": "C) Muz suvdan biroz siyrak — suzadi (aysberg kabi)."
+},
+"22231880": {
+"en": "<b>Choose the law or formula.</b> ρ = m/V",
+"ru": "<b>Выберите закон или формулу.</b> ρ = m/V",
+"uz": "<b>Qonun yoki formulani tanlang.</b> ρ = m/V"
+},
+"22276819": {
+"en": "B) cork (250 kg/m³)",
+"ru": "B) пробка (250 кг/м³)",
+"uz": "B) pökak (250 kg/m³)"
+},
+"226e3a83": {
+"en": "The relationship you need: V = m/ρ.",
+"ru": "Нужная связь: V = m/ρ.",
+"uz": "Kerakli boğlaniş: V = m/ρ."
+},
+"231e69d1": {
+"en": "Figure 9. Density of a liquid: once zeroed, the balance shows only the mass of the liquid; the volume is read from the cylinder's scale.",
+"ru": "Рисунок 9. Плотность жидкости: после обнуления весы показывают только массу жидкости; объём читают по шкале мензурки.",
+"uz": "9-rasm. Suyuqlik ziçligi: tarozi «nol»ga keltirilgaç, u faqat suyuqlik massasini körsatadi; hajm menzurka şkalasidan öqiladi."
+},
+"235fc0ef": {
+"en": "Put in the numbers: 250 ÷ 1000 = …",
+"ru": "Подставьте числа: 250 : 1000 = …",
+"uz": "Sonlarni qöying: 250 : 1000 = …"
+},
+"237fb367": {
+"en": "D) at the oil–water boundary",
+"ru": "D) на границе масла и воды",
+"uz": "D) moy va suv çegarasida"
+},
+"240457f9": {
+"en": "<b>How do we find the density of an irregular object?</b> — Measure the mass on a balance and the volume by displacement, then calculate ρ = m/V.",
+"ru": "<b>Как найти плотность тела неправильной формы?</b> — Массу измеряем на весах, объём — методом вытеснения, затем вычисляем ρ = m/V.",
+"uz": "<b>Notöğri şakldagi jismning ziçligini qanday topamiz?</b> — Massani tarozida, hajmni siqib çiqariş usulida ölçab, ρ = m/V ni hisoblaymiz."
+},
+"2429dbe5": {
+"en": "<b>b)</b> What is the volume of each match in cm³?",
+"ru": "<b>b)</b> Каков объём каждой спички в см³?",
+"uz": "<b>b)</b> Har bir çöpning hajmi neça cm³?"
+},
+"247199fe": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"aysberg\" href=\"#model3d\">▶ Try it in the 3D model: scene 6</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"aysberg\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 6</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"aysberg\" href=\"#model3d\">▶ 3D modelda sinab köring: 6-sahna</a>"
+},
+"248e1d90": {
+"en": "Textbook, p. 30, Check question 10",
+"ru": "Учебник, с. 30, контрольный вопрос 10",
+"uz": "Darslik, 30-bet, Nazorat 10"
+},
+"254e7f21": {
+"en": "Find the mass of the slide.",
+"ru": "Найдите массу стекла.",
+"uz": "Şişaning massasini toping."
+},
+"25752e29": {
+"en": "Allowed difference ±3%. Include the unit too.",
+"ru": "Допустимое отклонение ±3 %. Укажите и единицу измерения.",
+"uz": "Ruxsat etilgan farq ±3 %. Birlikni ham yozing."
+},
+"25d84daf": {
+"en": "<b>Did you know?</b>Learn the density of water by heart: <b>1000 kg/m³ = 1.0 g/cm³</b>. This number is needed in problems very often and works as a “measuring stick” for comparing other substances.",
+"ru": "<b>Знаете ли вы?</b>Запомните плотность воды: <b>1000 кг/м³ = 1,0 г/см³</b>. Это число очень часто нужно в задачах и служит «мерной линейкой» для сравнения других веществ.",
+"uz": "<b>Bilasizmi?</b>Suv ziçligini yod olib qöying: <b>1000 kg/m³ = 1,0 g/cm³</b>. Bu son masalalarda juda köp kerak böladi va boşqa moddalarni soliştiriş uçun «ölçov tayoqçasi» vazifasini bajaradi."
+},
+"25ecc06e": {
+"en": "Find the volume of one pin in mm³. — answer",
+"ru": "Найдите объём одной кнопки в мм³. — ответ",
+"uz": "Bitta mix hajmini mm³ da toping. — javob"
+},
+"262feff5": {
+"en": "What is the density of water in kg/m³ and in g/cm³?",
+"ru": "Какова плотность воды в кг/м³ и в г/см³?",
+"uz": "Suvning ziçligi kg/m³ va g/cm³ da qança?"
+},
+"267bbc81": {
+"en": "A) 460 kg",
+"ru": "A) 460 кг",
+"uz": "A) 460 kg"
+},
+"2778bbda": {
+"en": "water: 1000",
+"ru": "вода: 1000",
+"uz": "suv: 1000"
+},
+"27b85743": {
+"en": "<b>Floating and layering</b><b>Condition for floating</b> — the density of the object is less than the density of the liquid<br/><b>Immiscible liquids</b> — liquids that form a clear boundary between them (oil and water)<br/><b>Weight (gravitational force)</b> — the pull of gravity on an object because of its mass (in Chapter 3)",
+"ru": "<b>Плавание и расслоение</b><b>Условие плавания</b> — плотность тела меньше плотности жидкости<br/><b>Несмешивающиеся жидкости</b> — жидкости, образующие между собой чёткую границу (масло и вода)<br/><b>Сила тяжести</b> — сила притяжения, действующая на тело из-за его массы (в главе 3)",
+"uz": "<b>Suziş va qatlamlaniş</b><b>Suziş şarti</b> — jism ziçligi suyuqlik ziçligidan kiçik<br/><b>Aralaşmaydigan suyuqliklar</b> — orasida aniq çegara hosil qiladigan suyuqliklar (moy va suv)<br/><b>Oğirlik kuçi</b> — jismga uning massasi tufayli ta’sir etuvçi tortişiş kuçi (3-bobda)"
+},
+"2865aaaa": {
+"en": "Put in the numbers: 21 × 40 = …",
+"ru": "Подставьте числа: 21 × 40 = …",
+"uz": "Sonlarni qöying: 21 × 40 = …"
+},
+"28e792a7": {
+"en": "number and unit, e.g. 12.5 kg/m³",
+"ru": "число и единица, например: 12,5 кг/м³",
+"uz": "son va birlik, masalan: 12,5 kg/m³"
+},
+"2916cebf": {
+"en": "B) 922 kg",
+"ru": "B) 922 кг",
+"uz": "B) 922 kg"
+},
+"29e4960d": {
+"en": "more cargo — the ship sits lower",
+"ru": "чем больше груз, тем глубже осадка",
+"uz": "yuk ortsa, kema çuqurroq botadi"
+},
+"29e61b03": {
+"en": "Express the dimensions of the brick in metres (write the length). — answer",
+"ru": "Выразите размеры кирпича в метрах (запишите длину). — ответ",
+"uz": "Ğişt ölçamlarini metrda ifodalang (uzunligini yozing). — javob"
+},
+"2ac4831c": {
+"en": "the definition of density and calculations with \\(\\rho = m/V\\)",
+"ru": "определение плотности и расчёты по формуле \\(\\rho = m/V\\)",
+"uz": "ziçlik ta’rifi va \\(\\rho = m/V\\) formulasi bilan hisoblaş"
+},
+"2b344011": {
+"en": "<b>iii)</b> Find the density of the olive oil.",
+"ru": "<b>iii)</b> Найдите плотность оливкового масла.",
+"uz": "<b>iii)</b> Zaytun moyining ziçligini toping."
+},
+"2b541b55": {
+"en": "Converts between g/cm³ and kg/m³ (application)",
+"ru": "Переводит единицы г/см³ и кг/м³ (применение)",
+"uz": "g/cm³ va kg/m³ birliklarini ötkazadi (qöllaş)"
+},
+"2c7e131a": {
+"en": "<a class=\"secondary btn\" href=\"masalalar.html?mavzu=1.2\">Open in the all-tasks section →</a>",
+"ru": "<a class=\"secondary btn\" href=\"masalalar.html?mavzu=1.2\">Открыть в разделе всех заданий →</a>",
+"uz": "<a class=\"secondary btn\" href=\"masalalar.html?mavzu=1.2\">Barça topşiriqlar bölimida oçiş →</a>"
+},
+"2c8cfa5c": {
+"en": "kg/m³",
+"ru": "кг/м³",
+"uz": "kg/m³"
+},
+"2cecbbb2": {
+"en": "<b>How will an ice cube with a density of 0.92 g/cm³ behave in water?</b>",
+"ru": "<b>Как будет вести себя в воде кубик льда плотностью 0,92 г/см³?</b>",
+"uz": "<b>Ziçligi 0,92 g/cm³ bölgan muz kubi suvda qanday holatda böladi?</b>"
+},
+"2d51d80b": {
+"en": "Density of water",
+"ru": "Плотность воды",
+"uz": "Suv ziçligi"
+},
+"2d6e9467": {
+"en": "<b>Calculate and round.</b> Answer: <b>57.9 kg</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>57,9 кг</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>57,9 kg</b>"
+},
+"2d8a1df4": {
+"en": "Put in the numbers: 3.40 ÷ 35 ≈ 0.097 g = …",
+"ru": "Подставьте числа: 3,40 : 35 ≈ 0,097 г = …",
+"uz": "Sonlarni qöying: 3,40 : 35 ≈ 0,097 g = …"
+},
+"2dc09912": {
+"en": "d) — the level depends on the volume, and the volumes are equal.",
+"ru": "d) — уровень зависит от объёма, а объёмы равны.",
+"uz": "e) — sath hajmga boğliq, hajmlar teng."
+},
+"2e1d2354": {
+"en": "Find the mass of the ring in kg. — answer",
+"ru": "Найдите массу кольца в кг. — ответ",
+"uz": "Halqa massasini kg da toping. — javob"
+},
+"2e41b67c": {
+"en": "0625 · 1.4 Supplement 1",
+"ru": "0625 · 1.4 Supplement 1",
+"uz": "0625 · 1.4 Supplement 1"
+},
+"2e8a3ffb": {
+"en": "<span class=\"num\">10</span>Tasks (19)",
+"ru": "<span class=\"num\">10</span>Задания (19)",
+"uz": "<span class=\"num\">10</span>Topşiriqlar (19 ta)"
+},
+"2e99ce7c": {
+"en": "<b>Immiscible liquids</b> — liquids that form a clear boundary between them and settle in layers",
+"ru": "<b>Несмешивающиеся жидкости</b> — жидкости, которые образуют чёткую границу и располагаются слоями",
+"uz": "<b>Aralaşmaydigan suyuqliklar</b> — orasida aniq çegara hosil qilib, qatlamlanadigan suyuqliklar"
+},
+"2ee08fe5": {
+"en": "<span lang=\"en\">CAST. Universal Design for Learning Guidelines, version 3.0. — 2024.</span>",
+"ru": "<span lang=\"en\">CAST. Universal Design for Learning Guidelines, version 3.0. — 2024.</span>",
+"uz": "<span lang=\"en\">CAST. Universal Design for Learning Guidelines, version 3.0. — 2024.</span>"
+},
+"2f21521a": {
+"en": "<span class=\"rid\">F7-B01-M02-R1</span>Point 1. Density with a balance and a ruler",
+"ru": "<span class=\"rid\">F7-B01-M02-R1</span>Пункт 1. Плотность с помощью весов и линейки",
+"uz": "<span class=\"rid\">F7-B01-M02-R1</span>1-band. Tarozi va çizğiç bilan ziçlik"
+},
+"2f3577d1": {
+"en": "<b>Choose the law or formula.</b> m = ρV",
+"ru": "<b>Выберите закон или формулу.</b> m = ρV",
+"uz": "<b>Qonun yoki formulani tanlang.</b> m = ρV"
+},
+"2ff13686": {
+"en": "The measuring cylinder must suit the object: the object must fit inside and the water must cover it completely, but the scale division should be as small as possible. For a large object a <b>displacement (eureka) can</b> with a spout is used: the displaced water flows through the spout into a measuring cylinder. The volume of a floating object is found using a sinker (topic 1.1).",
+"ru": "Мензурка должна подходить к телу: тело должно в неё помещаться, а вода — полностью его покрывать, но цена деления должна быть как можно меньше. Для крупного тела используют <b>отливной сосуд</b> (сосуд с носиком): вытесненная вода стекает по носику в мензурку. Объём плавающего тела находят с помощью грузила (тема 1.1).",
+"uz": "Menzurka jismga mos bölişi kerak: jism unga siğsin va suv uni töliq yopsin, lekin bölim qiymati iloji boriça kiçik bölsin. Katta jism uçun <b>evrika idişi</b> (tökiş nayi bor idiş) işlatiladi: siqib çiqarilgan suv nay orqali menzurkaga oqib tuşadi. Suvda suzadigan jism hajmi çöktirgiç yordamida topiladi (1.1-mavzu)."
+},
+"30096eeb": {
+"en": "<b>Density</b><b>Mass</b> — the amount of matter in an object; SI unit — kilogram (kg)<br/><b>Density</b> — the mass per unit volume of a substance: \\(\\rho = m/V\\); SI unit — kg/m³<br/><b>Average density</b> — the mass of a whole object (for example, a ship: iron + air) divided by its total volume",
+"ru": "<b>Плотность</b><b>Масса</b> — количество вещества в теле; единица в СИ — килограмм (кг)<br/><b>Плотность</b> — масса единицы объёма вещества: \\(\\rho = m/V\\); единица в СИ — кг/м³<br/><b>Средняя плотность</b> — отношение массы всего тела (например, корабля: железо + воздух) к его общему объёму",
+"uz": "<b>Ziçlik</b><b>Massa</b> — jismdagi modda miqdori; SI dagi birligi — kilogramm (kg)<br/><b>Ziçlik</b> — moddaning hajm birligidagi massasi: \\(\\rho = m/V\\); SI dagi birligi — kg/m³<br/><b>Örtaça ziçlik</b> — butun jism (masalan, kema: temir + havo) massasining uning umumiy hajmiga nisbati"
+},
+"3038f73d": {
+"en": "Put in the numbers: 0.215 × 0.1025 × 0.065 ≈ 0.00143 m³ = …",
+"ru": "Подставьте числа: 0,215 × 0,1025 × 0,065 ≈ 0,00143 м³ = …",
+"uz": "Sonlarni qöying: 0,215 × 0,1025 × 0,065 ≈ 0,00143 m³ = …"
+},
+"305e2a0c": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"tosh\" href=\"#model3d\">▶ Try it in the 3D model: scene 3</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"tosh\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 3</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"tosh\" href=\"#model3d\">▶ 3D modelda sinab köring: 3-sahna</a>"
+},
+"307258e8": {
+"en": "glass · steel · silver · lead · gold",
+"ru": "стекло · сталь · серебро · свинец · золото",
+"uz": "şişa · pölat · kumuş · qörğoşin · oltin"
+},
+"30db013f": {
+"en": "B) To float on the oil, it would have to be less dense than the oil.",
+"ru": "B) Чтобы плавать на поверхности масла, он должен быть менее плотным, чем масло.",
+"uz": "B) Moy sirtida suzişi uçun moydan siyrak bölişi kerak edi."
+},
+"30efb622": {
+"en": "<b>Substitute the numbers with their units.</b> 4.2 × 0.23 × 0.23 ≈ 0.222 cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 4,2 × 0,23 × 0,23 ≈ 0,222 см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 4,2 × 0,23 × 0,23 ≈ 0,222 cm³"
+},
+"31635f17": {
+"en": "<b>Write down what is given.</b> m = 17.55 g; N = 40; ρ = 8.7 g/cm³",
+"ru": "<b>Запишите, что дано.</b> m = 17,55 г; N = 40; ρ = 8,7 г/см³",
+"uz": "<b>Berilganlarni yozing.</b> m = 17,55 g; N = 40; ρ = 8,7 g/cm³"
+},
+"3288c299": {
+"en": "number and unit, e.g. 12.5 m",
+"ru": "число и единица, например: 12,5 м",
+"uz": "son va birlik, masalan: 12,5 m"
+},
+"328bd6e3": {
+"en": "<b>b)</b> Calculate the volume of the brick.",
+"ru": "<b>b)</b> Вычислите объём кирпича.",
+"uz": "<b>b)</b> Ğişt hajmini hisoblang."
+},
+"32f07ea3": {
+"en": "<b>Write down what is given.</b> Δm = 457.23 − 456.43 = 0.80 g; V = 500 cm³",
+"ru": "<b>Запишите, что дано.</b> Δm = 457,23 − 456,43 = 0,80 г; V = 500 см³",
+"uz": "<b>Berilganlarni yozing.</b> Δm = 457,23 − 456,43 = 0,80 g; V = 500 cm³"
+},
+"3375fe14": {
+"en": "floats, mostly above water",
+"ru": "плавает, большая часть над водой",
+"uz": "suzadi, köp qismi suv ustida"
+},
+"33bf41d1": {
+"en": "From the bottom: glycerine (red, 1.26), olive oil (green, 0.90), turpentine (blue, 0.85), ethanol (clear, 0.79). The cylinder is 100 cm³ ↔ 10 cm, so the layers are ≈ 1.6; 2.9; 3.5; 2.5 cm thick.",
+"ru": "Снизу: глицерин (красный, 1,26), оливковое масло (зелёное, 0,90), скипидар (синий, 0,85), этанол (прозрачный, 0,79). Цилиндр 100 см³ ↔ 10 см, поэтому толщины слоёв ≈ 1,6; 2,9; 3,5; 2,5 см.",
+"uz": "Pastdan: glitserin (qizil, 1,26), zaytun moyi (yaşil, 0,90), turpentin (kök, 0,85), etanol (şaffof, 0,79). Silindr 100 cm³ ↔ 10 cm bölgani uçun qalinliklar ≈ 1,6; 2,9; 3,5; 2,5 cm."
+},
+"33f6a89b": {
+"en": "<b>b)</b> Find the radius of the wire.",
+"ru": "<b>b)</b> Найдите радиус проволоки.",
+"uz": "<b>b)</b> Simning radiusini toping."
+},
+"34118071": {
+"en": "Figure 6. An iceberg: ice is less dense than water, so it floats, but most of it is hidden under water.",
+"ru": "Рисунок 6. Айсберг: лёд менее плотный, чем вода, поэтому плавает, но большая его часть скрыта под водой.",
+"uz": "6-rasm. Aysberg: muz suvdan siyrak, şuning uçun suzadi, lekin uning katta qismi suv ostida yaşiringan."
+},
+"341666f1": {
+"en": "Find the total length of the wire. — answer",
+"ru": "Найдите общую длину проволоки. — ответ",
+"uz": "Simning umumiy uzunligini toping. — javob"
+},
+"34f18c8d": {
+"en": "Why is most of an iceberg under water?",
+"ru": "Почему большая часть айсберга находится под водой?",
+"uz": "Nega aysbergning katta qismi suv ostida böladi?"
+},
+"354b9574": {
+"en": "Which liquid will float on top? Use the table to justify your answer.",
+"ru": "Какая жидкость будет плавать сверху? Обоснуйте с помощью таблицы.",
+"uz": "Qaysi suyuqlik ustida suzadi? Jadvaldan foydalanib asoslang."
+},
+"35523b0f": {
+"en": "<b>Statement:</b> “In a density tower, the liquids settle in the order in which they were poured.”",
+"ru": "<b>Утверждение:</b> «В башне плотности жидкости располагаются в том порядке, в котором их наливали».",
+"uz": "<b>Fikr:</b> «Ziçlik minorasida suyuqliklar quyiş tartibiga qarab joylaşadi.»"
+},
+"35e40ff1": {
+"en": "C) The volume was divided by the mass — the wrong way round.",
+"ru": "C) Объём разделили на массу — наоборот.",
+"uz": "C) Hajm massaga bölingan — teskari."
+},
+"365d18b6": {
+"en": "ρ increases",
+"ru": "ρ растёт",
+"uz": "ρ ortadi"
+},
+"36a253ae": {
+"en": "What is the density of the matches? — answer",
+"ru": "Какова плотность спичек? — ответ",
+"uz": "Gugurt çöplarining ziçligi qança? — javob"
+},
+"383fe976": {
+"en": "Why is 1 g/cm³ = 1000 kg/m³? There are 1 000 000 cm³ in 1 m³. If each cm³ of water has a mass of 1 g, then 1 m³ of water has a mass of 1 000 000 g = <b>1000 kg</b>. So, to go from g/cm³ to kg/m³ we <b>multiply by 1000</b>, and the other way we divide by 1000. For example, aluminium: 2.7 g/cm³ = 2700 kg/m³.",
+"ru": "Почему 1 г/см³ = 1000 кг/м³? В 1 м³ содержится 1 000 000 см³. Если масса каждого см³ воды 1 г, то 1 м³ воды имеет массу 1 000 000 г = <b>1000 кг</b>. Значит, чтобы перейти от г/см³ к кг/м³, <b>умножаем на 1000</b>, а обратно — делим на 1000. Например, алюминий: 2,7 г/см³ = 2700 кг/м³.",
+"uz": "Nega 1 g/cm³ = 1000 kg/m³? 1 m³ da 1 000 000 cm³ bor. Har bir cm³ suvning massasi 1 g bölsa, 1 m³ suv 1 000 000 g = <b>1000 kg</b>. Demak, g/cm³ dan kg/m³ ga ötiş uçun <b>1000 ga köpaytiramiz</b>, teskarisiga — 1000 ga bölamiz. Masalan, alyuminiy: 2,7 g/cm³ = 2700 kg/m³."
+},
+"385d866d": {
+"en": "Put in the numbers: 20.00 ÷ 0.79 ≈ 25.3 cm³ = …",
+"ru": "Подставьте числа: 20,00 : 0,79 ≈ 25,3 см³ = …",
+"uz": "Sonlarni qöying: 20,00 : 0,79 ≈ 25,3 cm³ = …"
+},
+"387cc73c": {
+"en": "D) 450 g/cm³",
+"ru": "D) 450 г/см³",
+"uz": "D) 450 g/cm³"
+},
+"3888cc0b": {
+"en": "number and unit, e.g. 12.5 g",
+"ru": "число и единица, например: 12,5 г",
+"uz": "son va birlik, masalan: 12,5 g"
+},
+"389fabcb": {
+"en": "<b>Did you know?</b>In the oceans, cold and salty water is denser — it sinks and pushes warmer fresh water upwards. The huge currents formed this way are called <b>thermohaline circulation</b>: they carry heat around the whole planet. You will learn more about this in Grade 8, in the topic on convection.",
+"ru": "<b>Знаете ли вы?</b>В океанах холодная и солёная вода плотнее — она опускается вниз и вытесняет тёплую пресную воду наверх. Возникающие так огромные течения называют <b>термохалинной циркуляцией</b>: они переносят тепло по всей планете. Подробнее об этом вы узнаете в 8 классе в теме «Конвекция».",
+"uz": "<b>Bilasizmi?</b>Okeanlarda sovuq va şör suv ziçroq — u pastga tuşadi, iliq va çuçuk suvni yuqoriga siqib çiqaradi. Şunday hosil böladigan ulkan oqimlar <b>termoxalin aylaniş</b> deyiladi: ular butun sayyora böylab issiqlik taşiydi. Bu haqda 8-sinfda konveksiya mavzusida köproq bilib olasiz."
+},
+"38cf1c81": {
+"en": "<b>Where will a plastic ball (0.95 g/cm³) stop?</b>",
+"ru": "<b>Где остановится пластмассовый шарик (0,95 г/см³)?</b>",
+"uz": "<b>Plastmassa (0,95 g/cm³) şarça qayerda töxtaydi?</b>"
+},
+"3a139409": {
+"en": "Then the mass of the cylinder is added to the result. Zero the balance with the empty cylinder, or take the difference of two weighings: m = m₂ − m₁.",
+"ru": "Тогда к результату добавится и масса мензурки. Обнулите весы с пустой мензуркой или возьмите разность двух взвешиваний: m = m₂ − m₁.",
+"uz": "Bunda menzurka massasi ham qöşilib ketadi. Tarozini böş menzurka bilan «nol»ga keltiring yoki ikki tortiş ayirmasini oling: m = m₂ − m₁."
+},
+"3a4e69bf": {
+"en": "<b>Substitute the numbers with their units.</b> m₁ = 0.439 g; V = 0.439 ÷ 8.7 ≈ 0.0504 cm³ = 50.4 mm³",
+"ru": "<b>Подставьте числа с единицами.</b> m₁ = 0,439 г; V = 0,439 : 8,7 ≈ 0,0504 см³ = 50,4 мм³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> m₁ = 0,439 g; V = 0,439 : 8,7 ≈ 0,0504 cm³ = 50,4 mm³"
+},
+"3a8a57b8": {
+"en": "≈ 9/10 below the water",
+"ru": "≈ 9/10 под водой",
+"uz": "≈ 9/10 qismi suv ostida"
+},
+"3aaaed85": {
+"en": "ρ = 63.2 g ÷ 80 cm³ = 0.79 g/cm³",
+"ru": "ρ = 63,2 г : 80 см³ = 0,79 г/см³",
+"uz": "ρ = 63,2 g : 80 cm³ = 0,79 g/cm³"
+},
+"3ab95a7f": {
+"en": "Fraction = 0.60 ÷ 1.00 = 0.60, that is, 60 %.",
+"ru": "Доля = 0,60 : 1,00 = 0,60, то есть 60 %.",
+"uz": "Uluş = 0,60 : 1,00 = 0,60, ya’ni 60 %."
+},
+"3ad8a0a5": {
+"en": "<b>Substitute the numbers with their units.</b> 0.0971 ÷ 0.222 ≈ 0.44 g/cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 0,0971 : 0,222 ≈ 0,44 г/см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 0,0971 : 0,222 ≈ 0,44 g/cm³"
+},
+"3af7f7ca": {
+"en": "Put in the numbers: ≈ 0.85 g/cm³ = …",
+"ru": "Подставьте числа: ≈ 0,85 г/см³ = …",
+"uz": "Sonlarni qöying: ≈ 0,85 g/cm³ = …"
+},
+"3c313989": {
+"en": "How do we find the density of an irregularly shaped object?",
+"ru": "Как найти плотность тела неправильной формы?",
+"uz": "Notöğri şakldagi jismning ziçligini qanday topamiz?"
+},
+"3c99292f": {
+"en": "“Any object made of iron sinks in water.”",
+"ru": "«Любой предмет из железа тонет в воде».",
+"uz": "«Temirdan yasalgan har qanday buyum suvda çökadi.»"
+},
+"3d1f393d": {
+"en": "C) kg",
+"ru": "C) кг",
+"uz": "C) kg"
+},
+"3d948908": {
+"en": "Here \\(\\rho\\) is density, \\(m\\) is mass and \\(V\\) is volume. Density is written with the Greek letter \\(\\rho\\) (<b>rho</b>). The formula also gives mass and volume: \\(m = \\rho V\\), \\(V = m/\\rho\\).",
+"ru": "Здесь \\(\\rho\\) — плотность, \\(m\\) — масса, \\(V\\) — объём. Плотность обозначают греческой буквой \\(\\rho\\) (<b>ро</b>). Из формулы можно найти и массу, и объём: \\(m = \\rho V\\), \\(V = m/\\rho\\).",
+"uz": "Bu yerda \\(\\rho\\) — ziçlik, \\(m\\) — massa, \\(V\\) — hajm. Ziçlik yunonça \\(\\rho\\) (<b>ro</b>) harfi bilan belgilanadi. Formuladan massa va hajmni ham topiş mumkin: \\(m = \\rho V\\), \\(V = m/\\rho\\)."
+},
+"3db86126": {
+"en": "<b>Substitute the numbers with their units.</b> 20.00 ÷ 1.26 ≈ 15.9 cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 20,00 : 1,26 ≈ 15,9 см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 20,00 : 1,26 ≈ 15,9 cm³"
+},
+"3dcf0ad3": {
+"en": "Which substances float? How is the fraction under water related to density?",
+"ru": "Какие вещества плавают? Как доля погружённой части связана с плотностью?",
+"uz": "Qaysi moddalar suzadi? Suv ostidagi qism uluşi ziçlik bilan qanday boğlangan?"
+},
+"3e6a41e7": {
+"en": "If we drop a solid object into the tower, it sinks through the layers that are less dense than itself and stops on the first layer that is denser — it “hangs” at the boundary between two layers.",
+"ru": "Если бросить в башню твёрдое тело, оно пройдёт сквозь менее плотные слои и остановится на слое плотнее себя — то есть «зависнет» на границе двух слоёв.",
+"uz": "Qattiq jismni minoraga taşlasak, u özidan siyrak qatlamlardan ötib çökadi va özidan ziç qatlam ustida töxtaydi — ya’ni ikki qatlam çegarasida «osilib» qoladi."
+},
+"3ec3153e": {
+"en": "1 m³ of water",
+"ru": "1 м³ воды",
+"uz": "1 m³ suv"
+},
+"3ec994f0": {
+"en": "B) the average density of the ship (iron + air) is less than that of water",
+"ru": "B) средняя плотность корабля (железо + воздух) меньше плотности воды",
+"uz": "B) kemaning örtaça ziçligi (temir + havo) suvnikidan kiçik"
+},
+"3ed97837": {
+"en": "<b>What is the density of water in kg/m³ and g/cm³?</b> — 1000 kg/m³ = 1.0 g/cm³.",
+"ru": "<b>Какова плотность воды в кг/м³ и г/см³?</b> — 1000 кг/м³ = 1,0 г/см³.",
+"uz": "<b>Suvning ziçligi kg/m³ va g/cm³ da qança?</b> — 1000 kg/m³ = 1,0 g/cm³."
+},
+"3f0de41f": {
+"en": "A) saxaul wood (≈1100 kg/m³)",
+"ru": "A) древесина саксаула (≈1100 кг/м³)",
+"uz": "A) saksovul yoğoçi (≈1100 kg/m³)"
+},
+"3f276120": {
+"en": "B) floating on top of the oil",
+"ru": "B) на поверхности масла",
+"uz": "B) moy sirtida suzib"
+},
+"40d61ba9": {
+"en": "B) g/cm³",
+"ru": "B) г/см³",
+"uz": "B) g/cm³"
+},
+"40f3da44": {
+"en": "C) There is no liquid that dense: even mercury is 13.6 g/cm³.",
+"ru": "C) Такой плотной жидкости нет: даже у ртути 13,6 г/см³.",
+"uz": "C) Bunday ziç suyuqlik yöq: simob ham 13,6 g/cm³."
+},
+"411b8868": {
+"en": "25 % under water",
+"ru": "погружено 25 %",
+"uz": "25 % botgan"
+},
+"41219a10": {
+"en": "Floating and sinking",
+"ru": "Плавание и погружение",
+"uz": "Suziş va çökiş"
+},
+"415c6469": {
+"en": "<b>Substitute the numbers with their units.</b> 2.8 ÷ 0.00143 ≈ 1950 kg/m³",
+"ru": "<b>Подставьте числа с единицами.</b> 2,8 : 0,00143 ≈ 1950 кг/м³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 2,8 : 0,00143 ≈ 1950 kg/m³"
+},
+"4231af98": {
+"en": "“To find the mass of a liquid, it is enough to weigh the cylinder together with the liquid.”",
+"ru": "«Чтобы найти массу жидкости, достаточно взвесить мензурку вместе с жидкостью».",
+"uz": "«Suyuqlik massasini topiş uçun menzurkani suyuqlik bilan birga tortiş yetarli.»"
+},
+"42805353": {
+"en": "<b>Step 3. Substitute the numbers with units and calculate:</b> ρ = 190 g ÷ 240 cm³ ≈ 0.79 g/cm³.",
+"ru": "<b>Шаг 3. Подставьте числа с единицами и вычислите:</b> ρ = 190 г : 240 см³ ≈ 0,79 г/см³.",
+"uz": "<b>3-bosqiç. Sonlarni birliklari bilan qöying va hisoblang:</b> ρ = 190 g : 240 cm³ ≈ 0,79 g/cm³."
+},
+"42c08c6e": {
+"en": "Calculate the density of the brick. — answer",
+"ru": "Вычислите плотность кирпича. — ответ",
+"uz": "Ğişt ziçligini hisoblang. — javob"
+},
+"45041de7": {
+"en": "A density of 19 300 kg/m³ means gold or tungsten; the piece is silvery, so it is tungsten.",
+"ru": "Плотность 19 300 кг/м³ — золото или вольфрам; кусок серебристый, значит, это вольфрам.",
+"uz": "Ziçligi 19 300 kg/m³ — oltin yoki volfram; bölak kumuşrang, demak volfram."
+},
+"45399c54": {
+"en": "Density depends on the substance, not on size. A big and a small aluminium cube have the same density — 2.7 g/cm³.",
+"ru": "Плотность зависит от вещества, а не от размера. У большого и маленького алюминиевых кубиков плотность одинаковая — 2,7 г/см³.",
+"uz": "Ziçlik moddaga boğliq, ölçamga emas. Katta va kiçik alyuminiy kublarning ziçligi bir xil — 2,7 g/cm³."
+},
+"45685dcc": {
+"en": "Unit of density",
+"ru": "Единица плотности",
+"uz": "Ziçlik birligi"
+},
+"46d5d397": {
+"en": "Put in the numbers: 13 500 ÷ 1000 = …",
+"ru": "Подставьте числа: 13 500 : 1000 = …",
+"uz": "Sonlarni qöying: 13 500 : 1000 = …"
+},
+"46d6949c": {
+"en": "<b>Substitute the numbers with their units.</b> 20.00 ÷ 0.79 ≈ 25.3 cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 20,00 : 0,79 ≈ 25,3 см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 20,00 : 0,79 ≈ 25,3 cm³"
+},
+"4706254f": {
+"en": "Test: 2, 3, 5; task F7-B01-M02-T01",
+"ru": "Тест: 2, 3, 5; задание F7-B01-M02-T01",
+"uz": "Test: 2, 3, 5; topşiriq F7-B01-M02-T01"
+},
+"4753b88f": {
+"en": "ρ = m ÷ V (mass ÷ volume)",
+"ru": "ρ = m : V (масса : объём)",
+"uz": "ρ = m : V (massa : hajm)"
+},
+"476b7553": {
+"en": "Knows the definition of density and uses ρ = m/V to calculate density, mass or volume (application)",
+"ru": "Знает определение плотности и вычисляет по ρ = m/V плотность, массу или объём (применение)",
+"uz": "Ziçlik ta’rifini biladi va ρ = m/V bilan ziçlik, massa yoki hajmni hisoblaydi (qöllaş)"
+},
+"4784fa4e": {
+"en": "2) 80 ml of alcohol poured in",
+"ru": "2) налили 80 мл спирта",
+"uz": "2) 80 ml spirt quyildi"
+},
+"47a2e904": {
+"en": "First decide what is given and what you need to find: you need the radius r.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно радиус r.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — radius r."
+},
+"47dddcfd": {
+"en": "Weigh many pins (for example, 50) on a balance; lower them into the water in a measuring cylinder and find their volume by displacement; ρ = m/V (both values for all 50).",
+"ru": "Взвешиваем много кнопок (например, 50) на весах; опускаем их в воду в мензурке и находим объём методом вытеснения; ρ = m/V (оба значения — для 50 штук).",
+"uz": "Köp mixni (masalan, 50 ta) tarozida ölçaymiz; ularni menzurkadagi suvga botirib hajmini siqib çiqariş usulida topamiz; ρ = m/V (ikkalasi ham 50 ta uçun)."
+},
+"483b9bf6": {
+"en": "C) in the middle of the oil layer",
+"ru": "C) в середине слоя масла",
+"uz": "C) moy qatlamining örtasida"
+},
+"48aca83f": {
+"en": "number and unit, e.g. 12.5 g/cm³",
+"ru": "число и единица, например: 12,5 г/см³",
+"uz": "son va birlik, masalan: 12,5 g/cm³"
+},
+"4936fdb0": {
+"en": "State",
+"ru": "Состояние",
+"uz": "Holati"
+},
+"49b66386": {
+"en": "Calculate the density of the piece. — answer",
+"ru": "Вычислите плотность куска. — ответ",
+"uz": "Bölakning ziçligini hisoblang. — javob"
+},
+"4a46601a": {
+"en": "<b>What is density and what symbol is used for it?</b> — The mass of a unit volume of a substance; the Greek letter ρ (rho), ρ = m/V.",
+"ru": "<b>Что такое плотность и как она обозначается?</b> — Масса единицы объёма вещества; греческой буквой ρ (ро), ρ = m/V.",
+"uz": "<b>Ziçlik nima va u qanday belgilanadi?</b> — Moddaning hajm birligidagi massasi; yunonça ρ (ro) harfi bilan, ρ = m/V."
+},
+"4ac2d8bb": {
+"en": "What is the mass of one match in grams? — answer",
+"ru": "Какова масса одной спички в граммах? — ответ",
+"uz": "Bitta gugurt çöpining massasi neça gramm? — javob"
+},
+"4acc3ea4": {
+"en": "<b>Average density</b> — the mass of a whole object divided by its total volume (for example, a ship made of iron and air)",
+"ru": "<b>Средняя плотность</b> — отношение массы всего тела к его общему объёму (например, корабль из железа и воздуха)",
+"uz": "<b>Örtaça ziçlik</b> — butun jism massasining uning umumiy hajmiga nisbati (masalan, temir va havodan iborat kema)"
+},
+"4b0d8c5e": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.286 cm</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,286 см</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,286 cm</b>"
+},
+"4b3190d3": {
+"en": "First decide what is given and what you need to find: you need g/cm³.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно г/см³.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — g/cm³."
+},
+"4b3fc062": {
+"en": "ice ≈ 920 kg/m³",
+"ru": "лёд ≈ 920 кг/м³",
+"uz": "muz ≈ 920 kg/m³"
+},
+"4b8dd419": {
+"en": "Choose a substance and change the edge of the cube. Write down the balance reading \\(m\\) and the edge \\(a\\), and calculate \\(\\rho = m/a^3\\).",
+"ru": "Выберите вещество и измените ребро кубика. Запишите показание весов \\(m\\) и ребро \\(a\\) и вычислите \\(\\rho = m/a^3\\).",
+"uz": "Moddani tanlang va kub qirrasini özgartiring. Tarozi körsatişi \\(m\\) va qirra \\(a\\) ni yozib, \\(\\rho = m/a^3\\) ni hisoblang."
+},
+"4ba8f6aa": {
+"en": "<b>Choose the law or formula.</b> m₁ = m/N",
+"ru": "<b>Выберите закон или формулу.</b> m₁ = m/N",
+"uz": "<b>Qonun yoki formulani tanlang.</b> m₁ = m/N"
+},
+"4c0fe2c1": {
+"en": "In immiscible liquids, the denser one pushes the less dense one upwards. A solid sinks in a layer that is less dense than itself and floats on a layer that is denser.",
+"ru": "В несмешивающихся жидкостях более плотная вытесняет менее плотную вверх. Твёрдое тело тонет в слое меньшей плотности и плавает на слое большей плотности.",
+"uz": "Aralaşmaydigan suyuqliklarda ziçroği siyrakroğini yuqoriga siqib çiqaradi. Qattiq jism ziçligi özidan kiçik qatlamda çökadi va özidan katta qatlamda suzadi."
+},
+"4c545d10": {
+"en": "<b>If the edge of a cube is doubled, how does its density change?</b>",
+"ru": "<b>Если увеличить ребро куба в 2 раза, как изменится его плотность?</b>",
+"uz": "<b>Kubning qirrasini 2 marta kattalaştirsak, uning ziçligi qanday özgaradi?</b>"
+},
+"4d4bd1c9": {
+"en": "The average density of a hollow iron ship (iron + air) is less than that of water, so it floats.",
+"ru": "Средняя плотность полого железного корабля (железо + воздух) меньше плотности воды, поэтому он плавает.",
+"uz": "Içi böş temir kemaning örtaça ziçligi (temir + havo) suvnikidan kiçik, şuning uçun u suzadi."
+},
+"4d741d9c": {
+"en": "First decide what is given and what you need to find: you need the value in metres.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно значение в метрах.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — metrdagi qiymat."
+},
+"4da7330c": {
+"en": "<b>a)</b> Express the dimensions of the brick in metres (write down the length).",
+"ru": "<b>a)</b> Выразите размеры кирпича в метрах (запишите длину).",
+"uz": "<b>a)</b> Ğişt ölçamlarini metrda ifodalang (uzunligini yozing)."
+},
+"4dba2e38": {
+"en": "Item 1: density with a balance and a ruler",
+"ru": "Пункт 1: плотность с помощью весов и линейки",
+"uz": "1-band: Tarozi va çizğiç bilan ziçlik"
+},
+"4f26563d": {
+"en": "mass 1000 kg",
+"ru": "масса 1000 кг",
+"uz": "massasi 1000 kg"
+},
+"4f53acb8": {
+"en": "0625 · 1.4 Core 1",
+"ru": "0625 · 1.4 Core 1",
+"uz": "0625 · 1.4 Core 1"
+},
+"4f629879": {
+"en": "5. The density of aluminium is 2.7 g/cm³. How many kg/m³ is this? <span class=\"lvl\">application</span>",
+"ru": "5. Плотность алюминия 2,7 г/см³. Сколько это кг/м³? <span class=\"lvl\">применение</span>",
+"uz": "5. Alyuminiy ziçligi 2,7 g/cm³. Bu neça kg/m³? <span class=\"lvl\">qöllaş</span>"
+},
+"4fd6d6a7": {
+"en": "6. What is the mass of a block of ice with a volume of 2 m³? The density of ice is 920 kg/m³. <span class=\"lvl\">application</span>",
+"ru": "6. Какова масса куска льда объёмом 2 м³? Плотность льда 920 кг/м³. <span class=\"lvl\">применение</span>",
+"uz": "6. Hajmi 2 m³ bölgan muz bölagining massasi qança? Muz ziçligi 920 kg/m³. <span class=\"lvl\">qöllaş</span>"
+},
+"4fedbe47": {
+"en": "D) 1840 kg",
+"ru": "D) 1840 кг",
+"uz": "D) 1840 kg"
+},
+"502482f0": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.85 g/cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,85 г/см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,85 g/cm³</b>"
+},
+"50b00697": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"kub\" href=\"#model3d\">▶ Try it in the 3D model: scene 2</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"kub\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 2</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"kub\" href=\"#model3d\">▶ 3D modelda sinab köring: 2-sahna</a>"
+},
+"5153afde": {
+"en": "0625 · 1.4 Core 3",
+"ru": "0625 · 1.4 Core 3",
+"uz": "0625 · 1.4 Core 3"
+},
+"5253b171": {
+"en": "0625 · 1.4 Core 2",
+"ru": "0625 · 1.4 Core 2",
+"uz": "0625 · 1.4 Core 2"
+},
+"526a0278": {
+"en": "\\(\\rho_\\text{object} = \\rho_\\text{water}\\) — the object “hovers” inside the water.",
+"ru": "\\(\\rho_\\text{тела} = \\rho_\\text{воды}\\) — тело «зависает» внутри воды.",
+"uz": "\\(\\rho_\\text{jism} = \\rho_\\text{suv}\\) — jism suv içida «muallaq» turadi."
+},
+"52df1d7b": {
+"en": "C) 100 g/cm³",
+"ru": "C) 100 г/см³",
+"uz": "C) 100 g/cm³"
+},
+"5354ff16": {
+"en": "<b>Write down what is given.</b> m = 2.8 kg; V = 0.00143 m³",
+"ru": "<b>Запишите, что дано.</b> m = 2,8 кг; V = 0,00143 м³",
+"uz": "<b>Berilganlarni yozing.</b> m = 2,8 kg; V = 0,00143 m³"
+},
+"536b17d7": {
+"en": "<b>Write down what is given.</b> ρ = 8.73 g/cm³; V ≈ 215 cm³",
+"ru": "<b>Запишите, что дано.</b> ρ = 8,73 г/см³; V ≈ 215 см³",
+"uz": "<b>Berilganlarni yozing.</b> ρ = 8,73 g/cm³; V ≈ 215 cm³"
+},
+"53bbf3df": {
+"en": "3D model, scene 7 (density column); plan item 3",
+"ru": "3D-модель, сцена 7 (колонна плотностей); пункт плана 3",
+"uz": "3D model, 7-sahna (ziçlik minorasi); 3-reja bandi"
+},
+"53c42ded": {
+"en": "Put in the numbers: ρ = …",
+"ru": "Подставьте числа: ρ = …",
+"uz": "Sonlarni qöying: ρ = …"
+},
+"5417a1c8": {
+"en": "1) mass",
+"ru": "1) масса",
+"uz": "1) massa"
+},
+"55126877": {
+"en": "Source: textbook, p. 17; workbook — exercise 1.2 (pp. 9–12). The explanations are written in our own words.",
+"ru": "Источник: учебник, с. 17; рабочая тетрадь — упражнение 1.2 (с. 9–12). Объяснения написаны своими словами.",
+"uz": "Manba: darslik 17-bet; maşq kitobi — 1.2-maşq (9–12-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan."
+},
+"552e303e": {
+"en": "D) A bigger cube does not become less dense.",
+"ru": "D) Больший кубик не становится менее плотным.",
+"uz": "D) Kattaroq kub siyrakroq bölib qolmaydi."
+},
+"55494705": {
+"en": "<b>d)</b> Find the mass of the ring in kg.",
+"ru": "<b>d)</b> Найдите массу кольца в кг.",
+"uz": "<b>e)</b> Halqa massasini kg da toping."
+},
+"564cbd80": {
+"en": "A) 1000 is the density of water in kg/m³, not in g/cm³.",
+"ru": "A) 1000 — это плотность воды в кг/м³, а не в г/см³.",
+"uz": "A) 1000 — suv ziçligi kg/m³ da, g/cm³ da emas."
+},
+"57f25fcb": {
+"en": "1000 kg/m³ = 1 kg/dm³ = 1 g/cm³",
+"ru": "1000 кг/м³ = 1 кг/дм³ = 1 г/см³",
+"uz": "1000 kg/m³ = 1 kg/dm³ = 1 g/cm³"
+},
+"583ca429": {
+"en": "<b>Calculate and round.</b> Answer: <b>4.37 g</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>4,37 г</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>4,37 g</b>"
+},
+"58476f3a": {
+"en": "Two identical silvery cubes: one is aluminium, the other is iron. How can you tell which is which without damaging them?",
+"ru": "Два одинаковых серебристых кубика: один алюминиевый, другой железный. Как узнать, какой из них какой, не ломая их?",
+"uz": "Ikkita bir xil kumuşrang kub: biri alyuminiy, biri temir. Qaysi biri ekanini buzmasdan qanday bilasiz?"
+},
+"58cd0ac9": {
+"en": "gold",
+"ru": "золото",
+"uz": "oltin"
+},
+"58d37b38": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.0971 g</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,0971 г</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,0971 g</b>"
+},
+"5a2e6c26": {
+"en": "<b>What you need to find.</b> the density of the air",
+"ru": "<b>Что нужно найти.</b> плотность воздуха",
+"uz": "<b>Nimani topiş kerak.</b> havo ziçligi"
+},
+"5a4645b0": {
+"en": "B) 0.1 g/cm³",
+"ru": "B) 0,1 г/см³",
+"uz": "B) 0,1 g/cm³"
+},
+"5abbaf06": {
+"en": "Put in the numbers: 0.80 g ÷ 500 cm³ = …",
+"ru": "Подставьте числа: 0,80 г : 500 см³ = …",
+"uz": "Sonlarni qöying: 0,80 g : 500 cm³ = …"
+},
+"5acf6779": {
+"en": "mercury",
+"ru": "ртуть",
+"uz": "simob"
+},
+"5ae20ddb": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.215 m</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,215 м</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,215 m</b>"
+},
+"5b339b85": {
+"en": "at the very top",
+"ru": "в самом верху",
+"uz": "eng yuqorida"
+},
+"5b4fea31": {
+"en": "Textbook, p. 17",
+"ru": "Учебник, с. 17",
+"uz": "Darslik, 17-bet"
+},
+"5b6b7347": {
+"en": "<b>Try it</b>Drop a lump of modelling clay into water — it sinks. Now shape the same clay into a small boat. It floats! Put coins into the boat one by one and watch when it sinks.",
+"ru": "<b>Попробуйте сами</b>Бросьте кусок пластилина в воду — он утонет. Теперь слепите из этого же пластилина маленькую лодочку. Она плавает! Кладите в лодочку монеты и наблюдайте, когда она утонет.",
+"uz": "<b>Sinab köring</b>Bir bölak plastilinni suvga taşlang — u çökadi. Endi xuddi şu plastilindan kiçik qayiqça yasang. U suzadi! Qayiqçaga tangalar qöyib, u qaçon çökişini kuzating."
+},
+"5b87ea2c": {
+"en": "Substance",
+"ru": "Вещество",
+"uz": "Modda"
+},
+"5ba977ae": {
+"en": "<b>Check the units (SI).</b> 42 mm = 4.2 cm; 2.3 mm = 0.23 cm",
+"ru": "<b>Проверьте единицы (СИ).</b> 42 мм = 4,2 см; 2,3 мм = 0,23 см",
+"uz": "<b>Birliklarni tekşiring (SI).</b> 42 mm = 4,2 cm; 2,3 mm = 0,23 cm"
+},
+"5c01cc33": {
+"en": "A) Multiplied by 100 instead of 1000.",
+"ru": "A) Умножили на 100, а не на 1000.",
+"uz": "A) 1000 ga emas, 100 ga köpaytirilgan."
+},
+"5c7bae13": {
+"en": "Physics. Grade 7. Textbook / D. Sang, M. Follows, Sh. Tarpey, K. Suyarov. — Tashkent: Yosh avlod matbaa, 2023. pp. 17–21.",
+"ru": "Физика. 7 класс. Учебник / D. Sang, M. Follows, Sh. Tarpey, K. Suyarov. — Ташкент: Yosh avlod matbaa, 2023. С. 17–21.",
+"uz": "Fizika. 7-sinf. Darslik / D. Sang, M. Follows, Ş. Tarpey, K. Suyarov. — Toşkent: Yoş avlod matbaa, 2023. 17–21-betlar."
+},
+"5c8b1193": {
+"en": "<b>Density</b> is a property of a substance: it shows how “tightly packed” its mass is, that is, how much mass there is in a <b>unit of volume</b>. Density equals mass divided by volume:",
+"ru": "<b>Плотность</b> — свойство вещества: она показывает, насколько «плотно упакована» масса вещества, то есть сколько массы приходится на <b>единицу объёма</b>. Плотность равна отношению массы к объёму:",
+"uz": "<b>Ziçlik</b> — moddaning xossasi: u moddaning massasi qançalik «ziç joylaşganini», ya’ni <b>hajm birligida</b> qança massa borligini körsatadi. Ziçlik massaning hajmga nisbatiga teng:"
+},
+"5ca4a512": {
+"en": "Figure 7. A regularly shaped object: we measure the mass on a balance and the dimensions with a ruler, then calculate the volume.",
+"ru": "Рисунок 7. Тело правильной формы: массу измеряем на весах, размеры — линейкой, а объём вычисляем.",
+"uz": "7-rasm. Töğri şakldagi jism: massani tarozida, ölçamlarni çizğiçda ölçab, hajmni hisoblaymiz."
+},
+"5cb5c58a": {
+"en": "Whatever order they are poured in, they end up in layers by density.",
+"ru": "В каком порядке ни наливай, в конце жидкости расслоятся по плотности.",
+"uz": "Qanday tartibda quyilmasin, oxirida zichlik bo‘yicha qatlamlanadi."
+},
+"5e0a6643": {
+"en": "<b>Calculate and round.</b> Answer: <b>25.3 cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>25,3 см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>25,3 cm³</b>"
+},
+"5e59f244": {
+"en": "Find the average density of the Earth in kg/m³.",
+"ru": "Найдите среднюю плотность Земли в кг/м³.",
+"uz": "Yerning örtaça ziçligini kg/m³ da toping."
+},
+"5ef2844c": {
+"en": "Our eyes can deceive us: mass and volume",
+"ru": "Глаза могут обмануть: масса и объём",
+"uz": "Közlar aldaşi mumkin: massa va hajm"
+},
+"6077df3c": {
+"en": "<span lang=\"en\">Cambridge IGCSE Physics 0625 syllabus (for examination in 2029), 1.4 Density. — Cambridge International, 2026.</span>",
+"ru": "<span lang=\"en\">Cambridge IGCSE Physics 0625 syllabus (for examination in 2029), 1.4 Density. — Cambridge International, 2026.</span>",
+"uz": "<span lang=\"en\">Cambridge IGCSE Physics 0625 syllabus (for examination in 2029), 1.4 Density. — Cambridge International, 2026.</span>"
+},
+"607ddfea": {
+"en": "Test: 7, 10; quick quiz 3, 5",
+"ru": "Тест: 7, 10; блиц 3, 5",
+"uz": "Test: 7, 10; blits 3, 5"
+},
+"60df7b6c": {
+"en": "<b>Check the units (SI).</b> 0.80 g = 0.00080 kg; 500 cm³ = 0.000 500 m³",
+"ru": "<b>Проверьте единицы (СИ).</b> 0,80 г = 0,00080 кг; 500 см³ = 0,000 500 м³",
+"uz": "<b>Birliklarni tekşiring (SI).</b> 0,80 g = 0,00080 kg; 500 cm³ = 0,000 500 m³"
+},
+"61a915f3": {
+"en": "<b>Substitute the numbers with their units.</b> d = 12 ÷ 21 ≈ 0.571 cm; r ≈ 0.286 cm",
+"ru": "<b>Подставьте числа с единицами.</b> d = 12 : 21 ≈ 0,571 см; r ≈ 0,286 см",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> d = 12 : 21 ≈ 0,571 cm; r ≈ 0,286 cm"
+},
+"61d3eb40": {
+"en": "“2.7 g/cm³ = 2.7 kg/m³.”",
+"ru": "«2,7 г/см³ = 2,7 кг/м³».",
+"uz": "«2,7 g/cm³ = 2,7 kg/m³.»"
+},
+"6254a66f": {
+"en": "Eight scenes in textbook order: same volume — different mass, a cube (balance and ruler), a stone (displacement), a liquid (balance and measuring cylinder), float or sink, an iceberg, a density tower and an iron ship. Take readings from the balance, cylinder and ruler yourself, calculate the density and check your answer.",
+"ru": "Восемь сцен в порядке учебника: одинаковый объём — разная масса, кубик (весы и линейка), камень (метод вытеснения), жидкость (весы и мензурка), плавает или тонет, айсберг, башня плотности и железный корабль. Сами снимайте показания весов, мензурки и линейки, вычисляйте плотность и проверяйте ответ.",
+"uz": "Sakkiz sahna darslik ketma-ketligida: bir xil hajm — har xil massa, kub (tarozi va çizğiç), toş (siqib çiqariş usuli), suyuqlik (tarozi va menzurka), suzadimi yoki çökadimi, aysberg, ziçlik minorasi va temir kema. Tarozi, menzurka va çizğiçdan özingiz öqing, ziçlikni hisoblang va javobni tekşiring."
+},
+"6339c722": {
+"en": "ship made of the same iron: air inside",
+"ru": "корабль из того же железа: внутри воздух",
+"uz": "xuddi şu temirdan kema: içi havo"
+},
+"637568c7": {
+"en": "A) 270 kg/m³",
+"ru": "A) 270 кг/м³",
+"uz": "A) 270 kg/m³"
+},
+"63b24b7d": {
+"en": "D) Divided by 1000, but you should have multiplied.",
+"ru": "D) Разделили на 1000, а нужно было умножить.",
+"uz": "D) 1000 ga bölingan, aslida köpaytiriş kerak edi."
+},
+"63b51718": {
+"en": "<b>i)</b> Find the volume of the ethanol.",
+"ru": "<b>i)</b> Найдите объём этанола.",
+"uz": "<b>i)</b> Etanol hajmini toping."
+},
+"63e5fc85": {
+"en": "Figure 8. An irregularly shaped object: we find the mass on a balance and the volume in a measuring cylinder by displacement.",
+"ru": "Рисунок 8. Тело неправильной формы: массу находим на весах, объём — в мензурке методом вытеснения.",
+"uz": "8-rasm. Notöğri şakldagi jism: massani tarozida, hajmni menzurkada siqib çiqariş usulida topamiz."
+},
+"644c72a7": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.222 cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,222 см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,222 cm³</b>"
+},
+"66100503": {
+"en": "A brick being laid in a wall has a mass of 2.8 kg; its dimensions (Figure 1.9) are 215 mm × 102.5 mm × 65 mm.",
+"ru": "Масса кирпича, укладываемого в стену, 2,8 кг; размеры (рисунок 1.9) 215 мм × 102,5 мм × 65 мм.",
+"uz": "Devorga terilayotgan ğiştning massasi 2,8 kg; ölçamlari (1.9-rasm) 215 mm × 102,5 mm × 65 mm."
+},
+"6611aa50": {
+"en": "sank",
+"ru": "утонуло",
+"uz": "çökdi"
+},
+"665a6d93": {
+"en": "Figure 10. A density tower: immiscible liquids form layers by density; each object stops at the boundary between a less dense and a denser layer.",
+"ru": "Рисунок 10. Башня плотности: несмешивающиеся жидкости располагаются слоями по плотности; каждое тело останавливается на границе менее плотного и более плотного слоёв.",
+"uz": "10-rasm. Ziçlik minorasi: aralaşmaydigan suyuqliklar ziçligi böyiça qatlamlanadi; har bir jism özidan siyrak va ziçroq qatlamlar çegarasida töxtaydi."
+},
+"6673fb3d": {
+"en": "Find the radius of the wire. — answer",
+"ru": "Найдите радиус проволоки. — ответ",
+"uz": "Simning radiusini toping. — javob"
+},
+"6699860d": {
+"en": "<b>Substitute the numbers with their units.</b> ρ = 270 ÷ 14.0 ≈ 19.3 g/cm³ = 19 300 kg/m³",
+"ru": "<b>Подставьте числа с единицами.</b> ρ = 270 : 14,0 ≈ 19,3 г/см³ = 19 300 кг/м³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> ρ = 270 : 14,0 ≈ 19,3 g/cm³ = 19 300 kg/m³"
+},
+"669fa961": {
+"en": "liquids",
+"ru": "жидкости",
+"uz": "suyuqliklar"
+},
+"66acfba3": {
+"en": "Do you agree? Use the table to justify your answer.",
+"ru": "Вы согласны с этим? Обоснуйте с помощью таблицы.",
+"uz": "Bu fikrga qöşilasizmi? Jadval bilan asoslang."
+},
+"6766efb7": {
+"en": "Density, kg/m³",
+"ru": "Плотность, кг/м³",
+"uz": "Ziçlik, kg/m³"
+},
+"67b42e8d": {
+"en": "Choose different substances and watch where they stop in the tower.",
+"ru": "Выбирайте разные вещества и наблюдайте, где они останавливаются в башне.",
+"uz": "Turli moddalarni tanlab, ularning minorada qayerda töxtaşini kuzating."
+},
+"67ea5e8c": {
+"en": "g/cm³",
+"ru": "г/см³",
+"uz": "g/cm³"
+},
+"686fb7f4": {
+"en": "number and unit: … g/cm³",
+"ru": "число и единица: … г/см³",
+"uz": "son va birlik: … g/cm³"
+},
+"690a8c4f": {
+"en": "Put in the numbers: V ≈ 1.10 × 10²¹ m³; ρ ≈ 5500 kg/m³ = …",
+"ru": "Подставьте числа: V ≈ 1,10 × 10²¹ м³; ρ ≈ 5500 кг/м³ = …",
+"uz": "Sonlarni qöying: V ≈ 1,10 × 10²¹ m³; ρ ≈ 5500 kg/m³ = …"
+},
+"693576ca": {
+"en": "If a clear boundary forms between liquids, we say they <b>do not mix</b> (they are immiscible). That is why oil floats on water. But not all liquids behave like this: if we add water to juice, they mix — one liquid dissolves in the other.",
+"ru": "Если между жидкостями образуется чёткая граница (прозрачный слой), говорят, что они <b>не смешиваются</b>. Поэтому нефть и масло плавают на воде. Но так ведут себя не все жидкости: если добавить воду в сок, они перемешаются — одна жидкость растворяется в другой.",
+"uz": "Suyuqliklar orasida aniq çegara (tiniq qatlam) hosil bölsa, ular <b>aralaşmaydi</b>. Şuning uçun neft va moy suv ustida suzadi. Ammo hamma suyuqliklar ham şunday emas: şarbatga suv qöşsak, ular aralaşib ketadi — bir suyuqlik ikkinçisida eriydi."
+},
+"69527062": {
+"en": "1 dm³ = 1 l of water",
+"ru": "1 дм³ = 1 л воды",
+"uz": "1 dm³ = 1 l suv"
+},
+"6a5141c9": {
+"en": "<b>b)</b> Use the data in the table to explain why ice floats in water.",
+"ru": "<b>b)</b> По данным таблицы объясните, почему лёд плавает в воде.",
+"uz": "<b>b)</b> Jadval ma’lumotlari böyiça muz nega suvda suzişini tuşuntiring."
+},
+"6a5b727f": {
+"en": "We measure the length, width and height with a ruler and calculate the volume: \\(V = a \\cdot b \\cdot c\\) (for a cube \\(V = a^3\\)) — as in topic 1.1.",
+"ru": "Линейкой измеряем длину, ширину и высоту и вычисляем объём: \\(V = a \\cdot b \\cdot c\\) (для куба \\(V = a^3\\)) — как в теме 1.1.",
+"uz": "Çizğiç bilan uzunlik, en va balandlikni ölçab, hajmni hisoblaymiz: \\(V = a \\cdot b \\cdot c\\) (kub uçun \\(V = a^3\\)) — 1.1-mavzudagidek."
+},
+"6b2cdf9d": {
+"en": "A drawing pin is very small.",
+"ru": "Канцелярская кнопка очень маленькая.",
+"uz": "Kanselyariya bosma mixi juda kiçik."
+},
+"6b9dbc6a": {
+"en": "<b>Write down what is given.</b> m = 25.90 g; V = 28.80 cm³",
+"ru": "<b>Запишите, что дано.</b> m = 25,90 г; V = 28,80 см³",
+"uz": "<b>Berilganlarni yozing.</b> m = 25,90 g; V = 28,80 cm³"
+},
+"6c3e1b0a": {
+"en": "V₂ = 96 ml",
+"ru": "V₂ = 96 мл",
+"uz": "V₂ = 96 ml"
+},
+"6d108074": {
+"en": "number and unit: … kg/m³",
+"ru": "число и единица: … кг/м³",
+"uz": "son va birlik: … kg/m³"
+},
+"6dc96a45": {
+"en": "gases (0 °C, normal pressure)",
+"ru": "газы (0 °C, нормальное давление)",
+"uz": "gazlar (0 °C, normal bosim)"
+},
+"6e34c921": {
+"en": "How does the mass change when the edge changes? Does the density you calculated match the value on the right?",
+"ru": "Как меняется масса при изменении ребра? Совпадает ли вычисленная вами плотность со значением справа?",
+"uz": "Qirra özgarganda massa qanday özgaradi? Hisoblagan ziçligingiz öngdagi qiymat bilan mosmi?"
+},
+"6e3d2d75": {
+"en": "At the boundary of which layers does the object stop? Is its density between the densities of those two layers?",
+"ru": "На границе каких слоёв останавливается тело? Лежит ли его плотность между плотностями этих двух слоёв?",
+"uz": "Jism qaysi qatlamlar çegarasida töxtaydi? Uning ziçligi şu ikki qatlam ziçliklari orasidami?"
+},
+"6e94ad26": {
+"en": "Find the average density of the Earth in kg/m³. — answer",
+"ru": "Найдите среднюю плотность Земли в кг/м³. — ответ",
+"uz": "Yerning örtaça ziçligini kg/m³ da toping. — javob"
+},
+"6e978be2": {
+"en": "floats, mostly under water",
+"ru": "плавает, большая часть под водой",
+"uz": "suzadi, köp qismi suv ostida"
+},
+"6f454327": {
+"en": "<b>Substitute the numbers with their units.</b> 250 ÷ 1000 = 0.250 g/cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 250 : 1000 = 0,250 г/см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 250 : 1000 = 0,250 g/cm³"
+},
+"6f72835c": {
+"en": "cubic metre (m³)",
+"ru": "кубический метр (м³)",
+"uz": "kubik metr (m³)"
+},
+"6f731636": {
+"en": "You are a Socratic physics helper for a Grade 7 student. Topic: density (ρ = m/V, units, floating and sinking, measuring density). Rules: 1) Do not give the answer straight away: first ask me 2–3 guiding questions. 2) Write the unit next to every number (g, kg, cm³, m³, g/cm³, kg/m³). 3) Check my answer and help me find the mistake myself. 4) At the end, ask me 3 self-check questions on the topic. My question: [write your question here]",
+"ru": "Ты — сократический помощник по физике для ученика 7 класса. Тема: плотность (ρ = m/V, единицы, плавание и погружение, измерение плотности). Правила: 1) Не говори ответ сразу: сначала задай мне 2–3 наводящих вопроса. 2) Рядом с каждым числом пиши единицу (г, кг, см³, м³, г/см³, кг/м³). 3) Проверь мой ответ и помоги мне самому найти ошибку. 4) В конце задай 3 вопроса для самопроверки по теме. Мой вопрос: [напишите здесь свой вопрос]",
+"uz": "Sen 7-sinf öquvçisi uçun fizika böyiça sokratik yordamçisan. Mavzu: ziçlik (ρ = m/V, birliklar, suziş va çökiş, ziçlikni ölçaş). Qoidalar: 1) Javobni darhol aytma: avval menga 2–3 ta yönaltiruvçi savol ber. 2) Har bir son yonida birligini yoz (g, kg, cm³, m³, g/cm³, kg/m³). 3) Men yozgan javobni tekşir va xatoni özim topişimga yordam ber. 4) Oxirida mavzu böyiça 3 ta öz-özini tekşiriş savoli ber. Mening savolim: [savolingizni şu yerga yozing]"
+},
+"6f84819d": {
+"en": "We put the empty measuring cylinder on an electronic balance and <b>set the balance to zero</b> (tare it).",
+"ru": "Ставим пустую мензурку на электронные весы и <b>обнуляем весы</b> (тарируем).",
+"uz": "Böş menzurkani elektron taroziga qöyamiz va tarozini <b>«nol»ga keltiramiz</b> (tara)."
+},
+"6f931511": {
+"en": "<b>iv)</b> Find the density of the turpentine.",
+"ru": "<b>iv)</b> Найдите плотность скипидара.",
+"uz": "<b>iv)</b> Turpentin ziçligini toping."
+},
+"6fafe22d": {
+"en": "Metal is denser than water.",
+"ru": "Плотность металла больше плотности воды.",
+"uz": "Metall ziçligi suvnikidan katta."
+},
+"6fc9a5d0": {
+"en": "<b>Write down what is given.</b> 4.2 cm × 0.23 cm × 0.23 cm",
+"ru": "<b>Запишите, что дано.</b> 4,2 см × 0,23 см × 0,23 см",
+"uz": "<b>Berilganlarni yozing.</b> 4,2 cm × 0,23 cm × 0,23 cm"
+},
+"6ff27b20": {
+"en": "<b>Calculate and round.</b> Answer: <b>1.6 kg/m³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>1,6 кг/м³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>1,6 kg/m³</b>"
+},
+"703b8ce8": {
+"en": "B) This is also a unit of density and is handy in the laboratory, but it is not the SI unit.",
+"ru": "B) Это тоже единица плотности, и она удобна в лаборатории, но это не основная единица СИ.",
+"uz": "B) Bu ham ziçlik birligi va laboratoriyada qulay, lekin SI asosiy birligi emas."
+},
+"7069d9a4": {
+"en": "B) 2700 kg/m³",
+"ru": "B) 2700 кг/м³",
+"uz": "B) 2700 kg/m³"
+},
+"713d840f": {
+"en": "<b>Substitute the numbers with their units.</b> 0.80 g ÷ 500 cm³ = 0.0016 g/cm³ = 1.6 kg/m³",
+"ru": "<b>Подставьте числа с единицами.</b> 0,80 г : 500 см³ = 0,0016 г/см³ = 1,6 кг/м³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 0,80 g : 500 cm³ = 0,0016 g/cm³ = 1,6 kg/m³"
+},
+"718d109e": {
+"en": "<span lang=\"en\">Determine whether one liquid will float on another liquid based on density data given that the liquids do not mix</span>",
+"ru": "<span lang=\"en\">Determine whether one liquid will float on another liquid based on density data given that the liquids do not mix</span>",
+"uz": "<span lang=\"en\">Determine whether one liquid will float on another liquid based on density data given that the liquids do not mix</span>"
+},
+"718eaedc": {
+"en": "C) 0.125 g/cm³",
+"ru": "C) 0,125 г/см³",
+"uz": "C) 0,125 g/cm³"
+},
+"71b18852": {
+"en": "Density of a regularly shaped object",
+"ru": "Плотность тела правильной формы",
+"uz": "Töğri şakldagi jism ziçligi"
+},
+"71f5f777": {
+"en": "Both the mass and the volume increase 8 times; their ratio — the density — does not change.",
+"ru": "И масса, и объём увеличиваются в 8 раз; их отношение — плотность — не меняется.",
+"uz": "Massa ham, hajm ham 8 marta ortadi; nisbat — zichlik — o‘zgarmaydi."
+},
+"725da63c": {
+"en": "<a href=\"#masalalar\">Tasks (19)</a>",
+"ru": "<a href=\"#masalalar\">Задания (19)</a>",
+"uz": "<a href=\"#masalalar\">Topşiriqlar (19 ta)</a>"
+},
+"7440c76f": {
+"en": "<b>What you need to find.</b> the value in g/cm³",
+"ru": "<b>Что нужно найти.</b> значение в г/см³",
+"uz": "<b>Nimani topiş kerak.</b> g/cm³ dagi qiymat"
+},
+"746c7d0f": {
+"en": "D) 2 times smaller",
+"ru": "D) в 2 раза меньше",
+"uz": "D) 2 marta kiçik"
+},
+"749ab0d0": {
+"en": "Figure 4. Densities of some substances. Green — less dense than water (they float), red — denser than water (they sink), purple — gases.",
+"ru": "Рисунок 4. Плотность некоторых веществ. Зелёным — менее плотные, чем вода (плавают), красным — плотнее воды (тонут), фиолетовым — газы.",
+"uz": "4-rasm. Ayrim moddalar ziçligi. Yaşil — suvdan siyrak (suvda suzadi), qizil — suvdan ziç (çökadi), binafşa — gazlar."
+},
+"765ecea3": {
+"en": "Units of density",
+"ru": "Единицы плотности",
+"uz": "Ziçlik birliklari"
+},
+"76a2851e": {
+"en": "We calculate the density \\(\\rho = m/V\\) and identify the substance by comparing with the table.",
+"ru": "Вычисляем плотность \\(\\rho = m/V\\) и, сравнив с таблицей, определяем вещество.",
+"uz": "Ziçlikni hisoblaymiz: \\(\\rho = m/V\\) va jadval bilan soliştirib, moddani aniqlaymiz."
+},
+"76fb214f": {
+"en": "<b>Substitute the numbers with their units.</b> ≈ 0.85 g/cm³",
+"ru": "<b>Подставьте числа с единицами.</b> ≈ 0,85 г/см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> ≈ 0,85 g/cm³"
+},
+"77bd69e9": {
+"en": "D) m³/kg",
+"ru": "D) м³/кг",
+"uz": "D) m³/kg"
+},
+"780d438c": {
+"en": "<b>Write down what is given.</b> 19 300 kg/m³",
+"ru": "<b>Запишите, что дано.</b> 19 300 кг/м³",
+"uz": "<b>Berilganlarni yozing.</b> 19 300 kg/m³"
+},
+"78244d2d": {
+"en": "7. Which object sinks in water? <span class=\"lvl\">application</span>",
+"ru": "7. Какое тело утонет в воде? <span class=\"lvl\">применение</span>",
+"uz": "7. Qaysi jism suvda çökadi? <span class=\"lvl\">qöllaş</span>"
+},
+"7832a3a4": {
+"en": "Physics. Grade 7. Workbook / D. Sang, D. Hamilton. — Tashkent, 2023. pp. 9–12.",
+"ru": "Физика. 7 класс. Рабочая тетрадь / D. Sang, D. Hamilton. — Ташкент, 2023. С. 9–12.",
+"uz": "Fizika. 7-sinf. Maşq kitobi / D. Sang, D. Hamilton. — Toşkent, 2023. 9–12-betlar."
+},
+"789f91ba": {
+"en": "<b>Calculate and round.</b> Answer: <b>840 cm</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>840 см</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>840 cm</b>"
+},
+"78c591f3": {
+"en": "C) The kilogram is a unit of mass.",
+"ru": "C) Килограмм — единица массы.",
+"uz": "C) Kilogramm — massa birligi."
+},
+"78ff4d46": {
+"en": "Explains how to measure the density of a regular object, an irregular object and a liquid (application)",
+"ru": "Объясняет, как измерить плотность тела правильной и неправильной формы и жидкости (применение)",
+"uz": "Töğri va notöğri şakldagi jism hamda suyuqlik ziçligini ölçaş usulini tuşuntiradi (qöllaş)"
+},
+"79aa9d26": {
+"en": "First decide what is given and what you need to find: you need the volume.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно объём.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — hajm."
+},
+"7a2327fe": {
+"en": "C) ice (920 kg/m³)",
+"ru": "C) лёд (920 кг/м³)",
+"uz": "C) muz (920 kg/m³)"
+},
+"7acce05e": {
+"en": "1 cm³ = 1 ml of water",
+"ru": "1 см³ = 1 мл воды",
+"uz": "1 cm³ = 1 ml suv"
+},
+"7b6e00c4": {
+"en": "A) on the bottom of the container",
+"ru": "A) на дне сосуда",
+"uz": "A) idiş tubida"
+},
+"7b97b6d2": {
+"en": "<b>Write down what is given.</b> m = 30.00 g; V = 35.30 cm³",
+"ru": "<b>Запишите, что дано.</b> m = 30,00 г; V = 35,30 см³",
+"uz": "<b>Berilganlarni yozing.</b> m = 30,00 g; V = 35,30 cm³"
+},
+"7bd37f58": {
+"en": "That is why the measurement is repeated several times (or by several groups) and the <b>mean value</b> is taken. Example: three groups found the density of the same aluminium cube: 2.68; 2.72; 2.70 g/cm³. Mean: (2.68 + 2.72 + 2.70) ÷ 3 = 2.70 g/cm³. The results differ from the mean by at most 0.02: <b>ρ = 2.70 ± 0.02 g/cm³</b>.",
+"ru": "Поэтому измерение повторяют несколько раз (или его выполняют несколько групп) и берут <b>среднее значение</b>. Пример: три группы нашли плотность одного и того же алюминиевого кубика: 2,68; 2,72; 2,70 г/см³. Среднее: (2,68 + 2,72 + 2,70) : 3 = 2,70 г/см³. Результаты отличаются от среднего не больше чем на 0,02: <b>ρ = 2,70 ± 0,02 г/см³</b>.",
+"uz": "Şuning uçun ölçaş bir neça marta (yoki bir neçta guruh tomonidan) takrorlanadi va <b>örtaça qiymat</b> olinadi. Misol: uç guruh bir xil alyuminiy kubning ziçligini topdi: 2,68; 2,72; 2,70 g/cm³. Örtaça: (2,68 + 2,72 + 2,70) : 3 = 2,70 g/cm³. Natijalar örtaçadan köpi bilan 0,02 ga farq qiladi: <b>ρ = 2,70 ± 0,02 g/cm³</b>."
+},
+"7ca1ffcd": {
+"en": "Wood with a density of 0.60 g/cm³ floats in water. What percentage of its volume is under water?",
+"ru": "Дерево плотностью 0,60 г/см³ плавает в воде. Какой процент его объёма находится под водой?",
+"uz": "Ziçligi 0,60 g/cm³ bölgan yoğoç suvda suzadi. Uning hajmining neça foizi suv ostida böladi?"
+},
+"7d52a937": {
+"en": "Which cube raises the level the most?",
+"ru": "Какой кубик сильнее всего поднимет уровень?",
+"uz": "Qaysi kub sathni eng köp kötaradi?"
+},
+"7db8f96a": {
+"en": "2) volume: displacement method",
+"ru": "2) объём: метод вытеснения",
+"uz": "2) hajm: siqib çiqariş usuli"
+},
+"7ee3efcd": {
+"en": "A) To sink to the bottom, it would have to be denser than water.",
+"ru": "A) Чтобы утонуть до дна, он должен быть плотнее воды.",
+"uz": "A) Tubga çökişi uçun suvdan ziç bölişi kerak edi."
+},
+"7ee4e643": {
+"en": "Finding the density of a liquid",
+"ru": "Как найти плотность жидкости",
+"uz": "Suyuqlik ziçligini topiş"
+},
+"7f967848": {
+"en": "Some densities are given as a range: there are many kinds of wood, glass and steel, and their composition differs. Many kinds of wood are less dense than water and float in it. But mahogany and <b>saxaul</b>, which grows in the deserts of Central Asia, are denser than water — they sink!",
+"ru": "Плотность некоторых веществ дана интервалом: видов дерева, стекла и стали много, и состав у них разный. Многие породы дерева менее плотные, чем вода, и плавают в ней. Но красное дерево (махагони) и <b>саксаул</b>, растущий в пустынях Средней Азии, плотнее воды — они тонут!",
+"uz": "Ba’zi moddalar ziçligi oraliq bilan berilgan: yoğoç, şişa va pölatning turlari köp, tarkibi har xil. Köp yoğoç turlari suvdan siyrak va suvda suzadi. Ammo qizil daraxt (maxagoni) va Örta Osiyo çöllarida ösadigan <b>saksovul</b> yoğoçi suvdan ziç — u suvda çökadi!"
+},
+"7fb3a6b5": {
+"en": "Calculate the volume of the brick. — answer",
+"ru": "Вычислите объём кирпича. — ответ",
+"uz": "Ğişt hajmini hisoblang. — javob"
+},
+"7fb5bf5d": {
+"en": "<b>Substitute the numbers with their units.</b> 19 300 ÷ 1000 = 19.3 g/cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 19 300 : 1000 = 19,3 г/см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 19 300 : 1000 = 19,3 g/cm³"
+},
+"7fd5899c": {
+"en": "B) 8 times greater",
+"ru": "B) в 8 раз больше",
+"uz": "B) 8 marta katta"
+},
+"7fd8136d": {
+"en": "How can we predict whether an object will float in water?",
+"ru": "Как заранее предсказать, будет ли тело плавать в воде?",
+"uz": "Jism suvda suzişini qanday oldindan aytamiz?"
+},
+"812301a9": {
+"en": "The relationship you need: 1 g/cm³ = 1000 kg/m³.",
+"ru": "Нужная связь: 1 г/см³ = 1000 кг/м³.",
+"uz": "Kerakli boğlaniş: 1 g/cm³ = 1000 kg/m³."
+},
+"81cabb7c": {
+"en": "<b>a)</b> Find the total length of the wire.",
+"ru": "<b>a)</b> Найдите общую длину проволоки.",
+"uz": "<b>a)</b> Simning umumiy uzunligini toping."
+},
+"81f8f207": {
+"en": "<b>Substitute the numbers with their units.</b> 3500 ÷ 1000 = 3.50 g/cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 3500 : 1000 = 3,50 г/см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 3500 : 1000 = 3,50 g/cm³"
+},
+"8213c026": {
+"en": "3. What is the density of water in g/cm³? <span class=\"lvl\">knowledge</span>",
+"ru": "3. Сколько г/см³ составляет плотность воды? <span class=\"lvl\">знание</span>",
+"uz": "3. Suvning ziçligi neça g/cm³? <span class=\"lvl\">biliş</span>"
+},
+"822f3f85": {
+"en": "<b>Write down what is given.</b> 3500 kg/m³",
+"ru": "<b>Запишите, что дано.</b> 3500 кг/м³",
+"uz": "<b>Berilganlarni yozing.</b> 3500 kg/m³"
+},
+"828693d2": {
+"en": "A) the ship is made of a different, lighter iron",
+"ru": "A) корабль сделан из другого, лёгкого железа",
+"uz": "A) kema temiri boşqa, yengil temirdan yasalgan"
+},
+"82c140cb": {
+"en": "<b>Did you know?</b>In winter, lakes and rivers freeze from the top: ice is less dense than water, so it stays on top and shields the water below from the cold. That is why fish survive all winter.",
+"ru": "<b>Знаете ли вы?</b>Зимой озёра и реки замерзают сверху: лёд менее плотный, чем вода, поэтому остаётся наверху и защищает воду под собой от холода. Благодаря этому рыбы всю зиму остаются живыми.",
+"uz": "<b>Bilasizmi?</b>Qişda köl va daryolar ustdan muzlaydi: muz suvdan siyrak bölgani uçun yuqorida qoladi va pastdagi suvni sovuqdan tösib turadi. Şu tufayli baliqlar qiş böyi tirik qoladi."
+},
+"835cd0a6": {
+"en": "C) large objects always float",
+"ru": "C) большие тела всегда плавают",
+"uz": "C) katta jismlar har doim suzadi"
+},
+"83ca9710": {
+"en": "<b>Write down what is given.</b> m = 6.77 − 3.37 = 3.40 g; N = 35",
+"ru": "<b>Запишите, что дано.</b> m = 6,77 − 3,37 = 3,40 г; N = 35",
+"uz": "<b>Berilganlarni yozing.</b> m = 6,77 − 3,37 = 3,40 g; N = 35"
+},
+"84f971e2": {
+"en": "The question relies on a figure in the book (Figure 1.9, the brick's dimensions); the data you need have been added to the wording.",
+"ru": "Условие опирается на рисунок в книге (рисунок 1.9 (размеры кирпича)); нужные данные дописаны в условие.",
+"uz": "Şart kitobdagi rasmga tayanadi (1.9-rasm (ğişt ölçamlari)); kerakli ma’lumotlar şartga yozib qöyildi."
+},
+"84ff049d": {
+"en": "First decide what is given and what you need to find: you need the density ρ.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно плотность ρ.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — ziçlik ρ."
+},
+"8507f328": {
+"en": "We zero the balance and measure the mass of the object, \\(m\\).",
+"ru": "Обнулив весы, измеряем массу тела \\(m\\).",
+"uz": "Tarozini «nol»ga keltirib, jism massasi \\(m\\) ni ölçaymiz."
+},
+"8562f14e": {
+"en": "number and unit, e.g. 12.5 cm",
+"ru": "число и единица, например: 12,5 см",
+"uz": "son va birlik, masalan: 12,5 cm"
+},
+"857fc4c1": {
+"en": "Apparatus: balance, measuring cylinder (3–4 times larger than the object), water, thread. 1) Measure the mass on the balance. 2) Pour water into the cylinder and read V₀ (at the bottom of the meniscus). 3) Tie the object to the thread, lower it completely into the water and read V₁. 4) V = V₁ − V₀; ρ = m/V. Repeat the measurement 2–3 times and take the mean.",
+"ru": "Приборы: весы, мензурка (в 3–4 раза больше изделия), вода, нитка. 1) Измерьте массу на весах. 2) Налейте в мензурку воду и прочитайте V₀ (по нижнему краю мениска). 3) Привяжите изделие к нитке, полностью погрузите и прочитайте V₁. 4) V = V₁ − V₀; ρ = m/V. Повторите измерение 2–3 раза и возьмите среднее.",
+"uz": "Asboblar: tarozi, menzurka (buyumdan 3–4 marta katta), suv, ip. 1) Tarozida massani ölçang. 2) Menzurkaga suv quyib V₀ ni öqing (menisk pasti böyiça). 3) Buyumni ipga boğlab töliq botiring, V₁ ni öqing. 4) V = V₁ − V₀; ρ = m/V. Ölçaşni 2–3 marta takrorlab örtaçasini oling."
+},
+"8598153f": {
+"en": "Finding the density of a regularly shaped object",
+"ru": "Определение плотности тела правильной формы",
+"uz": "Töğri şakldagi jism ziçligini aniqlaş"
+},
+"85bbb891": {
+"en": "B) Cork is 4 times less dense than water — it floats.",
+"ru": "B) Пробка в 4 раза менее плотная, чем вода, — плавает.",
+"uz": "B) Pökak suvdan 4 marta siyrak — suzadi."
+},
+"85bc3c0a": {
+"en": "8. Two cubes are made of the same aluminium: the edge of the second is twice as long as that of the first. What is the density of the second cube? <span class=\"lvl\">analysis</span>",
+"ru": "8. Из одного и того же алюминия сделали два кубика: ребро второго в 2 раза длиннее, чем у первого. Какова плотность второго кубика? <span class=\"lvl\">анализ</span>",
+"uz": "8. Bir xil alyuminiydan ikki kub yasaldi: ikkinçisining qirrasi birinçisinikidan 2 marta uzun. Ikkinçi kubning ziçligi qanday? <span class=\"lvl\">tahlil</span>"
+},
+"863f8131": {
+"en": "<b>Check the units (SI).</b> 6400 km = 6.4 × 10⁶ m",
+"ru": "<b>Проверьте единицы (СИ).</b> 6400 км = 6,4 × 10⁶ м",
+"uz": "<b>Birliklarni tekşiring (SI).</b> 6400 km = 6,4 × 10⁶ m"
+},
+"86c4e457": {
+"en": "A huge iceberg floats in water, but a tiny nail sinks. Is it about size?",
+"ru": "Огромный айсберг плавает в воде, а крошечный гвоздь тонет. Дело в размере?",
+"uz": "Ulkan aysberg suvda suzadi, kiçkina mix esa çökadi. Gap ölçamdami?"
+},
+"8704f0f0": {
+"en": "10. Iron is 8 times denser than water. Why does an iron ship float? <span class=\"lvl\">analysis</span>",
+"ru": "10. Плотность железа в 8 раз больше плотности воды. Почему железный корабль плавает? <span class=\"lvl\">анализ</span>",
+"uz": "10. Temirning ziçligi suvnikidan 8 marta katta. Nega temir kema suzadi? <span class=\"lvl\">tahlil</span>"
+},
+"876657e2": {
+"en": "<b>Mass</b> is the amount of matter in an object; it is measured in kilograms (kg). In everyday life we say “lead is heavier than wood”. More precisely: a piece of lead is heavier than a piece of wood <b>of the same volume</b>. After all, a big log can be heavier than a small lead pellet! To compare substances we need a new quantity — <b>density</b>.",
+"ru": "<b>Масса</b> — количество вещества в теле, она измеряется в килограммах (кг). В быту мы говорим: «свинец тяжелее дерева». Точнее: свинцовый кусок <b>того же объёма</b> тяжелее деревянного. Ведь большое бревно может оказаться тяжелее маленькой свинцовой пули! Чтобы сравнивать вещества, нужна новая величина — <b>плотность</b>.",
+"uz": "<b>Massa</b> — jismdagi modda miqdori, u kilogrammda (kg) ölçanadi. Kundalik hayotda «qörğoşin yoğoçdan oğir» deymiz. Töğriroği: <b>bir xil hajmdagi</b> qörğoşin bölagi yoğoç bölagidan oğir. Katta yoğoç ğöla kiçik qörğoşin öqdan oğirroq bölişi mumkin-ku! Moddalarni soliştiriş uçun yangi kattalik kerak — <b>ziçlik</b>."
+},
+"87ededb0": {
+"en": "lump of iron — sinks",
+"ru": "кусок железа — тонет",
+"uz": "temir bölagi — çökadi"
+},
+"88b400ec": {
+"en": "To find the density of an object, we need the <b>mass</b> and the <b>volume</b> of a sample of it. We solve the problem step by step.",
+"ru": "Чтобы найти плотность тела, нужны <b>масса</b> и <b>объём</b> взятого от него образца. Решаем задачу по шагам.",
+"uz": "Jism ziçligini topiş uçun undan olingan namunaning <b>massasi</b> va <b>hajmi</b> kerak. Masalani bosqiçma-bosqiç yeçamiz."
+},
+"89716a7c": {
+"en": "<b>a4)</b> Express the density of diamond in g/cm³.",
+"ru": "<b>a4)</b> Выразите плотность алмаза в г/см³.",
+"uz": "<b>a4)</b> Olmos ziçligini g/cm³ da ifodalang."
+},
+"89ad9675": {
+"en": "Express the density of oil, 0.92 g/cm³, in kg/m³.",
+"ru": "Выразите плотность масла 0,92 г/см³ в кг/м³.",
+"uz": "Ziçligi 0,92 g/cm³ bölgan moyning ziçligini kg/m³ da ifodalang."
+},
+"89d41658": {
+"en": "Students write 1–2 sentences answering “What did I learn today?”. Workbook, Exercise 1.2: complete Table 1.1, tasks 4 and 5.",
+"ru": "Ученики пишут 1–2 предложения в ответ на вопрос «Что я сегодня узнал?». Рабочая тетрадь, упражнение 1.2: заполните таблицу 1.1, задания 4 и 5.",
+"uz": "Öquvçilar «Bugun nimani bilib oldim?» savoliga 1–2 gap yozadi. Maşq kitobi 1.2-maşq: 1.1-jadvalni töldiring, 4- va 5-topşiriqlar."
+},
+"8a6bb370": {
+"en": "<b>Check the answer.</b> The brick is about twice as dense as water — that makes sense.",
+"ru": "<b>Проверьте ответ.</b> Кирпич примерно в 2 раза плотнее воды — это разумно.",
+"uz": "<b>Javobni tekşiring.</b> Ğişt suvdan taxminan 2 marta ziç — mantiqiy."
+},
+"8b4f7308": {
+"en": "number and unit, e.g. 12.5 kg",
+"ru": "число и единица, например: 12,5 кг",
+"uz": "son va birlik, masalan: 12,5 kg"
+},
+"8ba81c97": {
+"en": "Find the volume of the ethanol. — answer",
+"ru": "Найдите объём этанола. — ответ",
+"uz": "Etanol hajmini toping. — javob"
+},
+"8c10b9dd": {
+"en": "To find the density of a rectangular object such as a cube or block, two instruments are enough — a <b>balance</b> and a <b>ruler</b>:",
+"ru": "Чтобы найти плотность прямоугольного тела, например кубика или бруска, достаточно двух приборов — <b>весов</b> и <b>линейки</b>:",
+"uz": "Kub yoki brusok kabi töğri burçakli jismning ziçligini topiş uçun ikki asbob yetarli — <b>tarozi</b> va <b>çizğiç</b>:"
+},
+"8c5321c2": {
+"en": "<b>Choose the law or formula.</b> ρ = m/V; V = 4πr³/3",
+"ru": "<b>Выберите закон или формулу.</b> ρ = m/V; V = 4πr³/3",
+"uz": "<b>Qonun yoki formulani tanlang.</b> ρ = m/V; V = 4πr³/3"
+},
+"8c6bd93b": {
+"en": "A cube with an edge of 2.0 cm has a mass of 21.6 g. What is its density?",
+"ru": "Масса кубика с ребром 2,0 см равна 21,6 г. Какова его плотность?",
+"uz": "Qirrasi 2,0 cm bölgan kubning massasi 21,6 g. Uning ziçligi qança?"
+},
+"8d82bcf8": {
+"en": "<b>Check the answer.</b> The book says “express in kg/m³”, but the unit of mass must be kg.",
+"ru": "<b>Проверьте ответ.</b> В книге сказано «выразите в кг/м³» — но единицей массы должен быть кг.",
+"uz": "<b>Javobni tekşiring.</b> Kitobda «kg/m³ da ifodalang» deyilgan — massa birligi kg bölişi kerak."
+},
+"8ddf9cb0": {
+"en": "<b>a)</b> What is the mass of one match in grams?",
+"ru": "<b>a)</b> Какова масса одной спички в граммах?",
+"uz": "<b>a)</b> Bitta gugurt çöpining massasi neça gramm?"
+},
+"8ff5915c": {
+"en": "<b>Check the units (SI).</b> 1 cm³ = 1000 mm³",
+"ru": "<b>Проверьте единицы (СИ).</b> 1 см³ = 1000 мм³",
+"uz": "<b>Birliklarni tekşiring (SI).</b> 1 cm³ = 1000 mm³"
+},
+"90f9d353": {
+"en": "Textbook, p. 18, Worked example 1.1",
+"ru": "Учебник, с. 18, пример решения задачи 1.1",
+"uz": "Darslik, 18-bet, 1.1-masala yeçiş namunasi"
+},
+"911dc544": {
+"en": "<b>What you need to find.</b> the volume",
+"ru": "<b>Что нужно найти.</b> объём",
+"uz": "<b>Nimani topiş kerak.</b> hajm"
+},
+"91cf07e8": {
+"en": "The density of ice (920 kg/m³) is slightly less than that of water — so icebergs do not sink but float on the surface of seas and oceans. However, only <b>one tenth</b> of an iceberg can be seen above the water; the other nine tenths are hidden below. For ships, this invisible part is the most dangerous.",
+"ru": "Плотность льда (920 кг/м³) немного меньше плотности воды — поэтому айсберги не тонут, а плавают на поверхности морей и океанов. Но над водой видна лишь <b>десятая часть</b> айсберга, остальные девять частей скрыты под водой. Для кораблей опаснее всего именно эта невидимая часть.",
+"uz": "Muzning ziçligi (920 kg/m³) suvnikidan biroz kiçik — şuning uçun aysberglar dengiz tubiga çökmay, sirtda suzib yuradi. Ammo ularning faqat <b>öndan bir qismi</b> suv ustida körinadi, qolgan töqqiz qismi suv ostida yaşiringan. Kemalar uçun eng xavflisi aynan şu körinmas qism."
+},
+"92654088": {
+"en": "<b>How can we predict whether an object floats in water?</b> — Compare its density with that of water: smaller — it floats, larger — it sinks.",
+"ru": "<b>Как заранее сказать, будет ли тело плавать в воде?</b> — Сравниваем его плотность с плотностью воды: меньше — плавает, больше — тонет.",
+"uz": "<b>Jism suvda suzişini qanday oldindan aytamiz?</b> — Ziçligini suvnikiga soliştiramiz: kiçik bölsa — suzadi, katta bölsa — çökadi."
+},
+"927000e6": {
+"en": "cubic centimetre (cm³)",
+"ru": "кубический сантиметр (см³)",
+"uz": "kubik santimetr (cm³)"
+},
+"9297d1af": {
+"en": "average density < 1000 kg/m³ — floats",
+"ru": "средняя плотность < 1000 кг/м³ — плавает",
+"uz": "örtaça ziçlik < 1000 kg/m³ — suzadi"
+},
+"933a256f": {
+"en": "it doubles",
+"ru": "увеличится в 2 раза",
+"uz": "2 marta ortadi"
+},
+"939649b6": {
+"en": "V = m ÷ ρ (mass ÷ density)",
+"ru": "V = m : ρ (масса : плотность)",
+"uz": "V = m : ρ (massa : ziçlik)"
+},
+"93b05935": {
+"en": "1.26 g/cm³",
+"ru": "1,26 г/см³",
+"uz": "1,26 g/cm³"
+},
+"93b14e6b": {
+"en": "hydrogen · helium · air · carbon dioxide",
+"ru": "водород · гелий · воздух · углекислый газ",
+"uz": "vodorod · geliy · havo · karbonat angidrid"
+},
+"93c14389": {
+"en": "Figure 5. Objects less dense than water float; the fraction under water equals the ratio of the densities. Iron sinks.",
+"ru": "Рисунок 5. Тела менее плотные, чем вода, плавают; доля их погружённой части равна отношению плотностей. Железо тонет.",
+"uz": "5-rasm. Suvdan siyrak jismlar suzadi; ularning qança qismi botişi ziçliklar nisbatiga teng. Temir çökadi."
+},
+"94b1e2c2": {
+"en": "m = ρ × V (density × volume)",
+"ru": "m = ρ · V (плотность × объём)",
+"uz": "m = ρ · V (ziçlik × hajm)"
+},
+"94efd95e": {
+"en": "at the very bottom",
+"ru": "в самом низу",
+"uz": "eng pastda"
+},
+"95b546bf": {
+"en": "Cover the quantity you need:",
+"ru": "Закройте искомую величину:",
+"uz": "Qidirilgan kattalikni yoping:"
+},
+"974c3cfb": {
+"en": "1.0 kg/dm³",
+"ru": "1,0 кг/дм³",
+"uz": "1,0 kg/dm³"
+},
+"974de332": {
+"en": "First decide what is given and what you need to find: you need the mass of one match.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно массу одной спички.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — bitta çöp massasi."
+},
+"97824a38": {
+"en": "<b>Calculate and round.</b> Answer: <b>15.9 cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>15,9 см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>15,9 cm³</b>"
+},
+"97f6d229": {
+"en": "pine",
+"ru": "сосна",
+"uz": "qarağay"
+},
+"983af17b": {
+"en": "<span class=\"rid\">F7-B01-M02-R3</span>Point 3. The density tower",
+"ru": "<span class=\"rid\">F7-B01-M02-R3</span>Пункт 3. Башня плотности",
+"uz": "<span class=\"rid\">F7-B01-M02-R3</span>3-band. Ziçlik minorasi"
+},
+"98a1d8ef": {
+"en": "= 72.9 g ÷ 27.0 cm³",
+"ru": "= 72,9 г : 27,0 см³",
+"uz": "= 72,9 g : 27,0 cm³"
+},
+"9928d60e": {
+"en": "Correct answer: <b>D</b>. m = ρV = 920 kg/m³ × 2 m³ = 1840 kg.",
+"ru": "Правильный ответ: <b>D</b>. m = ρV = 920 кг/м³ × 2 м³ = 1840 кг.",
+"uz": "Töğri javob: <b>D</b>. m = ρV = 920 kg/m³ × 2 m³ = 1840 kg."
+},
+"99a9e701": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.437 g/cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,437 г/см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,437 g/cm³</b>"
+},
+"9a5bf4cd": {
+"en": "Find the volume of the straightened wire (a cylinder). — answer",
+"ru": "Найдите объём выпрямленной проволоки (цилиндра). — ответ",
+"uz": "Töğrilangan sim (silindr) hajmini toping. — javob"
+},
+"9b3981f7": {
+"en": "<b>Why is most of an iceberg under water?</b> — Ice is only slightly less dense than water (920 and ≈1000 kg/m³): the submerged fraction is ≈ 0.9.",
+"ru": "<b>Почему бо́льшая часть айсберга находится под водой?</b> — Лёд чуть менее плотный, чем вода (920 и ≈1000 кг/м³): погружённая доля ≈ 0,9.",
+"uz": "<b>Nega aysbergning katta qismi suv ostida böladi?</b> — Muz suvdan biroz siyrak (920 va ≈1000 kg/m³): botgan uluş ≈ 0,9."
+},
+"9b50a906": {
+"en": "If the density of an object is less than that of water, it floats; the fraction under water is roughly \\(\\rho_\\text{object}/\\rho_\\text{water}\\). If the density is greater, it sinks.",
+"ru": "Если плотность тела меньше плотности воды, оно плавает; доля погружённой части плавающего тела примерно равна \\(\\rho_\\text{тела}/\\rho_\\text{воды}\\). Если плотность больше — тело тонет.",
+"uz": "Jism ziçligi suvnikidan kiçik bölsa, suzadi; suzayotgan jismning suv ostidagi uluşi taxminan \\(\\rho_\\text{jism}/\\rho_\\text{suv}\\) ga teng. Ziçligi katta bölsa — çökadi."
+},
+"9b5230b7": {
+"en": "Do the densities match the textbook table (water 1000, ice 920, iron 7900 kg/m³)?",
+"ru": "Совпадают ли плотности с таблицей учебника (вода 1000, лёд 920, железо 7900 кг/м³)?",
+"uz": "Ziçliklar darslik jadvali bilan mosmi (suv 1000, muz 920, temir 7900 kg/m³)?"
+},
+"9bc7a3f7": {
+"en": "sea water",
+"ru": "морская вода",
+"uz": "dengiz suvi"
+},
+"9d463fc5": {
+"en": "C) Multiplied by 10 — the factor is 1000.",
+"ru": "C) Умножили на 10 — а множитель равен 1000.",
+"uz": "C) 10 ga köpaytirilgan — köpaytuvçi 1000."
+},
+"9d528efc": {
+"en": "glycerol",
+"ru": "глицерин",
+"uz": "glitserin"
+},
+"9db73aa2": {
+"en": "<span lang=\"en\">Describe how to determine the density of a liquid, of a regularly shaped solid and of an irregularly shaped solid which sinks in a liquid (volume by displacement), including appropriate calculations</span>",
+"ru": "<span lang=\"en\">Describe how to determine the density of a liquid, of a regularly shaped solid and of an irregularly shaped solid which sinks in a liquid (volume by displacement), including appropriate calculations</span>",
+"uz": "<span lang=\"en\">Describe how to determine the density of a liquid, of a regularly shaped solid and of an irregularly shaped solid which sinks in a liquid (volume by displacement), including appropriate calculations</span>"
+},
+"9ddf2b4e": {
+"en": "Workbook: exercise 1.2 (pp. 9–12)",
+"ru": "Рабочая тетрадь: упражнение 1.2 (с. 9–12)",
+"uz": "Maşq kitobi: 1.2-maşq (9–12-betlar)"
+},
+"9def811f": {
+"en": "<b>How dense are you?</b> The average density of the human body is very close to that of water (about 1000–1060 kg/m³). That is why we float easily after a deep breath in, and slowly begin to sink after breathing out. You can estimate your own density in two ways: “dry” — measure your mass on scales and estimate your volume from your body measurements; “wet” — lie completely under water in a bath and find your volume from how much the water level rises.",
+"ru": "<b>Насколько вы плотные?</b> Средняя плотность тела человека очень близка к плотности воды (примерно 1000–1060 кг/м³). Поэтому, сделав глубокий вдох, мы легко держимся на воде, а выдохнув — начинаем медленно погружаться. Свою плотность можно оценить двумя способами: «сухим» — измерить массу на весах, а объём оценить по размерам тела; «мокрым» — полностью погрузиться в ванну и найти объём по подъёму уровня воды.",
+"uz": "<b>Siz qançalik ziçsiz?</b> Odam tanasining örtaça ziçligi suvnikiga juda yaqin (taxminan 1000–1060 kg/m³). Şuning uçun nafasni töliq olsak, suvda yengil suzamiz, nafas çiqarsak — sekin çöka boşlaymiz. Öz ziçligingizni ikki usulda baholaş mumkin: «quruq» — massani tarozida ölçab, hajmni tana ölçamlaridan taxmin qiliş; «nam» — vannaga töliq botib, suv sathi kötarilişidan hajmni topiş."
+},
+"9e269bf5": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"kema\" href=\"#model3d\">▶ Try it in the 3D model: scene 8</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"kema\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 8</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"kema\" href=\"#model3d\">▶ 3D modelda sinab köring: 8-sahna</a>"
+},
+"9e3ad38b": {
+"en": "A hollow ship has a very large volume but a relatively small mass, so its average density is less than that of water and it floats. When cargo is loaded, the mass increases and the ship sits lower in the water. If water gets in through a hole, it takes the place of the air, the average density becomes greater than that of water, and the ship sinks.",
+"ru": "Объём пустого внутри корабля очень большой, а масса сравнительно мала, поэтому средняя плотность меньше плотности воды, и корабль плавает. Если загрузить груз, масса растёт — корабль погружается глубже. Если через пробоину внутрь попадает вода, она занимает место воздуха, средняя плотность становится больше плотности воды, и корабль тонет.",
+"uz": "Içi böş kemaning hajmi juda katta, massasi esa nisbatan kiçik, şuning uçun örtaça ziçlik suvnikidan kiçik va kema suzadi. Yuk ortilsa, massa ortadi — kema çuqurroq botadi. Agar teşikdan suv kirsa, havo örnini suv egallaydi, örtaça ziçlik suvnikidan oşadi va kema çökadi."
+},
+"9e3bbd78": {
+"en": "Same volume, different mass: the substances have different densities",
+"ru": "Объём одинаковый, масса разная: плотности веществ разные",
+"uz": "Hajm bir xil, massa har xil: moddalarning ziçligi har xil"
+},
+"9e6b9e1c": {
+"en": "In SI, mass is measured in kilograms and volume in cubic metres, so the unit of density is the <b>kilogram per cubic metre (kg/m³)</b>. In the laboratory, with small objects, other units are convenient:",
+"ru": "В СИ масса измеряется в килограммах, объём — в кубических метрах, поэтому единица плотности — <b>килограмм на кубический метр (кг/м³)</b>. В лаборатории при работе с небольшими телами удобны другие единицы:",
+"uz": "SI da massa kilogrammda, hajm kubik metrda ölçanadi, şuning uçun ziçlik birligi — <b>kilogramm bölingan kubik metr (kg/m³)</b>. Laboratoriyada kiçik jismlar bilan işlaganda boşqa birliklar qulay:"
+},
+"9e6e2bf6": {
+"en": "number and unit, e.g. 12.5 m³",
+"ru": "число и единица, например: 12,5 м³",
+"uz": "son va birlik, masalan: 12,5 m³"
+},
+"9e74918a": {
+"en": "Put in the numbers: 215 ÷ 1000 = …",
+"ru": "Подставьте числа: 215 : 1000 = …",
+"uz": "Sonlarni qöying: 215 : 1000 = …"
+},
+"9e9fad3e": {
+"en": "Describe how to find the density of the object: a list of apparatus, how to use it and how to process the results.",
+"ru": "Опишите, как найти плотность изделия: список приборов, как ими пользоваться, как обработать результаты.",
+"uz": "Buyum ziçligini qanday topişni yozing: asboblar röyxati, ulardan foydalaniş, natijalarni qayta işlaş."
+},
+"9eb828f2": {
+"en": "Section “Measurement uncertainty”",
+"ru": "Раздел «Погрешность измерения»",
+"uz": "«Ölçaş noaniqligi» bölimi"
+},
+"9f4b8bf2": {
+"en": "<b>d)</b> Calculate the density of the brick.",
+"ru": "<b>d)</b> Вычислите плотность кирпича.",
+"uz": "<b>d)</b> Ğişt ziçligini hisoblang."
+},
+"9f6664cd": {
+"en": "D) This is the unit of the inverse ratio.",
+"ru": "D) Это единица обратного отношения.",
+"uz": "D) Bu teskari nisbat birligi."
+},
+"9f7dcd7a": {
+"en": "<b>Write down what is given.</b> m = 190.0 g; V = 240 cm³",
+"ru": "<b>Запишите, что дано.</b> m = 190,0 г; V = 240 см³",
+"uz": "<b>Berilganlarni yozing.</b> m = 190,0 g; V = 240 cm³"
+},
+"9fcd4dd8": {
+"en": "<b>Calculate and round.</b> Answer: <b>19.3 g/cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>19,3 г/см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>19,3 g/cm³</b>"
+},
+"9ffaccf7": {
+"en": "<b>What you need to find.</b> g/cm³",
+"ru": "<b>Что нужно найти.</b> г/см³",
+"uz": "<b>Nimani topiş kerak.</b> g/cm³"
+},
+"a008f8e3": {
+"en": "Density of an irregularly shaped object",
+"ru": "Плотность тела неправильной формы",
+"uz": "Notöğri şakldagi jism ziçligi"
+},
+"a0a703b6": {
+"en": "Astronauts weighed a 500 cm³ flask with its stopper: 457.23 g. After the air was pumped out: 456.43 g.",
+"ru": "Космонавты взвесили колбу объёмом 500 см³ вместе с пробкой: 457,23 г. После откачки воздуха: 456,43 г.",
+"uz": "Astronavtlar 500 cm³ li kolbani tiqin bilan birga ölçaşdi: 457,23 g. Havo sörib olingaç: 456,43 g."
+},
+"a0d79720": {
+"en": "<b>Substitute the numbers with their units.</b> 21 × 40 = 840 cm",
+"ru": "<b>Подставьте числа с единицами.</b> 21 × 40 = 840 см",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 21 × 40 = 840 cm"
+},
+"a0d9980c": {
+"en": "Item 2: does it float or sink?",
+"ru": "Пункт 2: плавает или тонет?",
+"uz": "2-band: Suzadimi yoki çökadimi?"
+},
+"a17ef03d": {
+"en": "solids",
+"ru": "твёрдые тела",
+"uz": "qattiq jismlar"
+},
+"a1a67558": {
+"en": "First decide what is given and what you need to find: you need ρ.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно ρ.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — ρ."
+},
+"a20b1899": {
+"en": "Choose different substances: cork, wood, ice, plastic, metals. For each one, watch what fraction is under water.",
+"ru": "Выбирайте разные вещества: пробку, дерево, лёд, пластмассу, металлы. Для каждого наблюдайте, какая доля находится под водой.",
+"uz": "Turli moddalarni tanlang: pökak, yoğoç, muz, plastmassa, metallar. Har birida suv ostidagi qism uluşini kuzating."
+},
+"a26706c4": {
+"en": "Textbook, p. 29, Check question 7",
+"ru": "Учебник, с. 29, контрольный вопрос 7",
+"uz": "Darslik, 29-bet, Nazorat 7"
+},
+"a48b6f1c": {
+"en": "<b>Calculate and round.</b> Answer: <b>13.5 g/cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>13,5 г/см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>13,5 g/cm³</b>"
+},
+"a53fba99": {
+"en": "C) the same as the first",
+"ru": "C) такая же, как у первого",
+"uz": "C) birinçisiniki bilan bir xil"
+},
+"a5e63fac": {
+"en": "Why does an iron ship float? Average density",
+"ru": "Почему железный корабль плавает? Средняя плотность",
+"uz": "Nega temir kema suzadi? Örtaça ziçlik"
+},
+"a616f19b": {
+"en": "Test: 9; task F7-B01-M02-T02",
+"ru": "Тест: 9; задание F7-B01-M02-T02",
+"uz": "Test: 9; topşiriq F7-B01-M02-T02"
+},
+"a6477b75": {
+"en": "D) Sea water is ≈ 1025 kg/m³ — much less dense than iron.",
+"ru": "D) Морская вода ≈ 1025 кг/м³ — намного менее плотная, чем железо.",
+"uz": "D) Dengiz suvi ≈ 1025 kg/m³ — temirdan ança siyrak."
+},
+"a683e623": {
+"en": "We pour the liquid into the cylinder. Now the balance shows only the <b>mass of the liquid</b>.",
+"ru": "Наливаем в мензурку жидкость. Теперь весы показывают только <b>массу жидкости</b>.",
+"uz": "Menzurkaga suyuqlik quyamiz. Endi tarozi faqat <b>suyuqlik massasini</b> körsatadi."
+},
+"a6a36801": {
+"en": "A) 1000 g/cm³",
+"ru": "A) 1000 г/см³",
+"uz": "A) 1000 g/cm³"
+},
+"a70bae6e": {
+"en": "≈ 1/10 above the water",
+"ru": "≈ 1/10 над водой",
+"uz": "≈ 1/10 qismi suv ustida"
+},
+"a732ef1b": {
+"en": "Is the conclusion about floating or sinking based on comparing densities?",
+"ru": "Опирается ли вывод о плавании или погружении на сравнение плотностей?",
+"uz": "Suziş yoki çökiş haqidagi xulosa ziçliklarni soliştirişga tayanganmi?"
+},
+"a86a646d": {
+"en": "Density depends on the substance, not on the size of the object. So, by measuring density, we can identify the substance (by comparing with the table).",
+"ru": "Плотность зависит от вещества, а не от размера тела. Поэтому, измерив плотность, можно узнать вещество (сравнив с таблицей).",
+"uz": "Ziçlik moddaga boğliq, jismning ölçamiga boğliq emas. Şuning uçun ziçlikni ölçab, moddani taniy olamiz (jadval bilan soliştirib)."
+},
+"a89964b9": {
+"en": "1000 kg/m³",
+"ru": "1000 кг/м³",
+"uz": "1000 kg/m³"
+},
+"a8c0beb3": {
+"en": "4. What is the density of an object with a mass of 400 g and a volume of 50 cm³? <span class=\"lvl\">application</span>",
+"ru": "4. Какова плотность тела массой 400 г и объёмом 50 см³? <span class=\"lvl\">применение</span>",
+"uz": "4. Massasi 400 g, hajmi 50 cm³ bölgan jismning ziçligi qança? <span class=\"lvl\">qöllaş</span>"
+},
+"a9564489": {
+"en": "“hovers” in the water",
+"ru": "«зависает» в воде",
+"uz": "suv içida «muallaq»"
+},
+"a982cef3": {
+"en": "Density cannot be measured directly: it is calculated from two measurements — mass and volume. So the errors in both measurements carry over into the density. An error in the volume of a small object has an especially big effect: if the edge of a 2.0 cm cube is measured with a 1 mm error (2.1 cm), the volume comes out as 9.3 cm³ instead of 8.0 cm³ — a difference of more than 15 %!",
+"ru": "Плотность нельзя измерить напрямую: её вычисляют по двум измерениям — массы и объёма. Поэтому погрешности обоих измерений переходят в плотность. Особенно сильно влияет ошибка в объёме маленького тела: если измерить ребро кубика 2,0 см с ошибкой 1 мм (2,1 см), объём получится 9,3 см³ вместо 8,0 см³ — разница больше 15 %!",
+"uz": "Ziçlikni bevosita ölçab bölmaydi: u ikki ölçaşdan — massa va hajmdan hisoblanadi. Şuning uçun ikkala ölçaşdagi xato ziçlikka ötadi. Ayniqsa, kiçik jism hajmidagi xato katta ta’sir qiladi: qirrasi 2,0 cm bölgan kubni 1 mm xato bilan ölçasak (2,1 cm), hajm 8,0 cm³ örniga 9,3 cm³ çiqadi — 15 % dan ortiq farq!"
+},
+"a9ebdc8c": {
+"en": "<b>Substitute the numbers with their units.</b> 0.215 × 0.1025 × 0.065 ≈ 0.00143 m³",
+"ru": "<b>Подставьте числа с единицами.</b> 0,215 × 0,1025 × 0,065 ≈ 0,00143 м³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 0,215 × 0,1025 × 0,065 ≈ 0,00143 m³"
+},
+"aa179770": {
+"en": "2) edge: a = 3.0 cm",
+"ru": "2) ребро: a = 3,0 см",
+"uz": "2) qirra: a = 3,0 cm"
+},
+"ab5ed813": {
+"en": "Put in the numbers: 20.00 ÷ 1.26 ≈ 15.9 cm³ = …",
+"ru": "Подставьте числа: 20,00 : 1,26 ≈ 15,9 см³ = …",
+"uz": "Sonlarni qöying: 20,00 : 1,26 ≈ 15,9 cm³ = …"
+},
+"ac19c37b": {
+"en": "Workbook, p. 10, Exercise 1.2, 1",
+"ru": "Рабочая тетрадь, с. 10, упражнение 1.2, 1",
+"uz": "Maşq kitobi, 10-bet, 1.2-maşq, 1"
+},
+"ac56501a": {
+"en": "Correct answer: <b>A</b>. In SI, mass is in kg and volume in m³, so density is in kg/m³.",
+"ru": "Правильный ответ: <b>A</b>. В СИ масса — в кг, объём — в м³, поэтому плотность — в кг/м³.",
+"uz": "Töğri javob: <b>A</b>. SI da massa kg da, hajm m³ da, şuning uçun ziçlik kg/m³ da."
+},
+"acab131f": {
+"en": "V = 2.0³ = 8.0 cm³; ρ = 21.6 ÷ 8.0 = 2.7 g/cm³ (aluminium).",
+"ru": "V = 2,0³ = 8,0 см³; ρ = 21,6 : 8,0 = 2,7 г/см³ (алюминий).",
+"uz": "V = 2,0³ = 8,0 cm³; ρ = 21,6 : 8,0 = 2,7 g/cm³ (alyuminiy)."
+},
+"acc0a8cb": {
+"en": "The density tower: liquids that do not mix",
+"ru": "Башня плотности: несмешивающиеся жидкости",
+"uz": "Ziçlik minorasi: aralaşmaydigan suyuqliklar"
+},
+"aceba568": {
+"en": "50 % under water",
+"ru": "погружено 50 %",
+"uz": "50 % botgan"
+},
+"ad19c50e": {
+"en": "Workbook, p. 10, Exercise 1.2, 2",
+"ru": "Рабочая тетрадь, с. 10, упражнение 1.2, 2",
+"uz": "Maşq kitobi, 10-bet, 1.2-maşq, 2"
+},
+"ae659fe0": {
+"en": "<b>What you need to find.</b> the average density",
+"ru": "<b>Что нужно найти.</b> средняя плотность",
+"uz": "<b>Nimani topiş kerak.</b> örtaça ziçlik"
+},
+"aebbb7f3": {
+"en": "Figure 11. Iron is 8 times denser than water, but the average density of a hollow ship is less than that of water — the ship floats.",
+"ru": "Рисунок 11. Плотность железа в 8 раз больше плотности воды, но средняя плотность полого корабля меньше плотности воды — корабль плавает.",
+"uz": "11-rasm. Temirning ziçligi suvnikidan 8 marta katta, lekin içi böş kemaning örtaça ziçligi suvnikidan kiçik — kema suzadi."
+},
+"af304a71": {
+"en": "B) Mass and volume are not multiplied — mass is divided by volume.",
+"ru": "B) Массу и объём не перемножают — массу делят на объём.",
+"uz": "B) Massa va hajm köpaytirilmaydi — bu massani hajmga böliş."
+},
+"af59af2f": {
+"en": "A problem situation built on the question “Why is one of two objects of the same volume much heavier? How can we tell whether an object floats or sinks in water?”; students write their guesses on the board.",
+"ru": "Проблемная ситуация с вопросом «Почему из двух тел одинакового объёма одно намного тяжелее? Как узнать, плавает тело в воде или тонет?»; ученики записывают свои догадки на доске.",
+"uz": "«Bir xil hajmli ikki jismdan biri nega ança oğir? Jism suvda suzadimi yoki çökadimi — qanday bilamiz?» savoli bilan muammoli vaziyat; öquvçilar taxminini doskaga yoziş."
+},
+"afb0d951": {
+"en": "First decide what is given and what you need to find: you need the mass.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно массу.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — massa."
+},
+"afbea6ec": {
+"en": "Which cube raises the water level the most? a) gold; b) silver; c) lead; d) all the same.",
+"ru": "Какой кубик сильнее всего поднимет уровень воды? a) золотой; b) серебряный; c) свинцовый; d) все одинаково.",
+"uz": "Qaysi kub suv sathini eng köp kötaradi? a) oltin; b) kumuş; d) qörğoşin; e) hammasi bir xil."
+},
+"afe0d0f4": {
+"en": "<b>d)</b> Do the matches float in water?",
+"ru": "<b>d)</b> Плавают ли спички в воде?",
+"uz": "<b>e)</b> Çöplar suvda suzadimi?"
+},
+"b02c9601": {
+"en": "The ship is hollow (full of air); the average density of the whole ship (mass ÷ total volume) is less than that of water.",
+"ru": "Корабль внутри полый (заполнен воздухом); средняя плотность всего корабля (масса : общий объём) меньше плотности воды.",
+"uz": "Kema içi böş (havo bilan töla); butun kemaning örtaça ziçligi (massa : umumiy hajm) suvnikidan kiçik."
+},
+"b08fdc53": {
+"en": "Find the volume of the glycerine. — answer",
+"ru": "Найдите объём глицерина. — ответ",
+"uz": "Glitserin hajmini toping. — javob"
+},
+"b0982df4": {
+"en": "The substances around us have very different densities. Gases are about <b>a thousand times</b> less dense than solids and liquids: 1 m³ of air has a mass of only 1.29 kg. One of the densest substances is gold: 1 m³ of gold has a mass of 19 300 kg — more than 19 tonnes!",
+"ru": "Плотности окружающих нас веществ очень разные. Газы в <b>тысячу раз</b> менее плотные, чем твёрдые тела и жидкости: масса 1 м³ воздуха всего 1,29 кг. Одно из самых плотных веществ — золото: 1 м³ золота имеет массу 19 300 кг, то есть больше 19 тонн!",
+"uz": "Atrofimizdagi moddalar ziçligi juda har xil. Gazlar qattiq jism va suyuqliklardan <b>ming marta</b> siyrak: 1 m³ havoning massasi atigi 1,29 kg. Eng ziç moddalardan biri — oltin: 1 m³ oltin 19 300 kg, ya’ni 19 tonnadan ortiq!"
+},
+"b112d532": {
+"en": "Ways to improve accuracy: choose a larger object, zero the balance beforehand, choose a measuring cylinder to suit the object, and read the volume with your eye level with the meniscus.",
+"ru": "Как повысить точность: выбрать тело побольше, заранее обнулить весы, подобрать мензурку под размер тела и читать объём, держа глаз на уровне мениска.",
+"uz": "Aniqlikni oşiriş yöllari: kattaroq jism tanlaş, tarozini oldindan «nol»ga keltiriş, menzurkani jismga mos tanlaş va hajmni menisk sathida öqiş."
+},
+"b20e4d2d": {
+"en": "Denser than oil (0.92) but less dense than water (1.00).",
+"ru": "Плотнее масла (0,92), но менее плотный, чем вода (1,00).",
+"uz": "Moydan (0,92) zichroq, suvdan (1,00) siyrakroq."
+},
+"b2618690": {
+"en": "Test: 1, 4, 6; tasks F7-B01-M02-T05, T07",
+"ru": "Тест: 1, 4, 6; задания F7-B01-M02-T05, T07",
+"uz": "Test: 1, 4, 6; topşiriqlar F7-B01-M02-T05, T07"
+},
+"b318117a": {
+"en": "A gold bar measures 20 cm × 15 cm × 10 cm; the density of gold is 19 300 kg/m³.",
+"ru": "Размеры слитка золота 20 см × 15 см × 10 см; плотность золота 19 300 кг/м³.",
+"uz": "Oltin bölagining ölçamlari 20 cm × 15 cm × 10 cm; oltin ziçligi 19 300 kg/m³."
+},
+"b31c363b": {
+"en": "Find the mass of the slide. — answer",
+"ru": "Найдите массу стекла. — ответ",
+"uz": "Şişaning massasini toping. — javob"
+},
+"b3395ba0": {
+"en": "Put in the numbers: 8.73 × 215 ≈ 1880 g = …",
+"ru": "Подставьте числа: 8,73 × 215 ≈ 1880 г = …",
+"uz": "Sonlarni qöying: 8,73 × 215 ≈ 1880 g = …"
+},
+"b34cd8d5": {
+"en": "Important: density depends on the <b>substance</b>, not on the size of the object. An aluminium spoon and an aluminium pan have the same density: the pan has a larger mass and a larger volume, but their ratio is the same.",
+"ru": "Важно: плотность зависит от <b>вещества</b>, а не от размера тела. У алюминиевой ложки и алюминиевой кастрюли плотность одинакова: у кастрюли больше и масса, и объём, а их отношение то же самое.",
+"uz": "Muhim: ziçlik <b>moddaga</b> boğliq, jismning ölçamiga emas. Alyuminiy qoşiq ham, alyuminiy qozon ham bir xil ziçlikka ega: qozonning massasi ham, hajmi ham katta, ularning nisbati esa bir xil."
+},
+"b3527eef": {
+"en": "1. Which formula is used to calculate density? <span class=\"lvl\">knowledge</span>",
+"ru": "1. По какой формуле вычисляют плотность? <span class=\"lvl\">знание</span>",
+"uz": "1. Ziçlik qaysi formula bilan hisoblanadi? <span class=\"lvl\">biliş</span>"
+},
+"b36fd2fe": {
+"en": "The density of ice (920 kg/m³) is less than that of water (1000 kg/m³); an object of lower density floats in water.",
+"ru": "Плотность льда (920 кг/м³) меньше плотности воды (1000 кг/м³); тело меньшей плотности плавает в воде.",
+"uz": "Muzning ziçligi (920 kg/m³) suvnikidan (1000 kg/m³) kiçik; ziçligi kiçik jism suvda suzadi."
+},
+"b3d3543c": {
+"en": "hydrogen",
+"ru": "водород",
+"uz": "vodorod"
+},
+"b4410fee": {
+"en": "= 2.70 g/cm³",
+"ru": "= 2,70 г/см³",
+"uz": "= 2,70 g/cm³"
+},
+"b528b50e": {
+"en": "wood (pine)",
+"ru": "дерево (сосна)",
+"uz": "yoğoç (qarağay)"
+},
+"b64dd08b": {
+"en": "What is the volume of each match in cm³? — answer",
+"ru": "Каков объём каждой спички в см³? — ответ",
+"uz": "Har bir çöpning hajmi neça cm³? — javob"
+},
+"b68ed0b7": {
+"en": "the density column: layers of liquids that do not mix (scene 7)",
+"ru": "колонна плотностей: слои несмешивающихся жидкостей (сцена 7)",
+"uz": "ziçlik minorasi: aralaşmaydigan suyuqliklar qatlamlari (7-sahna)"
+},
+"b6baec8a": {
+"en": "Why is one of two objects of the same volume much heavier? How can we tell whether an object will float or sink in water?",
+"ru": "Почему одно из двух тел одинакового объёма намного тяжелее? Как узнать, будет тело плавать в воде или утонет?",
+"uz": "Bir xil hajmli ikki jismdan biri nega ança oğir? Jism suvda suzadimi yoki çökadimi — qanday bilamiz?"
+},
+"b6e9cb9a": {
+"en": "The mass of 40 drawing pins is 17.55 g; the density of the metal is 8.7 g/cm³.",
+"ru": "Масса 40 канцелярских кнопок 17,55 г; плотность металла 8,7 г/см³.",
+"uz": "40 ta kanselyariya bosma mixining massasi 17,55 g; metall ziçligi 8,7 g/cm³."
+},
+"b7702bf1": {
+"en": "Section “Units of density”; Workbook, Exercise 1.2, 1",
+"ru": "Раздел «Единицы плотности»; рабочая тетрадь, упражнение 1.2, 1",
+"uz": "«Ziçlik birliklari» bölimi; maşq kitobi 1.2-maşq, 1"
+},
+"b7d47978": {
+"en": "<b>Write down what is given.</b> 13 500 kg/m³",
+"ru": "<b>Запишите, что дано.</b> 13 500 кг/м³",
+"uz": "<b>Berilganlarni yozing.</b> 13 500 kg/m³"
+},
+"b83ce4c2": {
+"en": "<b>Choose the law or formula.</b> V = m/ρ",
+"ru": "<b>Выберите закон или формулу.</b> V = m/ρ",
+"uz": "<b>Qonun yoki formulani tanlang.</b> V = m/ρ"
+},
+"b8e106c6": {
+"en": "<b>Check the units (SI).</b> 19 300 kg/m³ = 19.3 g/cm³",
+"ru": "<b>Проверьте единицы (СИ).</b> 19 300 кг/м³ = 19,3 г/см³",
+"uz": "<b>Birliklarni tekşiring (SI).</b> 19 300 kg/m³ = 19,3 g/cm³"
+},
+"b915d81b": {
+"en": "alcohol",
+"ru": "спирт",
+"uz": "spirt"
+},
+"b91605a4": {
+"en": "You cannot weigh a liquid directly — it is in a container. The trick is simple:",
+"ru": "Массу жидкости нельзя взвесить напрямую — она находится в сосуде. Хитрость простая:",
+"uz": "Suyuqlikning massasini töğridan-töğri tortib bölmaydi — u idişda turadi. Hiyla oddiy:"
+},
+"b99d8b33": {
+"en": "Item 3: the density column",
+"ru": "Пункт 3: колонна плотностей",
+"uz": "3-band: Ziçlik minorasi"
+},
+"b99d996a": {
+"en": "<b>Write down what is given.</b> m = 0.270 kg = 270 g; V = 14.0 cm³",
+"ru": "<b>Запишите, что дано.</b> m = 0,270 кг = 270 г; V = 14,0 см³",
+"uz": "<b>Berilganlarni yozing.</b> m = 0,270 kg = 270 g; V = 14,0 cm³"
+},
+"b9fce8ae": {
+"en": "Textbook, p. 19, Question 5",
+"ru": "Учебник, с. 19, вопрос 5",
+"uz": "Darslik, 19-bet, 5-savol"
+},
+"ba0f2036": {
+"en": "<b>Calculate and round.</b> Answer: <b>50.4 mm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>50,4 мм³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>50,4 mm³</b>"
+},
+"ba43c306": {
+"en": "pour in the liquid",
+"ru": "наливаем жидкость",
+"uz": "suyuqlik quyamiz"
+},
+"ba64d98f": {
+"en": "<b>Choose the law or formula.</b> L = N·l",
+"ru": "<b>Выберите закон или формулу.</b> L = N·l",
+"uz": "<b>Qonun yoki formulani tanlang.</b> L = N·l"
+},
+"bb9cef80": {
+"en": "Put in the numbers: 2.8 ÷ 0.00143 ≈ 1950 kg/m³ = …",
+"ru": "Подставьте числа: 2,8 : 0,00143 ≈ 1950 кг/м³ = …",
+"uz": "Sonlarni qöying: 2,8 : 0,00143 ≈ 1950 kg/m³ = …"
+},
+"bd16ee4d": {
+"en": "A floating object is not entirely above the water. <b>The fraction of it that is under water</b> is roughly \\(\\rho_\\text{object} : \\rho_\\text{water}\\). Cork (250 kg/m³) sinks in by a quarter, pine (500 kg/m³) by a half. Conversely, if part of an object sticks out of the water, its density is less than that of water.",
+"ru": "Плавающее тело не находится целиком над водой. <b>Доля его погружённой части</b> примерно равна \\(\\rho_\\text{тела} : \\rho_\\text{воды}\\). Пробка (250 кг/м³) погружается на четверть, сосна (500 кг/м³) — наполовину. И наоборот: если часть тела выступает над водой, значит, его плотность меньше плотности воды.",
+"uz": "Suzayotgan jismning hammasi suv ustida bölmaydi. Uning <b>botgan qismi uluşi</b> taxminan \\(\\rho_\\text{jism} : \\rho_\\text{suv}\\) ga teng. Pökak (250 kg/m³) çorak qismi bilan botadi, qarağay yoğoçi (500 kg/m³) — yarmi bilan. Aksinça, agar jismning biror qismi suv ustida tursa, demak uning ziçligi suvnikidan kiçik."
+},
+"bd2f1bdc": {
+"en": "D) You cannot subtract quantities with different units.",
+"ru": "D) Нельзя вычитать величины с разными единицами.",
+"uz": "D) Turli birlikdagi kattaliklarni ayirib bölmaydi."
+},
+"bda63298": {
+"en": "Textbook, p. 30, Check question 9",
+"ru": "Учебник, с. 30, контрольный вопрос 9",
+"uz": "Darslik, 30-bet, Nazorat 9"
+},
+"bdea0003": {
+"en": "A sample of alcohol has a volume of 240 cm³ and a mass of 190.0 g.",
+"ru": "Объём образца спирта 240 см³, масса 190,0 г.",
+"uz": "Spirt namunasining hajmi 240 cm³, massasi 190,0 g."
+},
+"be0d77e4": {
+"en": "aluminium",
+"ru": "алюминий",
+"uz": "alyuminiy"
+},
+"be0ee4f2": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.25 g/cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,25 г/см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,25 g/cm³</b>"
+},
+"be6a787b": {
+"en": "ρ(average) = m(iron + air + cargo) ÷ V(whole ship)",
+"ru": "ρ(средняя) = m(железо + воздух + груз) : V(всего корабля)",
+"uz": "ρ(örtaça) = m(temir + havo + yuk) : V(butun kema)"
+},
+"bea6342b": {
+"en": "Textbook, p. 30, Check question 8",
+"ru": "Учебник, с. 30, контрольный вопрос 8",
+"uz": "Darslik, 30-bet, Nazorat 8"
+},
+"bf034cc7": {
+"en": "wood",
+"ru": "дерево",
+"uz": "yoğoç"
+},
+"bf10224b": {
+"en": "The question relies on a figure in the book (Figure 1.11); the data you need have been added to the wording.",
+"ru": "Задача опирается на рисунок в книге (рис. 1.11); нужные данные добавлены в условие.",
+"uz": "Şart kitobdagi rasmga tayanadi (1.11-rasm); kerakli ma’lumotlar şartga yozib qöyildi."
+},
+"bf647f75": {
+"en": "<b>b)</b> Put the layers in order from bottom to top.",
+"ru": "<b>b)</b> Расположите слои снизу вверх.",
+"uz": "<b>b)</b> Qatlamlarni pastdan yuqoriga tartiblang."
+},
+"bf789bb3": {
+"en": "alcohol (ethanol) · water · mercury",
+"ru": "спирт (этанол) · вода · ртуть",
+"uz": "spirt (etanol) · suv · simob"
+},
+"bf8217bb": {
+"en": "<b>Choose the law or formula.</b> V = πr²h",
+"ru": "<b>Выберите закон или формулу.</b> V = πr²h",
+"uz": "<b>Qonun yoki formulani tanlang.</b> V = πr²h"
+},
+"c057090b": {
+"en": "9. A container holds, from bottom to top, water (1.00 g/cm³) and vegetable oil (0.92 g/cm³). Where will a plastic ball with a density of 0.95 g/cm³ stop? <span class=\"lvl\">analysis</span>",
+"ru": "9. В сосуде снизу вверх: вода (1,00 г/см³) и растительное масло (0,92 г/см³). Где остановится пластмассовый шарик плотностью 0,95 г/см³? <span class=\"lvl\">анализ</span>",
+"uz": "9. Idişda pastdan yuqoriga: suv (1,00 g/cm³) va ösimlik moyi (0,92 g/cm³). Ziçligi 0,95 g/cm³ bölgan plastmassa şarça qayerda töxtaydi? <span class=\"lvl\">tahlil</span>"
+},
+"c0a96dd7": {
+"en": "kilogram (kg)",
+"ru": "килограмм (кг)",
+"uz": "kilogramm (kg)"
+},
+"c0afdc1b": {
+"en": "0.92 g/cm³",
+"ru": "0,92 г/см³",
+"uz": "0,92 g/cm³"
+},
+"c0fd282c": {
+"en": "<b>Calculate and round.</b> Answer: <b>215.5 cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>215,5 см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>215,5 cm³</b>"
+},
+"c1424cea": {
+"en": "experiment / investigation",
+"ru": "опыт / исследование",
+"uz": "tajriba / tadqiqot"
+},
+"c19dad8c": {
+"en": "Find the volume of one pin in mm³.",
+"ru": "Найдите объём одной кнопки в мм³.",
+"uz": "Bitta mix hajmini mm³ da toping."
+},
+"c1c06c02": {
+"en": "1.2. Density — Physics 7",
+"ru": "1.2. Плотность — Физика 7",
+"uz": "1.2. Ziçlik — Fizika 7"
+},
+"c1d873b6": {
+"en": "You cannot simply multiply the dimensions of a stone, a key or a bolt. We measure the mass on a balance as before, and find the volume <b>by displacement</b>: we lower the object completely into the water in a measuring cylinder and read how much the level rises: \\(V = V_2 - V_1\\).",
+"ru": "Размеры камня, ключа или болта нельзя просто перемножить. Массу измеряем, как и раньше, на весах, а объём находим <b>методом вытеснения</b>: полностью погружаем тело в воду в мензурке и отмечаем, насколько поднялся уровень: \\(V = V_2 - V_1\\).",
+"uz": "Toş, kalit yoki bolt kabi notöğri şakldagi jismning ölçamlarini köpaytirib bölmaydi. Uning massasini avvalgidek tarozida ölçaymiz, hajmini esa <b>siqib çiqariş usulida</b> topamiz: menzurkadagi suvga jismni töliq botirib, sath kötarilişini öqiymiz: \\(V = V_2 - V_1\\)."
+},
+"c237169a": {
+"en": "<b>Write down what is given.</b> a = 20 cm, b = 15 cm, c = 10 cm; ρ = 19.3 g/cm³",
+"ru": "<b>Запишите, что дано.</b> a = 20 см, b = 15 см, c = 10 см; ρ = 19,3 г/см³",
+"uz": "<b>Berilganlarni yozing.</b> a = 20 cm, b = 15 cm, c = 10 cm; ρ = 19,3 g/cm³"
+},
+"c29cf33c": {
+"en": "The submerged fraction equals ρ(object) ÷ ρ(water) = 0.92.",
+"ru": "Доля подводной части равна ρ(тела) : ρ(воды) = 0,92.",
+"uz": "Suv ostidagi qism ulushi ρ(jism) : ρ(suv) = 0,92 ga teng."
+},
+"c35d3add": {
+"en": "Figure 1. Three cubes of the same volume: the wooden one is light, while the lead one is almost 23 times heavier.",
+"ru": "Рисунок 1. Три кубика одинакового объёма: деревянный лёгкий, а свинцовый почти в 23 раза тяжелее деревянного.",
+"uz": "1-rasm. Bir xil hajmdagi uçta kub: yoğoç yengil, qörğoşin esa yoğoçdan qariyb 23 marta oğir."
+},
+"c3747c9e": {
+"en": "0.79 g/cm³",
+"ru": "0,79 г/см³",
+"uz": "0,79 g/cm³"
+},
+"c39d43e6": {
+"en": "Correct answer: <b>B</b>. The ship is full of air: if we divide the mass of the whole ship by its whole volume, we get a number smaller than the density of water.",
+"ru": "Правильный ответ: <b>B</b>. Корабль внутри заполнен воздухом: если разделить массу всего корабля на весь его объём, получится число меньше плотности воды.",
+"uz": "Töğri javob: <b>B</b>. Kema içi havoga töla: butun kema massasini butun hajmiga bölsak, suvnikidan kiçik son çiqadi."
+},
+"c3df914a": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"suzish\" href=\"#model3d\">▶ Try it in the 3D model: scene 5</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"suzish\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 5</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"suzish\" href=\"#model3d\">▶ 3D modelda sinab köring: 5-sahna</a>"
+},
+"c435df4f": {
+"en": "<b>Write down what is given.</b> 21 coils, each 40 cm",
+"ru": "<b>Запишите, что дано.</b> 21 виток, каждый по 40 см",
+"uz": "<b>Berilganlarni yozing.</b> 21 öram, har biri 40 cm"
+},
+"c4379eb1": {
+"en": "B) 8 g/cm³",
+"ru": "B) 8 г/см³",
+"uz": "B) 8 g/cm³"
+},
+"c4d13d31": {
+"en": "Calculating density: a worked example",
+"ru": "Расчёт плотности: пример решения задачи",
+"uz": "Ziçlikni hisoblaş: masala yeçiş namunasi"
+},
+"c5387323": {
+"en": "The relationship you need: m₁ = m/N.",
+"ru": "Нужная связь: m₁ = m/N.",
+"uz": "Kerakli boğlaniş: m₁ = m/N."
+},
+"c580aba3": {
+"en": "Find the density of the alcohol.",
+"ru": "Найдите плотность спирта.",
+"uz": "Spirtning ziçligini toping."
+},
+"c59a9bf1": {
+"en": "<b>Substitute the numbers with their units.</b> V = 20 × 15 × 10 = 3000 cm³; m = 19.3 × 3000 = 57 900 g = 57.9 kg",
+"ru": "<b>Подставьте числа с единицами.</b> V = 20 × 15 × 10 = 3000 см³; m = 19,3 × 3000 = 57 900 г = 57,9 кг",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> V = 20 × 15 × 10 = 3000 cm³; m = 19,3 × 3000 = 57 900 g = 57,9 kg"
+},
+"c6163604": {
+"en": "<b>Step 4. Check your answer:</b> 0.79 g/cm³ = 790 kg/m³ — this matches the density of alcohol in the table. Alcohol is less dense than water, so it stays above water.",
+"ru": "<b>Шаг 4. Проверьте ответ:</b> 0,79 г/см³ = 790 кг/м³ — совпадает с плотностью спирта в таблице. Спирт менее плотный, чем вода, значит, он будет находиться над водой.",
+"uz": "<b>4-bosqiç. Javobni tekşiring:</b> 0,79 g/cm³ = 790 kg/m³ — jadvaldagi spirt ziçligi bilan mos. Spirt suvdan siyrak, demak u suv ustida turadi."
+},
+"c6a2ce6f": {
+"en": "The relationship you need: d = h/N; r = d/2.",
+"ru": "Нужная связь: d = h/N; r = d/2.",
+"uz": "Kerakli boğlaniş: d = h/N; r = d/2."
+},
+"c7b437e9": {
+"en": "it increases 8 times",
+"ru": "увеличится в 8 раз",
+"uz": "8 marta ortadi"
+},
+"c7c4d20c": {
+"en": "“Heavy objects sink, light objects float.”",
+"ru": "«Тяжёлое тело тонет, лёгкое плавает».",
+"uz": "«Oğir jism çökadi, yengil jism suzadi.»"
+},
+"c81ae904": {
+"en": "predicting floating or sinking by comparing densities (scenes 5–6)",
+"ru": "предсказание плавания или погружения по сравнению плотностей (сцены 5–6)",
+"uz": "ziçliklarni soliştirib, suziş yoki çökişni oldindan aytiş (5–6-sahnalar)"
+},
+"c8ce3db5": {
+"en": "<b>Calculate and round.</b> Answer: <b>1.88 kg</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>1,88 кг</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>1,88 kg</b>"
+},
+"c8e18317": {
+"en": "\\(1\\ \\text{g/cm}^3 = 1000\\ \\text{kg/m}^3\\)",
+"ru": "\\(1\\ \\text{г/см}^3 = 1000\\ \\text{кг/м}^3\\)",
+"uz": "\\(1\\ \\text{g/cm}^3 = 1000\\ \\text{kg/m}^3\\)"
+},
+"c93fba5e": {
+"en": "D) 0.0027 kg/m³",
+"ru": "D) 0,0027 кг/м³",
+"uz": "D) 0,0027 kg/m³"
+},
+"c9b323f9": {
+"en": "<b>Calculate and round.</b> Answer: <b>3.5 g/cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>3,5 г/см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>3,5 g/cm³</b>"
+},
+"c9bf2e42": {
+"en": "A) The density was divided by the volume — you need to multiply.",
+"ru": "A) Плотность разделили на объём — нужно умножать.",
+"uz": "A) Ziçlik hajmga bölingan — köpaytiriş kerak."
+},
+"c9e3d4c8": {
+"en": "First decide what is given and what you need to find: you need the mass m.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно массу m.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — massa m."
+},
+"ca586241": {
+"en": "<b>Write down what is given.</b> 21 coils side by side over 12 cm",
+"ru": "<b>Запишите, что дано.</b> 21 виток вплотную на 12 см",
+"uz": "<b>Berilganlarni yozing.</b> 12 cm da 21 öram yonma-yon"
+},
+"ca78551b": {
+"en": "<b>Check the answer.</b> Rock has a density of ~2700 kg/m³; the Earth's core is denser, so the average is larger.",
+"ru": "<b>Проверьте ответ.</b> Плотность горных пород ~2700 кг/м³; ядро Земли плотнее, поэтому среднее значение больше.",
+"uz": "<b>Javobni tekşiring.</b> Toğ jinslari ziçligi ~2700 kg/m³; Yer yadrosi ziçroq, şuning uçun örtaça qiymat katta."
+},
+"cab7e221": {
+"en": "A) The mass and volume were multiplied — you need to divide.",
+"ru": "A) Массу и объём перемножили — нужно делить.",
+"uz": "A) Massa va hajm köpaytirilgan — böliş kerak."
+},
+"cac69fec": {
+"en": "We read the volume of the liquid on the cylinder's scale at the meniscus.",
+"ru": "Объём жидкости читаем по шкале мензурки по мениску.",
+"uz": "Suyuqlik hajmini menzurka şkalasidan menisk böyiça öqiymiz."
+},
+"cad94db8": {
+"en": "C) 1840 kg = 1.84 t: the number is in tonnes, but the unit is written as kg.",
+"ru": "C) 1840 кг = 1,84 т: число дано в тоннах, а единица записана как кг.",
+"uz": "C) 1840 kg = 1,84 t: son tonnada, birligi esa kg deb yozilgan."
+},
+"cae64dd2": {
+"en": "Compares densities to predict whether an object floats or sinks (analysis)",
+"ru": "Сравнивая плотности, предсказывает, будет тело плавать или тонуть (анализ)",
+"uz": "Ziçliklarni soliştirib, suziş yoki çökişni oldindan aytadi (tahlil)"
+},
+"cafc1361": {
+"en": "<b>a)</b> Calculate the density of the piece.",
+"ru": "<b>a)</b> Вычислите плотность куска.",
+"uz": "<b>a)</b> Bölakning ziçligini hisoblang."
+},
+"cb16c59f": {
+"en": "1.42 g/cm³",
+"ru": "1,42 г/см³",
+"uz": "1,42 g/cm³"
+},
+"cc38b652": {
+"en": "Find the density of the air on the planet.",
+"ru": "Найдите плотность воздуха на планете.",
+"uz": "Sayyoradagi havo ziçligini toping."
+},
+"cc991f38": {
+"en": "number and unit: … %",
+"ru": "число и единица: … %",
+"uz": "son va birlik: … %"
+},
+"cd4fb3e2": {
+"en": "<b>What you need to find.</b> the length",
+"ru": "<b>Что нужно найти.</b> длина",
+"uz": "<b>Nimani topiş kerak.</b> uzunlik"
+},
+"cdc98d85": {
+"en": "<a class=\"secondary btn\" href=\"mashq-1-2.html\">Exercise 1.2: key terms, formulas, reminders →</a>",
+"ru": "<a class=\"secondary btn\" href=\"mashq-1-2.html\">Упражнение 1.2: ключевые понятия, формулы, памятка →</a>",
+"uz": "<a class=\"secondary btn\" href=\"mashq-1-2.html\">1.2-maşq: tayanç tuşunçalar, formulalar, eslatma →</a>"
+},
+"ce030826": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"minora\" href=\"#model3d\">▶ Try it in the 3D model: scene 7</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"minora\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 7</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"minora\" href=\"#model3d\">▶ 3D modelda sinab köring: 7-sahna</a>"
+},
+"cee9ff00": {
+"en": "Find the density of the turpentine. — answer",
+"ru": "Найдите плотность скипидара. — ответ",
+"uz": "Turpentin ziçligini toping. — javob"
+},
+"cf195196": {
+"en": "g/cm³ → kg/m³: multiply by 1000; kg/m³ → g/cm³: divide by 1000",
+"ru": "г/см³ → кг/м³: умножьте на 1000; кг/м³ → г/см³: разделите на 1000",
+"uz": "g/cm³ → kg/m³: 1000 ga köpaytiring; kg/m³ → g/cm³: 1000 ga böling"
+},
+"cf478a9c": {
+"en": "The relationship you need: 1 m = 1000 mm.",
+"ru": "Нужная связь: 1 м = 1000 мм.",
+"uz": "Kerakli boğlaniş: 1 m = 1000 mm."
+},
+"cf4853ff": {
+"en": "A microscope slide measures 75 mm × 26 mm × 1 mm; its density is 2.24 g/cm³.",
+"ru": "Размеры предметного стекла микроскопа 75 мм × 26 мм × 1 мм, плотность 2,24 г/см³.",
+"uz": "Mikroskop şişasining ölçamlari 75 mm × 26 mm × 1 mm, ziçligi 2,24 g/cm³."
+},
+"cfae6e7e": {
+"en": "<b>What you need to find.</b> ρ",
+"ru": "<b>Что нужно найти.</b> ρ",
+"uz": "<b>Nimani topiş kerak.</b> ρ"
+},
+"cfc6cccb": {
+"en": "<b>Step 2. Write the formula:</b> \\(\\rho = m/V\\).",
+"ru": "<b>Шаг 2. Запишите формулу:</b> \\(\\rho = m/V\\).",
+"uz": "<b>2-bosqiç. Formulani yozing:</b> \\(\\rho = m/V\\)."
+},
+"d08e6ff4": {
+"en": "Densities: gold 19.30; silver 10.49; lead 11.34 g/cm³. Three cubes of equal volume are lowered one at a time into the water in a measuring cylinder.",
+"ru": "Плотности: золото 19,30; серебро 10,49; свинец 11,34 г/см³. Три кубика одинакового объёма по очереди опускают в воду в мензурке.",
+"uz": "Ziçliklar: oltin 19,30; kumuş 10,49; qörğoşin 11,34 g/cm³. Bir xil hajmli uçta kub navbat bilan menzurkadagi suvga botirildi."
+},
+"d097746e": {
+"en": "<b>What you need to find.</b> the mass m",
+"ru": "<b>Что нужно найти.</b> массу m",
+"uz": "<b>Nimani topiş kerak.</b> massa m"
+},
+"d0988432": {
+"en": "→ aluminium",
+"ru": "→ алюминий",
+"uz": "→ alyuminiy"
+},
+"d0a3923c": {
+"en": "What is density and what symbol is used for it?",
+"ru": "Что такое плотность и как её обозначают?",
+"uz": "Ziçlik nima va u qanday belgilanadi?"
+},
+"d12096cf": {
+"en": "The density of iron (7900 kg/m³) is almost 8 times that of water — an iron nail sinks at once. So how do huge iron ships float? The secret is the <b>air</b> inside the ship. For a ship we take the iron, the air and the cargo together and calculate the <b>average density</b>:",
+"ru": "Плотность железа (7900 кг/м³) почти в 8 раз больше плотности воды — железный гвоздь сразу тонет. Как же тогда плавают огромные железные корабли? Секрет — в <b>воздухе</b> внутри корабля. Для корабля мы берём вместе железо, воздух и груз и вычисляем <b>среднюю плотность</b>:",
+"uz": "Temirning ziçligi (7900 kg/m³) suvnikidan qariyb 8 marta katta — temir mix suvda darhol çökadi. Unda ulkan temir kemalar qanday suzadi? Sir — kema içidagi <b>havoda</b>. Kema uçun temir, havo va yukni birga olib, <b>örtaça ziçlikni</b> hisoblaymiz:"
+},
+"d265ca95": {
+"en": "<b>Choose the law or formula.</b> V = abc; m = ρV",
+"ru": "<b>Выберите закон или формулу.</b> V = abc; m = ρV",
+"uz": "<b>Qonun yoki formulani tanlang.</b> V = abc; m = ρV"
+},
+"d27cbfac": {
+"en": "<b>Calculate and round.</b> Answer: <b>1 950 kg/m³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>1 950 кг/м³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>1 950 kg/m³</b>"
+},
+"d2a69d57": {
+"en": "<b>ii)</b> Find the volume of the glycerine.",
+"ru": "<b>ii)</b> Найдите объём глицерина.",
+"uz": "<b>ii)</b> Glitserin hajmini toping."
+},
+"d35a34a8": {
+"en": "at the oil–water boundary",
+"ru": "на границе масла и воды",
+"uz": "moy va suv çegarasida"
+},
+"d4141a2e": {
+"en": "<b>Write down what is given.</b> 7.5 cm × 2.6 cm × 0.1 cm; ρ = 2.24 g/cm³",
+"ru": "<b>Запишите, что дано.</b> 7,5 см × 2,6 см × 0,1 см; ρ = 2,24 г/см³",
+"uz": "<b>Berilganlarni yozing.</b> 7,5 cm × 2,6 cm × 0,1 cm; ρ = 2,24 g/cm³"
+},
+"d48d4a35": {
+"en": "The relationship you need: ρ = m/V.",
+"ru": "Нужная связь: ρ = m/V.",
+"uz": "Kerakli boğlaniş: ρ = m/V."
+},
+"d48d8cca": {
+"en": "D) 1.0 g/cm³",
+"ru": "D) 1,0 г/см³",
+"uz": "D) 1,0 g/cm³"
+},
+"d4cacdc8": {
+"en": "<span lang=\"en\">Define density as mass per unit volume; recall and use the equation ρ = m / V</span>",
+"ru": "<span lang=\"en\">Define density as mass per unit volume; recall and use the equation ρ = m / V</span>",
+"uz": "<span lang=\"en\">Define density as mass per unit volume; recall and use the equation ρ = m / V</span>"
+},
+"d51540dc": {
+"en": "<a href=\"#model3d\">Interactive model: density (3D)</a>",
+"ru": "<a href=\"#model3d\">Интерактивная модель: плотность (3D)</a>",
+"uz": "<a href=\"#model3d\">Interaktiv model: ziçlik (3D)</a>"
+},
+"d52fd027": {
+"en": "Correct answer: <b>D</b>. 1 cm³ of water has a mass of 1 g: 1.0 g/cm³ = 1000 kg/m³.",
+"ru": "Правильный ответ: <b>D</b>. Масса 1 см³ воды — 1 г: 1,0 г/см³ = 1000 кг/м³.",
+"uz": "Töğri javob: <b>D</b>. 1 cm³ suvning massasi 1 g: 1,0 g/cm³ = 1000 kg/m³."
+},
+"d567c8c9": {
+"en": "<span lang=\"en\">Determine whether an object floats based on density data</span>",
+"ru": "<span lang=\"en\">Determine whether an object floats based on density data</span>",
+"uz": "<span lang=\"en\">Determine whether an object floats based on density data</span>"
+},
+"d5f312e5": {
+"en": "<span class=\"num\">3</span>Interactive model: density (3D)",
+"ru": "<span class=\"num\">3</span>Интерактивная модель: плотность (3D)",
+"uz": "<span class=\"num\">3</span>Interaktiv model: ziçlik (3D)"
+},
+"d618d87e": {
+"en": "\\(\\rho_\\text{av} = \\dfrac{m_\\text{whole ship}}{V_\\text{whole ship}}\\)",
+"ru": "\\(\\rho_\\text{ср} = \\dfrac{m_\\text{всего корабля}}{V_\\text{всего корабля}}\\)",
+"uz": "\\(\\rho_\\text{o‘rt} = \\dfrac{m_\\text{butun kema}}{V_\\text{butun kema}}\\)"
+},
+"d695b188": {
+"en": "<b>Substitute the numbers with their units.</b> 3.14 × 0.286² × 840 ≈ 215 cm³",
+"ru": "<b>Подставьте числа с единицами.</b> 3,14 × 0,286² × 840 ≈ 215 см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 3,14 × 0,286² × 840 ≈ 215 cm³"
+},
+"d8154973": {
+"en": "Correct answer: <b>B</b>. ρ = 400 g ÷ 50 cm³ = 8 g/cm³.",
+"ru": "Правильный ответ: <b>B</b>. ρ = 400 г : 50 см³ = 8 г/см³.",
+"uz": "Töğri javob: <b>B</b>. ρ = 400 g : 50 cm³ = 8 g/cm³."
+},
+"d8477289": {
+"en": "If we pour liquids of different densities that do not mix into one container, they separate into layers by themselves: <b>the densest at the bottom</b>, the least dense at the top. The denser liquid sinks and pushes the less dense one upwards. If each liquid is coloured differently, this “density tower” looks very beautiful.",
+"ru": "Если налить в один сосуд жидкости разной плотности, которые не смешиваются друг с другом, они сами разделятся на слои: <b>самая плотная — внизу</b>, самая лёгкая — наверху. Более плотная жидкость опускается и вытесняет менее плотную вверх. Если подкрасить каждую жидкость в свой цвет, такая «башня плотности» выглядит очень красиво.",
+"uz": "Turli ziçlikdagi, bir-biri bilan aralaşmaydigan suyuqliklarni bitta idişga quysak, ular öz-özidan qatlamlarga ajraladi: <b>eng ziçi pastda</b>, eng siyragi yuqorida. Ziçroq suyuqlik pastga tuşib, siyrakroğini yuqoriga siqib çiqaradi. Har bir suyuqlikka boşqa rang bersak, bu «ziçlik minorasi» juda çiroyli körinadi."
+},
+"d85d8d37": {
+"en": "2. What is the SI unit of density? <span class=\"lvl\">knowledge</span>",
+"ru": "2. Какова единица плотности в СИ? <span class=\"lvl\">знание</span>",
+"uz": "2. SI da ziçlik birligi qaysi? <span class=\"lvl\">biliş</span>"
+},
+"d880956b": {
+"en": "compare densities to predict whether an object will float or sink in water, and the order of layers of liquids that do not mix;",
+"ru": "сравнивая плотности, заранее предсказываю, будет ли тело плавать в воде или утонет, и в каком порядке расположатся слои несмешивающихся жидкостей;",
+"uz": "ziçliklarni soliştirib, jismning suvda suzişi yoki çökişini va aralaşmaydigan suyuqliklar qatlamlari tartibini oldindan aytaman;"
+},
+"d925d341": {
+"en": "<b>Check the units (SI).</b> mm → cm",
+"ru": "<b>Проверьте единицы (СИ).</b> мм → см",
+"uz": "<b>Birliklarni tekşiring (SI).</b> mm → cm"
+},
+"d99427d5": {
+"en": "Express the density of diamond in g/cm³. — answer",
+"ru": "Выразите плотность алмаза в г/см³. — ответ",
+"uz": "Olmos ziçligini g/cm³ da ifodalang. — javob"
+},
+"d9b6dd7f": {
+"en": "Put in the numbers: m₁ = …",
+"ru": "Подставьте числа: m₁ = …",
+"uz": "Sonlarni qöying: m₁ = …"
+},
+"d9cc6ee5": {
+"en": "<b>Write down what is given.</b> m = 20.00 g; ρ = 1.26 g/cm³",
+"ru": "<b>Запишите, что дано.</b> m = 20,00 г; ρ = 1,26 г/см³",
+"uz": "<b>Berilganlarni yozing.</b> m = 20,00 g; ρ = 1,26 g/cm³"
+},
+"d9d354ff": {
+"en": "A) This is the inverse ratio: it gives the volume per 1 kg.",
+"ru": "A) Это обратное отношение: оно даёт объём, приходящийся на 1 кг.",
+"uz": "A) Bu teskari nisbat: u 1 kg ga töğri keladigan hajmni beradi."
+},
+"da0fdd0e": {
+"en": "92 % under water",
+"ru": "погружено 92 %",
+"uz": "92 % botgan"
+},
+"da59f06b": {
+"en": "Put in the numbers: 19 300 ÷ 1000 = …",
+"ru": "Подставьте числа: 19 300 : 1000 = …",
+"uz": "Sonlarni qöying: 19 300 : 1000 = …"
+},
+"db5bd4d7": {
+"en": "least dense — at the top",
+"ru": "наименее плотная — наверху",
+"uz": "eng siyrak — tepada"
+},
+"dbc04356": {
+"en": "lead",
+"ru": "свинец",
+"uz": "qörğoşin"
+},
+"dc619515": {
+"en": "Express the density of cork in g/cm³. — answer",
+"ru": "Выразите плотность пробки в г/см³. — ответ",
+"uz": "Pökak ziçligini g/cm³ da ifodalang. — javob"
+},
+"dc66c05f": {
+"en": "<b>Substitute the numbers with their units.</b> V = 1.95 cm³; m = 2.24 × 1.95 ≈ 4.4 g",
+"ru": "<b>Подставьте числа с единицами.</b> V = 1,95 см³; m = 2,24 × 1,95 ≈ 4,4 г",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> V = 1,95 cm³; m = 2,24 × 1,95 ≈ 4,4 g"
+},
+"dd1fb45a": {
+"en": "Uses repeated measurements to record the mean density and its “±” uncertainty (analysis)",
+"ru": "По повторным измерениям записывает среднюю плотность и неопределённость «±» (анализ)",
+"uz": "Takroriy ölçaşlardan örtaça ziçlik va «±» noaniqlikni yozadi (tahlil)"
+},
+"dd84d777": {
+"en": "ice",
+"ru": "лёд",
+"uz": "muz"
+},
+"ddd07828": {
+"en": "C) It is density, not size, that decides: a big stone sinks too.",
+"ru": "C) Решает не размер, а плотность: большой камень тоже тонет.",
+"uz": "C) Ölçam emas, ziçlik hal qiladi: katta toş ham çökadi."
+},
+"de07d512": {
+"en": "First decide what is given and what you need to find: you need the average density.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно среднюю плотность.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — örtaça ziçlik."
+},
+"de90b56e": {
+"en": "Express the density of tungsten in g/cm³. — answer",
+"ru": "Выразите плотность вольфрама в г/см³. — ответ",
+"uz": "Volfram ziçligini g/cm³ da ifodalang. — javob"
+},
+"e23968df": {
+"en": "explain how to measure the density of a regularly and an irregularly shaped solid, and of a liquid.",
+"ru": "объясняю, как измерить плотность твёрдого тела правильной и неправильной формы, а также жидкости.",
+"uz": "töğri va notöğri şakldagi qattiq jism hamda suyuqlik ziçligini ölçaş usulini tuşuntiraman."
+},
+"e2561009": {
+"en": "Put in the numbers: 3.14 × 0.286² × 840 ≈ 215 cm³ = …",
+"ru": "Подставьте числа: 3,14 × 0,286² × 840 ≈ 215 см³ = …",
+"uz": "Sonlarni qöying: 3,14 × 0,286² × 840 ≈ 215 cm³ = …"
+},
+"e2f9aca4": {
+"en": "Table of densities",
+"ru": "Таблица плотностей веществ",
+"uz": "Moddalar ziçligi jadvali"
+},
+"e3cc7590": {
+"en": "<b>a2)</b> Express the density of cork in g/cm³.",
+"ru": "<b>a2)</b> Выразите плотность пробки в г/см³.",
+"uz": "<b>a2)</b> Pökak ziçligini g/cm³ da ifodalang."
+},
+"e3d97b37": {
+"en": "Textbook, p. 28, Check question 1",
+"ru": "Учебник, с. 28, контрольный вопрос 1",
+"uz": "Darslik, 28-bet, Nazorat 1"
+},
+"e41ba8d2": {
+"en": "Pure gold is a soft metal, so jewellers add silver or copper to make it harder. Gold is denser than silver, so by measuring the density of a piece of jewellery we can estimate how much silver it contains.",
+"ru": "Чистое золото — мягкий металл, поэтому ювелиры добавляют в него серебро или медь, чтобы сделать его твёрже. Золото плотнее серебра, поэтому, измерив плотность изделия, можно оценить, сколько в нём серебра.",
+"uz": "Sof oltin yumşoq metall, şuning uçun zargarlar uni qattiqroq qiliş uçun kumuş yoki mis qöşadi. Oltin kumuşdan ziç, demak, buyumning ziçligini ölçab, unga qança kumuş qöşilganini baholaş mumkin."
+},
+"e4525a22": {
+"en": "B) Then 1 cm³ of water would have a mass of only 0.1 g — far too little.",
+"ru": "B) Тогда 1 см³ воды весил бы всего 0,1 г — слишком мало.",
+"uz": "B) Bunda 1 cm³ suv atigi 0,1 g bölardi — juda kam."
+},
+"e4d97cca": {
+"en": "Textbook, p. 28, Check question 2",
+"ru": "Учебник, с. 28, контрольный вопрос 2",
+"uz": "Darslik, 28-bet, Nazorat 2"
+},
+"e5c4addd": {
+"en": "“A bigger object has a greater density.”",
+"ru": "«У большого тела плотность больше».",
+"uz": "«Katta jismning ziçligi kattaroq böladi.»"
+},
+"e5d97e5d": {
+"en": "Textbook, p. 28, Check question 3",
+"ru": "Учебник, с. 28, контрольный вопрос 3",
+"uz": "Darslik, 28-bet, Nazorat 3"
+},
+"e6054a06": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"hajm\" href=\"#model3d\">▶ Try it in the 3D model: scene 1</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"hajm\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 1</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"hajm\" href=\"#model3d\">▶ 3D modelda sinab köring: 1-sahna</a>"
+},
+"e61d93a8": {
+"en": "Workbook, p. 11, Exercise 1.2, 5",
+"ru": "Рабочая тетрадь, с. 11, упражнение 1.2, 5",
+"uz": "Maşq kitobi, 11-bet, 1.2-maşq, 5"
+},
+"e64dd634": {
+"en": "A) kg/m³",
+"ru": "A) кг/м³",
+"uz": "A) kg/m³"
+},
+"e69b4d06": {
+"en": "The neck ring is really brass wire wound 21 times: the coils are 12 cm high in total, each coil is 40 cm long on average, and the density of brass is 8.73 g/cm³.",
+"ru": "Шейное кольцо — это латунная проволока, намотанная 21 раз: общая высота витков 12 см, средняя длина одного витка 40 см, плотность латуни 8,73 г/см³.",
+"uz": "Böyin halqasi aslida 21 marta öralgan jez sim: öramlar umumiy balandligi 12 cm, har bir öramning örtaça uzunligi 40 cm, jez ziçligi 8,73 g/cm³."
+},
+"e71d953b": {
+"en": "Workbook, p. 11, Exercise 1.2, 4",
+"ru": "Рабочая тетрадь, с. 11, упражнение 1.2, 4",
+"uz": "Maşq kitobi, 11-bet, 1.2-maşq, 4"
+},
+"e7292a67": {
+"en": "A cook poured equal amounts of water and olive oil into a jar (they do not mix).",
+"ru": "Повар налил в банку поровну воды и оливкового масла (они не смешиваются).",
+"uz": "Oşpaz bankaga teng miqdorda suv va zaytun moyi quydi (ular aralaşmaydi)."
+},
+"e751e3e0": {
+"en": "<b>Substitute the numbers with their units.</b> 215 ÷ 1000 = 0.215 m (the others are 0.1025 m and 0.065 m)",
+"ru": "<b>Подставьте числа с единицами.</b> 215 : 1000 = 0,215 м (остальные 0,1025 м и 0,065 м)",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 215 : 1000 = 0,215 m (qolganlari 0,1025 m va 0,065 m)"
+},
+"e7b4bf6c": {
+"en": "<b>Calculate and round.</b> Answer: <b>5 464 kg/m³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>5 464 кг/м³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>5 464 kg/m³</b>"
+},
+"e91938e4": {
+"en": "Suggest a way to work out its density.",
+"ru": "Предложите способ вычислить её плотность.",
+"uz": "Uning ziçligini hisoblaş yölini taklif qiling."
+},
+"e91d9861": {
+"en": "Workbook, p. 11, Exercise 1.2, 6",
+"ru": "Рабочая тетрадь, с. 11, упражнение 1.2, 6",
+"uz": "Maşq kitobi, 11-bet, 1.2-maşq, 6"
+},
+"e9a3d6de": {
+"en": "Figure 2. The density “triangle”: cover the quantity you need with a finger, and the other two show the formula.",
+"ru": "Рисунок 2. «Треугольник» плотности: закройте пальцем нужную величину — две оставшиеся покажут формулу.",
+"uz": "2-rasm. Ziçlik «uçburçagi»: qaysi kattalik kerak bölsa, şuni barmoq bilan yoping — qolgan ikkitasi formulani körsatadi."
+},
+"e9ed8ff3": {
+"en": "<b>Substitute the numbers with their units.</b> ρ = 190 ÷ 240 ≈ 0.79 g/cm³",
+"ru": "<b>Подставьте числа с единицами.</b> ρ = 190 : 240 ≈ 0,79 г/см³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> ρ = 190 : 240 ≈ 0,79 g/cm³"
+},
+"ea6baa8c": {
+"en": "The relationship you need: m = ρV.",
+"ru": "Нужная связь: m = ρV.",
+"uz": "Kerakli boğlaniş: m = ρV."
+},
+"ea864997": {
+"en": "Why does a metal ship float in water?",
+"ru": "Почему металлический корабль плавает в воде?",
+"uz": "Nima uçun metall kema suvda suzadi?"
+},
+"eb995941": {
+"en": "C) 27 kg/m³",
+"ru": "C) 27 кг/м³",
+"uz": "C) 27 kg/m³"
+},
+"ec1d9d1a": {
+"en": "Workbook, p. 11, Exercise 1.2, 3",
+"ru": "Рабочая тетрадь, с. 11, упражнение 1.2, 3",
+"uz": "Maşq kitobi, 11-bet, 1.2-maşq, 3"
+},
+"ec44d802": {
+"en": "<b>Write down what is given.</b> 0.215 m; 0.1025 m; 0.065 m",
+"ru": "<b>Запишите, что дано.</b> 0,215 м; 0,1025 м; 0,065 м",
+"uz": "<b>Berilganlarni yozing.</b> 0,215 m; 0,1025 m; 0,065 m"
+},
+"edfc7759": {
+"en": "<b>Did you know?</b>The word “density” is linked to the everyday word “dense”: a dense crowd on a bus means many people in the same space. Matter is similar: a dense substance packs a lot of mass into each 1 cm³.",
+"ru": "<b>Знаете ли вы?</b>Слово «плотность» связано с бытовым словом «плотно»: в автобусе люди стоят плотно — значит, на том же месте много людей. В веществе так же: в плотном веществе на 1 см³ «упаковано» много массы.",
+"uz": "<b>Bilasizmi?</b>«Ziçlik» sözi kundalik «ziç» sözi bilan boğliq: avtobusda odamlar ziç turişi — bir xil joyda köp odam borligini anglatadi. Moddada ham şunday: ziç moddada 1 cm³ ga köp massa «joylaşgan»."
+},
+"ee1d39b1": {
+"en": "<b>What you need to find.</b> the volume of one pin",
+"ru": "<b>Что нужно найти.</b> объём одной кнопки",
+"uz": "<b>Nimani topiş kerak.</b> bitta mix hajmi"
+},
+"ee75406c": {
+"en": "A) 20 000 g/cm³",
+"ru": "A) 20 000 г/см³",
+"uz": "A) 20 000 g/cm³"
+},
+"ee8f15cc": {
+"en": "<b>Weight (gravitational force)</b> — the pull of gravity on an object because of its mass (in Chapter 3)",
+"ru": "<b>Сила тяжести</b> — сила притяжения, действующая на тело благодаря его массе (в главе 3)",
+"uz": "<b>Oğirlik kuçi</b> — jismga massasi tufayli ta’sir etuvçi tortişiş kuçi (3-bobda)"
+},
+"eea87868": {
+"en": "Olive oil (920 kg/m³) is less dense than water (1000 kg/m³), so the oil floats on the water.",
+"ru": "Оливковое масло (920 кг/м³) менее плотное, чем вода (1000 кг/м³), поэтому масло плавает на воде.",
+"uz": "Zaytun moyi (920 kg/m³) suvdan (1000 kg/m³) siyrak, şuning uçun moy suv ustida suzadi."
+},
+"efb24cf7": {
+"en": "<b>a1)</b> Express the density of mercury in g/cm³.",
+"ru": "<b>a1)</b> Выразите плотность ртути в г/см³.",
+"uz": "<b>a1)</b> Simob ziçligini g/cm³ da ifodalang."
+},
+"efcdfa89": {
+"en": "air",
+"ru": "воздух",
+"uz": "havo"
+},
+"effbb94c": {
+"en": "<b>Write down what is given.</b> m = 6 × 10²⁴ kg; r = 6400 km = 6.4 × 10⁶ m",
+"ru": "<b>Запишите, что дано.</b> m = 6 × 10²⁴ кг; r = 6400 км = 6,4 × 10⁶ м",
+"uz": "<b>Berilganlarni yozing.</b> m = 6 × 10²⁴ kg; r = 6400 km = 6,4 × 10⁶ m"
+},
+"effe574c": {
+"en": "The question relies on a figure in the book (Figure 1.1, the metal object); the data you need have been added to the wording.",
+"ru": "Условие опирается на рисунок в книге (рисунок 1.1 (металлическое изделие)); нужные данные дописаны в условие.",
+"uz": "Şart kitobdagi rasmga tayanadi (1.1-rasm (metall buyum)); kerakli ma’lumotlar şartga yozib qöyildi."
+},
+"f03bb885": {
+"en": "A) 2 times greater",
+"ru": "A) в 2 раза больше",
+"uz": "A) 2 marta katta"
+},
+"f073b396": {
+"en": "<a class=\"btn secondary\" data-m3d-scene=\"suyuqlik\" href=\"#model3d\">▶ Try it in the 3D model: scene 4</a>",
+"ru": "<a class=\"btn secondary\" data-m3d-scene=\"suyuqlik\" href=\"#model3d\">▶ Попробуйте в 3D-модели: сцена 4</a>",
+"uz": "<a class=\"btn secondary\" data-m3d-scene=\"suyuqlik\" href=\"#model3d\">▶ 3D modelda sinab köring: 4-sahna</a>"
+},
+"f0920c77": {
+"en": "It is easy to predict whether an object will float in water: we compare its density with the density of water.",
+"ru": "Предсказать, будет ли тело плавать в воде, легко: сравниваем его плотность с плотностью воды.",
+"uz": "Jismning suvda suziş-suzmasligini oldindan aytiş oson: uning ziçligini suvnikiga soliştiramiz."
+},
+"f2538c01": {
+"en": "3D model, scenes 2–4; laboratory work F7-L01; plan item 1",
+"ru": "3D-модель, сцены 2–4; лабораторная работа F7-L01; пункт плана 1",
+"uz": "3D model, 2–4-sahnalar; laboratoriya F7-L01; 1-reja bandi"
+},
+"f3830241": {
+"en": "<b>Calculate and round.</b> Answer: <b>0.79 g/cm³</b>",
+"ru": "<b>Вычислите и округлите.</b> Ответ: <b>0,79 г/см³</b>",
+"uz": "<b>Hisoblang va yaxlitlang.</b> Javob: <b>0,79 g/cm³</b>"
+},
+"f3a5a514": {
+"en": "An irregularly shaped metal object (Figure 1.1).",
+"ru": "Металлическое изделие неправильной формы (рисунок 1.1).",
+"uz": "Notöğri şakldagi metall buyum (1.1-rasm)."
+},
+"f41dd244": {
+"en": "D) Pine is less dense than water — it floats half submerged.",
+"ru": "D) Сосна менее плотная, чем вода, — плавает, погрузившись наполовину.",
+"uz": "D) Qarağay suvdan siyrak — yarmi botib suzadi."
+},
+"f4a602b1": {
+"en": "A craftsman found a piece of silvery metal: mass 0.270 kg, volume 14.0 cm³.",
+"ru": "Мастер нашёл кусок серебристого металла: масса 0,270 кг, объём 14,0 см³.",
+"uz": "Usta kumuşrang metall bölagini topdi: massasi 0,270 kg, hajmi 14,0 cm³."
+},
+"f4b18d90": {
+"en": "First decide what is given and what you need to find: you need the density of the air.",
+"ru": "Сначала определите, что дано и что нужно найти: найти нужно плотность воздуха.",
+"uz": "Avval nima berilganini va nima topilişini aniqlang: topiş kerak — havo ziçligi."
+},
+"f5442d0e": {
+"en": "<b>Substitute the numbers with their units.</b> V ≈ 1.10 × 10²¹ m³; ρ ≈ 5500 kg/m³",
+"ru": "<b>Подставьте числа с единицами.</b> V ≈ 1,10 × 10²¹ м³; ρ ≈ 5500 кг/м³",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> V ≈ 1,10 × 10²¹ m³; ρ ≈ 5500 kg/m³"
+},
+"f551befd": {
+"en": "<b>Write down what is given.</b> r = 0.286 cm; h = 840 cm",
+"ru": "<b>Запишите, что дано.</b> r = 0,286 см; h = 840 см",
+"uz": "<b>Berilganlarni yozing.</b> r = 0,286 cm; h = 840 cm"
+},
+"f58f925a": {
+"en": "<b>Try it</b>Measure the mass of a bar of soap or a wooden block on kitchen scales and its dimensions with a ruler. Calculate its density and predict whether it will float in water — then check.",
+"ru": "<b>Попробуйте сами</b>Измерьте массу куска мыла или деревянного бруска на кухонных весах, а размеры — линейкой. Вычислите плотность и заранее скажите, будет ли он плавать в воде, — потом проверьте.",
+"uz": "<b>Sinab köring</b>Uyingizdagi sovun yoki yoğoç brusokning massasini oşxona tarozisida, ölçamlarini çizğiç bilan ölçang. Ziçligini hisoblab, uning suvda suzişini oldindan ayting — keyin tekşirib köring."
+},
+"f613a24d": {
+"en": "D) sea water is denser than iron",
+"ru": "D) морская вода плотнее железа",
+"uz": "D) dengiz suvi temirdan ziç"
+},
+"f65d51c7": {
+"en": "B) The density and the volume were added.",
+"ru": "B) Плотность и объём сложили.",
+"uz": "B) Ziçlik va hajm qöşilgan."
+},
+"f6721306": {
+"en": "Is there a unit next to every number, and is the g/cm³ ↔ kg/m³ conversion correct (×1000)?",
+"ru": "Есть ли единица рядом с каждым числом и верно ли выполнен перевод г/см³ ↔ кг/м³ (×1000)?",
+"uz": "Har bir son yonida birlik bormi va g/cm³ ↔ kg/m³ ötkaziş töğrimi (×1000)?"
+},
+"f6c2d079": {
+"en": "<b>Check the units (SI).</b> 0.270 kg = 270 g",
+"ru": "<b>Проверьте единицы (СИ).</b> 0,270 кг = 270 г",
+"uz": "<b>Birliklarni tekşiring (SI).</b> 0,270 kg = 270 g"
+},
+"f6c7b66e": {
+"en": "A matchbox with 35 matches has a mass of 6.77 g; the empty box has a mass of 3.37 g. Each match measures 42 mm × 2.3 mm × 2.3 mm.",
+"ru": "Масса коробка с 35 спичками 6,77 г, масса пустого коробка 3,37 г. Размеры спички 42 мм × 2,3 мм × 2,3 мм.",
+"uz": "35 dona gugurt çöpi solingan qutining massasi 6,77 g, böş qutiniki 3,37 g. Çöp ölçamlari 42 mm × 2,3 mm × 2,3 mm."
+},
+"f6d26ce4": {
+"en": "<b>Mass</b> — the amount of matter in an object; unit: kg",
+"ru": "<b>Масса</b> — количество вещества в теле; единица — кг",
+"uz": "<b>Massa</b> — jismdagi modda miqdori; birligi kg"
+},
+"f72ed4bf": {
+"en": "Watch the units: if the mass is in grams and the volume in cubic centimetres, the density comes out in g/cm³; if they are in kg and m³, it comes out in kg/m³. Do not mix different units!",
+"ru": "Следите за единицами: если масса в граммах, а объём в кубических сантиметрах, плотность получится в г/см³; если в кг и м³ — в кг/м³. Не смешивайте разные единицы!",
+"uz": "Birliklarga e’tibor bering: massa grammda, hajm kubik santimetrda bölsa, ziçlik g/cm³ da çiqadi; kg va m³ da bölsa — kg/m³ da. Turli birliklarni aralaştirmang!"
+},
+"f73df5b7": {
+"en": "densest — at the bottom",
+"ru": "самая плотная — внизу",
+"uz": "eng ziç — pastda"
+},
+"f7fb039c": {
+"en": "It is density, not mass, that decides: a 100-tonne wooden raft floats, while a 1-gram iron nail sinks.",
+"ru": "Решает не масса, а плотность: деревянный плот массой 100 тонн плавает, а железный гвоздь массой 1 грамм тонет.",
+"uz": "Massa emas, ziçlik hal qiladi: 100 tonnalik yoğoç sol suzadi, 1 grammlik temir mix esa çökadi."
+},
+"f828fbf9": {
+"en": "<b>Density</b> — the ratio of the mass of a substance to its volume",
+"ru": "<b>Плотность</b> — отношение массы вещества к его объёму",
+"uz": "<b>Ziçlik</b> — modda massasining uning hajmiga nisbati"
+},
+"f8a8e16f": {
+"en": "Textbook, p. 19, Question 6",
+"ru": "Учебник, с. 19, вопрос 6",
+"uz": "Darslik, 19-bet, 6-savol"
+},
+"f8c0d6ba": {
+"en": "<b>What you need to find.</b> the radius r",
+"ru": "<b>Что нужно найти.</b> радиус r",
+"uz": "<b>Nimani topiş kerak.</b> radius r"
+},
+"f935b3d7": {
+"en": "Correct answer: <b>C</b>. Both the mass and the volume increase 8 times — the ratio does not change: density depends on the substance.",
+"ru": "Правильный ответ: <b>C</b>. И масса, и объём увеличиваются в 8 раз — отношение не меняется: плотность зависит от вещества.",
+"uz": "Töğri javob: <b>C</b>. Massa ham, hajm ham 8 marta ortadi — nisbat özgarmaydi: ziçlik moddaga boğliq."
+},
+"f9913805": {
+"en": "Calculate the mass of the piece. — answer",
+"ru": "Вычислите массу куска. — ответ",
+"uz": "Bölak massasini hisoblang. — javob"
+},
+"f9c1026b": {
+"en": "1) mass: balance",
+"ru": "1) масса: весы",
+"uz": "1) massa: tarozi"
+},
+"fa897529": {
+"en": "<b>What you need to find.</b> the density ρ",
+"ru": "<b>Что нужно найти.</b> плотность ρ",
+"uz": "<b>Nimani topiş kerak.</b> ziçlik ρ"
+},
+"fa8c1394": {
+"en": "Correct answer: <b>C</b>. Density is mass divided by volume.",
+"ru": "Правильный ответ: <b>C</b>. Плотность — это отношение массы к объёму.",
+"uz": "Töğri javob: <b>C</b>. Ziçlik — massaning hajmga nisbati."
+},
+"fa94c21d": {
+"en": "Put in the numbers: d = …",
+"ru": "Подставьте числа: d = …",
+"uz": "Sonlarni qöying: d = …"
+},
+"fb13edcd": {
+"en": "B) Only the mass and the volume increase 8 times, not their ratio.",
+"ru": "B) В 8 раз увеличиваются только масса и объём, но не их отношение.",
+"uz": "B) 8 marta faqat massa va hajm ortadi, ularning nisbati emas."
+},
+"fc882058": {
+"en": "Find the density of the air on the planet. — answer",
+"ru": "Найдите плотность воздуха на планете. — ответ",
+"uz": "Sayyoradagi havo ziçligini toping. — javob"
+},
+"fcc39638": {
+"en": "honey",
+"ru": "мёд",
+"uz": "asal"
+},
+"fd4463ad": {
+"en": "<b>What you need to find.</b> the mass",
+"ru": "<b>Что нужно найти.</b> масса",
+"uz": "<b>Nimani topiş kerak.</b> massa"
+},
+"fdf8ffe5": {
+"en": "≈ 1025 kg/m³",
+"ru": "≈ 1025 кг/м³",
+"uz": "≈ 1025 kg/m³"
+},
+"ff43bc04": {
+"en": "A friend asks you to hold their bag. The bag is small, but once you pick it up you feel there are heavy books inside. A big box of chocolates, on the other hand, may have a mass of only 200 g. Looking at an object, we see its <b>volume</b>, but we can only guess its <b>mass</b> — and we are often wrong.",
+"ru": "Друг попросил подержать его сумку. Сумка маленькая, но, взяв её в руки, вы чувствуете, что внутри тяжёлые книги. А большая коробка конфет может весить всего 200 г. Глядя на тело, мы видим его <b>объём</b>, а <b>массу</b> можем лишь угадывать — и часто ошибаемся.",
+"uz": "Döstingiz sumkasini kötarib turişni söradi. Sumka kiçkina, lekin qölingizga olgaç, uning içida oğir kitoblar borligini sezasiz. Katta quti şokolad esa bor-yöği 200 g çiqişi mumkin. Biz jismga qarab uning <b>hajmini</b> köramiz, ammo <b>massasini</b> faqat taxmin qilamiz — va köpinça adaşamiz."
+},
+"ff6a8777": {
+"en": "Calculate the mass of the bar.",
+"ru": "Вычислите массу слитка.",
+"uz": "Bölak massasini hisoblang."
+},
+"ff7c5de3": {
+"en": "Worked example",
+"ru": "Пример решения задачи",
+"uz": "Masala yeçiş namunasi"
+},
+"ff92784f": {
+"en": "<b>Substitute the numbers with their units.</b> 8.73 × 215 ≈ 1880 g = 1.88 kg",
+"ru": "<b>Подставьте числа с единицами.</b> 8,73 × 215 ≈ 1880 г = 1,88 кг",
+"uz": "<b>Sonlarni birliklari bilan qöying.</b> 8,73 × 215 ≈ 1880 g = 1,88 kg"
+},
+"ffe748a4": {
+"en": "3D model, scenes 5–6 and 8; plan item 2",
+"ru": "3D-модель, сцены 5–6 и 8; пункт плана 2",
+"uz": "3D model, 5–6- va 8-sahnalar; 2-reja bandi"
+},
+"fffbda39": {
+"en": "Find the density of the alcohol. — answer",
+"ru": "Найдите плотность спирта. — ответ",
+"uz": "Spirtning ziçligini toping. — javob"
+}
+}

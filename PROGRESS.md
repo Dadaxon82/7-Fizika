@@ -19,6 +19,8 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | mavzu-1-1 | ✓ 12 bo‘limli nazariya, 11 rasm, 12 bandli Mundarija | ✓ 630/630 (rasm yorliqlari ham) | ✓ 424 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
 | mashq-1-1 | ✓ 8 bo‘limli boyitilgan sahifa, 8 rasm, 6 test savoli, 3 topshiriq | ✓ 321/321 | ✓ 186 bo‘lak × 3 til | main ga tushganda | ✓ (2026-12-16) |
 | model-1-1 (3D) | ✓ 8 sahna | ✓ 8/8 + 3D matnlari | ✓ 10 bo‘lak × 3 til | ✗ kalit yo‘q | ✓ (2026-12-16) |
+| mavzu-1-2 | ✓ 12 bo‘limli nazariya (zichlik), 11 rasm, 10 test, 19 topshiriq, 3D laboratoriya Topshiriqlar ichida | ✓ 846/846 | ✓ 538 bo‘lak × 3 til | main ga tushganda | ✓ (2026-12-17) |
+| model-1-2 (3D) | ✓ 8 sahna: bir xil hajm, kub, tosh, suyuqlik, suzish (RK4), aysberg, zichlik minorasi, temir kema | ✓ 8/8 + 3D matnlari | ✓ 9 bo‘lak × 3 til | main ga tushganda | ✓ (2026-12-17) |
 | qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
@@ -29,6 +31,8 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 - 1 m = ? cm: 100 qabul, 99 va 101 rad etiladi. «0,91 mm», «0.91 mm», «0,91 мм» — uchalasi qabul.
 - Eski `localStorage` natijalari ochiladi. Konsolda xato yo‘q. 360 va 1280 px da gorizontal siljish yo‘q (uch tilda).
 - Sonlar uch tilda bir xil (avtomatik solishtiruv).
+- 1.2 (2026-12-17): RU va EN da tarjimasiz JS matni 0 (model-1-2 ning 8 sahnasi va 3D laboratoriya bosib ko‘rildi); 360/1280 px da siljish yo‘q; konsolda xato yo‘q.
+- Ovoz matni: ρ, π, Δ, kg/m³, g/cm³, kg/dm³, `\lt`, `\tfrac` so‘z bilan o‘qiladi (`python3 tools/ovoz.py test`).
 
 ## Keyingi qadam
 
