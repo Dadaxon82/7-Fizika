@@ -286,6 +286,7 @@ def new_to_old(s):
 def tex_to_plain(t):
     t = t.replace("\\qquad", ", ").replace("\\quad", ", ").replace("\\,", " ").replace("\\ ", " ").replace("\\cdot", "·").replace("\\times", "×")
     t = re.sub(r"\\bar\{([^}]*)\}", r"⟨bar⟩\1", t)
+    t = t.replace("{,}", ",").replace("{.}", ".")  # 4{,}2875
     t = re.sub(r"\\(lt|gt|le|ge)(?![a-zA-Z])", r"⟨\1⟩", t)
     t = t.replace("\\rho", "ρ").replace("\\pi", "π").replace("\\Delta", "Δ")
     t = re.sub(r"_\\text\{([^}]*)\}", r" \1", t)  # kasr ichidagi \text{} kasrdan oldin ochiladi
@@ -347,6 +348,8 @@ def speak_text(h, lang):
     W = WORDS[lang]
     s = re.sub(r"(?<=[\wρπ])\s*/\s*(?=[ρπΔ])|(?<=[ρπ])\s*/\s*(?=\w)", " ÷ ", s)  # m/ρ
     s = re.sub(r"(?<![\w])([A-Za-z])\s*/\s*(\d+)(?![\w,.]\d)", r"\1 ÷ \2", s)  # d/2
+    s = re.sub(r"(?<=[^\W\d_]{2})\s*·\s*(?=[^\W\d_]{2})", ", ", s)  # ro‘yxat: «vodorod · geliy» (ko‘paytirish emas)
+    s = re.sub(r"\s?°C\b", " " + {"uz": "gradus Selsiy", "ru": "градусов Цельсия", "en": "degrees Celsius"}[lang], s)
     for g, w in (("ρ", {"uz": "ro", "ru": "ро", "en": "rho"}), ("π", {"uz": "pi", "ru": "пи", "en": "pi"}), ("Δ", {"uz": "delta", "ru": "дельта", "en": "delta"})):
         s = re.sub(g + r"([₀-₉]+)?", lambda m: " " + w[lang] + (" " + num_words(m.group(1).translate(SUB), lang) if m.group(1) else "") + " ", s)
     s = re.sub(r"(\S[²³])\s*/\s*(\d+)", r"\1 ÷ \2", s)  # 4πr³/3
@@ -454,6 +457,10 @@ def speak_text(h, lang):
            "en": ("is less than", "is greater than", "is less than or equal to", "is greater than or equal to")}[lang]
     for k, w in zip(("⟨lt⟩", "⟨gt⟩", "⟨le⟩", "⟨ge⟩"), CMP):
         s = s.replace(k, " " + w + " ")
+    s = re.sub(r"(?<=\s)<(?=\s)", " " + CMP[0] + " ", s)
+    s = re.sub(r"(?<=\s)>(?=\s)", " " + CMP[1] + " ", s)
+    s = s.replace("~", " " + W["≈"] + " ")
+    s = s.replace("↔", ",").replace("\u0301", "")  # urg‘u belgisi (бо́льшая): Edge ovozi shu bilan uziladi
     s = s.replace("⋯", {"uz": " va hokazo ", "ru": " и так далее ", "en": " and so on "}[lang])
     s = s.replace("→", ",").replace("…", "").replace("↗", "").replace("←", "")
     s = re.sub(r"\s+([,.;:!?])", r"\1", s)
@@ -612,9 +619,9 @@ def _edge(text, name):
                         return fh.read()
             except Exception as e:  # tarmoq uzilishi, 403, NoAudioReceived
                 if i == 5:
-                    raise SystemExit(f"Edge TTS xatosi ({name}): {e}")
+                    raise RuntimeError(f"Edge TTS xatosi ({name}): {e}")
             time.sleep(2 ** i)
-        raise SystemExit(f"Edge TTS bo‘sh audio qaytardi ({name}): {text[:80]!r}")
+        raise RuntimeError(f"Edge TTS bo‘sh audio qaytardi ({name}): {text[:80]!r}")
 
 
 def tts(texts, lang, voice, out_mp3):
@@ -658,6 +665,7 @@ def check_voices(jins):
 
 def cmd_audio(pages, jins, only_lang=None):
     check_voices(jins)
+    failed = []
     for page in pages:
         ch = chunks(page)
         for l in LANGS:
@@ -677,11 +685,27 @@ def cmd_audio(pages, jins, only_lang=None):
                 else:
                     todo.append((cid, parts, hh, rel))
             os.makedirs(os.path.join(ROOT, "audio", page, l), exist_ok=True)
+            def one(x):  # bitta bo‘lakdagi xizmat xatosi butun ishni to‘xtatmasin: qolganlari saqlanadi
+                try:
+                    return tts(x[1], l, voice, os.path.join(ROOT, x[3]))
+                except RuntimeError as e:
+                    return e
             with ThreadPoolExecutor(4) as ex:  # Umumiy-fizika dagidek 4 ta parallel so‘rov
-                for (cid, _, hh, rel), d in zip(todo, ex.map(lambda x: tts(x[1], l, voice, os.path.join(ROOT, x[3])), todo)):
+                res = list(ex.map(one, todo))
+            for k in range(2):  # muvaffaqiyatsizlarini biroz kutib, ketma-ket qayta urinish
+                bad = [i for i, d in enumerate(res) if isinstance(d, Exception)]
+                if not bad:
+                    break
+                time.sleep(30)
+                for i in bad:
+                    res[i] = one(todo[i])
+            for (cid, _, hh, rel), d in zip(todo, res):
+                if isinstance(d, Exception):
+                    failed.append(f"{page}/{l}/{cid}: {d}")
+                else:
                     new[cid] = {"f": rel, "h": hh, "d": d}
             new = {cid: new[cid] for cid, *_ in ch if cid in new}  # tartib saqlanadi
-            made = len(todo)
+            made = sum(1 for d in res if not isinstance(d, Exception))
             for old in set(items) - set(new):  # endi kerak bo‘lmagan fayllar
                 try:
                     os.unlink(os.path.join(ROOT, items[old]["f"]))
@@ -692,6 +716,8 @@ def cmd_audio(pages, jins, only_lang=None):
                 json.dump({"voice": voice[1], "items": new}, fh, ensure_ascii=False, indent=0)
                 fh.write("\n")
             print(f"{page}/{l}: {made} ta yangi, {len(new) - made} ta o‘zgarmagan ({voice[1]})")
+    if failed:  # tayyorlari manifestga yozildi; qolganlari keyingi ishga tushirishda yaratiladi
+        sys.exit(f"{len(failed)} ta bo‘lak yaratilmadi:\n" + "\n".join(failed[:20]))
 
 
 SAMPLE = {  # ~30 soniya: 1.1 nazariyasidan bir xatboshi + formula
@@ -754,6 +780,11 @@ def cmd_test():
         ("(A, C) end", "en", "(A, C) end"),
         ("1 metr (m)", "uz", "bir metr"),
         ("после 7", "ru", "после семи"),
+        ("\\(4{,}2 \\text{ mm}\\)", "uz", "toʻrt butun oʻndan ikki millimetr"),
+        ("vodorod · geliy, 0 °C", "uz", "vodorod, geliy, nol gradus Selsiy"),
+        ("m · V", "en", "m times V"),
+        ("бо́льшая часть", "ru", "большая часть"),
+        ("ρ тела > ρ воды", "ru", "ро тела больше ро воды"),
         ("r = d/2", "en", "r equals d divided by two"),
         ("\\(\\bar{\\rho} = \\dfrac{\\rho_1 + \\rho_2}{2}\\)", "uz", "oʻrtacha ro teng (ro bir plyus ro ikki) boʻlingan ikki"),
         ("ρ = V/m, m³/kg", "uz", "ro teng ve boʻlingan em, metr kub boʻlingan kilogramm"),

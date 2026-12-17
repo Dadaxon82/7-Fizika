@@ -50,6 +50,7 @@ jobs:
         run: |
           if [ "$BUYRUQ" = "namuna" ]; then python3 tools/ovoz.py namuna; else python3 tools/ovoz.py audio --jins "$JINS"; fi
       - name: Commit
+        if: ${{ !cancelled() }}  # bitta bo‘lak xato bersa ham tayyor MP3 lar yo‘qolmasin
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
