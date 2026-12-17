@@ -1,6 +1,6 @@
 {
 "e865798b": "Skip to main content",
-"7ad42830": "PHYSICS · GRADE 7",
+"7ad42830": "PHYSICS · GRADE 7",
 "564dbf6e": "Observe, measure, explain · an interactive 3D textbook",
 "8d1e9ead": "Topics",
 "b94bd915": "3D laboratory",
@@ -77,10 +77,13 @@
 "e19c3667": "F7-B04-M02-T05",
 "eaabe22c": "Challenge task",
 "e29c37fa": "F7-B04-M02-T06",
+"ff7c5de3": "Worked example",
 "e39c398d": "F7-B04-M02-T07",
 "06504168": "Questions and tasks",
 "d49c21f0": "F7-B04-M02-T08",
+"25752e29": "Allowed difference ±3%. Include the unit too.",
 "d59c2383": "F7-B04-M02-T09",
+"c1424cea": "experiment / investigation",
 "e29e7691": "F7-B04-M02-T10",
 "27d0c491": "Review questions",
 "009c8ef5": "F7-L06",
@@ -111,5 +114,6 @@
 "8fb95521": "Briefly write down what you noticed",
 "aaea996b": "Answer",
 "f3029ec2": "Your answer",
+"3288c299": "number and unit, e.g. 12.5 m",
 "125251fa": "Pages"
 }

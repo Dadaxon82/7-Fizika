@@ -11,7 +11,7 @@ import i18n
 import mashq11
 
 PAGES = []  # i18n.Page — tarjima birliklari va ovoz bloklari
-FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
+FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html", "mavzu-1-2.html", "model-1-2.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 BOBLAR = []
@@ -324,9 +324,11 @@ def topic_page(t, prev, nxt):
         S_.append(sec("test", "4", "Bilimingizni tekshiring", quiz(qz, t["id"].lower() + "-q").replace('class="quiz"', f'class="quiz" data-tid="{t["id"]}"')))
     S_.append(sec("masalalar", "5", f"Topshiriqlar ({len(probs)} ta)",
                   '<p class="muted">Darslik va mashq kitobidagi topshiriqlar (sharti, sonlari va birliklari kitobdagidek). «O‘zim yechaman» — avval o‘zingiz; «Yechish usulini o‘rganaman» — 8 bosqichli yechim ketma-ket ochiladi.</p>'
-                  + "".join(problem_card(p) for p in probs) + f'<p><a class="secondary btn" href="masalalar.html?mavzu={t["n"]}">Barcha topshiriqlar bo‘limida ochish →</a></p>'))
+                  + "".join(problem_card(p) for p in probs) + f'<p><a class="secondary btn" href="masalalar.html?mavzu={t["n"]}">Barcha topshiriqlar bo‘limida ochish →</a></p>'
+                  # boyitilgan sahifada laboratoriya alohida bo‘lim emas (mundarija 12 band): topshiriqlar oxirida
+                  + ('<h3>3D laboratoriya</h3>' + "".join(card_link(L["file"], L["id"], L["title"], L["maqsad"]) for L in labs) if X_ and labs else "")))
     n = 6
-    if labs:
+    if labs and not X_:
         S_.append(sec("lab", str(n), "3D laboratoriya", "".join(card_link(L["file"], L["id"], L["title"], L["maqsad"]) for L in labs))); n += 1
     if X_:
         S_.append(sec("adabiyot", "", "Adabiyotlar", ul(X_["adab"]).replace("<ul", "<ul class=\"novoice\"", 1)))
@@ -480,7 +482,8 @@ def minnatdorlik_page():
 
 
 # ---------------- Interaktiv 3D modellar (alohida sahifa, mavzuga iframe orqali) ----------------
-MODELS = {"1.1": ("model-1-1.html", "uzunlik va hajmni o‘lchash", "Sakkiz sahna darslik ketma-ketligida: chizg‘ich (nol belgisi va paralaks), yupqa varaqlar, egri chiziq (ip), brusok hajmi, menzurka (menisk), siqib chiqarish usuli, suzuvchi jism va birliklar (1 m³ = 1000 l). Har sahnada ko‘rsatishni lupadan o‘zingiz o‘qing va javobni tekshiring.", "model-olchash.js")}
+MODELS = {"1.1": ("model-1-1.html", "uzunlik va hajmni o‘lchash", "Sakkiz sahna darslik ketma-ketligida: chizg‘ich (nol belgisi va paralaks), yupqa varaqlar, egri chiziq (ip), brusok hajmi, menzurka (menisk), siqib chiqarish usuli, suzuvchi jism va birliklar (1 m³ = 1000 l). Har sahnada ko‘rsatishni lupadan o‘zingiz o‘qing va javobni tekshiring.", "model-olchash.js"),
+          "1.2": ("model-1-2.html", "zichlik", "Sakkiz sahna darslik ketma-ketligida: bir xil hajm — har xil massa, kub (tarozi va chizg‘ich), tosh (siqib chiqarish usuli), suyuqlik (tarozi va menzurka), suzadimi yoki cho‘kadimi, aysberg, zichlik minorasi va temir kema. Tarozi, menzurka va chizg‘ichdan o‘zingiz o‘qing, zichlikni hisoblang va javobni tekshiring.", "model-zichlik.js")}
 
 
 def model_page(file, title, js):

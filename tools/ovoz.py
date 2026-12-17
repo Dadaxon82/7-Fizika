@@ -183,6 +183,12 @@ UNITS = [
     ("m", "м", "metr", _ru("метр"), ("metre", "metres")),
     ("l", "л", "litr", _ru("литр"), ("litre", "litres")),
     ("g", "г", "gramm", ("грамм", "грамма", "граммов", "грамма", "граммах", "грамме"), ("gram", "grams")),
+    ("kg/m³", "кг/м³", "kilogramm bo‘lingan metr kub", tuple(f + " на кубический метр" for f in ("килограмм", "килограмма", "килограммов", "килограмма", "килограммах", "килограмме")),
+     ("kilogram per cubic metre", "kilograms per cubic metre")),
+    ("kg/dm³", "кг/дм³", "kilogramm bo‘lingan detsimetr kub", tuple(f + " на кубический дециметр" for f in ("килограмм", "килограмма", "килограммов", "килограмма", "килограммах", "килограмме")),
+     ("kilogram per cubic decimetre", "kilograms per cubic decimetre")),
+    ("g/cm³", "г/см³", "gramm bo‘lingan santimetr kub", tuple(f + " на кубический сантиметр" for f in ("грамм", "грамма", "граммов", "грамма", "граммах", "грамме")),
+     ("gram per cubic centimetre", "grams per cubic centimetre")),
     ("%", "%", "foiz", ("процент", "процента", "процентов", "процента", "процентах", "проценте"), ("percent", "percent")),
     ("°", "°", "gradus", ("градус", "градуса", "градусов", "градуса", "градусах", "градусе"), ("degree", "degrees")),
 ]
@@ -278,9 +284,14 @@ def new_to_old(s):
 
 
 def tex_to_plain(t):
-    t = t.replace("\\quad", ", ").replace("\\,", " ").replace("\\ ", " ").replace("\\cdot", "·").replace("\\times", "×")
+    t = t.replace("\\qquad", ", ").replace("\\quad", ", ").replace("\\,", " ").replace("\\ ", " ").replace("\\cdot", "·").replace("\\times", "×")
     t = re.sub(r"\\bar\{([^}]*)\}", r"⟨bar⟩\1", t)
-    t = re.sub(r"\\d?frac\{([^{}]*)\}\{([^{}]*)\}", r"(\1) ÷ \2", t)
+    t = re.sub(r"\\(lt|gt|le|ge)(?![a-zA-Z])", r"⟨\1⟩", t)
+    t = t.replace("\\rho", "ρ").replace("\\pi", "π").replace("\\Delta", "Δ")
+    t = re.sub(r"_\\text\{([^}]*)\}", r" \1", t)  # kasr ichidagi \text{} kasrdan oldin ochiladi
+    t = re.sub(r"\\text\{([^}]*)\}", r"\1", t)
+    t = re.sub(r"\\[dt]?frac(\d)(\d)", r"\1/\2 ", t)  # \tfrac43 → 4/3
+    t = re.sub(r"\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}", lambda m: (m.group(1) if re.fullmatch(r"\S+", m.group(1).strip()) else "(" + m.group(1) + ")") + " ÷ " + m.group(2), t)
     t = t.replace("\\ldots", "⋯").replace("\\dots", "⋯")
     t = re.sub(r"_([a-z])\b", r" \1", t)
     t = re.sub(r"_\\text\{([^}]*)\}", r" \1", t)
@@ -334,8 +345,14 @@ def speak_text(h, lang):
         s = new_to_old(s)
     s = apply_lex(s, lang)
     W = WORDS[lang]
+    s = re.sub(r"(?<=[\wρπ])\s*/\s*(?=[ρπΔ])|(?<=[ρπ])\s*/\s*(?=\w)", " ÷ ", s)  # m/ρ
+    s = re.sub(r"(?<![\w])([A-Za-z])\s*/\s*(\d+)(?![\w,.]\d)", r"\1 ÷ \2", s)  # d/2
+    for g, w in (("ρ", {"uz": "ro", "ru": "ро", "en": "rho"}), ("π", {"uz": "pi", "ru": "пи", "en": "pi"}), ("Δ", {"uz": "delta", "ru": "дельта", "en": "delta"})):
+        s = re.sub(g + r"([₀-₉]+)?", lambda m: " " + w[lang] + (" " + num_words(m.group(1).translate(SUB), lang) if m.group(1) else "") + " ", s)
+    s = re.sub(r"(\S[²³])\s*/\s*(\d+)", r"\1 ÷ \2", s)  # 4πr³/3
     U = sorted(UNIT_BY[lang], key=len, reverse=True)
     UNIT_RE = "|".join(re.escape(u) for u in U)
+    s = re.sub(r"(?<![\w])(" + UNIT_RE + r")\s*/\s*(" + UNIT_RE + r")(?![\w²³])", lambda m: m.group(0) if m.group(0).replace(" ", "") in UNIT_BY[lang] else m.group(1) + " ÷ " + m.group(2), s)  # m³/kg
     formula = bool(re.search(r"[=×·≈±]|\b[a-zA-Z][₀-₉²³]", s))
 
     # 1) Variant/band belgilari: «a)», «d1)», «ii)», «A)»
@@ -412,7 +429,7 @@ def speak_text(h, lang):
 
     s = re.sub(r"(?<![\w])([A-Za-z]|\d+)\s*/\s*([A-Za-z]|\d+)(?![\w])", r"\1 ÷ \2", s)
     s = re.sub(r"(\w{2,})\s*/\s*(\w{2,})", lambda m: m.group(1) + {"uz": " yoki ", "ru": " или ", "en": " or "}[lang] + m.group(2), s)
-    s = re.sub(r"⟨bar⟩(\w)", lambda m: {"uz": "oʻrtacha ", "ru": "среднее ", "en": "mean "}[lang] + m.group(1), s)
+    s = re.sub(r"⟨bar⟩\s*(\w)", lambda m: {"uz": "oʻrtacha ", "ru": "среднее ", "en": "mean "}[lang] + m.group(1), s)
 
     # 6) Harfli kattaliklar: V₁, V, abc, D/N
     def var(m):
@@ -433,9 +450,15 @@ def speak_text(h, lang):
     for sym in ("=", "×", "·", "±", "≈", "+"):
         s = s.replace(sym, " " + W[sym] + " ")
     s = re.sub(r"(?<=\s)[−-](?=\s)", " " + W["−"] + " ", s)
+    CMP = {"uz": ("kichik", "katta", "kichik yoki teng", "katta yoki teng"), "ru": ("меньше", "больше", "меньше или равно", "больше или равно"),
+           "en": ("is less than", "is greater than", "is less than or equal to", "is greater than or equal to")}[lang]
+    for k, w in zip(("⟨lt⟩", "⟨gt⟩", "⟨le⟩", "⟨ge⟩"), CMP):
+        s = s.replace(k, " " + w + " ")
     s = s.replace("⋯", {"uz": " va hokazo ", "ru": " и так далее ", "en": " and so on "}[lang])
     s = s.replace("→", ",").replace("…", "").replace("↗", "").replace("←", "")
     s = re.sub(r"\s+([,.;:!?])", r"\1", s)
+    s = re.sub(r"\(\s+", "(", s)
+    s = re.sub(r"\s+\)", ")", s)
     s = re.sub(r"([,.])\1+", r"\1", s)
     s = re.sub(r"\s+", " ", s).strip()
     if lang == "uz":  # yolg‘iz qo‘shimchalar oldingi so‘zga qo‘shiladi: «cm³ ga» → «santimetr kubga»
@@ -731,6 +754,19 @@ def cmd_test():
         ("(A, C) end", "en", "(A, C) end"),
         ("1 metr (m)", "uz", "bir metr"),
         ("после 7", "ru", "после семи"),
+        ("r = d/2", "en", "r equals d divided by two"),
+        ("\\(\\bar{\\rho} = \\dfrac{\\rho_1 + \\rho_2}{2}\\)", "uz", "oʻrtacha ro teng (ro bir plyus ro ikki) boʻlingan ikki"),
+        ("ρ = V/m, m³/kg", "uz", "ro teng ve boʻlingan em, metr kub boʻlingan kilogramm"),
+        ("V = m/ρ", "uz", "ve teng em boʻlingan ro"),
+        ("\\(\\rho_\\text{jism} \\lt \\rho_\\text{suv}\\)", "en", "rho jism is less than rho suv"),
+        ("2,7 kg/dm³", "uz", "ikki butun oʻndan yetti kilogramm boʻlingan detsimetr kub"),
+        ("\\(\\rho = \\dfrac{m}{V}\\)", "uz", "ro teng em boʻlingan ve"),
+        ("ρ = m/V", "en", "rho equals m divided by V"),
+        ("Δm = 0,80 г", "ru", "дельта эм равно ноль целых восемь десятых грамма"),
+        ("1000 kg/m³ = 1,0 g/cm³", "uz", "ming kilogramm boʻlingan metr kub teng bir gramm boʻlingan santimetr kub"),
+        ("920 кг/м³", "ru", "девятьсот двадцать килограммов на кубический метр"),
+        ("2.7 g/cm³", "en", "two point seven grams per cubic centimetre"),
+        ("в г/см³", "ru", "в граммах на кубический сантиметр"),
     ]
     bad = 0
     for h, l, exp in cases:
