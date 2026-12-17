@@ -244,7 +244,7 @@ body.has-player .footer { padding-bottom:6rem; }
   .lang-switch button { font-size:.9rem; }
 }
 @media(max-width:640px){ .site-header .container { width:calc(100% - 1rem); } .brand { gap:.6rem; } .brand-txt { padding-left:.6rem; } .brand-txt b { font-size:1.05rem; } .brand-txt small, .hdr-sep { display:none; } .lang-switch { gap:.1rem; } .lang-switch button { padding:.35rem .45rem; font-size:.8rem; } }
-@media(max-width:400px){ .brand-mark { width:34px; height:34px; } .brand-txt { padding-left:0; border-left:0; } .brand-txt b { font-size:.92rem; } .lang-switch button { padding:.3rem .32rem; } .menu-toggle { padding:.45rem .55rem; } }
+@media(max-width:400px){ .brand-mark { width:34px; height:34px; } .brand-txt { padding-left:0; border-left:0; } .brand-txt b { font-size:.92rem; white-space:normal; line-height:1.15; } .lang-switch button { padding:.3rem .32rem; } .menu-toggle { padding:.45rem .55rem; } }
 
 /* Bosh sahifa: laboratoriya surati tushirilgan banner, kirish matni va 4 ta kartochka */
 [data-theme="light"] body.home { background:#fff; }
@@ -341,5 +341,6 @@ h1, h2, h3, .doc p, .doc li, .t td, .t th { overflow-wrap:break-word; hyphens:au
 .fig figcaption { margin-top:.45rem; color:var(--muted); font-size:.84rem; }
 .m3d-go { margin:.4rem 0 1rem; } .m3d-go a.btn { font-size:.85rem; padding:.45rem .8rem; }
 table.birlik { max-width:560px; }
+@media(max-width:400px){ table.t th, table.t td { padding:.4rem .35rem; overflow-wrap:anywhere; } }
 [data-theme="light"] .fig { background:#f8fafc; } [data-theme="light"] .fig svg text { fill:#0f172a; } [data-theme="light"] .fig svg text.rn { fill:#1c1c22; }
 .toc ol.raqam li { counter-increment:t; } .toc ol.raqam li a::before { content:counter(t) ". "; color:var(--cyan); font-weight:700; }
