@@ -35,6 +35,30 @@
     const t = new THREE.CanvasTexture(c); t.anisotropy = 4; t._c = c; t._redraw = (...a) => { draw(c.getContext('2d'), w, hh, ...a); t.needsUpdate = true; };
     t._redraw(); return t;
   };
+  // Hayotiy detallar: panjarali (fermali) konstruksiya — har juft nuqta orasiga ingichka sterjen (bitta InstancedMesh)
+  L3.rods = (pairs, r, c, o) => {
+    const m = new THREE.InstancedMesh(new THREE.CylinderGeometry(r, r, 1, 6), c instanceof THREE.Material ? c : M(c, o), pairs.length), up = new THREE.Vector3(0, 1, 0), mt = new THREE.Matrix4(), q = new THREE.Quaternion();
+    pairs.forEach(([a, b], i) => { const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), L = d.length(); q.setFromUnitVectors(up, d.normalize()); mt.compose(A.add(B).multiplyScalar(.5), q, new THREE.Vector3(1, L, 1)); m.setMatrixAt(i, mt); });
+    m.castShadow = true; return m;
+  };
+  // to‘rtburchak kesimli ferma: (x0,y0,z0) dan o‘q bo‘ylab (ax: 'x' yoki 'y') len uzunlikda, kesim w×w, n bo‘lim
+  L3.truss = (o, ax, len, w, n, r, c) => {
+    const P = [], pt = (s, u, v) => ax === 'y' ? [o[0] + u, o[1] + s, o[2] + v] : [o[0] + s, o[1] + u, o[2] + v], cs = [[-w / 2, -w / 2], [w / 2, -w / 2], [w / 2, w / 2], [-w / 2, w / 2]];
+    cs.forEach(([u, v]) => P.push([pt(0, u, v), pt(len, u, v)]));
+    for (let i = 0; i <= n; i++) { const s = len * i / n; cs.forEach(([u, v], k) => { const [u2, v2] = cs[(k + 1) % 4]; P.push([pt(s, u, v), pt(s, u2, v2)]); if (i < n) P.push([pt(s, u, v), pt(s + len / n, u2, v2)]); }); }
+    return L3.rods(P, r, c, { metalness: .4, roughness: .45 });
+  };
+  // Yog‘och teksturasi (stol, brusok, yashik)
+  L3.wood = (base = '#a0703f', planks = 1) => L3.canvasTex(256, 256, (x, w, h) => {
+    x.fillStyle = base; x.fillRect(0, 0, w, h);
+    for (let i = 0; i < 90; i++) { const y = (i * 37) % h; x.strokeStyle = `rgba(${i % 3 ? '60,35,15' : '255,230,190'},${.06 + (i % 5) * .025})`; x.lineWidth = 1 + (i % 3); x.beginPath(); x.moveTo(0, y); for (let k = 0; k <= w; k += 16) x.lineTo(k, y + 3 * Math.sin(k * .03 + i)); x.stroke(); }
+    if (planks > 1) { x.fillStyle = 'rgba(40,22,8,.55)'; for (let i = 1; i < planks; i++) x.fillRect(0, h * i / planks - 2, w, 3); }
+  });
+  // G‘ildirak: rezina shina + metall gupchak (o‘qi z bo‘ylab)
+  L3.wheel = (r, wd) => {
+    const g = new THREE.Group(), t = L3.cyl(r, r, wd, 0x1f2328, { roughness: .9 }, 20), hb = L3.cyl(r * .55, r * .55, wd * 1.15, 0xcbd5e1, { metalness: .8, roughness: .25 }, 16);
+    t.rotation.x = hb.rotation.x = Math.PI / 2; g.add(t, hb); return g;
+  };
   // Kuch strelkasi: shartli tasvir, uzunligi kuchga proporsional
   L3.arrow = (color) => { const a = new THREE.ArrowHelper(new THREE.Vector3(1, 0, 0), new THREE.Vector3(), 1, color, .12, .08); a.line.material.linewidth = 2; return a; };
   L3.setArrow = (a, from, dir, len) => {
