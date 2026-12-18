@@ -153,23 +153,22 @@ Q("M", "1.1-mashq, 3", 9, "1.1", "Murakkab", "Kubning qirrasi 3,50 m.",
 ]
 # Mashq kitobi 1.2-mashq
 P += [
-Q("M", "1.2-mashq, 1", 10, "1.2", "Diqqat", "1.1-jadvalda moddalar zichligi kg/m³ da berilgan: zaytun moyi 920, simob 13 500, muz 920, olmos 3500, po‘kak 250, bo‘r 2700, temir 7900, volfram 19 300, alyuminiy 2700, oltin 19 300.",
-  [S("a1", "Simob zichligini g/cm³ da ifodalang.", (13.5, "g/cm³"), Y("13 500 kg/m³", "g/cm³ dagi qiymat", "1 g/cm³ = 1000 kg/m³", "13 500 : 1000 = 13,5 g/cm³")),
-   S("a2", "Po‘kak zichligini g/cm³ da ifodalang.", (0.25, "g/cm³"), Y("250 kg/m³", "g/cm³", "1 g/cm³ = 1000 kg/m³", "250 : 1000 = 0,250 g/cm³")),
-   S("a3", "Volfram zichligini g/cm³ da ifodalang.", (19.3, "g/cm³"), Y("19 300 kg/m³", "g/cm³", "1 g/cm³ = 1000 kg/m³", "19 300 : 1000 = 19,3 g/cm³")),
-   S("a4", "Olmos zichligini g/cm³ da ifodalang.", (3.5, "g/cm³"), Y("3500 kg/m³", "g/cm³", "1 g/cm³ = 1000 kg/m³", "3500 : 1000 = 3,50 g/cm³")),
+Q("M", "1.2-mashq, 1", 10, "1.2", "Diqqat", "1.1-jadvalda moddalar zichligi kg/m³ da berilgan (namuna: suv 1000 kg/m³ = 1,000 g/cm³; etanol 800 kg/m³ = 0,800 g/cm³): zaytun moyi 920, simob 13 500, muz 920, olmos 3500, po‘kak 250, bo‘r 2700, temir 7900, volfram 19 300, alyuminiy 2700, oltin 19 300.",
+  [S(f"a{k}", f"{n.capitalize()} zichligini g/cm³ da ifodalang.", (v / 1000, "g/cm³"), Y(f"{v:,} kg/m³".replace(",", " "), "g/cm³ dagi qiymat", "1 g/cm³ = 1000 kg/m³", f"{v:,} : 1000 = {v / 1000:g} g/cm³".replace(",", " ").replace(".", ",")), aniq=True)
+   for k, (n, v) in enumerate([("zaytun moyi", 920), ("simob", 13500), ("muz", 920), ("olmos", 3500), ("po‘kak", 250), ("bo‘r", 2700),
+                               ("temir", 7900), ("volfram", 19300), ("alyuminiy", 2700), ("oltin", 19300)], 1)] + [
    S("b", "Jadval ma’lumotlari bo‘yicha muz nega suvda suzishini tushuntiring.", model="Muzning zichligi (920 kg/m³) suvnikidan (1000 kg/m³) kichik; zichligi kichik jism suvda suzadi.")]),
 Q("M", "1.2-mashq, 2", 10, "1.2", "Diqqat", "Oshpaz bankaga teng miqdorda suv va zaytun moyi quydi (ular aralashmaydi).",
   [S("", "Qaysi suyuqlik ustida suzadi? Jadvaldan foydalanib asoslang.", model="Zaytun moyi (920 kg/m³) suvdan (1000 kg/m³) siyrak, shuning uchun moy suv ustida suzadi.")], tur="sifat"),
 Q("M", "1.2-mashq, 3", 11, "1.2", "Amaliy", "O‘quvchi daftariga: «Jadval metallar metallmaslardan zichroq ekanini ko‘rsatadi», deb yozdi.",
   [S("", "Bu fikrga qo‘shilasizmi? Jadval bilan asoslang.", model="To‘liq emas: metallmas bo‘r (2700) alyuminiy (2700) bilan teng, olmos (3500) esa alyuminiydan zich. Ko‘p metallar zich bo‘lsa-da, bu qoida har doim bajarilmaydi.")], tur="sifat"),
 Q("M", "1.2-mashq, 4", 11, "1.2", "Amaliy", "Oltin bo‘lagining o‘lchamlari 20 cm × 15 cm × 10 cm; oltin zichligi 19 300 kg/m³.",
-  [S("", "Bo‘lak massasini hisoblang.", (57.9, "kg"), Y("a = 20 cm, b = 15 cm, c = 10 cm; ρ = 19,3 g/cm³", "massa m", "V = abc; m = ρV", "V = 20 × 15 × 10 = 3000 cm³; m = 19,3 × 3000 = 57 900 g = 57,9 kg", si="19 300 kg/m³ = 19,3 g/cm³", tek="Kitobda «kg/m³ da ifodalang» deyilgan — massa birligi kg bo‘lishi kerak."))]),
+  [S("", "Bo‘lak massasini hisoblang.", (57.9, "kg"), Y("a = 20 cm, b = 15 cm, c = 10 cm; ρ = 19,3 g/cm³", "massa m", "V = abc; m = ρV", "V = 20 × 15 × 10 = 3000 cm³; m = 19,3 × 3000 = 57 900 g = 57,9 kg", si="19 300 kg/m³ = 19,3 g/cm³", tek="Kitobda «kg/m³ da ifodalang» deyilgan — massa birligi kg bo‘lishi kerak."), aniq=True)]),
 Q("M", "1.2-mashq, 5", 11, "1.2", "Amaliy", "Usta kumushrang metall bo‘lagini topdi: massasi 0,270 kg, hajmi 14,0 cm³.",
-  [S("a", "Bo‘lakning zichligini hisoblang.", (19.3, "g/cm³"), Y("m = 0,270 kg = 270 g; V = 14,0 cm³", "zichlik ρ", "ρ = m/V", "ρ = 270 : 14,0 ≈ 19,3 g/cm³ = 19 300 kg/m³", si="0,270 kg = 270 g")),
+  [S("a", "Bo‘lakning zichligini hisoblang.", (19.3, "g/cm³"), Y("m = 0,270 kg = 270 g; V = 14,0 cm³", "zichlik ρ", "ρ = m/V", "ρ = 270 : 14,0 ≈ 19,3 g/cm³ = 19 300 kg/m³", si="0,270 kg = 270 g"), aniq=False),
    S("b", "Bu qanday metall bo‘lishi mumkin?", model="Zichligi 19 300 kg/m³ — oltin yoki volfram; bo‘lak kumushrang, demak volfram.")]),
-Q("M", "1.2-mashq, 6", 11, "1.2", "Murakkab", "Noto‘g‘ri shakldagi metall buyum (1.1-rasm).",
-  [S("", "Buyum zichligini qanday topishni yozing: asboblar ro‘yxati, ulardan foydalanish, natijalarni qayta ishlash.", model="Asboblar: tarozi, menzurka (buyumdan 3–4 marta katta), suv, ip. 1) Tarozida massani o‘lchang. 2) Menzurkaga suv quyib V₀ ni o‘qing (menisk pasti bo‘yicha). 3) Buyumni ipga bog‘lab to‘liq botiring, V₁ ni o‘qing. 4) V = V₁ − V₀; ρ = m/V. O‘lchashni 2–3 marta takrorlab o‘rtachasini oling.")], tur="tajriba", fig="1.1-rasm (metall buyum)"),
+Q("M", "1.2-mashq, 6", 11, "1.2", "Murakkab", "Noto‘g‘ri shakldagi metall buyum — teshigi olti qirrali metall kallak (gayka kalitining boshi).",
+  [S("", "Buyum zichligini qanday topishni yozing: asboblar ro‘yxati, ulardan foydalanish, natijalarni qayta ishlash.", model="Asboblar: tarozi, menzurka (buyumdan 3–4 marta katta), suv, ip. 1) Tarozida massani o‘lchang. 2) Menzurkaga suv quyib V₀ ni o‘qing (menisk pasti bo‘yicha). 3) Buyumni ipga bog‘lab to‘liq botiring, V₁ ni o‘qing. 4) V = V₁ − V₀; ρ = m/V. O‘lchashni 2–3 marta takrorlab o‘rtachasini oling.")], tur="tajriba", fig="1.1-rasm"),
 ]
 # Mashq kitobi 1.3-mashq — puls bilan vaqt o'lchash (tajriba)
 P += [

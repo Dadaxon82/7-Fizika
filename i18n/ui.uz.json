@@ -23,6 +23,7 @@
 "84fb0854": "Javob kiritilmadi. Bo‘sh javob nol deb hisoblanmaydi.",
 "a2b6853a": "Sonni tanib bo‘lmadi. Masalan: <code>12,5 m/s</code> yoki <code>4,2 × 10^3 J</code>.",
 "b94dfdc9": "Son to‘g‘ri, lekin birlik yozilmadi. Javobni birligi bilan yozing: <b>{#} {*}</b>.",
+"838c1046": "Bu qiymat to‘g‘ri, lekin javob so‘ralgan birlikda emas: uni <b>{*}</b> da yozing.",
 "97fdc136": "Birlikni ham yozing (bu yerda {*} kerak).",
 "0d652fd5": "«{*}» birligini tanimadim. Masalan: m, cm, km, s, min, h, m/s, km/h, m/s², kg, g, N, J, kJ, W, Pa, kPa, g/cm³, kg/m³, N/m, %.",
 "804163de": "«{*}» — {*} birligi. Bu yerda {*} kerak. Qaysi kattalikni topayotganingizni tekshiring.",
