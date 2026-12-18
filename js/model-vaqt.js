@@ -128,7 +128,7 @@
     camera.position.set(CAM.t.x + CAM.r * s * Math.sin(CAM.th), CAM.t.y + CAM.r * Math.cos(CAM.ph), CAM.t.z + CAM.r * s * Math.cos(CAM.th));
     camera.lookAt(CAM.t);
   }
-  const FR = [[V3(-50.4, .55, .2), 4.7, 1.12, 1.44], [V3(0, 7, 0), 30, .3, 1.32], [V3(0, .95, 0), 2.4, .25, 1.12], [V3(-.05, 1.3, 0), 2.6, .2, 1.4],
+  const FR = [[V3(-50.3, .75, .1), 5.2, .85, 1.42], [V3(0, 7, 0), 30, .3, 1.32], [V3(0, .95, 0), 2.4, .25, 1.12], [V3(-.05, 1.3, 0), 2.6, .2, 1.4],
     [V3(-.05, 1.6, 0), 3.4, .25, 1.4], [V3(0, 1.35, 0), 3.8, .3, 1.42], [V3(.4, 1.1, .4), 4.4, .5, 1.4]];
   function frame(i) {
     const [t, r, th, ph] = FR[i], k = innerWidth < 760 ? 1.3 : 1;
@@ -254,7 +254,7 @@
     AIS.forEach(i => { for (let k = 0; k < ROWS; k++) { const st = box(1.2, RH / 2, RD / 2, stepM); st.position.set(X0 + i * DX, RH * (k + 1) + RH / 4, Z0 - k * RD - RD / 4); g.add(st); } });
     // o‘rindiqlar va tomoshabinlar
     const seats = [], ppl = [];
-    for (let k = 0; k < ROWS; k++) for (let i = 0; i < N; i++) { if (AIS.includes(i)) continue; const x = X0 + i * DX, y = RH * (k + 1), z = Z0 - k * RD - .2; seats.push([x, y, z, k]); if (Math.random() < .62) ppl.push([x, y, z, k, i]); }
+    for (let k = 0; k < ROWS; k++) for (let i = 0; i < N; i++) { if (AIS.includes(i)) continue; const x = X0 + i * DX, y = RH * (k + 1), z = Z0 - k * RD - .2; seats.push([x, y, z, k]); if (Math.random() < .86) ppl.push([x, y, z, k, i]); }
     const I = (geo, n, mat) => { const m = new THREE.InstancedMesh(geo, mat, n); m.castShadow = true; m.receiveShadow = true; g.add(m); return m; };
     const W = std(0xffffff, { roughness: .8 }), dm = new THREE.Object3D(), C = new THREE.Color();
     const put = (m, i, x, y, z, rx = 0, ry = 0, rz = 0, sx = 1, sy = 1, sz = 1, col) => { dm.position.set(x, y, z); dm.rotation.set(rx, ry, rz); dm.scale.set(sx, sy, sz); dm.updateMatrix(); m.setMatrixAt(i, dm.matrix); if (col != null) m.setColorAt(i, C.set(col)); };
@@ -287,6 +287,7 @@
       });
     });
     [tM, hM, hrM, thM, shM, aM, faM, ftM].forEach(m => { if (m.instanceColor) m.instanceColor.needsUpdate = true; });
+    CROWD = { ppl, old: [tM, hM, hrM, thM, shM, aM, faM, ftM], g }; // sportchi.glb yuklangach haqiqiy tanalar bilan almashtiriladi
     // old panjara va ayvon (po‘lat fermalar)
     const rail = [], top = Z0 + RD / 2 + .1, hT = RH + 1.0;
     for (let x = -56; x <= 56; x += 2) rail.push([[x, RH, top], [x, hT, top]]);
@@ -307,7 +308,7 @@
 
   // ---------------- realistik sportchi (assets/3d/sportchi.glb — CC0, MakeHuman/Anny asosidagi skeletli tana) ----------------
   // Kiyim alohida mesh emas: tana bo‘laklari (bosh, tana, son, boldir, oyoq…) uchlari rangini dam holatidagi koordinataga qarab bo‘yaymiz.
-  let ATH = null;
+  let ATH = null, CROWD = null;
   const v3 = new THREE.Vector3(), q0 = new THREE.Quaternion(), q1 = new THREE.Quaternion();
   function paintAthlete(o, k) {
     const C = new THREE.Color(), skin = new THREE.Color(k.skin), hair = new THREE.Color(k.hair || 0x16110d), vest = new THREE.Color(k.vest), shorts = new THREE.Color(k.shorts), shoe = new THREE.Color(k.shoe), sole = new THREE.Color(0xf4f4f5), sock = new THREE.Color(0xf8fafc);
@@ -323,7 +324,7 @@
       C.copy(c); col.set([C.r, C.g, C.b], i * 3);
     }
     g.setAttribute('color', new THREE.BufferAttribute(col, 3));
-    o.material = std(0xffffff, { vertexColors: true, skinning: true, roughness: .55, metalness: 0 }); o.castShadow = true; o.receiveShadow = true; o.frustumCulled = false;
+    o.material = new THREE.MeshPhysicalMaterial({ vertexColors: true, skinning: true, roughness: .5, metalness: 0, clearcoat: .3, clearcoatRoughness: .45 }); o.castShadow = true; o.receiveShadow = true; o.frustumCulled = false;
   }
   function makeAthlete(k) {
     const m = THREE.SkeletonUtils.clone(ATH.scene), B = {}; m.traverse(o => { if (o.isBone) B[o.name] = o; if (o.isMesh) paintAthlete(o, k); });
@@ -365,13 +366,77 @@
       R.mixer.setTime((dist / 4.3) * R.run.getClip().duration); }
     else if (R.mode !== 'stand') { R.mixer.stopAllAction(); for (const n in R.rest) { R.B[n].position.copy(R.rest[n][0]); R.B[n].quaternion.copy(R.rest[n][1]); } R.stand.play(); R.mode = 'stand'; R.mixer.setTime(.5); }
   }
+
+  // ---------------- haqiqiy tomoshabinlar: o‘tirgan tana bir marta CPU’da «pishiriladi», soddalashtiriladi va InstancedMesh bo‘ladi ----------------
+  // shortcut: vertex clustering (katak 2 cm) — oddiy, lekin yuz detallari yo‘qoladi; yaqin kamera kerak bo‘lsa, katakni kichraytiring.
+  function bakePose(cheer) {
+    const m = THREE.SkeletonUtils.clone(ATH.scene), B = {}; m.traverse(o => { if (o.isBone) B[o.name] = o; });
+    m.updateMatrixWorld(true);
+    B.pelvis.position.y += .105 - B.thigh_l.getWorldPosition(v3).y; m.updateMatrixWorld(true); // son bo‘g‘imi o‘rindiqdan 10 sm yuqori
+    B.spine_02.rotation.x = cheer ? -.05 : .12; m.updateMatrixWorld(true);
+    ['l', 'r'].forEach(sd => {
+      const s = sd === 'l' ? 1 : -1, w = s * .045; // model −Z ga qaragan; chap tomon −X
+      aim(B['thigh_' + sd], B['calf_' + sd], V3(-w * 2.5, -.12, -1)); aim(B['calf_' + sd], B['foot_' + sd], V3(-w, -1, -.12)); aim(B['foot_' + sd], B['ball_' + sd], V3(0, -.35, -1));
+      if (cheer) { aim(B['upperarm_' + sd], B['lowerarm_' + sd], V3(-s * .55, 1, -.15)); aim(B['lowerarm_' + sd], B['hand_' + sd], V3(-s * .2, 1, -.1)); aim(B['hand_' + sd], B['middle_metacarpal_' + sd], V3(-s * .1, 1, 0)); }
+      else { aim(B['upperarm_' + sd], B['lowerarm_' + sd], V3(-s * .12, -1, -.3)); aim(B['lowerarm_' + sd], B['hand_' + sd], V3(s * .25, -.35, -1)); aim(B['hand_' + sd], B['middle_metacarpal_' + sd], V3(s * .3, -.5, -1)); }
+    });
+    m.updateMatrixWorld(true);
+    // guruhlar: 0 — kiyim (ko‘ylak), 1 — shim+poyabzal, 2 — teri (bosh, bo‘yin, bilak, kaft)
+    const G = [[], [], []], v = new THREE.Vector3();
+    m.traverse(o => {
+      if (!o.isSkinnedMesh) return;
+      const part = o.name.replace('body_', ''), gi = /torso|upperarm/.test(part) ? 0 : /pelvis|thigh|shin|foot/.test(part) ? 1 : 2;
+      o.skeleton.update(); const P = o.geometry.attributes.position, pos = [], col = [];
+      for (let i = 0; i < P.count; i++) {
+        o.boneTransform(i, v); v.applyMatrix4(o.matrixWorld); pos.push(-v.x, v.y, -v.z); // π ga burilgan: tribunadan yo‘lakka (+Z) qaraydi
+        const x = P.getX(i), y = P.getY(i), z = P.getZ(i); let c = 1;
+        if (part === 'head' && (y > 1.738 || (z > -.035 + (1.70 - y) * .35 && y > 1.585) || (y > 1.69 && Math.abs(x) > .06 && z > -.08))) c = .16; // soch
+        if (part.startsWith('foot')) c = y < .028 ? 2.2 : .45; // tagcharm och, poyabzal to‘q
+        col.push(c, c, c);
+      }
+      const idx = o.geometry.index ? Array.from(o.geometry.index.array) : [...Array(P.count).keys()];
+      G[gi].push({ pos, col, idx });
+    });
+    return G.map(parts => simplify(parts, .02));
+  }
+  function simplify(parts, cell) {
+    const map = new Map(), P = [], Cc = [], N = [], I = [];
+    parts.forEach(({ pos, col, idx }) => {
+      const id = new Int32Array(pos.length / 3);
+      for (let i = 0; i < id.length; i++) {
+        const k = Math.round(pos[3 * i] / cell) + ',' + Math.round(pos[3 * i + 1] / cell) + ',' + Math.round(pos[3 * i + 2] / cell);
+        let j = map.get(k); if (j === undefined) { j = N.length; map.set(k, j); N.push(0); P.push(0, 0, 0); Cc.push(0, 0, 0); }
+        N[j]++; for (let a = 0; a < 3; a++) { P[3 * j + a] += pos[3 * i + a]; Cc[3 * j + a] += col[3 * i + a]; } id[i] = j;
+      }
+      for (let t = 0; t < idx.length; t += 3) { const a = id[idx[t]], b = id[idx[t + 1]], c = id[idx[t + 2]]; if (a !== b && b !== c && a !== c) I.push(a, b, c); }
+    });
+    for (let j = 0; j < N.length; j++) for (let a = 0; a < 3; a++) { P[3 * j + a] /= N[j]; Cc[3 * j + a] /= N[j]; }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(Cc.map(c => Math.min(c, 1)), 3));
+    g.setIndex(I); g.computeVertexNormals(); return g;
+  }
+  function buildCrowd() {
+    if (!CROWD) return;
+    const { ppl, old, g } = CROWD, poses = [bakePose(false), bakePose(true)], dm = new THREE.Object3D(), C = new THREE.Color();
+    const SHIRT = [0xdc2626, 0x2563eb, 0xf59e0b, 0x16a34a, 0xf8fafc, 0x7c3aed, 0x0ea5e9, 0xbe185d, 0x334155, 0xfacc15, 0xf8fafc, 0x1e293b], PANTS = [0x1e293b, 0x1e3a8a, 0x3f3f46, 0x78716c, 0x0f172a, 0x334155];
+    const SKIN = [0xc99673, 0x8d5a3b, 0xd8b08c, 0xb97c55, 0xe0b896];
+    const sets = [ppl.filter(p => (p[4] * 3 + p[3] * 5) % 11 !== 0), ppl.filter(p => (p[4] * 3 + p[3] * 5) % 11 === 0)];
+    sets.forEach((L, vi) => poses[vi].forEach((geo, gi) => {
+      const im = new THREE.InstancedMesh(geo, std(0xffffff, { vertexColors: true, roughness: gi === 2 ? .6 : .85 }), L.length); im.castShadow = true; im.receiveShadow = true;
+      L.forEach(([x, y, z, k, i], j) => {
+        dm.position.set(x, y + .43, z - .12); dm.rotation.set(0, ((i * 37 + k * 11) % 9 - 4) * .04, 0); const sc = .9 + ((i * 7 + k * 3) % 6) * .025; dm.scale.set(sc, sc, sc); dm.updateMatrix(); im.setMatrixAt(j, dm.matrix);
+        im.setColorAt(j, C.set(gi === 0 ? SHIRT[(i * 13 + k * 7) % SHIRT.length] : gi === 1 ? PANTS[(i + k) % PANTS.length] : SKIN[(i * 7 + k) % 5]));
+      });
+      im.instanceColor.needsUpdate = true; g.add(im);
+    }));
+    old.forEach(m => { g.remove(m); m.geometry.dispose(); });
+  }
   function loadAthletes() {
     if (!THREE.GLTFLoader || !THREE.SkeletonUtils) return; // eski brauzer: protsedural odamlar qoladi
     new THREE.GLTFLoader().load('assets/3d/sportchi.glb', gl => {
       ATH = gl;
-      const K = [[J1, 'run', { vest: 0xfacc15, shorts: 0x1e2a5a, skin: 0xc68a5e, shoe: 0x16a34a, num: '4' }], ...J1.others.map((o, i) => [o, 'h', [{ vest: 0xf8fafc, shorts: 0x111827, skin: 0xe8b48f, shoe: 0xf8fafc, num: '1' }, { vest: 0x1d4ed8, shorts: 0x1d4ed8, skin: 0xd9a37a, shoe: 0xe5e7eb, num: '2' }, { vest: 0x15803d, shorts: 0x166534, skin: 0x5b3a26, shoe: 0xf8fafc, num: '3' }][i]])];
+      const K = [[J1, 'run', { vest: 0xfacc15, shorts: 0x1e2a5a, skin: 0xc68a5e, shoe: 0x16a34a, num: '4' }], ...J1.others.map((o, i) => [o, 'h', [{ vest: 0xf8fafc, shorts: 0x111827, skin: 0xb98260, shoe: 0xf8fafc, num: '1' }, { vest: 0x1d4ed8, shorts: 0x1d4ed8, skin: 0xa86f4c, shoe: 0xe5e7eb, num: '2' }, { vest: 0x15803d, shorts: 0x166534, skin: 0x5b3a26, shoe: 0xf8fafc, num: '3' }][i]])];
       K.forEach(([o, key, k]) => { const old = o[key], h = makeAthlete(k); old.parent.add(h); old.parent.remove(old); h.userData.J = old.userData.J; o[key] = h; });
-      upd1();
+      buildCrowd(); upd1();
     }, undefined, e => console.warn('sportchi.glb', e));
   }
 
@@ -391,7 +456,7 @@
     const field = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), std(0x4f7d35, { roughness: 1 })); field.rotation.x = -Math.PI / 2; field.position.y = -.004; field.receiveShadow = true; g.add(field);
     { // tribuna ortidagi daraxtlar qatori (instanced)
       const n = 46, tg = new THREE.IcosahedronGeometry(1, 1), tm = new THREE.InstancedMesh(tg, std(0xffffff, { roughness: .95 }), n), d = new THREE.Object3D(), C = new THREE.Color();
-      for (let i = 0; i < n; i++) { d.position.set(-95 + i * 4.2 + rnd(-1, 1), rnd(5, 8), -30 - rnd(0, 8)); d.scale.set(rnd(3, 4.5), rnd(4, 6), rnd(3, 4.5)); d.updateMatrix(); tm.setMatrixAt(i, d.matrix); tm.setColorAt(i, C.setHSL(.3 + rnd(-.03, .03), .45, rnd(.22, .32))); }
+      for (let i = 0; i < n; i++) { d.position.set(-95 + i * 4.2 + rnd(-1, 1), rnd(4, 6), -48 - rnd(0, 10)); d.scale.set(rnd(3, 4.5), rnd(3.5, 5), rnd(3, 4.5)); d.updateMatrix(); tm.setMatrixAt(i, d.matrix); tm.setColorAt(i, C.setHSL(.3 + rnd(-.03, .03), .45, rnd(.22, .32))); }
       g.add(tm); }
     [[J1.x0, 0xf8fafc], [J1.x1, 0xf8fafc]].forEach(([x, c]) => { const l = new THREE.Mesh(new THREE.PlaneGeometry(.12, 5), std(c)); l.rotation.x = -Math.PI / 2; l.position.set(x, .006, 0); g.add(l); });
     for (let k = 10; k < 100; k += 10) { const l = new THREE.Mesh(new THREE.PlaneGeometry(.05, .5), std(0xf8fafc)); l.rotation.x = -Math.PI / 2; l.position.set(J1.x0 + k, .006, 2.3); g.add(l); }
