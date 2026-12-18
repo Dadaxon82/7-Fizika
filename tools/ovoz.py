@@ -189,6 +189,8 @@ UNITS = [
      ("kilogram per cubic decimetre", "kilograms per cubic decimetre")),
     ("g/cm³", "г/см³", "gramm bo‘lingan santimetr kub", tuple(f + " на кубический сантиметр" for f in ("грамм", "грамма", "граммов", "грамма", "граммах", "грамме")),
      ("gram per cubic centimetre", "grams per cubic centimetre")),
+    ("min", "мин", "minut", ("минута", "минуты", "минут", "минуты", "минутах", "минуте"), ("minute", "minutes")),
+    ("s", "с", "sekund", ("секунда", "секунды", "секунд", "секунды", "секундах", "секунде"), ("second", "seconds")),
     ("%", "%", "foiz", ("процент", "процента", "процентов", "процента", "процентах", "проценте"), ("percent", "percent")),
     ("°", "°", "gradus", ("градус", "градуса", "градусов", "градуса", "градусах", "градусе"), ("degree", "degrees")),
 ]
@@ -389,7 +391,7 @@ def speak_text(h, lang):
         a, b, u, suf = m.group(1), m.group(2), m.group(3), m.group(4)
         pre = s[max(0, m.start() - 8): m.start()].split()
         case = "gen" if lang == "ru" and pre and pre[-1].lower() in PREP_GEN else "nom"
-        g = "m"
+        g = "f" if lang == "ru" and u in ("с", "мин") else "m"  # секунда, минута
         last = b or a
         if lang == "uz" and suf:  # «14-bet» → «o‘n to‘rtinchi bet»; «1.1-mashq» → «bir nuqta bir mashq»
             def ordw(x):
@@ -797,6 +799,12 @@ def cmd_test():
         ("1000 kg/m³ = 1,0 g/cm³", "uz", "ming kilogramm boʻlingan metr kub teng bir gramm boʻlingan santimetr kub"),
         ("920 кг/м³", "ru", "девятьсот двадцать килограммов на кубический метр"),
         ("2.7 g/cm³", "en", "two point seven grams per cubic centimetre"),
+        ("t = 28,4 ± 0,2 s", "uz", "te teng yigirma sakkiz butun oʻndan toʻrt plyus-minus nol butun oʻndan ikki sekund"),
+        ("1 с : 60", "ru", "одна секунда разделить на шестьдесят"),
+        ("60 kadr/s", "uz", "oltmish kadr sekundiga"),
+        ("24 кадра/с", "ru", "двадцать четыре кадра в секунду"),
+        ("T ≈ 2 · √L", "en", "T approximately two times the square root of L"),
+        ("14.2 s", "en", "fourteen point two seconds"),
         ("в г/см³", "ru", "в граммах на кубический сантиметр"),
     ]
     bad = 0

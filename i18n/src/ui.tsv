@@ -500,3 +500,153 @@ kerosin {#}	керосин {#}	paraffin {#}
 ρ = {#} g/cm³ > {#} g/cm³ — jism suvda <b>cho‘kadi</b>.	ρ = {#} г/см³ > {#} г/см³ — тело <b>тонет</b> в воде.	ρ = {#} g/cm³ > {#} g/cm³ — the object <b>sinks</b> in water.
 Shkala yaqindan (bo‘lim qiymati {#} )	Шкала крупно (цена деления {#})	Scale close-up (smallest division {#})
 SI da	в СИ	in SI
+
+# @ovoz model-1-3 — 3D modelning ovozli namoyishi matnlari (vaqtni o‘lchash)
+Yuz metrga yugurish. Start to‘pponchasi o‘q uzgan zahoti elektron taymer ishga tushadi va sportchi marradagi nurni to‘sganda to‘xtaydi. Murabbiyning qo‘l sekundomeri esa har doim biroz kech yoqiladi.	Бег на сто метров. Как только стартовый пистолет стреляет, запускается электронный таймер, и он останавливается, когда спортсмен перекрывает луч на финише. А ручной секундомер тренера всегда включается немного позже.	The hundred-metre sprint. The moment the starting pistol fires, the electronic timer starts, and it stops when the athlete breaks the beam at the finish. The coach’s hand stopwatch, though, always starts a little late.
+Bu analog soat — Toshkent kurantlari. Qisqa mil soatni, uzun mil minutni ko‘rsatadi. Hozir soat o‘ndan to‘qqiz minut o‘tdi. Analog soat bilan vaqtni minut aniqligida o‘qiymiz.	Это аналоговые часы — ташкентские куранты. Короткая стрелка показывает часы, длинная — минуты. Сейчас девять минут одиннадцатого. По аналоговым часам время читаем с точностью до минуты.	This is an analogue clock — the Tashkent clock tower. The short hand shows the hour and the long hand shows the minutes. It is now nine minutes past ten. With an analogue clock we read the time to the nearest minute.
+Yorug‘lik darvozasida aravacha nurni to‘sgan paytda elektron taymer yoqiladi, ikkinchi darvozada esa to‘xtaydi. Inson qo‘li ishtirok etmagani uchun natija sekundning mingdan bir ulushigacha aniq.	Когда тележка перекрывает луч световых ворот, электронный таймер включается, а на вторых воротах — останавливается. Рука человека не участвует, поэтому результат точен до тысячной доли секунды.	When the trolley breaks the beam of the light gate, the electronic timer starts, and at the second gate it stops. No human hand is involved, so the result is accurate to a thousandth of a second.
+Laboratoriya mayatnigi. Bir to‘liq tebranish — chetdan chetga borib, yana qaytish. Bitta tebranish juda qisqa, shuning uchun yigirmata tebranish vaqtini o‘lchab, yigirmaga bo‘lamiz. Sekundomer xatosi ham yigirma marta kichrayadi.	Лабораторный маятник. Одно полное колебание — от края до края и обратно. Одно колебание очень короткое, поэтому измеряем время двадцати колебаний и делим на двадцать. Погрешность секундомера тоже уменьшается в двадцать раз.	A laboratory pendulum. One complete oscillation means swinging from side to side and back again. One oscillation is very short, so we time twenty oscillations and divide by twenty. The stopwatch error also becomes twenty times smaller.
+Ip uzunligini o‘zgartirib, davrni o‘lchaymiz va grafik chizamiz. Uzunlik to‘rt marta ortsa, davr ikki marta ortadi. Davri bir sekund bo‘lgan mayatnik uzunligi taxminan yigirma besh santimetr.	Меняя длину нити, измеряем период и строим график. Если длина увеличивается в четыре раза, период увеличивается в два раза. Маятник с периодом одна секунда имеет длину примерно двадцать пять сантиметров.	We change the string length, measure the period and plot a graph. When the length increases four times, the period doubles. A pendulum with a period of one second is about twenty-five centimetres long.
+Gyuygens mayatnikli soati. Mayatnik har yarim tebranishda tishli g‘ildirakni bir tishga buradi va sekund mili bir qadam yuradi. Soat shoshsa, yukni pastga surib, mayatnikni uzaytiramiz.	Маятниковые часы Гюйгенса. При каждом полуколебании маятник поворачивает зубчатое колесо на один зуб, и секундная стрелка делает один шаг. Если часы спешат, сдвигаем груз вниз и удлиняем маятник.	Huygens’ pendulum clock. At every half swing the pendulum turns the toothed wheel by one tooth, and the second hand moves one step. If the clock runs fast, we move the weight down and make the pendulum longer.
+Yuqori tezlikdagi kamera harakatni kadrlarga bo‘ladi. Sekundiga o‘ttiz kadrda ikki kadr orasidagi vaqt sekundning o‘ttizdan bir ulushiga teng. Kadrlarni sanab, harakat vaqtini topish mumkin.	Скоростная камера делит движение на кадры. При тридцати кадрах в секунду время между двумя кадрами равно одной тридцатой секунды. Считая кадры, можно найти время движения.	A high-speed camera splits motion into frames. At thirty frames per second, the time between two frames is one thirtieth of a second. By counting frames we can find how long the motion took.
+# --- 3D model sahifasi: vaqt (js/model-vaqt.js) ---
+1 · 100 m yugurish	1 · Бег на 100 м	1 · 100 m sprint
+2 · Kurantlar	2 · Куранты	2 · Clock tower
+3 · Yorug‘lik darvozasi	3 · Световые ворота	3 · Light gate
+4 · Mayatnik	4 · Маятник	4 · Pendulum
+5 · Davr va uzunlik	5 · Период и длина	5 · Period and length
+6 · Mayatnikli soat	6 · Маятниковые часы	6 · Pendulum clock
+7 · Video kadrlari	7 · Кадры видео	7 · Video frames
+Avval mayatnikni qo‘yib yuboring.	Сначала отпустите маятник.	Release the pendulum first.
+Lupa · elektron tablo	Лупа · электронное табло	Magnifier · electronic scoreboard
+Lupa · siferblat	Лупа · циферблат	Magnifier · clock face
+Lupa · elektron taymer	Лупа · электронный таймер	Magnifier · electronic timer
+Lupa · sekundomer	Лупа · секундомер	Magnifier · stopwatch
+«▶ Start» ni bosing. O‘q uzilganda sekundomerni yoqing, sportchi marradan o‘tganda to‘xtating (tugma yoki Probel).	Нажмите «▶ Старт». Когда прозвучит выстрел, включите секундомер, а когда спортсмен пересечёт финиш — остановите (кнопкой или пробелом).	Press “▶ Start”. Start the stopwatch when the pistol fires and stop it when the athlete crosses the finish line (button or Space).
+Sekundomeringiz elektron taymerdan necha sekundga farq qildi?	На сколько секунд ваш секундомер отличается от электронного таймера?	By how many seconds did your stopwatch differ from the electronic timer?
+Farq = |qo‘l sekundomeri − elektron taymer| = |{#} − {#}|.	Разница = |ручной секундомер − электронный таймер| = |{#} − {#}|.	Difference = |hand stopwatch − electronic timer| = |{#} − {#}|.
+Kurantlar soat necha bo‘lganini ko‘rsatyapti? (masalan, 10:09)	Который час показывают куранты? (например, 10:09)	What time does the clock tower show? (for example, 10:09)
+Qisqa mil — soat, uzun mil — minut. Uzun mil bir kichik bo‘limdan keyingisiga 1 minutda o‘tadi. Lupadan foydalaning.	Короткая стрелка — часы, длинная — минуты. Длинная стрелка переходит от одного малого деления к следующему за 1 минуту. Воспользуйтесь лупой.	The short hand shows hours, the long hand minutes. The long hand moves from one small mark to the next in 1 minute. Use the magnifier.
+«▶ Qo‘yib yuborish» ni bosing va aravacha ikkala darvozadan o‘tishini kuting.	Нажмите «▶ Отпустить» и дождитесь, пока тележка пройдёт оба ворота.	Press “▶ Release” and wait for the trolley to pass through both gates.
+Aravacha darvozalar orasini necha sekundda o‘tdi? Elektron taymerdan o‘qing.	За сколько секунд тележка прошла расстояние между воротами? Прочитайте по электронному таймеру.	How many seconds did the trolley take to travel between the gates? Read it from the electronic timer.
+Taymer ekrani (lupada) birinchi va ikkinchi nur to‘silishi orasidagi vaqtni ko‘rsatadi.	Экран таймера (в лупе) показывает время между перекрытием первого и второго луча.	The timer screen (in the magnifier) shows the time between the first and second beam being broken.
+Mayatnikni qo‘yib yuboring, so‘ng sekundomer bilan 20 ta tebranish vaqtini o‘lchang.	Отпустите маятник, затем измерьте секундомером время 20 колебаний.	Release the pendulum, then use the stopwatch to time 20 oscillations.
+O‘lchashingiz bo‘yicha mayatnik davri necha sekund?	Каков период маятника по вашему измерению (в секундах)?	According to your measurement, what is the period of the pendulum in seconds?
+T = t : N. Sekundomer {#} s ni ko‘rsatdi; nechta tebranishni sanadingiz?	T = t : N. Секундомер показал {#} с; сколько колебаний вы насчитали?	T = t ÷ N. The stopwatch showed {#} s; how many oscillations did you count?
+Kamida 3 xil uzunlikda davrni o‘lchang («⚡ 20 tebranishni o‘lchash»).	Измерьте период хотя бы при 3 разных длинах («⚡ Измерить 20 колебаний»).	Measure the period for at least 3 different lengths (“⚡ Time 20 oscillations”).
+Grafikdan foydalanib, davri {#} s bo‘lgan mayatnik uzunligini toping.	С помощью графика найдите длину маятника с периодом {#} с.	Use the graph to find the length of a pendulum with a period of {#} s.
+Vertikal o‘qda shu davrni toping, chiziqqacha gorizontal, so‘ng pastga — gorizontal o‘qdagi uzunlikni o‘qing. Yoki o‘lchangan nuqtalar orasidan baholang.	Найдите этот период на вертикальной оси, проведите горизонтально до линии, затем вниз — прочитайте длину на горизонтальной оси. Или оцените между измеренными точками.	Find this period on the vertical axis, go across to the line, then down, and read the length on the horizontal axis. Or estimate it between the measured points.
+Shu mayatnik bilan soat 1 soatda necha sekund shoshadi (+) yoki orqada qoladi (−)?	На сколько секунд за 1 час часы с этим маятником уйдут вперёд (+) или отстанут (−)?	With this pendulum, by how many seconds does the clock gain (+) or lose (−) in 1 hour?
+Soat har yarim tebranishda {#} s qo‘shadi, ya’ni bir davrda {#} s. Davr T = {#} s. {#} soatda: {#} × ({#} : T − {#}).	При каждом полуколебании часы прибавляют {#} с, то есть за период {#} с. Период T = {#} с. За {#} час: {#} × ({#} : T − {#}).	The clock adds {#} s at every half swing, that is {#} s per period. Period T = {#} s. In {#} hour: {#} × ({#} ÷ T − {#}).
+«▶ Yozib olish» ni bosing va kadrlarni kuzating.	Нажмите «▶ Записать» и наблюдайте за кадрами.	Press “▶ Record” and watch the frames.
+Ketma-ket ikki kadr orasidagi vaqt necha sekund?	Сколько секунд проходит между двумя соседними кадрами?	How many seconds pass between two consecutive frames?
+Δt = {#} s : {#}.	Δt = {#} с : {#}.	Δt = {#} s ÷ {#}.
+Vaqtni «soat:minut» shaklida yozing (masalan, 10:09).	Запишите время в виде «часы:минуты» (например, 10:09).	Write the time as “hours:minutes” (for example, 10:09).
+Son kiriting (masalan, 1,42).	Введите число (например, 1,42).	Enter a number (for example, 1.42).
+Elektron taymer {#} s, sizniki {#} s. Farq — reaksiya vaqti: start va marrada qo‘l biroz kech bosadi.	Электронный таймер {#} с, ваш {#} с. Разница — время реакции: на старте и на финише рука нажимает чуть позже.	Electronic timer {#} s, yours {#} s. The difference is reaction time: at the start and at the finish your hand presses a little late.
+Kurantlar {#}:{#} ni ko‘rsatyapti. Analog soat bilan vaqtni minut aniqligida o‘qiymiz.	Куранты показывают {#}:{#}. По аналоговым часам время читаем с точностью до минуты.	The clock tower shows {#}:{#}. With an analogue clock we read the time to the nearest minute.
+Darvozalar orasi {#} m. Nurni aravachadagi kartochka to‘sadi — qo‘l ishtirok etmaydi.	Расстояние между воротами {#} м. Луч перекрывает карточка на тележке — рука не участвует.	The gates are {#} m apart. The card on the trolley breaks the beam — no hand is involved.
+Aniq davr: T = {#} s. Shu vaqtda {#} ta tebranish bo‘ldi.	Точный период: T = {#} с. За это время было {#} колебаний.	Exact period: T = {#} s. In that time there were {#} oscillations.
+Mayatnik uzunligi {#} marta ortsa, davr {#} marta ortadi: T ≈ {#} · √L (L — metrda).	Если длина маятника увеличится в {#} раза, период увеличится в {#} раза: T ≈ {#} · √L (L — в метрах).	If the pendulum length increases {#} times, the period increases {#} times: T ≈ {#} · √L (L in metres).
+Soat shoshayapti: yukni pastga surib, mayatnikni uzaytiring.	Часы спешат: сдвиньте груз вниз и удлините маятник.	The clock is running fast: move the weight down to lengthen the pendulum.
+Soat orqada qolyapti: yukni yuqoriga surib, mayatnikni qisqartiring.	Часы отстают: сдвиньте груз вверх и укоротите маятник.	The clock is running slow: move the weight up to shorten the pendulum.
+Soat aniq yuryapti!	Часы идут точно!	The clock keeps perfect time!
+Butun tushish ≈ {#} s; unda {#} ta kadr bor.	Всё падение ≈ {#} с; в нём {#} кадров.	The whole fall ≈ {#} s; it contains {#} frames.
+⏱ Sekundomer to‘xtatildi	⏱ Секундомер остановлен	⏱ Stopwatch stopped
+⏱ Sekundomerni to‘xtatish (Probel)	⏱ Остановить секундомер (пробел)	⏱ Stop the stopwatch (Space)
+⏱ Qayta o‘lchash (Probel)	⏱ Измерить снова (пробел)	⏱ Measure again (Space)
+⏱ Sekundomerni yoqish (Probel)	⏱ Включить секундомер (пробел)	⏱ Start the stopwatch (Space)
+L, m	L, м	L, m
+T, s	T, с	T, s
+t (20 ta), s	t (20 колебаний), с	t (20 swings), s
+1-sahna · sekundomer va elektron taymer	Сцена 1 · секундомер и электронный таймер	Scene 1 · stopwatch and electronic timer
+100 m yugurish	Бег на 100 м	The 100 m sprint
+Start to‘pponchasi o‘q uzganda elektron taymer ishga tushadi va sportchi marradagi nurni to‘sganda to‘xtaydi. Siz esa murabbiy kabi qo‘l sekundomeri bilan o‘lchaysiz. Natijalarni solishtiring!	Когда стреляет стартовый пистолет, запускается электронный таймер, а когда спортсмен перекрывает луч на финише, он останавливается. А вы, как тренер, измеряете ручным секундомером. Сравните результаты!	When the starting pistol fires, the electronic timer starts, and it stops when the athlete breaks the beam at the finish. You, like the coach, time it with a hand stopwatch. Compare the results!
+Poyga	Забег	Race
+Sportchi natijasi (sozlash)	Результат спортсмена (настройка)	Athlete’s time (setting)
+▶ Start (Tayyor… Diqqat…)	▶ Старт (На старт… Внимание…)	▶ Start (On your marks… Set…)
+2-sahna · analog soat	Сцена 2 · аналоговые часы	Scene 2 · analogue clock
+Toshkent kurantlari	Ташкентские куранты	The Tashkent clock tower
+Analog soatda millar siferblat bo‘ylab aylanadi. Qisqa mil soatni, uzun mil minutni ko‘rsatadi. Siferblat 60 ta kichik bo‘limga bo‘lingan: uzun mil bir bo‘limni 1 minutda o‘tadi. Shuning uchun analog soat bilan vaqtni minut aniqligida o‘qiymiz.	В аналоговых часах стрелки движутся по циферблату. Короткая стрелка показывает часы, длинная — минуты. Циферблат разделён на 60 малых делений: длинная стрелка проходит одно деление за 1 минуту. Поэтому по аналоговым часам время читаем с точностью до минуты.	On an analogue clock the hands move round the dial. The short hand shows the hour, the long hand the minutes. The dial is divided into 60 small marks: the long hand passes one mark in 1 minute. That is why we read an analogue clock to the nearest minute.
+Soat	Часы	Clock
+⟳ Boshqa vaqt	⟳ Другое время	⟳ Another time
+▶ Soat yursin (60× tez)	▶ Запустить часы (в 60 раз быстрее)	▶ Run the clock (60× faster)
+3-sahna · elektron vaqt o‘lchagich	Сцена 3 · электронный измеритель времени	Scene 3 · electronic timer
+Aravachadagi qora kartochka birinchi darvoza nurini to‘sganda taymer yoqiladi, ikkinchisini to‘sganda to‘xtaydi. Taymer sekundning mingdan bir ulushini ko‘rsatadi. Qo‘l sekundomeri bilan ham o‘lchab, solishtiring.	Когда чёрная карточка на тележке перекрывает луч первых ворот, таймер включается, а когда перекрывает второй — останавливается. Таймер показывает тысячные доли секунды. Измерьте и ручным секундомером и сравните.	When the black card on the trolley breaks the beam of the first gate, the timer starts; when it breaks the second, it stops. The timer shows thousandths of a second. Time it with a hand stopwatch too and compare.
+Darvozalar orasi	Расстояние между воротами	Distance between the gates
+Yo‘lning qiyaligi	Наклон дорожки	Slope of the track
+▶ Qo‘yib yuborish	▶ Отпустить	▶ Release
+4-sahna · qisqa vaqt oralig‘i	Сцена 4 · короткий промежуток времени	Scene 4 · a short time interval
+Mayatnikning 20 ta tebranishi	20 колебаний маятника	20 swings of a pendulum
+Sharcha chetki holatdan o‘tganda sekundomerni yoqing va «nol» deng. Har safar shu holatga qaytganda sanang: bir, ikki, … «yigirma»da to‘xtating. Davr T = t : 20.	Когда шарик проходит крайнее положение, включите секундомер и скажите «ноль». Каждый раз, когда он возвращается в это положение, считайте: один, два, … на «двадцать» остановите. Период T = t : 20.	When the bob passes its extreme position, start the stopwatch and say “zero”. Each time it returns to that position, count: one, two, … and stop at “twenty”. Period T = t ÷ 20.
+Mayatnik	Маятник	Pendulum
+Ip uzunligi L	Длина нити L	String length L
+Og‘ish burchagi	Угол отклонения	Angle of release
+↺ To‘xtatish va qaytarish	↺ Остановить и вернуть	↺ Stop and reset
+5-sahna · tajriba va grafik	Сцена 5 · опыт и график	Scene 5 · experiment and graph
+Davr ip uzunligiga bog‘liqmi?	Зависит ли период от длины нити?	Does the period depend on the string length?
+Ip uzunligini o‘zgartiring va 20 ta tebranishni pastdagi yorug‘lik darvozasi bilan o‘lchang. Har bir o‘lchash grafikka nuqta bo‘lib tushadi. Kamida uchta nuqtadan so‘ng silliq chiziq chiziladi.	Меняйте длину нити и измеряйте 20 колебаний световыми воротами внизу. Каждое измерение ложится на график точкой. После трёх точек проводится плавная линия.	Change the string length and time 20 oscillations with the light gate at the bottom. Each measurement appears as a point on the graph. After at least three points a smooth curve is drawn.
+… o‘lchanmoqda	… идёт измерение	… measuring
+⚡ 20 tebranishni o‘lchash	⚡ Измерить 20 колебаний	⚡ Time 20 oscillations
+🗑 Grafikni tozalash	🗑 Очистить график	🗑 Clear the graph
+T(L) grafigi	График T(L)	Graph of T(L)
+6-sahna · Gyuygens, 1656	Сцена 6 · Гюйгенс, 1656	Scene 6 · Huygens, 1656
+Mayatnikli soat	Маятниковые часы	Pendulum clock
+Mayatnik har yarim tebranishda anker orqali tishli g‘ildirakni bir tish buradi — sekund mili 1 qadam yuradi. Aniq yurish uchun davr 2 s bo‘lishi kerak. Yukni surib (uzunlikni o‘zgartirib), soatni aniq raqamli soat bilan solishtiring.	При каждом полуколебании маятник через анкер поворачивает зубчатое колесо на один зуб — секундная стрелка делает 1 шаг. Для точного хода период должен быть 2 с. Сдвигая груз (меняя длину), сравните часы с точными цифровыми часами.	At every half swing the pendulum turns the toothed wheel by one tooth through the anchor — the second hand moves 1 step. For accurate timekeeping the period must be 2 s. Move the weight (change the length) and compare the clock with an accurate digital clock.
+1 soatda farq = 3600 × (2 : T − 1)	Разница за 1 час = 3600 × (2 : T − 1)	Difference in 1 hour = 3600 × (2 ÷ T − 1)
+Mayatnik uzunligi L	Длина маятника L	Pendulum length L
+↺ Soatlarni tenglashtirish	↺ Выровнять часы	↺ Synchronise the clocks
+7-sahna · sekundning ulushlari	Сцена 7 · доли секунды	Scene 7 · fractions of a second
+Yuqori tezlikdagi video	Скоростная видеосъёмка	High-speed video
+Kamera erkin tushayotgan sharchani yozadi. Har bir kadrdagi holati xira «iz» bo‘lib qoladi. Sekundiga kadrlar soni qancha ko‘p bo‘lsa, kadrlar orasidagi vaqt shuncha qisqa va harakat shuncha batafsil ko‘rinadi. Yozuv 4 marta sekinlashtirib ko‘rsatiladi.	Камера снимает свободно падающий шарик. Его положение в каждом кадре остаётся бледным «следом». Чем больше кадров в секунду, тем короче время между кадрами и тем подробнее видно движение. Запись показывается замедленной в 4 раза.	The camera films a ball in free fall. Its position in each frame stays behind as a faint “trace”. The more frames per second, the shorter the time between frames and the more detail you see in the motion. The recording is shown 4 times slower.
+kadr/s	кадр/с	frames/s
+▶ Yozib olish	▶ Записать	▶ Record
+↺ Qaytadan yozish	↺ Записать заново	↺ Record again
+Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–7 sahna, Probel — sekundomer, R — qaytadan, F — to‘liq ekran.	Вращайте мышью, приближайте колёсиком. Клавиши: 1–7 — сцены, пробел — секундомер, R — заново, F — полный экран.	Rotate with the mouse, zoom with the scroll wheel. Keys: 1–7 scenes, Space — stopwatch, R — restart, F — full screen.
+start	старт	start
+marra · nur	финиш · луч	finish · beam
+elektron tablo	электронное табло	electronic scoreboard
+murabbiy	тренер	coach
+kurantlar	куранты	clock tower
+1-darvoza	ворота 1	gate 1
+2-darvoza	ворота 2	gate 2
+elektron taymer	электронный таймер	electronic timer
+shoqul	отвес	plumb bob
+yog‘och qisqichlar	деревянные зажимы	wooden clamps
+aniq raqamli soat	точные цифровые часы	accurate digital clock
+mayatnik	маятник	pendulum
+kamera	камера	camera
+metrli reyka	метровая рейка	metre stick
+Start kutilmoqda	Ожидание старта	Waiting for the start
+Tayyor… Diqqat…	На старт… Внимание…	On your marks… Set…
+Yugurish davom etmoqda	Идёт забег	Race in progress
+Marra!	Финиш!	Finish!
+<div class="k">{#} m · {*}</div>Elektron taymer: <b>{#} s</b> · sizning sekundomer: <b>{#} s</b>	<div class="k">{#} м · {*}</div>Электронный таймер: <b>{#} с</b> · ваш секундомер: <b>{#} с</b>	<div class="k">{#} m · {*}</div>Electronic timer: <b>{#} s</b> · your stopwatch: <b>{#} s</b>
+<div class="k">{#} m · {*}</div>Elektron taymer: <b>{#} s</b> · sizning sekundomer: <b>{#} s</b> · farq <b>{#} s</b>	<div class="k">{#} м · {*}</div>Электронный таймер: <b>{#} с</b> · ваш секундомер: <b>{#} с</b> · разница <b>{#} с</b>	<div class="k">{#} m · {*}</div>Electronic timer: <b>{#} s</b> · your stopwatch: <b>{#} s</b> · difference <b>{#} s</b>
+<div class="k">Analog soat · aniqlik ≈ {#} minut</div>Vaqtni siferblatdan o‘qing (lupa)	<div class="k">Аналоговые часы · точность ≈ {#} минута</div>Прочитайте время по циферблату (лупа)	<div class="k">Analogue clock · precision ≈ {#} minute</div>Read the time from the dial (magnifier)
+<div class="k">Analog soat · aniqlik ≈ {#} minut</div>Soat {#} marta tez yurmoqda	<div class="k">Аналоговые часы · точность ≈ {#} минута</div>Часы идут в {#} раз быстрее	<div class="k">Analogue clock · precision ≈ {#} minute</div>The clock is running {#} times faster
+<div class="k">Yorug‘lik darvozasi · d = {#} m</div>Taymer: <b>?</b> · sekundomeringiz: <b>{#} s</b>	<div class="k">Световые ворота · d = {#} м</div>Таймер: <b>?</b> · ваш секундомер: <b>{#} с</b>	<div class="k">Light gate · d = {#} m</div>Timer: <b>?</b> · your stopwatch: <b>{#} s</b>
+<div class="k">Yorug‘lik darvozasi · d = {#} m</div>Taymer: <b>ishlayapti…</b> · sekundomeringiz: <b>{#} s</b>	<div class="k">Световые ворота · d = {#} м</div>Таймер: <b>работает…</b> · ваш секундомер: <b>{#} с</b>	<div class="k">Light gate · d = {#} m</div>Timer: <b>running…</b> · your stopwatch: <b>{#} s</b>
+<div class="k">Yorug‘lik darvozasi · d = {#} m</div>Taymer: <b>kutmoqda</b> · sekundomeringiz: <b>{#} s</b>	<div class="k">Световые ворота · d = {#} м</div>Таймер: <b>ожидает</b> · ваш секундомер: <b>{#} с</b>	<div class="k">Light gate · d = {#} m</div>Timer: <b>waiting</b> · your stopwatch: <b>{#} s</b>
+<div class="k">Mayatnik · L = {#} m, α = {#}°</div>Sekundomer: <b>{#} s</b>	<div class="k">Маятник · L = {#} м, α = {#}°</div>Секундомер: <b>{#} с</b>	<div class="k">Pendulum · L = {#} m, α = {#}°</div>Stopwatch: <b>{#} s</b>
+<div class="k">Mayatnik · L = {#} m, α = {#}°</div>Sekundomer: <b>{#} s</b> · endi T = t : N ni hisoblang	<div class="k">Маятник · L = {#} м, α = {#}°</div>Секундомер: <b>{#} с</b> · теперь вычислите T = t : N	<div class="k">Pendulum · L = {#} m, α = {#}°</div>Stopwatch: <b>{#} s</b> · now calculate T = t ÷ N
+<div class="k">Mayatnik · L = {#} m, α = {#}°</div>Sekundomer: <b>{#} s</b> · sanang!	<div class="k">Маятник · L = {#} м, α = {#}°</div>Секундомер: <b>{#} с</b> · считайте!	<div class="k">Pendulum · L = {#} m, α = {#}°</div>Stopwatch: <b>{#} s</b> · count!
+<div class="k">Davr va uzunlik · L = {#} m</div>O‘lchanmoqda ({#}× tez): {#} / {#} tebranish	<div class="k">Период и длина · L = {#} м</div>Измерение (в {#} раз быстрее): {#} / {#} колебаний	<div class="k">Period and length · L = {#} m</div>Measuring ({#}× faster): {#} / {#} oscillations
+<div class="k">Davr va uzunlik · L = {#} m</div>O‘lchangan nuqtalar: <b>{#}</b>	<div class="k">Период и длина · L = {#} м</div>Измерено точек: <b>{#}</b>	<div class="k">Period and length · L = {#} m</div>Points measured: <b>{#}</b>
+<div class="k">Mayatnikli soat · L = {#} m, T = {#} s</div>Mayatnikli soat: <b>{#}:{#}:{#}</b> · aniq soat: <b>{#}:{#}:{#}</b>	<div class="k">Маятниковые часы · L = {#} м, T = {#} с</div>Маятниковые часы: <b>{#}:{#}:{#}</b> · точные часы: <b>{#}:{#}:{#}</b>	<div class="k">Pendulum clock · L = {#} m, T = {#} s</div>Pendulum clock: <b>{#}:{#}:{#}</b> · accurate clock: <b>{#}:{#}:{#}</b>
+<div class="k">{#} kadr/s · yozuv {#}× sekinlashtirilgan</div>Kadrlar: <b>{#}</b> · Δt = <b>?</b>	<div class="k">{#} кадр/с · запись замедлена в {#} раза</div>Кадров: <b>{#}</b> · Δt = <b>?</b>	<div class="k">{#} frames/s · recording slowed {#}×</div>Frames: <b>{#}</b> · Δt = <b>?</b>
+Yorug‘lik darvozasi	Световые ворота	Light gate
+# --- 3D laboratoriya: mayatnik va sekundomer (js/sahna.js) ---
+Mayatnik va sekundomer	Маятник и секундомер	Pendulum and stopwatch
+Grafik: og‘ish x(t)	График: смещение x(t)	Graph: displacement x(t)
+⏱ Start / Stop	⏱ Старт / Стоп	⏱ Start / Stop
+⏱ Nol	⏱ Сброс	⏱ Reset
+sekundomer	секундомер	stopwatch
+Sekundomer	Секундомер	Stopwatch
+To‘liq tebranishlar soni (t = 0 dan)	Число полных колебаний (с t = 0)	Number of complete oscillations (since t = 0)
+Davr T (model)	Период T (модель)	Period T (model)
+Model vaqti	Время модели	Model time
+Kichik burchakli tebranish	Колебания с малым углом	Small-angle oscillation
+Ishqalanish hisobga olinmagan	Трение не учитывается	Friction is ignored
+Ip uzunligi	Длина нити	String length
+Og‘dirish burchagi	Угол отклонения	Angle of release

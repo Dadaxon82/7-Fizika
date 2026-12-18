@@ -19,6 +19,7 @@
 "c8e18317": "\\(1\\ \\text{g/cm}^3 = 1000\\ \\text{kg/m}^3\\)",
 "c7342811": "\\(T = \\dfrac{t}{N}\\)",
 "84c90cd9": "\\(\\Delta T = \\dfrac{\\Delta t}{N}\\)",
+"61d453f6": "\\(\\Delta t = \\dfrac{1\\ \\text{s}}{n}\\)",
 "a86d2464": "\\(v = \\dfrac{s}{t}\\)",
 "c65bcaab": "\\(s = v\\,t,\\quad t = \\dfrac{s}{v}\\)",
 "320a57cf": "\\(a = \\dfrac{\\Delta v}{\\Delta t} = \\dfrac{v - v_0}{\\Delta t}\\)",

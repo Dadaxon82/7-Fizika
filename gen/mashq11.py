@@ -16,10 +16,11 @@ def _dk(c, f=.68):
 
 
 def person(x, yf, h, col="#60a5fa", lab=None, hair="short", hat=None, apron=None, sleeve="short",
-           skin="#f2c9a0", hcol="#3b2416", pants="#2f4a6d", shoes="#1f2937"):
+           skin="#f2c9a0", hcol="#3b2416", pants="#2f4a6d", shoes="#1f2937", arm_r=None, arm_l=None):
     """Hayotiy odam qiyofasi (oldidan ko‘rinish): x — o‘rta, yf — oyoq sathi, h — bo‘yi (px).
     Tana 100 birlikli koordinatada chiziladi (oyoq 0, bosh tepasi −100), keyin h/100 ga masshtablanadi.
-    hair: short | long; hat: chef (oshpaz qalpog‘i); apron: fartuk rangi; sleeve: short | long."""
+    hair: short | long; hat: chef (oshpaz qalpog‘i); apron: fartuk rangi; sleeve: short | long.
+    arm_r / arm_l: ((tirsak x, y), (bilak x, y)) — qo‘lni ko‘tarish yoki bukish (o‘ng qo‘l — rasmda o‘ngda, x > 0)."""
     S, sd, pd = _dk(skin, .78), _dk(col), _dk(pants)
     o = [f'<g transform="translate({x} {yf}) scale({h / 100:.3f})" stroke-linejoin="round">',
          '<ellipse cx="0" cy="0" rx="15" ry="2.6" fill="#000" opacity=".28"/>']
@@ -36,15 +37,27 @@ def person(x, yf, h, col="#60a5fa", lab=None, hair="short", hat=None, apron=None
     # qo‘llar: yelka → tirsak → bilak, oxirida kaft
     for k in (-1, 1):
         sh, el, wr = (12.2 * k, -77.5), (15.2 * k, -63), (15.8 * k, -49)
+        if (arm_r if k > 0 else arm_l):
+            el, wr = arm_r if k > 0 else arm_l
         arm = f"M{sh[0]} {sh[1]} L{el[0]} {el[1]} L{wr[0]} {wr[1]}"
         o.append(f'<path d="{arm}" fill="none" stroke="{_dk(skin, .6)}" stroke-width="5.6" stroke-linecap="round"/>'
                  f'<path d="{arm}" fill="none" stroke="{skin}" stroke-width="4.6" stroke-linecap="round"/>')
-        sl = f"{arm[:arm.rindex(' L')]} L{wr[0]} {wr[1] - 1.5}" if sleeve == "long" else f"M{sh[0]} {sh[1]} L{14.2 * k} -68.5"
+        bent = bool(arm_r if k > 0 else arm_l)
+        fx, fy = wr[0] - el[0], wr[1] - el[1]; fn = math.hypot(fx, fy) or 1; ux, uy = fx / fn, fy / fn  # bilak yo‘nalishi
+        if bent:
+            sl = (f"M{sh[0]} {sh[1]} L{el[0]} {el[1]} L{wr[0] - 1.5 * ux:.2f} {wr[1] - 1.5 * uy:.2f}" if sleeve == "long"
+                  else f"M{sh[0]} {sh[1]} L{sh[0] + .62 * (el[0] - sh[0]):.2f} {sh[1] + .62 * (el[1] - sh[1]):.2f}")
+        else:
+            sl = f"{arm[:arm.rindex(' L')]} L{wr[0]} {wr[1] - 1.5}" if sleeve == "long" else f"M{sh[0]} {sh[1]} L{14.2 * k} -68.5"
         o.append(f'<path d="{sl}" fill="none" stroke="{sd}" stroke-width="7.4" stroke-linecap="round"/>'
                  f'<path d="{sl}" fill="none" stroke="{col}" stroke-width="6.4" stroke-linecap="round"/>')
         # kaft va bosh barmoq
-        o.append(f'<ellipse cx="{wr[0] + .2 * k}" cy="{wr[1] + 3.2}" rx="2.5" ry="3.4" fill="{skin}" stroke="{_dk(skin, .6)}" stroke-width=".5"/>'
-                 f'<path d="M{wr[0] - 1.6 * k} {wr[1] + 2} q{-1.2 * k} 1.6 {-.4 * k} 3" fill="none" stroke="{_dk(skin, .6)}" stroke-width=".45"/>')
+        if bent:
+            hx, hy = wr[0] + 3 * ux, wr[1] + 3 * uy
+            o.append(f'<ellipse cx="{hx:.2f}" cy="{hy:.2f}" rx="2.5" ry="3.4" fill="{skin}" stroke="{_dk(skin, .6)}" stroke-width=".5" transform="rotate({math.degrees(math.atan2(-ux, uy)):.1f} {hx:.2f} {hy:.2f})"/>')
+        else:
+            o.append(f'<ellipse cx="{wr[0] + .2 * k}" cy="{wr[1] + 3.2}" rx="2.5" ry="3.4" fill="{skin}" stroke="{_dk(skin, .6)}" stroke-width=".5"/>'
+                     f'<path d="M{wr[0] - 1.6 * k} {wr[1] + 2} q{-1.2 * k} 1.6 {-.4 * k} 3" fill="none" stroke="{_dk(skin, .6)}" stroke-width=".45"/>')
     # ko‘ylak (tana)
     o += [f'<path d="M-11.6 -80.2 Q-13.6 -79.6 -13.2 -75.5 L-10.8 -50.5 Q0 -49 10.8 -50.5 L13.2 -75.5 Q13.6 -79.6 11.6 -80.2 L3.2 -82 Q0 -77.6 -3.2 -82z" '
           f'fill="{col}" stroke="{sd}" stroke-width=".7"/>',
