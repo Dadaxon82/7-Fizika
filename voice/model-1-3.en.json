@@ -1,0 +1,9 @@
+{
+"v08f7a1ac": "The hundred-metre sprint. The moment the starting pistol fires, the electronic timer starts, and it stops when the athlete breaks the beam at the finish. The coach’s hand stopwatch, though, always starts a little late.",
+"ve0c49dbf": "This is an analogue clock — the Tashkent clock tower. The short hand shows the hour and the long hand shows the minutes. It is now nine minutes past ten. With an analogue clock we read the time to the nearest minute.",
+"vd56aabc5": "When the trolley breaks the beam of the light gate, the electronic timer starts, and at the second gate it stops. No human hand is involved, so the result is accurate to a thousandth of a second.",
+"v4b4cbfd1": "A laboratory pendulum. One complete oscillation means swinging from side to side and back again. One oscillation is very short, so we time twenty oscillations and divide by twenty. The stopwatch error also becomes twenty times smaller.",
+"vade0efc7": "We change the string length, measure the period and plot a graph. When the length increases four times, the period doubles. A pendulum with a period of one second is about twenty-five centimetres long.",
+"vfa54c790": "Huygens’ pendulum clock. At every half swing the pendulum turns the toothed wheel by one tooth, and the second hand moves one step. If the clock runs fast, we move the weight down and make the pendulum longer.",
+"v4ae8abec": "A high-speed camera splits motion into frames. At thirty frames per second, the time between two frames is one thirtieth of a second. By counting frames we can find how long the motion took."
+}
