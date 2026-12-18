@@ -9,9 +9,10 @@ from alifbo import html_to_new
 from mashq import M as MASHQ
 import i18n
 import mashq11
+import mashq12
 
 PAGES = []  # i18n.Page — tarjima birliklari va ovoz bloklari
-FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html", "mavzu-1-2.html", "model-1-2.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
+FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html", "mavzu-1-2.html", "model-1-2.html", "mashq-1-2.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 BOBLAR = []
@@ -353,8 +354,8 @@ def mashq_page(t, nxt):
     xato = [r["xato"] for r in t["reja"] if not r["xato"][1]]
     hero_ = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], t["n"]), (None, f"{t['n']}-mashq")],
                  f"{t['bob']}-BOB · {B['title']}", f"{t['n']}-mashq", f"«{t['title']}» mavzusi bo‘yicha mashq: tayanch tushunchalar, asosiy formulalar va eslatmalar.",
-                 [("c", f"{t['id']}-MASHQ"), ("a", f"Mashq kitobi: {t['wb']}"), ("g", f"{len(probs)} ta topshiriq")], read=t["n"] == "1.1")
-    if t["n"] == "1.1":
+                 [("c", f"{t['id']}-MASHQ"), ("a", f"Mashq kitobi: {t['wb']}"), ("g", f"{len(probs)} ta topshiriq")], read=t["n"] in MASHQ_X)
+    if t["n"] in MASHQ_X:
         return mashq11_page(t, nxt, m, probs, xato, hero_)
     S_ = [sec("maqsad", "1", "Ushbu mashqda", ul(m["maq"])),
           sec("tushuncha", "2", "Tayanch tushunchalar", ul([f"<b>{a}</b> — {b}" for a, b in t["terms"]])),
@@ -368,19 +369,24 @@ def mashq_page(t, nxt):
     return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: tayanch tushunchalar, asosiy formulalar, eslatma", "index.html#mavzular", hero_ + doc(toc, S_, pg))
 
 
+MASHQ_X = {"1.1": (mashq11, "SI birliklari, yuza va hajm birliklarini o‘tkazish, kub sirti va hajmi"),
+           "1.2": (mashq12, "zichlik birliklarini o‘tkazish, suzish va cho‘kish, massa va zichlikni hisoblash")}
+
+
 def mashq11_page(t, nxt, m, probs, xato, hero_):
-    """1.1-mashq: boyitilgan sahifa (gen/mashq11.py) — har topshiriq oldidan tushuntirish va rasmlar, 3D model, mundarijada barcha bo‘limlar."""
+    """Boyitilgan mashq sahifasi (gen/mashq11.py, gen/mashq12.py) — har topshiriq oldidan tushuntirish va rasmlar, 3D model, mundarijada barcha bo‘limlar."""
     M3 = MODELS.get(t["n"])
     mod = (f"Interaktiv model: {M3[1]} (3D)",
            f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="fullscreen"></iframe></div>'
            f'<div class="m3d-bar"><button class="voice-btn" type="button" data-m3d-tour>{SPEAKER}<span>Ovozli namoyish</span></button><a class="secondary btn" href="{M3[0]}" target="_blank" rel="noopener">To‘liq oynada ochish ↗</a></div>') if M3 else None
-    S = mashq11.sections(t, probs, mod, problem_card)
+    mod_, desc = MASHQ_X[t["n"]]
+    S = mod_.sections(t, probs, mod, problem_card)
     S.append(("eslatma", "Eslatma", ul(m["es"]) + (f'<h3>Ko‘p uchraydigan xatolar</h3>' + ul([f"<s>{a}</s> — {b}" for a, _, b in xato]) if xato else "")))
     S_ = [sec(i, str(k), h, b) for k, (i, h, b) in enumerate(S, 1)]
     toc = [(i, h) for i, h, _ in S]
     pg = pager((t["file"], f"{t['n']}. {t['title']}"), (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else ("qoshimcha.html", "Qo‘shimcha ma’lumotlar"))
     d = doc(toc, S_, pg).replace("<ol>", '<ol class="raqam">', 1)
-    return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: SI birliklari, yuza va hajm birliklarini o‘tkazish, kub sirti va hajmi", "index.html#mavzular", hero_ + d, three=True)
+    return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: {desc}", "index.html#mavzular", hero_ + d, three=True)
 
 
 # ---------------- Yakuniy bo'limlar ----------------

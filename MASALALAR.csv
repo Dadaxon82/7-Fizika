@@ -7,14 +7,20 @@ F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,a,1 m² da necha
 F7-B01-M01-T02,Mashq kitobi,8,"1.1-mashq, 2",1,1.1,Amaliy,hisob,b,1 km² da necha m² bor?,1 × 10^6,±0 %
 F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,a,Kub sirtining yuzasini cm² da toping.,735 000 cm²,±0 %
 F7-B01-M01-T03,Mashq kitobi,9,"1.1-mashq, 3",1,1.1,Murakkab,hisob,b,Kub hajmini mm³ da toping.,"4,2875 × 10^10 mm³",±0 %
-F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a1,Simob zichligini g/cm³ da ifodalang.,"13,5 g/cm³",±2 %
-F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a2,Po‘kak zichligini g/cm³ da ifodalang.,"0,25 g/cm³",±2 %
-F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a3,Volfram zichligini g/cm³ da ifodalang.,"19,3 g/cm³",±2 %
-F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a4,Olmos zichligini g/cm³ da ifodalang.,"3,5 g/cm³",±2 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a1,Zaytun moyi zichligini g/cm³ da ifodalang.,"0,92 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a2,Simob zichligini g/cm³ da ifodalang.,"13,5 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a3,Muz zichligini g/cm³ da ifodalang.,"0,92 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a4,Olmos zichligini g/cm³ da ifodalang.,"3,5 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a5,Po‘kak zichligini g/cm³ da ifodalang.,"0,25 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a6,Bo‘r zichligini g/cm³ da ifodalang.,"2,7 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a7,Temir zichligini g/cm³ da ifodalang.,"7,9 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a8,Volfram zichligini g/cm³ da ifodalang.,"19,3 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a9,Alyuminiy zichligini g/cm³ da ifodalang.,"2,7 g/cm³",±0 %
+F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,a10,Oltin zichligini g/cm³ da ifodalang.,"19,3 g/cm³",±0 %
 F7-B01-M02-T01,Mashq kitobi,10,"1.2-mashq, 1",1,1.2,Diqqat,hisob,b,Jadval ma’lumotlari bo‘yicha muz nega suvda suzishini tushuntiring.,namuna: Muzning zichligi (920 kg/m³) suvnikidan (1000 kg/m³) kichik; zichligi kichik jism suvda suzadi.,—
 F7-B01-M02-T02,Mashq kitobi,10,"1.2-mashq, 2",1,1.2,Diqqat,sifat,,Qaysi suyuqlik ustida suzadi? Jadvaldan foydalanib asoslang.,"namuna: Zaytun moyi (920 kg/m³) suvdan (1000 kg/m³) siyrak, shuning uchun moy suv ustida suzadi.",—
 F7-B01-M02-T03,Mashq kitobi,11,"1.2-mashq, 3",1,1.2,Amaliy,sifat,,Bu fikrga qo‘shilasizmi? Jadval bilan asoslang.,"namuna: To‘liq emas: metallmas bo‘r (2700) alyuminiy (2700) bilan teng, olmos (3500) esa alyuminiydan zich. Ko‘p metallar zich bo‘lsa-da, bu qoida har doim bajarilmaydi.",—
-F7-B01-M02-T04,Mashq kitobi,11,"1.2-mashq, 4",1,1.2,Amaliy,hisob,,Bo‘lak massasini hisoblang.,"57,9 kg",±2 %
+F7-B01-M02-T04,Mashq kitobi,11,"1.2-mashq, 4",1,1.2,Amaliy,hisob,,Bo‘lak massasini hisoblang.,"57,9 kg",±0 %
 F7-B01-M02-T05,Mashq kitobi,11,"1.2-mashq, 5",1,1.2,Amaliy,hisob,a,Bo‘lakning zichligini hisoblang.,"19,3 g/cm³",±2 %
 F7-B01-M02-T05,Mashq kitobi,11,"1.2-mashq, 5",1,1.2,Amaliy,hisob,b,Bu qanday metall bo‘lishi mumkin?,"namuna: Zichligi 19 300 kg/m³ — oltin yoki volfram; bo‘lak kumushrang, demak volfram.",—
 F7-B01-M02-T06,Mashq kitobi,11,"1.2-mashq, 6",1,1.2,Murakkab,tajriba,,"Buyum zichligini qanday topishni yozing: asboblar ro‘yxati, ulardan foydalanish, natijalarni qayta ishlash.","namuna: Asboblar: tarozi, menzurka (buyumdan 3–4 marta katta), suv, ip. 1) Tarozida massani o‘lchang. 2) Menzurkaga suv quyib V₀ ni o‘qing (menisk pasti bo‘yicha). 3) Buyumni ipga bog‘lab to‘liq botiring, V₁ ni o‘qing. 4) V = V₁ − V₀; ρ = m/V. O‘lchashni 2–3 marta takrorlab o‘rtachasini oling.",—
