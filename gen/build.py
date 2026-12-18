@@ -494,6 +494,10 @@ MODELS = {"1.1": ("model-1-1.html", "uzunlik va hajmni o‘lchash", "Sakkiz sahn
           "1.3": ("model-1-3.html", "vaqtni o‘lchash", "Yetti sahna darslik ketma-ketligida: 100 m yugurish (qo‘l sekundomeri va elektron taymer), kurantlar (analog soat), yorug‘lik darvozasi, laboratoriya mayatnigi (20 ta tebranish), davr va ip uzunligi grafigi, Gyuygens mayatnikli soati va yuqori tezlikdagi video kadrlari. Sekundomerni o‘zingiz bosing, natijani o‘qing va davrni hisoblang.", "model-vaqt.js")}
 
 
+# GLTFLoader (MIT) va SkeletonUtils: realistik sportchi modeli (assets/3d/sportchi.glb, CC0) uchun
+GLTF = '<script src="vendor/three/GLTFLoader.js"></script><script src="vendor/three/SkeletonUtils.js"></script>'
+
+
 def model_page(file, title, js):
     return f"""<!doctype html>
 <html lang="uz-Latn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -503,7 +507,7 @@ def model_page(file, title, js):
 <body><div id="stage"><div id="labels"></div><div id="lupa" hidden><span>Lupa</span></div><div id="hud" aria-live="polite"></div></div>
 <div class="top"><button class="ibtn" id="full" type="button" aria-label="To‘liq ekran" title="To‘liq ekran (F)">⛶</button><nav id="scenes" aria-label="Sahnalar"></nav></div>
 <aside id="side" aria-label="Boshqaruv paneli"></aside><div id="cap" role="status"></div><div id="loader">3D MODEL TAYYORLANMOQDA…</div>
-<script src="vendor/three/three.min.js"></script><script src="js/f7.js?v={V}"></script><script src="js/{js}?v={V}"></script></body></html>
+<script src="vendor/three/three.min.js"></script>{GLTF if js == "model-vaqt.js" else ""}<script src="js/f7.js?v={V}"></script><script src="js/{js}?v={V}"></script></body></html>
 """
 
 
