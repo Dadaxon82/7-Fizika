@@ -31,7 +31,7 @@
 
   // ---------------- three.js ----------------
   const stage = $('#stage');
-  let renderer, scene, camera, lupaCam, STARS, HEMI, FLOOR, SKY, DAY = false; // 1-sahna — kunduzgi stadion
+  let renderer, scene, camera, lupaCam, SUN, STARS, HEMI, FLOOR, SKY, DUSK, DAY = false; // 1-sahna — kunduzgi stadion
   const G = SCN.map(() => new THREE.Group());
   const std = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, roughness: .6 }, o));
   const cast = m => { m.castShadow = m.receiveShadow = true; return m; };
@@ -75,7 +75,7 @@
     camera = new THREE.PerspectiveCamera(40, 1, .02, 4000);
     lupaCam = new THREE.PerspectiveCamera(26, 1.47, .02, 200);
     HEMI = new THREE.HemisphereLight(0xbfd6ff, 0x0b1020, .85); scene.add(HEMI);
-    const sun = new THREE.DirectionalLight(0xfff1d6, .95); sun.position.set(-12, 30, 16); sun.castShadow = true;
+    const sun = SUN = new THREE.DirectionalLight(0xfff1d6, .95); sun.position.set(-12, 30, 16); sun.castShadow = true;
     sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, far: 120 }); scene.add(sun); scene.add(sun.target);
     const fill = new THREE.DirectionalLight(0x9fb6ff, .35); fill.position.set(12, 8, 20); scene.add(fill);
     const sg = new THREE.BufferGeometry(), sp = [];
@@ -85,6 +85,7 @@
     const fl = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), std(0x0b1426, { roughness: 1 })); fl.rotation.x = -Math.PI / 2; fl.position.y = -.002; fl.receiveShadow = true; scene.add(fl); FLOOR = [fl];
     const g1 = new THREE.GridHelper(400, 200, 0x22365a, 0x16243f); g1.position.y = .001; scene.add(g1); FLOOR.push(g1);
     SKY = canvasTex(4, 256, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#2f7fd6'); gr.addColorStop(.6, '#8ec3ef'); gr.addColorStop(1, '#dcefff'); x.fillStyle = gr; x.fillRect(0, 0, w, h); });
+    DUSK = canvasTex(4, 256, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#0b1f4d'); gr.addColorStop(.45, '#1f4f9a'); gr.addColorStop(.8, '#5d86c4'); gr.addColorStop(1, '#e8a86a'); x.fillStyle = gr; x.fillRect(0, 0, w, h); });
     G.forEach(g => scene.add(g));
     build1(); build2(); build3(); build4(); build5(); build6(); build7(); loadAthletes();
     resize(); new ResizeObserver(resize).observe(stage);
@@ -104,14 +105,14 @@
 
   // ---------------- orbit (inersiya bilan) ----------------
   const CAM = { t: V3(0, 0, 0), r: 10, th: .2, ph: 1, vth: 0, vph: 0, drag: false };
-  let fly = null, follow = false;
+  let fly = null, follow = false; const PHMAX = () => SCENE === 1 ? 1.95 : 1.52; // 2-sahnada pastdan minoraga qarash mumkin
   function bindOrbit() {
     const el = renderer.domElement, pts = new Map(); let pd = null;
     el.addEventListener('pointerdown', e => { el.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); CAM.drag = true; fly = null; });
     el.addEventListener('pointermove', e => {
       if (!pts.has(e.pointerId)) return; const pr = pts.get(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
       if (pts.size === 2) { const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pd) zoom(pd / d); pd = d; return; }
-      CAM.vth = -(e.clientX - pr[0]) * .006; CAM.vph = -(e.clientY - pr[1]) * .005; CAM.th += CAM.vth; CAM.ph = clamp(CAM.ph + CAM.vph, .12, 1.52);
+      CAM.vth = -(e.clientX - pr[0]) * .006; CAM.vph = -(e.clientY - pr[1]) * .005; CAM.th += CAM.vth; CAM.ph = clamp(CAM.ph + CAM.vph, .12, PHMAX());
     });
     const up = e => { pts.delete(e.pointerId); pd = null; if (!pts.size) CAM.drag = false; };
     el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
@@ -123,12 +124,12 @@
       const u = clamp((performance.now() / 1000 - fly.t0) / 1.3, 0, 1), e = ease(u);
       CAM.t.lerpVectors(fly.ft, fly.tt, e); CAM.r = fly.fr + (fly.tr - fly.fr) * e; CAM.th = fly.fth + (fly.tth - fly.fth) * e; CAM.ph = fly.fph + (fly.tph - fly.fph) * e;
       if (u >= 1) fly = null;
-    } else if (!CAM.drag) { CAM.th += CAM.vth; CAM.ph = clamp(CAM.ph + CAM.vph, .12, 1.52); CAM.vth *= .9; CAM.vph *= .9; }
+    } else if (!CAM.drag) { CAM.th += CAM.vth; CAM.ph = clamp(CAM.ph + CAM.vph, .12, PHMAX()); CAM.vth *= .9; CAM.vph *= .9; }
     const s = Math.sin(CAM.ph);
     camera.position.set(CAM.t.x + CAM.r * s * Math.sin(CAM.th), CAM.t.y + CAM.r * Math.cos(CAM.ph), CAM.t.z + CAM.r * s * Math.cos(CAM.th));
     camera.lookAt(CAM.t);
   }
-  const FR = [[V3(-50.3, .75, .1), 5.2, .85, 1.42], [V3(0, 7, 0), 30, .3, 1.32], [V3(0, .95, 0), 2.4, .25, 1.12], [V3(-.05, 1.3, 0), 2.6, .2, 1.4],
+  const FR = [[V3(-50.3, .75, .1), 5.2, .85, 1.42], [V3(-.9, 2.54, 14.48), 6.8, .042, 1.775], [V3(-.12, .9, -.05), 1.95, -.6, 1.3], [V3(-.05, 1.3, 0), 2.6, .2, 1.4],
     [V3(-.05, 1.6, 0), 3.4, .25, 1.4], [V3(0, 1.35, 0), 3.8, .3, 1.42], [V3(.4, 1.1, .4), 4.4, .5, 1.4]];
   function frame(i) {
     const [t, r, th, ph] = FR[i], k = innerWidth < 760 ? 1.3 : 1;
@@ -310,33 +311,69 @@
   // Kiyim alohida mesh emas: tana bo‘laklari (bosh, tana, son, boldir, oyoq…) uchlari rangini dam holatidagi koordinataga qarab bo‘yaymiz.
   let ATH = null, CROWD = null;
   const v3 = new THREE.Vector3(), q0 = new THREE.Quaternion(), q1 = new THREE.Quaternion();
+  // k: skin, hair, vest|top (ko‘ylak rangi), sleeve ('vest' | 'short' | 'long'), shorts|pants, shoe, num, longHair, bag, cap
   function paintAthlete(o, k) {
-    const C = new THREE.Color(), skin = new THREE.Color(k.skin), hair = new THREE.Color(k.hair || 0x16110d), vest = new THREE.Color(k.vest), shorts = new THREE.Color(k.shorts), shoe = new THREE.Color(k.shoe), sole = new THREE.Color(0xf4f4f5), sock = new THREE.Color(0xf8fafc);
+    const C = new THREE.Color(), skin = new THREE.Color(k.skin), hair = new THREE.Color(k.hair || 0x16110d), top = new THREE.Color(k.vest != null ? k.vest : k.top), sleeve = k.vest != null ? 'vest' : (k.sleeve || 'short');
+    const bot = new THREE.Color(k.shorts != null ? k.shorts : k.pants), longP = k.shorts == null, shoe = new THREE.Color(k.shoe), sole = new THREE.Color(k.sole || 0xf4f4f5), sock = new THREE.Color(0xf8fafc);
     const g = o.geometry = o.geometry.clone(), P = g.attributes.position, col = new Float32Array(P.count * 3), part = o.name.replace('body_', '');
     for (let i = 0; i < P.count; i++) {
       const x = P.getX(i), y = P.getY(i), z = P.getZ(i), ax = Math.abs(x); let c = skin;
-      if (part === 'head') { const back = z > -.035 + (1.70 - y) * .35; if (y > 1.738 || (back && y > 1.585) || (y > 1.69 && ax > .06 && z > -.08)) c = hair; }
-      else if (part === 'torso') { const arm = ax > .155 && y > 1.33, neck = y > 1.43 - (ax < .09 ? .02 + (ax < .06 ? .05 : 0) : -.03) && ax < .13; c = arm || neck ? skin : vest; if (y > 1.45 && ax > .1) c = skin; }
-      else if (part === 'pelvis') c = shorts;
-      else if (part.startsWith('thigh')) c = y > .76 ? shorts : skin;
-      else if (part.startsWith('shin')) c = y < .17 ? sock : skin;
-      else if (part.startsWith('foot')) c = y < .028 ? sole : (y > .1 ? sock : shoe);
+      if (part === 'head') { const back = z > -.035 + (1.70 - y) * .35; if (y > 1.738 || (back && y > (k.longHair ? 1.55 : 1.585)) || (y > 1.69 && ax > .06 && z > -.08)) c = hair; }
+      else if (part === 'torso') { const arm = ax > .155 && y > 1.33, neck = y > 1.43 - (ax < .09 ? .02 + (ax < .06 ? .05 : 0) : -.03) && ax < .13;
+        if (sleeve === 'vest') { c = arm || neck ? skin : top; if (y > 1.45 && ax > .1) c = skin; } else c = y > 1.5 && ax < .085 && z < .02 ? skin : top; }
+      else if (part.startsWith('upperarm')) c = sleeve === 'long' || (sleeve === 'short' && y > 1.33) ? top : skin;
+      else if (part.startsWith('forearm')) c = sleeve === 'long' && y > 1.115 ? top : skin;
+      else if (part === 'pelvis') c = sleeve !== 'vest' && y > .995 ? top : bot; // ko‘ylak etagi shim ustiga tushadi
+      else if (part.startsWith('thigh')) c = longP || y > .76 ? bot : skin;
+      else if (part.startsWith('shin')) c = longP ? bot : (y < .17 ? sock : skin);
+      else if (part.startsWith('foot')) c = y < .028 ? sole : (y > .1 ? (longP ? bot : sock) : shoe);
       C.copy(c); col.set([C.r, C.g, C.b], i * 3);
     }
     g.setAttribute('color', new THREE.BufferAttribute(col, 3));
-    o.material = new THREE.MeshPhysicalMaterial({ vertexColors: true, skinning: true, roughness: .5, metalness: 0, clearcoat: .3, clearcoatRoughness: .45 }); o.castShadow = true; o.receiveShadow = true; o.frustumCulled = false;
+    o.material = new THREE.MeshPhysicalMaterial({ vertexColors: true, skinning: true, roughness: .55, metalness: 0, clearcoat: k.vest != null ? .3 : .08, clearcoatRoughness: .45 }); o.castShadow = true; o.receiveShadow = true; o.frustumCulled = false;
   }
+  // dam holatidagi (dunyo) nuqtani suyak koordinatasiga o‘tkazib, unga mesh biriktirish
+  function attachAt(bone, mesh, wx, wy, wz) { mesh.position.copy(bone.worldToLocal(V3(wx, wy, wz))); bone.add(mesh); return mesh; }
+  function makePerson(k) { return makeAthlete(k); }
   function makeAthlete(k) {
     const m = THREE.SkeletonUtils.clone(ATH.scene), B = {}; m.traverse(o => { if (o.isBone) B[o.name] = o; if (o.isMesh) paintAthlete(o, k); });
     const rest = {}; for (const n in B) rest[n] = [B[n].position.clone(), B[n].quaternion.clone()];
+    m.updateMatrixWorld(true);
+    // soch hajmi: boshga qalpoqsimon soch, uzun sochga «dum» (ponytail)
+    const hm = std(k.hair || 0x16110d, { roughness: .62 });
+    const capG = new THREE.SphereGeometry(.104, 24, 14, 0, Math.PI * 2, 0, Math.PI * (k.longHair ? .66 : .6));
+    const hc = attachAt(B.head, new THREE.Mesh(capG, hm), 0, k.longHair ? 1.7 : 1.694, -.045); hc.rotation.x = k.longHair ? .55 : .42; if (k.longHair) hc.scale.set(.95, 1, 1.05); else hc.scale.set(.9, .93, .98); hc.castShadow = true;
+    if (k.longHair) {
+      const cu = new THREE.CatmullRomCurve3([V3(0, 1.735, .045), V3(0, 1.68, .095), V3(0, 1.58, .11), V3(0, 1.47, .1), V3(0, 1.4, .085)].map(v => B.head.worldToLocal(v)));
+      const tg = new THREE.TubeGeometry(cu, 24, .034, 10), tp = tg.attributes.position; // uchiga qarab ingichkalashadi
+      for (let i = 0; i < tp.count; i++) { const u = Math.floor(i / 11) / 24, w = 1 - .65 * u * u, c = cu.getPointAt(Math.min(u, 1)); tp.setXYZ(i, c.x + (tp.getX(i) - c.x) * w, c.y + (tp.getY(i) - c.y) * w, c.z + (tp.getZ(i) - c.z) * w); }
+      tg.computeVertexNormals(); const pt = new THREE.Mesh(tg, hm); pt.castShadow = true; B.head.add(pt);
+      attachAt(B.head, new THREE.Mesh(new THREE.TorusGeometry(.03, .011, 8, 16), std(0x111111)), 0, 1.705, .088).rotation.x = 1.1;
+    }
+    if (k.cap) { const cm = std(k.cap, { roughness: .7 }); const cc = attachAt(B.head, new THREE.Mesh(new THREE.SphereGeometry(.108, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), cm), 0, 1.725, -.045); cc.scale.set(.96, .8, 1.06);
+      const br = attachAt(B.head, new THREE.Mesh(new THREE.CylinderGeometry(.09, .09, .01, 20, 1, false, Math.PI / 2, Math.PI), cm), 0, 1.728, -.13); br.scale.set(1, 1, .9); }
+    if (k.bag) { // yelkadan osilgan sumka: tasma o‘ng yelkadan, sumka son yonida
+      const bm = std(k.bag, { roughness: .5 });
+      const cu = new THREE.CatmullRomCurve3([V3(.1, 1.505, -.06), V3(.115, 1.52, .02), V3(.15, 1.4, .1), V3(.2, 1.18, .09), V3(.225, 1.04, .03)].map(v => B.spine_03.worldToLocal(v)));
+      const st = new THREE.Mesh(new THREE.TubeGeometry(cu, 20, .007, 6), bm); st.scale.z = 1; B.spine_03.add(st);
+      const bag = attachAt(B.pelvis, box(.07, .2, .26, bm), .24, .98, -.02); bag.castShadow = true;
+    }
     // ko‘krak va orqadagi raqam
-    const tex = canvasTex(160, 120, (x, w, h) => { x.fillStyle = '#f8fafc'; x.fillRect(0, 0, w, h); x.strokeStyle = '#94a3b8'; x.lineWidth = 4; x.strokeRect(2, 2, w - 4, h - 4); x.fillStyle = '#0f172a'; x.font = '800 92px Inter, Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(k.num, w / 2, h / 2 + 6); });
-    [[-1, 0], [1, Math.PI]].forEach(([sz, ry]) => { const bib = new THREE.Mesh(new THREE.PlaneGeometry(.17, .13), std(0xffffff, { map: tex, roughness: .85, side: THREE.DoubleSide })); bib.position.set(0, .1, sz * .125 + .03); bib.rotation.y = ry; B.spine_03.add(bib); });
-    const box0 = new THREE.Group(); box0.add(m); m.rotation.y = -Math.PI / 2; // model −Z ga qaragan → +X (yugurish yo‘nalishi)
-    const mixer = new THREE.AnimationMixer(m), run = mixer.clipAction(ATH.animations.find(a => a.name === 'run')), stand = mixer.clipAction(ATH.animations.find(a => a.name === 'idle'));
-    box0.userData.real = { m, B, rest, mixer, run, stand, mode: '' };
+    if (k.num) { const tex = canvasTex(160, 120, (x, w, h) => { x.fillStyle = '#f8fafc'; x.fillRect(0, 0, w, h); x.strokeStyle = '#94a3b8'; x.lineWidth = 4; x.strokeRect(2, 2, w - 4, h - 4); x.fillStyle = '#0f172a'; x.font = '800 92px Inter, Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(k.num, w / 2, h / 2 + 6); });
+      [[-1, 0], [1, Math.PI]].forEach(([sz, ry]) => { const bib = new THREE.Mesh(new THREE.PlaneGeometry(.17, .13), std(0xffffff, { map: tex, roughness: .85, side: THREE.DoubleSide })); bib.position.set(0, .1, sz * .125 + .03); bib.rotation.y = ry; B.spine_03.add(bib); }); }
+    const box0 = new THREE.Group(); box0.add(m); if (k.num) m.rotation.y = -Math.PI / 2; // sportchi: model −Z ga qaragan → +X (yugurish yo‘nalishi)
+    const mixer = new THREE.AnimationMixer(m), clip = n => mixer.clipAction(ATH.animations.find(a => a.name === n));
+    box0.userData.real = { m, B, rest, mixer, run: clip('run'), stand: clip('idle'), walk: clip('walk'), pose: clip('pose_stand'), mode: '' };
     return box0;
   }
+  // qo‘lni dunyo yo‘nalishlari bo‘yicha qo‘yish (model koordinatasida: oldinga −Z, o‘ngga +X)
+  function armTo(h, sd, up, fore, hand) {
+    const R = h.userData.real, B = R.B, m = R.m; h.updateMatrixWorld(true); const dirW = d => d.clone().transformDirection(m.matrixWorld);
+    aim(B['upperarm_' + sd], B['lowerarm_' + sd], dirW(up)); aim(B['lowerarm_' + sd], B['hand_' + sd], dirW(fore)); aim(B['hand_' + sd], B['middle_metacarpal_' + sd], dirW(hand || fore));
+  }
+  function standStill(h) { const R = h.userData.real; R.mixer.stopAllAction(); R.pose.play(); R.mixer.setTime(.01); R.mode = 'pose'; }
+  // har kadrda yangilanadigan odamlar: { h, sc (sahna), f(dt) }
+  const LIVE = [];
   // suyakni dunyo yo‘nalishiga burish: dam holatidagi «suyak → bola suyak» yo‘nalishi w ga tushadi
   function aim(b, child, w) { b.parent.getWorldQuaternion(q0).invert(); v3.copy(w).normalize().applyQuaternion(q0); b.quaternion.setFromUnitVectors(child.position.clone().normalize(), v3); b.updateMatrixWorld(true); }
   // tekislikdagi ikki bo‘g‘inli IK: son a, boldir b; tizza oldinga (−Z, model koordinatasi)
@@ -436,6 +473,21 @@
       ATH = gl;
       const K = [[J1, 'run', { vest: 0xfacc15, shorts: 0x1e2a5a, skin: 0xc68a5e, shoe: 0x16a34a, num: '4' }], ...J1.others.map((o, i) => [o, 'h', [{ vest: 0xf8fafc, shorts: 0x111827, skin: 0xb98260, shoe: 0xf8fafc, num: '1' }, { vest: 0x1d4ed8, shorts: 0x1d4ed8, skin: 0xa86f4c, shoe: 0xe5e7eb, num: '2' }, { vest: 0x15803d, shorts: 0x166534, skin: 0x5b3a26, shoe: 0xf8fafc, num: '3' }][i]])];
       K.forEach(([o, key, k]) => { const old = o[key], h = makeAthlete(k); old.parent.add(h); old.parent.remove(old); h.userData.J = old.userData.J; o[key] = h; });
+      // starter (to‘pponcha bilan) va murabbiy (sekundomer bilan)
+      const swap = (old, k) => { const h = makePerson(k); h.position.copy(old.position); h.rotation.copy(old.rotation); h.rotation.y += Math.PI; /* eski odam +Z ga, yangisi −Z ga qaragan */ old.parent.add(h); old.parent.remove(old); return h; };
+      J1.starter = swap(J1.starter, { top: 0xf8fafc, sleeve: 'long', pants: 0x111827, shoe: 0x111827, skin: 0xd6a27c, hair: 0x52525b, cap: 0xdc2626 });
+      { const h = J1.starter, B = h.userData.real.B; standStill(h); armTo(h, 'l', V3(-.12, -1, .02), V3(-.06, -1, -.06)); armTo(h, 'r', V3(.25, 1, -.1), V3(.08, 1, -.15));
+        const pist = box(.03, .11, .15, std(0x1f2937, { metalness: .6 })); pist.position.set(0, -.07, -.04); B.hand_r.add(pist); h.userData.J = { handR: B.hand_r }; }
+      J1.coach = swap(J1.coach, { top: 0x0f766e, sleeve: 'long', pants: 0x1f2937, shoe: 0x374151, skin: 0xc9936d, hair: 0x27272a });
+      { const h = J1.coach, B = h.userData.real.B; standStill(h); armTo(h, 'l', V3(-.12, -1, .02), V3(-.06, -1, -.06)); armTo(h, 'r', V3(.15, -.9, -.35), V3(-.55, .35, -.75), V3(-.6, .1, -.8)); B.neck_01.rotation.x = -.2;
+        J1.sw.g.parent.remove(J1.sw.g); J1.sw.g.position.set(0, -.08, -.03); J1.sw.g.rotation.set(-Math.PI / 2 + .3, 0, 0); B.hand_r.add(J1.sw.g); }
+      J2.people.forEach(P => { const h = swap(P.h, P.k); P.h = h; h.scale.setScalar(P.sc || 1);
+        const R = h.userData.real;
+        if (P.walk) { R.walk.play(); R.mode = 'walk'; R.walk.time = Math.random(); LIVE.push({ h, sc: 1, f: dt => { P.a += dt * P.walk / P.r; h.position.set(P.r * Math.cos(P.a), 0, P.r * Math.sin(P.a)); h.rotation.y = -P.a + (P.walk > 0 ? Math.PI : 0); R.mixer.update(dt); } }); }
+        else { R.stand.play(); R.mode = 'stand'; R.mixer.setTime(Math.random() * 3);
+          const qn = R.rest.neck_01[1], qh = R.rest.head[1], ql = new THREE.Quaternion().setFromAxisAngle(V3(1, 0, 0), P.look || 0), qk = new THREE.Quaternion().setFromAxisAngle(V3(1, 0, 0), P.look ? .2 : 0);
+          LIVE.push({ h, sc: 1, f: dt => { R.B.neck_01.quaternion.copy(qn); R.B.head.quaternion.copy(qh); R.mixer.update(dt); R.B.neck_01.quaternion.multiply(qk); R.B.head.quaternion.multiply(ql); if (P.arm) armTo(h, ...P.arm); } }); }
+      });
       buildCrowd(); upd1();
     }, undefined, e => console.warn('sportchi.glb', e));
   }
@@ -548,7 +600,7 @@
   }
 
   // ---------------- 2-sahna: kurantlar (analog soat) ----------------
-  const J2 = { faces: [] };
+  const J2 = { faces: [], people: [] };
   function dialTex(sub) {
     return canvasTex(512, 512, (x, w) => {
       const c = w / 2; x.fillStyle = '#f8f5ec'; x.beginPath(); x.arc(c, c, c - 4, 0, 7); x.fill();
@@ -570,11 +622,11 @@
   function build2() {
     // tosh bloklar (ashlar) teksturasi, granit plitkalar
     const ashlar = (rx, ry) => { const t = canvasTex(256, 256, (x, w, h) => { x.fillStyle = '#efe7d6'; x.fillRect(0, 0, w, h); for (let r = 0; r < 8; r++) for (let c = 0; c < 4; c++) { const o = r % 2 ? 32 : 0; x.fillStyle = `hsl(40,${20 + Math.random() * 10}%,${84 + Math.random() * 6}%)`; x.fillRect(c * 64 + o + 2, r * 32 + 2, 60, 28); } x.strokeStyle = 'rgba(120,100,70,.35)'; x.lineWidth = 2; for (let r = 0; r <= 8; r++) { x.beginPath(); x.moveTo(0, r * 32); x.lineTo(w, r * 32); x.stroke(); } }); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); return t; };
-    const g = G[1], stone = std(0xffffff, { map: ashlar(3, 4), roughness: .85 }), stone2 = std(0xffffff, { map: ashlar(2, 7), roughness: .85 }), trim = std(0xe2d8c3, { roughness: .7 });
+    const g = G[1], warm = { emissive: 0x24180a, emissiveIntensity: 1 }, stone = std(0xffffff, { map: ashlar(3, 4), roughness: .85, ...warm }), stone2 = std(0xffffff, { map: ashlar(2, 7), roughness: .85, ...warm }), trim = std(0xe2d8c3, { roughness: .7, ...warm });
     const tile = canvasTex(256, 256, (x, w, h) => { for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) { x.fillStyle = (r + c) % 2 ? '#a8a29e' : '#c7c2bb'; x.fillRect(c * 64, r * 64, 64, 64); for (let i = 0; i < 60; i++) { x.fillStyle = `rgba(0,0,0,${Math.random() * .08})`; x.fillRect(c * 64 + Math.random() * 64, r * 64 + Math.random() * 64, 2, 2); } } x.strokeStyle = '#78716c'; x.lineWidth = 2; for (let i = 0; i <= 4; i++) { x.beginPath(); x.moveTo(i * 64, 0); x.lineTo(i * 64, h); x.moveTo(0, i * 64); x.lineTo(w, i * 64); x.stroke(); } });
-    tile.wrapS = tile.wrapT = THREE.RepeatWrapping; tile.repeat.set(9, 9);
-    const pave = new THREE.Mesh(new THREE.CircleGeometry(18, 48), std(0xffffff, { map: tile, roughness: .9 })); pave.rotation.x = -Math.PI / 2; pave.position.y = .003; pave.receiveShadow = true; g.add(pave);
-    const lawn = new THREE.Mesh(new THREE.RingGeometry(18, 40, 48), std(0x3f6b2a, { roughness: 1 })); lawn.rotation.x = -Math.PI / 2; lawn.position.y = .002; g.add(lawn);
+    tile.wrapS = tile.wrapT = THREE.RepeatWrapping; tile.repeat.set(12, 12);
+    const pave = new THREE.Mesh(new THREE.CircleGeometry(24, 64), std(0xffffff, { map: tile, roughness: .9 })); pave.rotation.x = -Math.PI / 2; pave.position.y = .003; pave.receiveShadow = true; g.add(pave);
+    const lawn = new THREE.Mesh(new THREE.RingGeometry(24, 300, 64), std(0x3f6b2a, { roughness: 1 })); lawn.rotation.x = -Math.PI / 2; lawn.position.y = .002; g.add(lawn);
     // asos: ravoqli to‘rt tomon
     const base = box(5.4, 3.4, 5.4, stone); base.position.y = 1.7; g.add(base);
     for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2; for (let i = -1; i <= 1; i++) { const ar = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 2.3), std(0x2a2520)); ar.position.set(Math.sin(a) * 2.71 + Math.cos(a) * i * 1.55, 1.25, Math.cos(a) * 2.71 - Math.sin(a) * i * 1.55); ar.rotation.y = a; g.add(ar); const top = new THREE.Mesh(new THREE.CircleGeometry(.55, 20, 0, Math.PI), std(0x2a2520)); top.position.copy(ar.position).add(V3(0, 1.15, 0)); top.rotation.y = a; g.add(top);
@@ -592,13 +644,31 @@
       const ring = new THREE.Mesh(new THREE.TorusGeometry(1.62, .09, 10, 64), BRASS()); ring.position.z = 2.12; fg.add(ring);
       const H = makeHands(1.6, 2.15); fg.add(H.hg, H.mg, H.cap); J2.faces.push(H);
     }
-    // gumbaz va shpil
-    const drum = cyl(1.9, 2.1, 1.1, trim, 32); drum.position.y = 10.75; g.add(drum);
-    const dome = new THREE.Mesh(new THREE.SphereGeometry(1.95, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), std(0x0e7490, { metalness: .3, roughness: .4 })); dome.position.y = 11.3; dome.scale.y = 1.25; cast(dome); g.add(dome);
-    const sp = cyl(.06, .12, 2.2, BRASS(), 12); sp.position.y = 14.8; g.add(sp); const ball = sph(.28, BRASS()); ball.position.y = 14.2; g.add(ball);
+    // yuqori ravoqli ayvon (belvedere), panjara va to‘rt qiyali tom — Toshkent kurantlari kabi
+    const glow = std(0xffd9a0, { emissive: 0xffb860, emissiveIntensity: .45, roughness: .8 });
+    const core = box(3.1, 1.9, 3.1, glow); core.position.y = 11.2; g.add(core); // ichkaridan yoritilgan
+    const par = box(4.9, .3, 4.9, trim); par.position.y = 10.37; g.add(par);
+    for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2, ca = Math.cos(a), sa = Math.sin(a);
+      for (let i = -2; i <= 2; i++) { const c = cyl(.085, .1, 1.45, trim, 12); c.position.set(sa * 2.05 + ca * i * .86, 11.25, ca * 2.05 - sa * i * .86); g.add(c); }
+      for (let i = -1.5; i <= 1.5; i++) { const ar = new THREE.Mesh(new THREE.TorusGeometry(.43, .07, 8, 20, Math.PI), trim); ar.position.set(sa * 2.05 + ca * i * .86, 11.98, ca * 2.05 - sa * i * .86); ar.rotation.y = a; g.add(ar); }
+      for (let i = -11; i <= 11; i++) { const b = cyl(.035, .045, .32, trim, 6); b.position.set(sa * 2.42 + ca * i * .2, 10.68, ca * 2.42 - sa * i * .2); g.add(b); } // balyustrada
+      const rail = box(4.8, .06, .09, trim); rail.position.set(sa * 2.42, 10.86, ca * 2.42); rail.rotation.y = a; g.add(rail);
+    }
+    for (let i = 0; i < 4; i++) { const pr = box(.42, 1.9, .42, stone2); pr.position.set((i & 1 ? 1 : -1) * 2.05, 11.25, (i & 2 ? 1 : -1) * 2.05); g.add(pr); }
+    const ent = box(4.9, .45, 4.9, trim); ent.position.y = 12.42; g.add(ent);
+    const ent2 = box(5.2, .12, 5.2, trim); ent2.position.y = 12.7; g.add(ent2);
+    const roof = cast(new THREE.Mesh(new THREE.ConeGeometry(3.1, 3.0, 4), std(0x3b3f4a, { metalness: .35, roughness: .5 }))); roof.rotation.y = Math.PI / 4; roof.position.y = 14.26; g.add(roof);
+    const sp = cyl(.05, .1, 1.6, BRASS(), 12); sp.position.y = 16.4; g.add(sp); const ball = sph(.2, BRASS()); ball.position.y = 15.85; g.add(ball);
+    // poya naqshlari (girih) — siferblat ostida va ustida
+    const gir = canvasTex(256, 256, (x, w, h) => { x.fillStyle = '#e9dfca'; x.fillRect(0, 0, w, h); x.strokeStyle = 'rgba(150,120,80,.8)'; x.lineWidth = 3;
+      for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) { const cx = c * 64 + 32, cy = r * 64 + 32; x.beginPath(); for (let k = 0; k <= 8; k++) { const an = k * Math.PI / 4, rr = k % 2 ? 14 : 28; x.lineTo(cx + rr * Math.cos(an), cy + rr * Math.sin(an)); } x.stroke(); x.strokeRect(cx - 32, cy - 32, 64, 64); } });
+    for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2; [[5.0, 1.6]].forEach(([y, hh]) => { const pn = new THREE.Mesh(new THREE.PlaneGeometry(3.4, hh), std(0xffffff, { map: gir, roughness: .85 })); pn.position.set(Math.sin(a) * 2.115, y, Math.cos(a) * 2.115); pn.rotation.y = a; g.add(pn); }); }
+    // kechki yoritish: minora poyasini pastdan yorituvchi prožektorlar
+    [[3.6, 3.6], [-3.6, 3.6], [3.6, -3.6], [-3.6, -3.6]].forEach(([x, z]) => { const L = new THREE.SpotLight(0xffb96a, .9, 26, .55, .6, 1.2); L.position.set(x, .3, z); L.target.position.set(x * .2, 9, z * .2); g.add(L, L.target); });
     // daraxtlar (chinorlar): shoxli tana, tabiiy barg to‘dalari
-    const leaf = [0x2f7d32, 0x3a8f3d, 0x256b2a, 0x4c9a2a].map(c => std(c, { roughness: .9 })), bark = std(0x5b4030, { roughness: 1 });
-    const lg = new THREE.IcosahedronGeometry(1, 2), lp = lg.attributes.position; for (let i = 0; i < lp.count; i++) { const k = 1 + .12 * Math.sin(lp.getX(i) * 7) * Math.cos(lp.getZ(i) * 6); lp.setXYZ(i, lp.getX(i) * k, lp.getY(i) * k * .85, lp.getZ(i) * k); } lg.computeVertexNormals();
+    const lt = canvasTex(256, 256, (x, w, h) => { x.fillStyle = '#7a8f5a'; x.fillRect(0, 0, w, h); for (let i = 0; i < 2600; i++) { const l = 25 + Math.random() * 45; x.fillStyle = `hsl(${85 + Math.random() * 30},${35 + Math.random() * 25}%,${l}%)`; x.beginPath(); x.ellipse(Math.random() * w, Math.random() * h, 3 + Math.random() * 4, 2 + Math.random() * 2, Math.random() * 3, 0, 7); x.fill(); } });
+    const leaf = [0x9fd08a, 0xb5dc95, 0x8cc47c, 0xc4e0a0].map(c => std(c, { map: lt, bumpMap: lt, bumpScale: .04, roughness: .85 })), bark = std(0x5b4030, { roughness: 1 });
+    const lg = new THREE.IcosahedronGeometry(1, 4), lp = lg.attributes.position; for (let i = 0; i < lp.count; i++) { const k = 1 + .14 * Math.sin(lp.getX(i) * 7) * Math.cos(lp.getZ(i) * 6); lp.setXYZ(i, lp.getX(i) * k, lp.getY(i) * k * .85, lp.getZ(i) * k); } lg.computeVertexNormals();
     for (let i = 0; i < 14; i++) {
       const a = i / 14 * 2 * Math.PI + rnd(-.1, .1), r = rnd(14, 19), tg = new THREE.Group(); tg.position.set(r * Math.cos(a), 0, r * Math.sin(a)); tg.rotation.y = rnd(0, 6); g.add(tg);
       const hgt = rnd(6, 8.5), tr = cyl(.2, .34, hgt * .55, bark, 10); tr.position.y = hgt * .27; tg.add(tr);
@@ -613,16 +683,25 @@
       [-.8, .8].forEach(x => { const lg2 = box(.06, .45, .4, iron); lg2.position.set(x, .22, -.05); bg.add(lg2); const bk = box(.06, .45, .05, iron); bk.position.set(x, .68, -.27); bg.add(bk); });
       const la = i / 6 * 2 * Math.PI + 1.05, lp2 = new THREE.Group(); lp2.position.set(10.5 * Math.cos(la), 0, 10.5 * Math.sin(la)); g.add(lp2);
       const po = cyl(.06, .09, 3.8, iron, 10); po.position.y = 1.9; lp2.add(po); const bs = cyl(.16, .2, .3, iron, 12); bs.position.y = .15; lp2.add(bs);
-      const lmp = sph(.24, std(0xfff7d6, { emissive: 0xffe9a8, emissiveIntensity: .9, roughness: .3 }), 16); lmp.position.y = 4.0; lp2.add(lmp); const hat = cyl(.05, .3, .14, iron, 12); hat.position.y = 4.25; lp2.add(hat);
+      const lmp = sph(.24, std(0xfff7d6, { emissive: 0xffd58a, emissiveIntensity: 1.6, roughness: .3 }), 16); lmp.position.y = 4.0; lp2.add(lmp); if (i % 2 === 0) { const pl = new THREE.PointLight(0xffc27a, .9, 12, 1.6); pl.position.y = 3.8; lp2.add(pl); } const hat = cyl(.05, .3, .14, iron, 12); hat.position.y = 4.25; lp2.add(hat);
     }
-    // odamlar: kurantga qarab turganlar, yurib ketayotganlar, bola bilan ota-ona
-    [[3.6, 4.4, 0xbe185d, true, 1, 0xe0ac7e], [4.4, 4.0, 0x334155, false, 1, 0xc68a5e], [-5, 3, 0xf59e0b, false, 1, 0xe8c4a0], [-6.2, -4, 0x0e7490, true, 1, 0xd9a37a], [-5.6, -4.3, 0x1e3a8a, false, 1, 0x8d5a3b],
-     [-6.9, -3.6, 0xef4444, false, .62, 0xd9a37a], [6.5, -5.5, 0x15803d, false, 1, 0xe0ac7e], [2, -7.5, 0xa855f7, true, 1, 0xf1d1b5]].forEach(([x, z, c, lh, sc, sk], i) => {
-      const h = makeHuman({ shirt: c, long: !lh && i % 2 === 0, longHair: lh, skin: sk, pants: [0x1e293b, 0x1e3a8a, 0x44403c][i % 3], hair: [0x1c1917, 0x3b2416, 0x0a0a0a][i % 3], shoe: [0xf1f5f9, 0x111827, 0x7c2d12][i % 3] });
-      standPose(h); h.scale.setScalar(sc); h.position.set(x, 0, z); h.rotation.y = Math.atan2(-x, -z) + Math.PI; h.userData.J.head.rotation.x = -.35;
-      if (i === 6) { runPose(h, .9, .35); h.rotation.y = 2.2; h.userData.J.head.rotation.x = 0; } // yurib ketayotgan
-      if (i === 4) { const J = h.userData.J; J.shL.rotation.set(-.4, 0, -.25); } // bolaning qo‘lidan ushlagan
-      g.add(h); });
+    // odamlar: kurantga qarab turgan juftlik (old planda), o‘tkinchilar, bola bilan ota-ona
+    const face = (x, z) => Math.atan2(x, z); // yangi odam (−Z ga qaragan) minoraga qarashi uchun burchak
+    [{ x: -.15, z: 17.6, k: { top: 0xbe185d, pants: 0x1f2a44, shoe: 0x1f1f1f, skin: 0xd6a27c, hair: 0x1c120c, longHair: true, bag: 0x1a1a1a }, look: .38, sc: .95 },
+     { x: .5, z: 17.4, k: { top: 0x121a2e, pants: 0x2f4a6d, shoe: 0x2b2b2b, skin: 0xb57f58, hair: 0x111111 }, look: .32 },
+     { x: -6.2, z: -4, k: { top: 0x0e7490, pants: 0x1e293b, shoe: 0xf1f5f9, skin: 0xd9a37a, hair: 0x3b2416, longHair: true }, look: .3 },
+     { x: -5.5, z: -4.4, k: { top: 0x334155, sleeve: 'long', pants: 0x44403c, shoe: 0x111827, skin: 0x8d5a3b, hair: 0x0a0a0a }, look: .3 },
+     { x: -6.8, z: -3.5, k: { top: 0xef4444, pants: 0x1e3a8a, shoe: 0xf1f5f9, skin: 0xd9a37a, hair: 0x1c1917 }, look: .45, sc: .62 },
+     { x: 5.6, z: 6.2, k: { top: 0xf59e0b, pants: 0x1e293b, shoe: 0x7c2d12, skin: 0xe0b896, hair: 0x3b2416 }, look: .3 },
+     { r: 9.2, a: 2.2, walk: 1.15, k: { top: 0x7e22ce, pants: 0x6b21a8, shoe: 0x111827, skin: 0xc68a5e, hair: 0x111111, longHair: true, bag: 0x7c2d12 } },
+     { r: 10.8, a: 1.3, walk: -1.25, k: { top: 0xf8fafc, pants: 0x1e293b, shoe: 0x111827, skin: 0xc99673, hair: 0x1c1917 } },
+     { r: 11.4, a: 1.55, walk: -1.2, k: { top: 0x15803d, pants: 0x3f3f46, shoe: 0xf1f5f9, skin: 0x8d5a3b, hair: 0x0a0a0a } },
+     { r: 8.6, a: 4.4, walk: 1.1, k: { top: 0xdc2626, pants: 0x1e293b, shoe: 0xf8fafc, skin: 0xe0b896, hair: 0x7c4a1e, longHair: true } }].forEach((P, i) => {
+      const k = P.k, x = P.walk ? P.r * Math.cos(P.a) : P.x, z = P.walk ? P.r * Math.sin(P.a) : P.z;
+      const h = makeHuman({ shirt: k.top, long: k.sleeve === 'long', longHair: k.longHair, skin: k.skin, pants: k.pants, hair: k.hair, shoe: k.shoe }); // zaxira (glb yuklanmasa)
+      standPose(h); h.scale.setScalar(P.sc || 1); h.position.set(x, 0, z); h.rotation.y = face(x, z) - Math.PI; h.userData.J.head.rotation.x = P.walk ? 0 : -.35;
+      if (P.walk) { runPose(h, .9, .35); h.rotation.y = -P.a + (P.walk > 0 ? Math.PI : 0) - Math.PI; h.userData.J.head.rotation.x = 0; }
+      g.add(h); P.h = h; J2.people.push(P); });
   }
   function upd2() {
     const hh = S2.h % 12 + S2.m / 60 + S2.s / 3600, mm = S2.m + S2.s / 60;
@@ -630,19 +709,97 @@
   }
   function step2(dt) { if (!S2.run) return; S2.s += dt * 60; while (S2.s >= 60) { S2.s -= 60; S2.m++; } while (S2.m >= 60) { S2.m -= 60; S2.h = S2.h % 12 + 1; } upd2(); }
 
+  // ---------------- maktab fizika laboratoriyasi xonasi (3–7-sahnalar foni) ----------------
+  // zb — orqa devor z koordinatasi. Derazalar chapda, ko‘k shkaflar va asboblar o‘ngda, o‘rtada oq doska.
+  let ROOMTEX = null;
+  function roomTex() {
+    if (ROOMTEX) return ROOMTEX;
+    const floor = canvasTex(512, 512, (x, w, h) => { for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) { x.fillStyle = `hsl(35,${8 + Math.random() * 4}%,${70 + Math.random() * 6}%)`; x.fillRect(c * 128, r * 128, 128, 128); for (let i = 0; i < 400; i++) { x.fillStyle = `rgba(${Math.random() < .5 ? '60,50,40' : '255,255,255'},${Math.random() * .12})`; x.fillRect(c * 128 + Math.random() * 128, r * 128 + Math.random() * 128, 2, 2); } } x.strokeStyle = 'rgba(90,80,70,.35)'; x.lineWidth = 2; for (let i = 0; i <= 4; i++) { x.beginPath(); x.moveTo(i * 128, 0); x.lineTo(i * 128, h); x.moveTo(0, i * 128); x.lineTo(w, i * 128); x.stroke(); } });
+    floor.wrapS = floor.wrapT = THREE.RepeatWrapping; floor.repeat.set(6, 6);
+    const view = canvasTex(512, 512, (x, w, h) => { // deraza ortidagi manzara: osmon, daraxtlar, qarama-qarshi bino
+      const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#9cc9ef'); gr.addColorStop(.55, '#e3f1fb'); gr.addColorStop(1, '#f4efe0'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#d9d2c4'; x.fillRect(300, 190, 212, 200); x.fillStyle = '#b9c6d2'; for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) x.fillRect(318 + i * 48, 210 + j * 58, 30, 38);
+      for (let i = 0; i < 70; i++) { const cx = Math.random() * w, cy = 250 + Math.random() * 200, r = 30 + Math.random() * 50; x.fillStyle = `hsla(${95 + Math.random() * 25},${35 + Math.random() * 20}%,${35 + Math.random() * 20}%,.85)`; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.fill(); }
+      x.fillStyle = 'rgba(255,255,255,.18)'; x.fillRect(0, 0, w, h); });
+    const board = canvasTex(512, 320, (x, w, h) => { x.fillStyle = '#f8fafc'; x.fillRect(0, 0, w, h); x.strokeStyle = '#1e3a8a'; x.lineWidth = 4; x.font = '600 34px Inter, Arial'; x.fillStyle = '#1e3a8a';
+      x.fillText('v = s / t', 40, 70); x.fillText('t = t₂ − t₁', 40, 130); x.fillStyle = '#b91c1c'; x.fillText('T = 2π√(L/g)', 40, 200); x.strokeStyle = '#475569'; x.beginPath(); x.moveTo(300, 260); x.lineTo(300, 60); x.moveTo(300, 260); x.lineTo(480, 260); x.stroke(); x.strokeStyle = '#16a34a'; x.beginPath(); x.moveTo(300, 260); x.quadraticCurveTo(400, 240, 470, 90); x.stroke(); });
+    return ROOMTEX = { floor, view, board };
+  }
+  function makeRoom(g, zb, opt = {}) {
+    const T = roomTex(), W = 10, D = 9, H = 3.3, x0 = -W / 2, x1 = W / 2, zf = zb + D;
+    const wallM = std(0xeee9df, { roughness: .95 }), white = std(0xf5f5f4, { roughness: .6 }), blue = std(0x2f5f8f, { roughness: .55 }), top = std(0xcfd4d8, { roughness: .4 }), chrome = std(0xd1d5db, { metalness: .8, roughness: .25 });
+    const fl = new THREE.Mesh(new THREE.PlaneGeometry(W, D), std(0xffffff, { map: T.floor, roughness: .7 })); fl.rotation.x = -Math.PI / 2; fl.position.set(0, .001, zb + D / 2); fl.receiveShadow = true; g.add(fl);
+    const ceil = new THREE.Mesh(new THREE.PlaneGeometry(W, D), std(0xf4f4f2, { roughness: 1 })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, H, zb + D / 2); g.add(ceil);
+    for (let i = -1; i <= 1; i++) for (let j = 1; j <= 3; j++) { const lp = new THREE.Mesh(new THREE.PlaneGeometry(1.2, .3), new THREE.MeshBasicMaterial({ color: 0xffffff })); lp.rotation.x = Math.PI / 2; lp.position.set(i * 2.6, H - .01, zb + j * 2.2); g.add(lp); }
+    const wall = (w, x, z, ry) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, H), wallM); m.position.set(x, H / 2, z); m.rotation.y = ry; m.receiveShadow = true; g.add(m); return m; };
+    wall(W, 0, zb, 0); wall(W, 0, zf, Math.PI); wall(D, x0, zb + D / 2, Math.PI / 2); wall(D, x1, zb + D / 2, -Math.PI / 2);
+    const skirt = (w, x, z, ry) => { const b = box(w, .1, .02, std(0x6b7280, { roughness: .7 })); b.position.set(x, .05, z); b.rotation.y = ry; g.add(b); };
+    skirt(W, 0, zb + .01, 0); skirt(D, x0 + .01, zb + D / 2, Math.PI / 2);
+    // derazalar (orqa devorning chap qismi va chap devor): yorug‘ manzara, oq romlar, tokcha
+    const win = (cx, cz, ry, w = 1.3, h = 1.55, y = 1.0) => {
+      const wg = new THREE.Group(); wg.position.set(cx, 0, cz); wg.rotation.y = ry; g.add(wg);
+      const v = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: T.view })); v.position.set(0, y + h / 2, .005); wg.add(v);
+      [[w + .1, .07, 0, y + h + .03], [w + .1, .07, 0, y - .03], [.07, h, -w / 2 - .02, y + h / 2], [.07, h, w / 2 + .02, y + h / 2], [.045, h, 0, y + h / 2], [w, .045, 0, y + h * .68]].forEach(([a, b, x, yy]) => { const f = box(a, b, .06, white); f.position.set(x, yy, .03); wg.add(f); });
+      const sill = box(w + .3, .04, .25, white); sill.position.set(0, y - .07, .12); wg.add(sill);
+      wg.traverse(o => { o.castShadow = false; }); return wg;
+    };
+    win(-3.9, zb, 0); win(-2.35, zb, 0);
+    const pot = cyl(.1, .075, .17, std(0xc2410c, { roughness: .8 }), 16); pot.position.set(-3.55, 1.04, zb + .14); g.add(pot); // tokchadagi gul
+    const lm = std(0x3f8f3a, { roughness: .7 });
+    for (let i = 0; i < 14; i++) { const a = i / 14 * 6.28, lf = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 6), lm); lf.scale.set(.45, .22, 1); lf.position.set(-3.55 + Math.cos(a) * .1, 1.2 + (i % 3) * .05, zb + .14 + Math.sin(a) * .1); lf.rotation.set(rnd(-.6, .6), -a, rnd(.3, .9)); g.add(lf); }
+    // oq doska (o‘rtada)
+    if (opt.board !== false) { const bd = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 1.1), std(0xffffff, { map: T.board, roughness: .35 })); bd.position.set(-.1, 1.75, zb + .015); g.add(bd); const bf = box(1.86, .04, .05, chrome); bf.position.set(-.1, 1.18, zb + .03); g.add(bf); }
+    // o‘ngda: pastki ko‘k shkaflar, ish stoli, ustida oynali osma shkaflar va asboblar
+    const bx = 2.55, bw = 3.6, bz = zb + .32;
+    const cab = box(bw, .84, .6, blue); cab.position.set(bx, .44, bz); g.add(cab);
+    const plinth = box(bw, .08, .56, std(0x1f2937)); plinth.position.set(bx, .04, bz); g.add(plinth);
+    for (let i = 0; i < 6; i++) { const dx = bx - bw / 2 + (i + .5) * bw / 6; const ln = box(.006, .78, .005, std(0x1e3a5f)); ln.position.set(dx + bw / 12, .45, bz + .302); g.add(ln); const hd = box(.012, .14, .02, chrome); hd.position.set(dx + (i % 2 ? -.2 : .2), .62, bz + .31); g.add(hd); }
+    const wt = box(bw + .04, .04, .66, top); wt.position.set(bx, .88, bz + .02); g.add(wt);
+    const glass = new THREE.MeshPhysicalMaterial({ color: 0xdbeafe, transparent: true, opacity: .22, roughness: .05, metalness: 0 });
+    const uc = box(bw, .9, .02, std(0xe7e5e4, { roughness: .7 })); uc.position.set(bx, 2.15, zb + .01); g.add(uc); // orqa panel
+    [[bw, .03, .36, bx, 1.715], [bw, .03, .36, bx, 2.585], [bw - .04, .02, .32, bx, 2.15]].forEach(([a, b, c, x, y]) => { const sh = box(a, b, c, white); sh.position.set(x, y, zb + .18); g.add(sh); });
+    for (let i = 0; i <= 4; i++) { const sd = box(.03, .9, .36, white); sd.position.set(bx - bw / 2 + i * bw / 4, 2.15, zb + .18); g.add(sd); }
+    for (let i = 0; i < 4; i++) { const cx = bx - bw / 2 + (i + .5) * bw / 4; [[bw / 4, .05, 0, .43], [bw / 4, .05, 0, -.43]].forEach(([a, b, dx, dy]) => { const fr = box(a, b, .02, white); fr.position.set(cx + dx, 2.15 + dy, zb + .37); g.add(fr); }); const kn = box(.012, .08, .02, chrome); kn.position.set(cx + (i % 2 ? -1 : 1) * (bw / 8 - .05), 1.9, zb + .39); g.add(kn); }
+    for (let i = 0; i < 4; i++) { const gl = new THREE.Mesh(new THREE.PlaneGeometry(bw / 4 - .05, .82), glass); gl.position.set(bx - bw / 2 + (i + .5) * bw / 4, 2.15, zb + .38); g.add(gl); }
+    const bk = new THREE.MeshPhysicalMaterial({ color: 0xe0f2fe, transparent: true, opacity: .45, roughness: .1 });
+    for (let k = 0; k < 2; k++) for (let i = 0; i < 14; i++) { const r = rnd(.03, .05), hh = rnd(.08, .16), b = cyl(r, r, hh, bk, 12); b.castShadow = false; b.position.set(bx - bw / 2 + .15 + i * .24, 1.73 + k * .435 + hh / 2, zb + .2); g.add(b); }
+    // ish stolidagi asboblar: shtativ, Uimshurst mashinasi, osma sharchalar ramkasi, kolbalar
+    const ax = bx - 1.2, az = bz;
+    const sb = box(.22, .02, .14, std(0x1f2937)); sb.position.set(ax, .91, az); g.add(sb); const sr = cyl(.008, .008, .6, chrome, 10); sr.position.set(ax - .06, 1.2, az); g.add(sr);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(.06, .006, 8, 20), chrome); ring.rotation.x = Math.PI / 2; ring.position.set(ax + .03, 1.25, az); g.add(ring);
+    const wx = bx - .3, wb = box(.4, .04, .2, std(0x7c2d12, { roughness: .6 })); wb.position.set(wx, .92, az); g.add(wb);
+    [-.04, .04].forEach(dz => { const d = new THREE.Mesh(new THREE.CylinderGeometry(.16, .16, .006, 40), std(0x1f2937, { roughness: .3 })); d.rotation.x = Math.PI / 2; d.position.set(wx, 1.13, az + dz); g.add(d); });
+    [-.15, .15].forEach(dx => { const c = cyl(.008, .008, .3, std(0x93c5fd, { transparent: true, opacity: .7 }), 8); c.position.set(wx + dx, 1.08, az + .08); g.add(c); const bl = sph(.02, chrome, 12); bl.position.set(wx + dx, 1.24, az + .08); g.add(bl); });
+    const fx = bx + .75; [[-.15, 0], [.15, 0]].forEach(([dx]) => { const p = cyl(.008, .008, .4, chrome, 8); p.position.set(fx + dx, 1.1, az); g.add(p); });
+    const tb = cyl(.008, .008, .3, chrome, 8); tb.rotation.z = Math.PI / 2; tb.position.set(fx, 1.3, az); g.add(tb);
+    const fb = box(.36, .02, .14, std(0x1f2937)); fb.position.set(fx, .91, az); g.add(fb);
+    for (let i = 0; i < 3; i++) { const st = cyl(.0012, .0012, .22, std(0xe5e7eb), 4); st.position.set(fx - .07 + i * .07, 1.19, az); g.add(st); const bl = sph(.022, chrome, 14); bl.position.set(fx - .07 + i * .07, 1.07, az); g.add(bl); }
+    for (let i = 0; i < 3; i++) { const fl2 = new THREE.Mesh(new THREE.SphereGeometry(.06, 16, 12), bk); fl2.position.set(bx + 1.45 + i * .02, .96, az - .1 + i * .12); g.add(fl2); }
+    // oyna oldidagi radiator
+    const rad = box(2.6, .5, .08, white); rad.castShadow = false; rad.position.set(-3.15, .5, zb + .1); g.add(rad);
+    for (let i = 0; i < 24; i++) { const fin = box(.02, .46, .1, white); fin.castShadow = false; fin.position.set(-4.4 + i * .108, .5, zb + .12); g.add(fin); }
+    return g;
+  }
   // ---------------- 3-sahna: yorug‘lik darvozasi ----------------
   const J3 = { L: 1.4, top: .92 };
   function build3() {
-    const g = G[2];
+    const g = G[2]; makeRoom(g, -2.4);
     // laboratoriya stoli
     const tt = box(2.4, .05, 1, std(0xffffff, { map: woodTex('#b07a45', 1), roughness: .6 })); tt.position.y = .78; g.add(tt);
     [[-1.1, -.42], [1.1, -.42], [-1.1, .42], [1.1, .42]].forEach(([x, z]) => { const l = box(.06, .76, .06, std(0x334155, { metalness: .5 })); l.position.set(x, .38, z); g.add(l); });
     // qiya yo‘l (alyuminiy profil) — burchakka qarab aylanadi
     J3.trk = new THREE.Group(); J3.trk.position.set(-.7, J3.top, 0); g.add(J3.trk);
-    const rail = box(J3.L, .025, .14, std(0xd6dde6, { metalness: .35, roughness: .45 })); rail.position.x = J3.L / 2; J3.trk.add(rail);
+    const brushed = canvasTex(1024, 64, (x, w, h) => { x.fillStyle = '#c9d0d8'; x.fillRect(0, 0, w, h); for (let i = 0; i < 900; i++) { x.fillStyle = `rgba(${Math.random() < .5 ? '255,255,255' : '90,100,110'},${Math.random() * .25})`; x.fillRect(Math.random() * w, Math.random() * h, 40 + Math.random() * 200, 1); } });
+    const alu = std(0xffffff, { map: brushed, metalness: .55, roughness: .38 });
+    const rail = box(J3.L, .05, .14, alu); rail.position.set(J3.L / 2, -.0125, 0); J3.trk.add(rail);
+    const scl = canvasTex(4096, 128, (x, w, h) => { x.fillStyle = '#cfd6de'; x.fillRect(0, 0, w, h); x.fillStyle = '#1f2937'; x.font = '600 34px Inter, Arial'; x.textAlign = 'center';
+      for (let mm = 0; mm <= 1400; mm++) { const X = 30 + mm / 1400 * (w - 60), L = mm % 100 === 0 ? 60 : mm % 10 === 0 ? 40 : mm % 5 === 0 ? 26 : 16; if (mm % 2 && mm % 5) continue; x.fillRect(X - 1, 0, 2, L); if (mm % 100 === 0) x.fillText(String(mm / 10), X, 100); } x.textAlign = 'left'; x.fillText('cm', 50, 100); });
+    const sp = new THREE.Mesh(new THREE.PlaneGeometry(J3.L, .05), std(0xffffff, { map: scl, metalness: .3, roughness: .5 })); sp.position.set(J3.L / 2, -.0125, .0705); J3.trk.add(sp);
+    // rostlanadigan oyoqchalar (yo‘lning ikki uchida)
+    [.06, J3.L - .06].forEach(x => { const br = box(.05, .012, .2, alu); br.position.set(x, -.043, 0); J3.trk.add(br); [-.09, .09].forEach(z => { const sc = cyl(.005, .005, .05, STEEL(), 8); sc.position.set(x, -.065, z); J3.trk.add(sc); const ft = cyl(.018, .018, .01, std(0x111827, { roughness: .8 }), 16); ft.position.set(x, -.09, z); J3.trk.add(ft); const kn = cyl(.012, .012, .008, std(0x111827), 12); kn.position.set(x, -.051, z); J3.trk.add(kn); }); });
     [-.075, .075].forEach(z => { const lip = box(J3.L, .03, .01, std(0xaab4c0, { metalness: .35, roughness: .45 })); lip.position.set(J3.L / 2, .02, z); J3.trk.add(lip); });
     for (let i = 0; i <= 14; i++) { const mk = box(.002, .002, .03, std(0x111827)); mk.position.set(i * .1, .014, .05); J3.trk.add(mk); }
-    J3.sup = box(.04, 1, .04, std(0x475569, { metalness: .5 })); g.add(J3.sup);
+    J3.sup = cyl(.012, .012, 1, STEEL(), 12); g.add(J3.sup); const sb = box(.16, .02, .12, std(0x1f2937, { metalness: .4 })); sb.position.set(-.7, .815, 0); g.add(sb);
     // aravacha
     J3.cart = new THREE.Group(); J3.trk.add(J3.cart);
     // dinamika aravachasi: alyuminiy shassi, qizil korpus, rezina g‘ildiraklar, prujinali bufer, bayroqcha (to‘suvchi kartochka)
@@ -661,22 +818,30 @@
       // fotodarvoza: U-shakldagi qora plastik korpus, bir oyog‘ida nurlantirgich (LED), ikkinchisida qabul qilgich; ushlagich sterjen
       const gg = new THREE.Group(); J3.trk.add(gg);
       const fm = std(0x1f2937, { roughness: .45 }), ac = std(0xf59e0b, { roughness: .5 });
-      const a = box(.03, .2, .035, fm); a.position.set(0, .12, -.115); const b = box(.03, .2, .035, fm); b.position.set(0, .12, .115); const c = box(.03, .035, .265, fm); c.position.set(0, .23, 0);
-      const strip = box(.031, .012, .266, ac); strip.position.set(0, .23, 0);
-      const led = cyl(.006, .006, .006, std(0xef4444, { emissive: 0xdc2626, emissiveIntensity: 1 }), 12); led.rotation.x = Math.PI / 2; led.position.set(0, .1, -.096);
-      const rx = cyl(.008, .008, .006, std(0x0f172a, { metalness: .8, roughness: .1 }), 12); rx.rotation.x = Math.PI / 2; rx.position.set(0, .1, .096);
-      const rod = cyl(.006, .006, .12, STEEL(), 8); rod.position.set(0, .3, 0);
+      const a = box(.04, .22, .04, fm); a.position.set(0, .11, -.115); const b = box(.04, .22, .04, fm); b.position.set(0, .11, .115); const c = box(.04, .04, .27, fm); c.position.set(0, .23, 0);
+      const strip = box(.041, .012, .2, ac); strip.position.set(0, .236, 0);
+      const ch = std(0xd1d5db, { metalness: .85, roughness: .25 });
+      [-1, 1].forEach(q => { for (let i = 0; i < 3; i++) { const sc = cyl(.0035, .0035, .002, ch, 8); sc.rotation.z = Math.PI / 2; sc.position.set(-.021, .04 + i * .07, q * .115); gg.add(sc); }
+        const sh = cyl(.004, .004, .03, ch, 8); sh.rotation.x = Math.PI / 2; sh.position.set(0, .012, q * .15); gg.add(sh); const kn = cyl(.014, .014, .014, std(0x111827, { roughness: .6 }), 14); kn.rotation.x = Math.PI / 2; kn.position.set(0, .012, q * .168); gg.add(kn); });
+      const sock = cyl(.008, .008, .02, std(0x111827), 12); sock.position.set(0, .26, -.08); gg.add(sock);
+      const eye = new THREE.Mesh(new THREE.TorusGeometry(.009, .003, 8, 16), std(0x0b0b0b)); eye.position.set(0, .1, -.094); gg.add(eye); const eye2 = eye.clone(); eye2.position.z = .094; gg.add(eye2);
+      const led = cyl(.006, .006, .006, std(0xef4444, { emissive: 0xdc2626, emissiveIntensity: 1 }), 12); led.rotation.x = Math.PI / 2; led.position.set(0, .1, -.094);
+      const rx = cyl(.008, .008, .006, std(0x0f172a, { metalness: .8, roughness: .1 }), 12); rx.rotation.x = Math.PI / 2; rx.position.set(0, .1, .094);
+      const rod = new THREE.Object3D();
       const beam = new THREE.Mesh(new THREE.CylinderGeometry(.0015, .0015, .19, 6), new THREE.MeshBasicMaterial({ color: 0xff3355, transparent: true, opacity: .8 })); beam.rotation.x = Math.PI / 2; beam.position.y = .1;
       gg.add(a, b, c, strip, led, rx, rod, beam); gg.userData.beam = beam; return gg;
     });
-    // elektron taymer
+    // elektron taymer (yo‘ldan o‘ngda, alohida quti)
+    const n0 = g.children.length;
     const tm = box(.32, .14, .16, std(0x1e293b, { metalness: .3, roughness: .45 })); tm.position.set(.55, .87, -.3); g.add(tm);
     const bez = box(.3, .1, .004, std(0x0b1220)); bez.position.set(.55, .875, -.221); g.add(bez);
-    [[0xef4444, .43], [0x22c55e, .48], [0xe5e7eb, .67]].forEach(([c, x]) => { const bt = cyl(.012, .012, .01, std(c, { roughness: .4 }), 14); bt.position.set(x, .945, -.27); g.add(bt); });
+    [[0x22c55e, .48], [0xef4444, .55], [0x2563eb, .62]].forEach(([c, x]) => { const bt = cyl(.013, .013, .012, std(c, { roughness: .35 }), 16); bt.position.set(x, .946, -.3); g.add(bt); });
+    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => { const sc = cyl(.004, .004, .002, STEEL(), 8); sc.rotation.x = Math.PI / 2; sc.position.set(.55 + a * .145, .875 + b * .055, -.219); g.add(sc); });
     [-1, 1].forEach(q => { const so = cyl(.008, .008, .006, std(0xfacc15, { metalness: .8 }), 12); so.rotation.z = Math.PI / 2; so.position.set(.55 + .163 * q, .86, -.3); g.add(so); });
     [[.42, -.24], [.68, -.24], [.42, -.36], [.68, -.36]].forEach(([x, z]) => { const ft = cyl(.012, .012, .01, std(0x111827), 10); ft.position.set(x, .8, z); g.add(ft); });
     J3.disp = makeDisplay(.26, .08); J3.disp.mesh.position.set(.55, .875, -.219); g.add(J3.disp.mesh);
-    const wire = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V3(.4, .84, -.3), V3(0, .81, -.35), V3(-.3, .9, -.2)]), 20, .004, 6), std(0x111827)); g.add(wire);
+    g.children.slice(n0).forEach(o => o.position.add(V3(.45, 0, -.05)));
+    J3.cables = [0, 1].map(() => { const m = new THREE.Mesh(new THREE.BufferGeometry(), std(0x111111, { roughness: .5 })); m.castShadow = true; g.add(m); return m; }); J3.ckey = '';
     J3.sw = makeStopwatch(.04); J3.sw.g.position.set(.9, .83, .25); J3.sw.g.rotation.x = -Math.PI / 2 + .25; g.add(J3.sw.g);
   }
   const g1x = () => .25, g2x = () => .25 + S3.d;
@@ -686,9 +851,13 @@
     J3.sup.scale.y = Math.max(.02, (J3.top - .8) + 0); J3.sup.position.set(-.7, .8 + (J3.top - .8) / 2, 0);
     J3.trk.position.y = J3.top;
     J3.gates[0].position.x = g1x(); J3.gates[1].position.x = g2x();
+    const ck = S3.d + ':' + S3.ang; if (ck !== J3.ckey) { J3.ckey = ck; J3.trk.updateMatrixWorld(true); // kabellar darvozadan taymerga
+      J3.cables.forEach((m, k) => { const p0 = J3.gates[k].localToWorld(V3(0, .27, -.08)), p3 = V3(.95 + k * .1, .84, -.27), mid = p0.clone().lerp(p3, .5);
+        const cu = new THREE.CatmullRomCurve3([p0, p0.clone().add(V3(0, .08, -.03)), V3(mid.x, Math.max(p0.y, .9) + .02, mid.z - .12), V3(mid.x + .05, .812, -.38 + k * .03), p3.clone().add(V3(-.05, -.02, 0)), p3]);
+        m.geometry.dispose(); m.geometry = new THREE.TubeGeometry(cu, 48, .0035, 6); }); }
     J3.cart.position.x = .08 + S3.x;
     const show = S3.t2 != null ? S3.t2 - S3.t1 : S3.t1 != null ? S3.t - S3.t1 : 0;
-    J3.disp.set(f(show, 3)); J3.sw.set(sec2(S3.hand));
+    J3.disp.set(f(show, 3) + ' s'); J3.sw.set(sec2(S3.hand));
     J3.gates.forEach((gg, k) => { const gx = k ? g2x() : g1x(), on = Math.abs(.08 + S3.x - gx) < .06; gg.userData.beam.material.opacity = on ? .12 : .8; });
   }
   function step3(dt) {
@@ -752,7 +921,7 @@
   // ---------------- 4-sahna: laboratoriya mayatnigi ----------------
   const J4 = {};
   function build4() {
-    const g = G[3]; J4.p = makeLabPendulum(g, 1.0);
+    const g = G[3]; makeRoom(g, -2.4); J4.p = makeLabPendulum(g, 1.0);
     J4.sw = makeStopwatch(.05); J4.sw.g.position.set(.45, .83, .15); J4.sw.g.rotation.x = -Math.PI / 2 + .35; g.add(J4.sw.g);
     // o‘quvchi qo‘li (sekundomer ushlab)
   }
@@ -778,7 +947,7 @@
   // ---------------- 5-sahna: davr va ip uzunligi ----------------
   const J5 = {};
   function build5() {
-    const g = G[4]; J5.p = makeLabPendulum(g, 1.75);
+    const g = G[4]; makeRoom(g, -2.4); J5.p = makeLabPendulum(g, 1.75);
     // pastki yorug‘lik darvozasi
     J5.gate = new THREE.Group(); g.add(J5.gate);
     const fm = std(0x1f2937); [[-.06], [.06]].forEach(([z]) => { const p = box(.015, .12, .015, fm); p.position.set(0, .06, z); J5.gate.add(p); });
@@ -812,8 +981,7 @@
   function gearGeo(r, n, d) { const sh = new THREE.Shape(); for (let i = 0; i < n; i++) { const a0 = i / n * 2 * Math.PI, a1 = (i + .55) / n * 2 * Math.PI, a2 = (i + 1) / n * 2 * Math.PI; sh.lineTo(r * Math.cos(a0), r * Math.sin(a0)); sh.lineTo(r * 1.13 * Math.cos(a0 + .2 / n * 6.28), r * 1.13 * Math.sin(a0 + .2 / n * 6.28)); sh.lineTo(r * Math.cos(a1), r * Math.sin(a1)); sh.lineTo(r * Math.cos(a2), r * Math.sin(a2)); } const g = new THREE.ExtrudeGeometry(sh, { depth: d, bevelEnabled: false }); g.translate(0, 0, -d / 2); return g; }
   function build6() {
     const g = G[5], wd = std(0xffffff, { map: woodTex('#6b3416', 1), roughness: .55 }), wd2 = std(0xffffff, { map: woodTex('#7c3f1a', 2), roughness: .5 });
-    const floor = new THREE.Mesh(new THREE.PlaneGeometry(6, 4), std(0xffffff, { map: (() => { const t = woodTex('#8a5a30', 1); t.repeat.set(4, 3); return t; })(), roughness: .8 })); floor.rotation.x = -Math.PI / 2; floor.position.y = .003; floor.receiveShadow = true; g.add(floor);
-    const wall = new THREE.Mesh(new THREE.PlaneGeometry(6, 3.2), std(0xe7dccb, { roughness: .95 })); wall.position.set(0, 1.6, -.4); wall.receiveShadow = true; g.add(wall);
+    makeRoom(g, -.42, { board: false });
     // korpus: poydevor, tana (oynali eshik), boshcha
     const plinth = box(.62, .3, .34, wd); plinth.position.set(0, .15, 0); g.add(plinth);
     const part = (w, h, d, x, y, z, m = wd2) => { const b = box(w, h, d, m); b.position.set(x, y, z); g.add(b); };
@@ -867,7 +1035,7 @@
   // ---------------- 7-sahna: video kadrlari ----------------
   const J7 = { H: 2.0, ghosts: [] };
   function build7() {
-    const g = G[6];
+    const g = G[6]; makeRoom(g, -1.6, { board: false });
     // metrli reyka
     const rt = canvasTex(128, 2048, (x, w, h) => {
       x.fillStyle = '#f8fafc'; x.fillRect(0, 0, w, h); x.fillStyle = '#111827'; x.font = '600 40px Inter'; x.textAlign = 'left';
@@ -922,7 +1090,7 @@
   function lupaPose() {
     if (SCENE === 0 && S1.st >= 2) return { t: V3(42, 5.2, -3.8), p: V3(42, 5.2, 6), up: V3(0, 1, 0), name: 'Lupa · elektron tablo' };
     if (SCENE === 1) return { t: V3(0, 8.2, 2.15), p: V3(0, 8.2, 9.5), up: V3(0, 1, 0), name: 'Lupa · siferblat' };
-    if (SCENE === 2) return { t: V3(.55, .875, -.21), p: V3(.55, .9, .5), up: V3(0, 1, 0), name: 'Lupa · elektron taymer' };
+    if (SCENE === 2) return { t: V3(1.0, .875, -.26), p: V3(1.0, .9, .45), up: V3(0, 1, 0), name: 'Lupa · elektron taymer' };
     if (SCENE === 3) return { t: J4.sw.g.getWorldPosition(V3(0, 0, 0)), p: J4.sw.g.getWorldPosition(V3(0, 0, 0)).add(V3(0, .3, .2)), up: V3(0, 1, 0), name: 'Lupa · sekundomer' };
     if (SCENE === 5) return { t: V3(0, 1.93, .17), p: V3(0, 1.93, 1.5), up: V3(0, 1, 0), name: 'Lupa · siferblat' };
     return null;
@@ -1064,6 +1232,7 @@
   // ---------------- har kadr ----------------
   function step(dt) {
     if (paused) return; const k = dt * P.slow;
+    LIVE.forEach(L => { if (L.sc === SCENE) L.f(dt); });
     if (SCENE === 0) step1(k); else if (SCENE === 1) step2(dt); else if (SCENE === 2) step3(k); else if (SCENE === 3) step4(k); else if (SCENE === 4) step5(dt); else if (SCENE === 5) step6(dt); else step7(dt);
   }
   function draw() {
@@ -1102,7 +1271,7 @@
     lupaCam.aspect = w / h; lupaCam.up.copy(lp.up); lupaCam.position.copy(lp.p); lupaCam.lookAt(lp.t); lupaCam.updateProjectionMatrix();
     STARS.visible = false; scene.fog.far = 1e5;
     renderer.setScissorTest(true); renderer.setScissor(x, yy, w, h); renderer.setViewport(x, yy, w, h); renderer.clear(); renderer.render(scene, lupaCam);
-    renderer.setScissorTest(false); STARS.visible = !DAY; scene.fog.far = FOGF();
+    renderer.setScissorTest(false); STARS.visible = !DAY && SCENE > 1; scene.fog.far = FOGF();
   }
   let last = 0;
   function animate() {
@@ -1116,8 +1285,15 @@
     SCENE = i; G.forEach((g, k) => g.visible = k === i); hideLabels(PRE[i]);
     $$('#scenes .btn').forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', k === i); });
     scene.fog.near = i <= 1 ? 60 : 20; scene.fog.far = FOGF(); frame(i); paused = false; renderPanel();
-    DAY = i === 0; scene.background = DAY ? SKY : new THREE.Color(0x050a18); scene.fog.color.set(DAY ? 0xcfe3f5 : 0x050a18); STARS.visible = !DAY; FLOOR.forEach(o => o.visible = !DAY);
-    HEMI.color.set(DAY ? 0xdbeafe : 0xbfd6ff); HEMI.groundColor.set(DAY ? 0x5a6b3a : 0x0b1020); HEMI.intensity = DAY ? 1.0 : .85;
+    const dusk = i === 1; DAY = i === 0 || dusk; // 1-sahna kunduz, 2-sahna — kechki shom
+    scene.background = i === 0 ? SKY : dusk ? DUSK : new THREE.Color(0x050a18); scene.fog.color.set(i === 0 ? 0xcfe3f5 : dusk ? 0x3a5283 : 0x050a18); STARS.visible = !DAY; FLOOR.forEach(o => o.visible = !DAY);
+    HEMI.color.set(i === 0 ? 0xdbeafe : dusk ? 0x8fa8d8 : 0xbfd6ff); HEMI.groundColor.set(i === 0 ? 0x5a6b3a : dusk ? 0x2a2216 : 0x0b1020); HEMI.intensity = i === 0 ? 1.0 : dusk ? .6 : .85;
+    SUN.color.set(dusk ? 0xffb070 : 0xfff1d6); SUN.intensity = dusk ? .55 : .95; camera.fov = dusk ? 62 : 40; camera.updateProjectionMatrix();
+    const lab = i >= 2; DAY = true; STARS.visible = false; FLOOR.forEach(o => o.visible = false); // 3–7: kunduzgi maktab laboratoriyasi
+    if (lab) { scene.background = new THREE.Color(0xe9eef2); scene.fog.color.set(0xe9eef2); HEMI.color.set(0xfff6e8); HEMI.groundColor.set(0x8a7d6b); HEMI.intensity = .95;
+      SUN.color.set(0xffe6bd); SUN.intensity = 1.0; SUN.position.set(-3.2, 4.2, -5.5); }
+    else SUN.position.set(-12, 30, 16);
+    const sc = SUN.shadow.camera, e = lab ? 3.5 : 30; Object.assign(sc, { left: -e, right: e, top: e, bottom: -e }); sc.updateProjectionMatrix();
   }
   function toggleFull() { const d = document; if (d.fullscreenElement) d.exitFullscreen && d.exitFullscreen(); else (d.documentElement.requestFullscreen || d.documentElement.webkitRequestFullscreen || (() => { })).call(d.documentElement); }
   function bindUI() {
