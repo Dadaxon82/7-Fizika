@@ -301,7 +301,9 @@
     const sand = cast(new THREE.Mesh(new THREE.BoxGeometry(W - .4, 1.2, D - .4), std(0xd6b98a, { roughness: 1 }))); sand.position.y = .6; g.add(sand);
     for (let i = 0; i < 14; i++) { const p = cast(new THREE.Mesh(new THREE.SphereGeometry(rnd(.4, 1), 10, 8), std([0x7c7f86, 0x9a8f80, 0x5f6b73][i % 3], { roughness: .9 }))); p.scale.y = .6; p.position.set(rnd(-W / 2 + 2, W / 2 - 2), 1.3, rnd(-D / 2 + 2, D / 2 - 2)); g.add(p); }
     // suv o‘tlari
-    for (let i = 0; i < 5; i++) { const w = new THREE.Mesh(new THREE.ConeGeometry(.5, rnd(6, 11), 6), std(0x15803d, { roughness: .8 })); w.position.set(-W / 2 + 3 + i * 1.4, 4, -D / 2 + 3); w.userData.ph = i; g.add(w); (J5.weed = J5.weed || []).push(w); }
+    const leaf = (hgt, bend, wd) => { const gg = new THREE.PlaneGeometry(wd, hgt, 1, 12), q = gg.attributes.position; for (let k = 0; k < q.count; k++) { const t = q.getY(k) / hgt + .5; q.setX(k, q.getX(k) * (1 - t * .85) + bend * t * t); q.setZ(k, .4 * Math.sin(t * 3 + bend)); q.setY(k, t * hgt); } gg.computeVertexNormals(); return gg; };
+    const weedM = [0x15803d, 0x16a34a, 0x3f6212].map(c => std(c, { roughness: .7, side: THREE.DoubleSide }));
+    for (let i = 0; i < 5; i++) { const w = new THREE.Group(); for (let k = 0; k < 5; k++) { const l = new THREE.Mesh(leaf(rnd(6, 12), rnd(-1.6, 1.6), rnd(.6, 1)), weedM[(i + k) % 3]); l.rotation.y = k * 1.25; w.add(l); } w.position.set(-W / 2 + 3 + i * 1.4, 1.2, -D / 2 + 3); w.userData.ph = i; g.add(w); (J5.weed = J5.weed || []).push(w); }
     J5.liq = new THREE.Mesh(new THREE.BoxGeometry(W - .3, h - 1.2, D - .3), liqM(0x3fa9ff, .35)); J5.liq.position.y = 1.2 + (h - 1.2) / 2; J5.liq.renderOrder = 2; g.add(J5.liq);
     J5.surf = new THREE.Mesh(new THREE.PlaneGeometry(W - .3, D - .3), liqM(0x7cc8ff, .4)); J5.surf.rotation.x = -Math.PI / 2; J5.surf.position.y = h; g.add(J5.surf);
     J5.mat = std(0xdff3ff); J5.b = cast(new THREE.Mesh(new THREE.BoxGeometry(J5.a, J5.a, J5.a), J5.mat)); g.add(J5.b);
@@ -336,6 +338,80 @@
   function upd5() { J5.b.position.set(0, S5.y + J5.a / 2, 0); }
   const fr5 = () => sub5(S5.y) / J5.a; // haqiqiy botgan ulush
 
+  // ---------------- hayotiy kema (protsedural, 1 birlik = 1 m): L ≈ 30 m, eni 7 m, suvga botishi ≈ 1,2 m ----------------
+  function canvasTex(w, h, f) { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.anisotropy = 4; return t; }
+  function makeShip() {
+    const ship = new THREE.Group(), L = 30, B = 3.5, NX = 48, NS = 14;
+    const yb = x => -1.2 + Math.max(0, (x - 9) / 6) ** 2 * 1.6; // tub (burunda ko‘tariladi)
+    const yd = x => 2.4 + ((x + 15) / 30) ** 3 * 1.1;              // palubaning ko‘tarilishi (sheer)
+    const hb = x => x < 6 ? B * (1 - Math.max(0, (-x - 12) / 3) ** 2 * .12) : B * Math.pow(Math.max(0, 1 - ((x - 6) / 9.02) ** 1.7), .75); // yarim en
+    const pos = [], col = [], idx = [], cBot = [.55, .1, .09], cTop = [.1, .19, .34], cSheer = [.93, .94, .95], cBoot = [.94, .95, .96];
+    for (let i = 0; i <= NX; i++) {
+      const x = -L / 2 + L * i / NX, b = hb(x), y0 = yb(x), y1 = yd(x);
+      for (let j = 0; j <= NS * 2; j++) { // chap paluba qirrasi → kil → o‘ng paluba qirrasi
+        const s = j / NS - 1, t = 1 - Math.abs(s), y = y0 + (y1 - y0) * (1 - t), w = b * Math.pow(1 - Math.pow(t, 3), 1 / 3);
+        pos.push(x, y, Math.sign(s || 1) * w);
+        col.push(...(y < .05 ? cBot : y < .35 ? cBoot : y > y1 - .28 ? cSheer : cTop));
+      }
+    }
+    const R = NS * 2 + 1;
+    for (let i = 0; i < NX; i++) for (let j = 0; j < R - 1; j++) { const a = i * R + j, b = a + R; idx.push(a, b, a + 1, b, b + 1, a + 1); }
+    const hg = new THREE.BufferGeometry(); hg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); hg.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); hg.setIndex(idx); hg.computeVertexNormals();
+    ship.add(cast(new THREE.Mesh(hg, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .45, metalness: .25, side: THREE.DoubleSide }))));
+    // transom (orqa devor) va paluba
+    const tr = new THREE.Shape(); for (let j = 0; j <= NS * 2; j++) { const k = j * 3; j ? tr.lineTo(pos[k + 2], pos[k + 1]) : tr.moveTo(pos[k + 2], pos[k + 1]); }
+    const trm = new THREE.Mesh(new THREE.ShapeGeometry(tr), std(0x0f1b33, { roughness: .5 })); trm.rotation.y = -Math.PI / 2; trm.position.x = -L / 2; ship.add(trm);
+    const dp = [], di = [];
+    for (let i = 0; i <= NX; i++) { const x = -L / 2 + L * i / NX, b = hb(x) - .05, y = yd(x) - .02; dp.push(x, y, -b, x, y, b); if (i < NX) { const a = i * 2; di.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); } }
+    const dg = new THREE.BufferGeometry(); dg.setAttribute('position', new THREE.Float32BufferAttribute(dp, 3)); dg.setIndex(di);
+    const dgUv = []; for (let i = 0; i <= NX; i++) dgUv.push(i / NX * 8, 0, i / NX * 8, 1); dg.setAttribute('uv', new THREE.Float32BufferAttribute(dgUv, 2)); dg.computeVertexNormals();
+    const plank = canvasTex(256, 64, (x, w, h) => { x.fillStyle = '#9a7650'; x.fillRect(0, 0, w, h); for (let k = 0; k < 8; k++) { x.fillStyle = `hsl(30,${30 + (k * 37) % 15}%,${36 + (k * 53) % 9}%)`; x.fillRect(0, k * 8 + 1, w, 7); } x.fillStyle = 'rgba(30,20,10,.5)'; for (let k = 0; k < 8; k++) for (let m = 0; m < 3; m++) x.fillRect(((k * 97 + m * 89) % w), k * 8, 2, 8); });
+    plank.wrapS = THREE.RepeatWrapping;
+    ship.add(cast(new THREE.Mesh(dg, new THREE.MeshStandardMaterial({ map: plank, roughness: .8, side: THREE.DoubleSide }))));
+    // panjara (relinglar): ustunchalar + 2 qator truba — bitta LineSegments
+    const rl = [];
+    const edge = (sgn, h) => { const pts = []; for (let i = 1; i <= NX; i++) { const x = -L / 2 + L * i / NX; if (x > 14.2) break; pts.push([x, yd(x) + h, sgn * (hb(x) - .08)]); } return pts; };
+    [-1, 1].forEach(sgn => { [.55, 1.05].forEach(h => { const p = edge(sgn, h); for (let k = 0; k < p.length - 1; k++) rl.push(...p[k], ...p[k + 1]); }); edge(sgn, 0).forEach((p, k) => { if (k % 2 === 0) rl.push(...p, p[0], p[1] + 1.05, p[2]); }); });
+    { const x = -L / 2 + .25, z = hb(x) - .1; [.55, 1.05].forEach(h => rl.push(x, yd(x) + h, -z, x, yd(x) + h, z)); }
+    const rg = new THREE.BufferGeometry(); rg.setAttribute('position', new THREE.Float32BufferAttribute(rl, 3));
+    ship.add(new THREE.LineSegments(rg, new THREE.LineBasicMaterial({ color: 0xe2e8f0 })));
+    // ustqurma: 3 qavat, oynalar qatorlari bilan
+    const winTex = (n, dark) => canvasTex(512, 64, (x, w, h) => { x.fillStyle = '#f3f5f8'; x.fillRect(0, 0, w, h); const g = x.createLinearGradient(0, 18, 0, 46); g.addColorStop(0, dark ? '#0b1a2e' : '#1e3a5f'); g.addColorStop(1, '#5b84b1'); x.fillStyle = g; if (dark) x.fillRect(6, 14, w - 12, 36); else for (let k = 0; k < n; k++) { const ww = w / n; x.beginPath(); x.roundRect ? x.roundRect(k * ww + ww * .18, 18, ww * .64, 28, 6) : x.rect(k * ww + ww * .18, 18, ww * .64, 28); x.fill(); } x.fillStyle = '#c9ced6'; x.fillRect(0, h - 4, w, 4); });
+    const white = std(0xf3f5f8, { roughness: .5 });
+    const level = (x0, x1, y, hgt, wd, n, dark) => {
+      const t = winTex(n, dark), tS = winTex(Math.max(2, Math.round(n * wd / (x1 - x0))), dark), side = std(0xffffff, { map: t, roughness: .45 }), endM = std(0xffffff, { map: tS, roughness: .45 });
+      const m = cast(new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, hgt, wd), [endM, endM, white, white, side, side])); m.position.set((x0 + x1) / 2, y + hgt / 2, 0); ship.add(m);
+      const roof = cast(new THREE.Mesh(new THREE.BoxGeometry(x1 - x0 + .3, .12, wd + .3), std(0xd5dae1))); roof.position.set((x0 + x1) / 2, y + hgt + .06, 0); ship.add(roof);
+      return y + hgt + .12;
+    };
+    let y = yd(-7); y = level(-12, -2.5, y, 2.1, 5.6, 9); y = level(-10.5, -3.5, y, 1.9, 4.6, 7); y = level(-7.2, -3.4, y, 1.7, 6.6, 1, true); // ko‘prik (keng, qanotli)
+    // mo‘ri: qiya, elliptik, rangli belbog‘ va qora uch
+    const fun = new THREE.Group(); fun.position.set(-8.8, y - 1.6, 0); fun.rotation.z = .16; ship.add(fun);
+    const fb = cast(new THREE.Mesh(new THREE.CylinderGeometry(1.15, 1.35, 3.2, 24), std(0xf3f5f8, { roughness: .4 }))); fb.scale.z = .7; fb.position.y = 1.6; fun.add(fb);
+    const band = cast(new THREE.Mesh(new THREE.CylinderGeometry(1.17, 1.21, .6, 24), std(0xc81e1e, { roughness: .4 }))); band.scale.z = .7; band.position.y = 2.3; fun.add(band);
+    const ftop = cast(new THREE.Mesh(new THREE.CylinderGeometry(1.12, 1.15, .55, 24), std(0x111318, { roughness: .7 }))); ftop.scale.z = .7; ftop.position.y = 3.45; fun.add(ftop);
+    // machta, radar, antenna
+    const mast = cast(new THREE.Mesh(new THREE.CylinderGeometry(.07, .1, 4.2, 8), white)); mast.position.set(-5.2, y + 2.1, 0); ship.add(mast);
+    const yard = cast(new THREE.Mesh(new THREE.BoxGeometry(.12, .1, 2.6), white)); yard.position.set(-5.2, y + 3.2, 0); ship.add(yard);
+    const radar = cast(new THREE.Mesh(new THREE.BoxGeometry(.18, .12, 1.8), std(0x334155))); radar.position.set(-5.2, y + 2.4, 0); ship.add(radar); ship.userData.radar = radar;
+    const fm = cast(new THREE.Mesh(new THREE.CylinderGeometry(.06, .09, 4.5, 8), std(0xf59e0b))); fm.position.set(11.5, yd(11.5) + 2.25, 0); ship.add(fm);
+    // qutqaruv qayiqlari (to‘q sariq) va shlyupbalkalar
+    [-1, 1].forEach(sgn => [-9.5, -6].forEach(x => { const lb = cast(new THREE.Mesh(new THREE.SphereGeometry(1, 16, 10), std(0xf97316, { roughness: .5 }))); lb.scale.set(1.5, .42, .5); lb.position.set(x, yd(-7) + 2.6, sgn * 3.35); ship.add(lb);
+      [-.9, .9].forEach(dx => { const dv = cast(new THREE.Mesh(new THREE.BoxGeometry(.1, 1.3, .1), std(0x9ca3af))); dv.position.set(x + dx, yd(-7) + 2.6, sgn * 3.0); ship.add(dv); }); }));
+    // old palubada konteynerlar va lyuk
+    const cc = [0x1d4ed8, 0xb45309, 0x15803d, 0x7c2d12, 0x0e7490];
+    const ctex = canvasTex(64, 64, (x, w, h) => { x.fillStyle = '#fff'; x.fillRect(0, 0, w, h); x.fillStyle = 'rgba(0,0,0,.22)'; for (let k = 0; k < w; k += 5) x.fillRect(k, 0, 2, h); });
+    for (let k = 0; k < 6; k++) { const c = cast(new THREE.Mesh(new THREE.BoxGeometry(2.4, 1.3, 1.25), std(cc[k % 5], { map: ctex, roughness: .6 }))); c.position.set(1 + (k >> 1) * 2.6, yd(1 + (k >> 1) * 2.6) + .65, (k & 1 ? 1 : -1) * .7); ship.add(c); }
+    // langar zanjiri teshigi va nom
+    const nm = canvasTex(256, 64, (x, w, h) => { x.clearRect(0, 0, w, h); x.fillStyle = '#f8fafc'; x.font = '700 34px Inter, Arial'; x.textAlign = 'center'; x.fillText('FIZIKA-7', w / 2, 44); });
+    [-1, 1].forEach(sgn => { const p = new THREE.Mesh(new THREE.PlaneGeometry(3, .75), new THREE.MeshBasicMaterial({ map: nm, transparent: true, depthWrite: false })); const an = Math.atan2(hb(9.6) - hb(11), 1.4); p.position.set(10.3, yd(10.3) - .75, sgn * (hb(10.3) + .04)); p.rotation.y = sgn > 0 ? an : Math.PI - an; ship.add(p);
+      const hw = new THREE.Mesh(new THREE.CircleGeometry(.22, 16), std(0x05070c)); hw.position.set(12.6, yd(12.6) - .35, sgn * (hb(12.6) + .02)); const a2 = Math.atan2(hb(12) - hb(13.2), 1.2); hw.rotation.y = sgn > 0 ? a2 : Math.PI - a2; ship.add(hw); });
+    // suv sirtida ko‘pik izi (burun va orqa)
+    const foam = canvasTex(128, 128, (x, w, h) => { const g = x.createRadialGradient(64, 64, 10, 64, 64, 64); g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(.75, 'rgba(255,255,255,.55)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, w, h); });
+    const fo = new THREE.Mesh(new THREE.PlaneGeometry(36, 10.5), new THREE.MeshBasicMaterial({ map: foam, transparent: true, depthWrite: false })); fo.rotation.x = -Math.PI / 2; fo.position.y = .1; fo.renderOrder = 4; ship.add(fo);
+    return ship;
+  }
+
   // ---------------- 6-sahna: aysberg ----------------
   const J6 = { k: 6 }; // 1 birlik = 1 m bu sahnada (masshtab)
   function build6() {
@@ -354,9 +430,7 @@
     J6.cum = [0]; let acc = 0; for (let i = 0; i < NB; i++) { acc += hist[i] / ins; J6.cum.push(acc); }
     J6.ice = cast(new THREE.Mesh(J6.R.geo, new THREE.MeshStandardMaterial({ color: 0xeaf6ff, roughness: .35, metalness: .05, flatShading: true, transparent: true, opacity: .93 }))); g.add(J6.ice);
     // masshtab uchun kichik kema (≈ 30 m)
-    const ship = new THREE.Group(); const hull = cast(new THREE.Mesh(new THREE.BoxGeometry(30, 4, 7), std(0xb91c1c, { roughness: .5 }))); hull.position.y = 1; ship.add(hull);
-    const deck = cast(new THREE.Mesh(new THREE.BoxGeometry(10, 5, 5), std(0xf1f5f9))); deck.position.set(-4, 5.5, 0); ship.add(deck);
-    const fun = cast(new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, 5, 16), std(0x111827))); fun.position.set(-4, 10, 0); ship.add(fun);
+    const ship = makeShip();
     ship.position.set(70, 70, 30); g.add(ship); J6.ship = ship;
   }
   function frac6(d) { if (d <= 0) return 0; if (d >= 1) return 1; const NB = J6.cum.length - 1, i = Math.floor(d * NB), t = d * NB - i; return J6.cum[i] + (J6.cum[i + 1] - J6.cum[i]) * t; }

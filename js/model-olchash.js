@@ -374,9 +374,14 @@
     // 1 litrli sut paketi (7 × 7 × 20,4 cm ≈ 1000 cm³) va 1 cm³ qand
     const cv = document.createElement('canvas'); cv.width = 128; cv.height = 360; const x = cv.getContext('2d');
     x.fillStyle = '#f8fafc'; x.fillRect(0, 0, 128, 360); x.fillStyle = '#2563eb'; x.fillRect(0, 200, 128, 160);
-    x.fillStyle = '#fff'; x.font = '700 54px Inter, Arial'; x.textAlign = 'center'; x.fillText('1 l', 64, 290);
+    x.fillStyle = '#fff'; x.font = '700 54px Inter, Arial'; x.textAlign = 'center'; x.fillText('1 l', 64, 290); x.fillStyle = '#1d4ed8'; x.font = '800 40px Inter, Arial'; x.fillText('SUT', 64, 80); x.fillStyle = '#93c5fd'; x.beginPath(); x.ellipse(64, 140, 34, 14, 0, 0, Math.PI * 2); x.fill(); x.fillStyle = '#fff'; x.beginPath(); x.ellipse(52, 136, 10, 4, 0, 0, Math.PI * 2); x.fill(); x.fillStyle = 'rgba(255,255,255,.25)'; x.fillRect(0, 196, 128, 4);
     const pk = cast(new THREE.Mesh(new THREE.BoxGeometry(7, 20.4, 7), new THREE.MeshStandardMaterial({ map: new THREE.CanvasTexture(cv), roughness: .5 })));
     pk.position.set(118, 10.2, 2); g.add(pk);
+    { // paketning uchburchak qopqog‘i, choki va qopqoqchasi
+      const tri = new THREE.Shape(); tri.moveTo(-3.5, 0); tri.lineTo(3.5, 0); tri.lineTo(0, 2.6); tri.closePath();
+      const gb = cast(new THREE.Mesh(new THREE.ExtrudeGeometry(tri, { depth: 7, bevelEnabled: false }), std(0xf8fafc, { roughness: .5 }))); gb.position.set(118, 20.4, 2 - 3.5); g.add(gb);
+      const fin = cast(new THREE.Mesh(new THREE.BoxGeometry(.35, .7, 7), std(0xeef2f7, { roughness: .5 }))); fin.position.set(118, 23.2, 2); g.add(fin);
+      const cap = cast(new THREE.Mesh(new THREE.CylinderGeometry(.9, .9, .6, 20), std(0x2563eb, { roughness: .4 }))); cap.position.set(116.5, 22.15, 2); cap.rotation.z = Math.atan2(2.6, 3.5); g.add(cap); }
     const qd = cast(new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), std(0xffffff, { roughness: .9 }))); qd.position.set(132, .5, 4); g.add(qd);
   }
   const FOC8 = [[V3(62, 38, -45), 250, .7, 1.12], [V3(118, 10, 2), 48, .5, 1.15], [V3(132, .5, 4), 7, .45, 1.05]];

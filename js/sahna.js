@@ -54,7 +54,7 @@
       const top = new THREE.Mesh(new THREE.PlaneGeometry(15.8 * .1 * S5 * 2, .35), new THREE.MeshStandardMaterial({ map: tex, roughness: .7 }));
       top.rotation.x = -Math.PI / 2; top.position.y = .011; rl.add(top);
       rl.position.set(0, .2, 0); v.root.add(rl);
-      const desk = L3.box(3, .2, 1.4, 0x8b5e34); desk.position.y = .1; v.root.add(desk);
+      const desk = L3.box(3, .2, 1.4, L3.M(0xffffff, { map: L3.wood('#9a6a3c', 3), roughness: .7 })); desk.position.y = .1; v.root.add(desk);
       g.wire = L3.cyl(.012, .012, 1, 0xd97706, { metalness: .6, roughness: .3 }); g.wire.rotation.z = Math.PI / 2; v.root.add(g.wire);
       // menzurka
       const mz = g.mz = new THREE.Group(); v.root.add(mz);
@@ -117,7 +117,7 @@
     cam: { t: [0, .5, 0], r: 3, th: .45, ph: 1.05 },
     build(v) {
       const g = v.o;
-      const desk = L3.box(3.2, .2, 1.4, 0x8b5e34); desk.position.y = .1; v.root.add(desk);
+      const desk = L3.box(3.2, .2, 1.4, L3.M(0xffffff, { map: L3.wood('#9a6a3c', 3), roughness: .7 })); desk.position.y = .1; v.root.add(desk);
       const bal = g.bal = new THREE.Group(); v.root.add(bal); bal.position.x = -.7;
       const b = L3.box(.8, .16, .6, 0xe2e8f0); b.position.y = .28; bal.add(b);
       const pan = L3.cyl(.32, .32, .02, 0x94a3b8, { metalness: .7, roughness: .3 }); pan.position.y = .37; bal.add(pan);
@@ -223,9 +223,10 @@
       const tr = L3.box(3.4, .05, .3, 0x94a3b8, { metalness: .5 }); tr.position.set(0, .2, 0); v.root.add(tr);
       [-1.6, 1.6].forEach(x => { const l = L3.box(.06, .2, .3, 0x475569); l.position.set(x, .1, 0); v.root.add(l); });
       g.cart = new THREE.Group(); v.root.add(g.cart);
-      const body = L3.box(.22, .08, .16, 0x2563eb); body.position.y = .3; g.cart.add(body);
+      const body = L3.box(.22, .08, .16, 0x2563eb, { metalness: .3, roughness: .35 }); body.position.y = .3; g.cart.add(body);
       const flag = L3.box(.12, .1, .01, 0x111827); flag.position.set(0, .39, 0); g.cart.add(flag);
-      [-.07, .07].forEach(x => [-.07, .07].forEach(z => { const w = L3.cyl(.03, .03, .02, 0x111827); w.rotation.x = Math.PI / 2; w.position.set(x, .25, z); g.cart.add(w); }));
+      [-.07, .07].forEach(x => [-.07, .07].forEach(z => { const w = L3.wheel(.03, .02); w.position.set(x, .25, z); g.cart.add(w); }));
+      { const tp = L3.box(.2, .01, .14, 0xcbd5e1, { metalness: .8, roughness: .25 }); tp.position.y = .345; g.cart.add(tp); const bp = L3.box(.02, .05, .12, 0x111827, { roughness: .9 }); bp.position.set(.12, .3, 0); g.cart.add(bp); const bp2 = bp.clone(); bp2.position.x = -.12; g.cart.add(bp2); }
       g.gates = [0, 1].map(() => { const q = new THREE.Group(); [-.2, .2].forEach(z => { const p = L3.box(.04, .35, .04, 0x334155); p.position.set(0, .4, z); q.add(p); }); const top = L3.box(.04, .04, .44, 0x334155); top.position.y = .58; q.add(top); q.beam = L3.cyl(.006, .006, .4, 0xef4444, { emissive: 0xef4444, emissiveIntensity: .6 }); q.beam.rotation.x = Math.PI / 2; q.beam.position.y = .39; q.add(q.beam); v.root.add(q); return q; });
       g.tm = L3.canvasTex(256, 96, (c, W, H, t) => { c.fillStyle = '#111827'; c.fillRect(0, 0, W, H); c.fillStyle = '#fbbf24'; c.font = 'bold 50px JetBrains Mono, monospace'; c.textAlign = 'center'; c.fillText(fmt(t, 3), W / 2, 64); });
       const tmb = L3.box(.5, .2, .1, 0x1f2937); tmb.position.set(0, .12, .55); v.root.add(tmb);
@@ -274,10 +275,12 @@
     k: p => .5 * MUHIT[p.mu][2] * 1.0 * p.S,
     build(v) {
       const g = v.o;
-      const tw = L3.box(.3, 10, .3, 0x64748b); tw.position.set(-2, 5, 0); v.root.add(tw);
+      v.root.add(L3.truss([-2, 0, 0], 'y', 10, .3, 20, .015, L3.M(0xdc2626, { metalness: .4, roughness: .45 }))); { const bs = L3.box(.7, .1, .7, 0x9ca3af, { roughness: .95 }); bs.position.set(-2, .05, 0); v.root.add(bs); }
       for (let i = 0; i <= 40; i += 10) v.label('m' + i, `${i} m`, [-2.4, i / 4 + .25, 0], 'sm');
       g.obj = L3.sph(.25, 0xf97316); v.root.add(g.obj);
-      g.par = L3.cyl(.05, .7, .35, 0xef4444, { side: THREE.DoubleSide }); v.root.add(g.par);
+      g.par = new THREE.Group(); v.root.add(g.par); { // parashyut: rangli bo‘lakli gumbaz + stropalar
+        const cn = new THREE.Mesh(new THREE.SphereGeometry(.72, 24, 8, 0, Math.PI * 2, 0, Math.PI / 2.6), L3.M(0xffffff, { side: THREE.DoubleSide, roughness: .8, map: L3.canvasTex(256, 16, (x, w, h) => { for (let i = 0; i < 12; i++) { x.fillStyle = i % 2 ? '#f8fafc' : '#ef4444'; x.fillRect(i * w / 12, 0, w / 12 + 1, h); } }) })); cn.scale.y = .7; cn.position.y = -.15; cn.castShadow = true; g.par.add(cn);
+        const rr = .72 * Math.sin(Math.PI / 2.6), ry = -.15 + .7 * .72 * Math.cos(Math.PI / 2.6); for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; g.par.add(L3.line([[rr * Math.cos(a), ry, rr * Math.sin(a)], [0, -.36, 0]], 0x475569)); } }
       g.aW = L3.arrow(0x22c55e); g.aD = L3.arrow(0xf43f5e); v.root.add(g.aW, g.aD);
     },
     reset(v) { v.st = { y: v.p.H0, v: 0 }; },
@@ -318,8 +321,8 @@
     },
     build(v) {
       const g = v.o;
-      const tb = L3.box(6.4, .1, 1, 0xa16207); tb.position.y = .05; v.root.add(tb);
-      g.b = L3.box(.4, .26, .3, 0x0ea5e9); v.root.add(g.b);
+      const tb = L3.box(6.4, .1, 1, L3.M(0xffffff, { map: L3.wood('#b8864e', 4), roughness: .7 })); tb.position.y = .05; v.root.add(tb);
+      g.b = L3.box(.4, .26, .3, L3.M(0xffffff, { map: L3.wood('#c08a52'), roughness: .75 })); v.root.add(g.b); { const ey = new THREE.Mesh(new THREE.TorusGeometry(.035, .008, 8, 20), L3.M(0x9ca3af, { metalness: .8, roughness: .3 })); ey.position.set(.215, 0, 0); ey.rotation.y = Math.PI / 2; g.b.add(ey); const ey2 = ey.clone(); ey2.position.x = -.215; g.b.add(ey2); }
       g.a1 = L3.arrow(0x22c55e); g.a2 = L3.arrow(0xf59e0b); g.af = L3.arrow(0xf43f5e); g.aW = L3.arrow(0xa78bfa); g.aN = L3.arrow(0x38bdf8); g.aR = L3.arrow(0xffffff);
       v.root.add(g.a1, g.a2, g.af, g.aW, g.aN, g.aR);
     },
@@ -408,7 +411,7 @@
     build(v) {
       const g = v.o;
       const tr = L3.box(5.2, .05, .4, 0x94a3b8, { metalness: .5 }); tr.position.y = .1; v.root.add(tr);
-      g.c = [0x2563eb, 0xdc2626].map(col => { const q = new THREE.Group(); const b = L3.box(.3, .14, .2, col); b.position.y = .22; q.add(b); [-.1, .1].forEach(x => [-.08, .08].forEach(z => { const w = L3.cyl(.035, .035, .02, 0x111827); w.rotation.x = Math.PI / 2; w.position.set(x, .15, z); q.add(w); })); v.root.add(q); return q; });
+      g.c = [0x2563eb, 0xdc2626].map(col => { const q = new THREE.Group(); const b = L3.box(.3, .14, .2, col); b.position.y = .22; q.add(b); [-.1, .1].forEach(x => [-.08, .08].forEach(z => { const w = L3.wheel(.035, .02); w.position.set(x, .15, z); q.add(w); })); const tp = L3.box(.28, .01, .18, 0xcbd5e1, { metalness: .8, roughness: .25 }); tp.position.y = .295; q.add(tp); v.root.add(q); return q; });
     },
     reset(v) { const p = v.p; v.st = { x1: -1.2, x2: .4, u1: p.v1, u2: p.v2, hit: false }; if (p.v1 - p.v2 <= 0) v.st.never = true; },
     step(v, dt) {
@@ -475,7 +478,7 @@
     build(v) {
       const g = v.o;
       g.board = new THREE.Group(); v.root.add(g.board); g.board.position.set(-1, .05, 0);
-      const bd = L3.box(2, .05, .8, 0x8b5e34); bd.position.x = 1; g.board.add(bd);
+      const bd = L3.box(2, .05, .8, L3.M(0xffffff, { map: L3.wood('#9a6a3c', 3), roughness: .7 })); bd.position.x = 1; g.board.add(bd);
       const hinge = L3.cyl(.04, .04, .8, 0x475569); hinge.rotation.x = Math.PI / 2; g.board.add(hinge);
       g.piv = new THREE.Group(); g.board.add(g.piv);
       g.box = L3.box(1, 1, .4, 0x0ea5e9, { transparent: true, opacity: .85 }); g.piv.add(g.box);
@@ -556,7 +559,7 @@
     build(v) {
       const g = v.o;
       const sand = g.sand = L3.box(1.6, .3, 1, 0xe9c46a, { roughness: 1 }); sand.position.y = .15; v.root.add(sand);
-      g.br = L3.box(1, 1, 1, 0xb45309); v.root.add(g.br);
+      g.br = L3.box(1, 1, 1, L3.M(0xffffff, { map: L3.canvasTex(128, 128, (x, w, h) => { x.fillStyle = '#b4532a'; x.fillRect(0, 0, w, h); for (let i = 0; i < 700; i++) { const r = (i * 7919) % 997 / 997; x.fillStyle = `rgba(${r > .5 ? '70,25,10' : '235,160,110'},${.08 + r * .18})`; x.fillRect((i * 37) % w, (i * 53) % h, 2 + (i % 3), 2); } }), roughness: .95 })); v.root.add(g.br);
       const tk = g.tk = new THREE.Group(); v.root.add(tk);
       const gl = L3.box(1, 2.2, .8, glass()); gl.position.y = 1.1; tk.add(gl);
       g.liq = L3.box(.98, 2, .78, water()); g.liq.position.y = 1; tk.add(g.liq);
@@ -655,9 +658,22 @@
     build(v) {
       const g = v.o;
       g.pan = new THREE.Group(); v.root.add(g.pan); g.pan.position.y = .5;
-      const pl = L3.box(1, .04, 1, 0x1e3a8a, { metalness: .6, roughness: .2 }); g.pan.add(pl); g.pl = pl;
-      const leg = L3.box(.06, .5, .06, 0x64748b); leg.position.y = .25; v.root.add(leg);
+      // panel: 6×10 kremniy element, kumushrang shinalar, alyumin rama; orqasida tayanch va sharnir
+      const cells = L3.canvasTex(384, 640, (x, w, h) => { x.fillStyle = '#d8dee6'; x.fillRect(0, 0, w, h); const cw = w / 6, ch = h / 10;
+        for (let i = 0; i < 6; i++) for (let j = 0; j < 10; j++) { const gr = x.createLinearGradient(i * cw, j * ch, (i + 1) * cw, (j + 1) * ch); gr.addColorStop(0, '#1b2f63'); gr.addColorStop(.5, '#0f1f4a'); gr.addColorStop(1, '#22397a'); x.fillStyle = gr; x.fillRect(i * cw + 3, j * ch + 3, cw - 6, ch - 6);
+          x.fillStyle = 'rgba(200,210,225,.75)'; for (let k = 1; k <= 2; k++) x.fillRect(i * cw + cw * k / 3 - 1, j * ch + 3, 2, ch - 6); x.fillStyle = 'rgba(160,175,200,.25)'; for (let k = 1; k < 12; k++) x.fillRect(i * cw + 3, j * ch + ch * k / 12, cw - 6, 1); } });
+      g.pl = new THREE.Group(); g.pan.add(g.pl);
+      const face = new THREE.Mesh(new THREE.BoxGeometry(1, .03, 1), [0, 0, L3.M(0xffffff, { map: cells, metalness: .5, roughness: .18 }), 0, 0, 0].map(m => m || L3.M(0x9aa5b1, { metalness: .7 }))); face.castShadow = true;
+      g.pl.add(face);
+      const fr = L3.M(0xc0c8d2, { metalness: .85, roughness: .3 });
+      [[1.04, .05, .04, 0, .52], [1.04, .05, .04, 0, -.52], [.04, .05, 1, .52, 0], [.04, .05, 1, -.52, 0]].forEach(([w, hh, d, x, z]) => { const b = L3.box(w, hh, d, fr); b.position.set(x, .01, z); g.pl.add(b); });
+      const hinge = L3.cyl(.035, .035, .5, 0x475569, { metalness: .7 }); hinge.rotation.z = Math.PI / 2; g.pan.add(hinge);
+      const leg = L3.cyl(.035, .045, .5, 0x64748b, { metalness: .7, roughness: .35 }); leg.position.y = .25; v.root.add(leg);
+      const foot = L3.box(.5, .05, .5, 0x9ca3af, { roughness: .95 }); foot.position.y = .025; v.root.add(foot);
+      const jb = L3.box(.12, .12, .08, 0x111827); jb.position.set(0, .3, .05); v.root.add(jb);
+      v.root.add(L3.line([[0, .3, .09], [.3, .05, .4], [.6, .02, .5]], 0x111827));
       g.sun = L3.sph(.25, 0xfde047, { emissive: 0xfacc15, emissiveIntensity: 1 }); v.root.add(g.sun);
+      const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: L3.canvasTex(128, 128, (x, w, h) => { const gr = x.createRadialGradient(64, 64, 8, 64, 64, 64); gr.addColorStop(0, 'rgba(255,240,170,.95)'); gr.addColorStop(.4, 'rgba(253,200,60,.35)'); gr.addColorStop(1, 'rgba(253,200,60,0)'); x.fillStyle = gr; x.fillRect(0, 0, w, h); }), transparent: true, depthWrite: false })); glow.scale.set(1.4, 1.4, 1); g.sun.add(glow);
       g.rays = [0, 1, 2].map(() => { const a = L3.arrow(0xfacc15); v.root.add(a); return a; });
     },
     draw(v) {
@@ -679,17 +695,35 @@
     ctl: { m: { l: 'Yuk massasi', min: 50, max: 1000, st: 50, u: 'kg', dp: 0 }, h: { l: 'Ko‘tarish balandligi', min: 1, max: 12, st: .5, u: 'm', dp: 1 }, v: { l: 'Ko‘tarish tezligi', min: .1, max: 2, st: .1, u: 'm/s', dp: 1 }, eta: { l: 'Dvigatel FIK', min: 30, max: 100, st: 5, u: '%', dp: 0 } },
     def: { m: 200, h: 6, v: .5, eta: 80, ochiq: 1 },
     dyn: true, autoplay: true,
-    cam: { t: [0, 2.2, 0], r: 9, th: .5, ph: 1.25 },
+    cam: { t: [-.7, 2.9, 0], r: 10.5, th: .5, ph: 1.25 },
     build(v) {
       const g = v.o;
-      const tw = L3.box(.3, 5, .3, 0xf59e0b); tw.position.set(-1.5, 2.5, 0); v.root.add(tw);
-      const jb = L3.box(3.4, .2, .2, 0xf59e0b); jb.position.set(-.3, 5, 0); v.root.add(jb);
-      g.rope = L3.cyl(.015, .015, 1, 0x111827); v.root.add(g.rope);
-      g.load = L3.box(.6, .4, .6, 0xb45309); v.root.add(g.load);
+      // minorali kran: beton poydevor, fermali minora, kabina, strela, qarshi yuk, trolley, ilgak bloki
+      const Y = 0xf5b50a, yel = L3.M(Y, { metalness: .35, roughness: .45 });
+      const fd = L3.box(1, .2, 1, 0x9ca3af, { roughness: .95 }); fd.position.set(-1.5, .1, 0); v.root.add(fd);
+      v.root.add(L3.truss([-1.5, .2, 0], 'y', 4.5, .36, 9, .018, yel));
+      const ring = L3.cyl(.3, .3, .1, 0x374151, { metalness: .6 }); ring.position.set(-1.5, 4.75, 0); v.root.add(ring);
+      const cab = L3.box(.36, .32, .34, L3.M(0xffffff, { map: L3.canvasTex(128, 128, (x, w, h) => { x.fillStyle = '#f5b50a'; x.fillRect(0, 0, w, h); x.fillStyle = '#1e3a5f'; x.fillRect(12, 14, w - 24, h * .5); x.fillStyle = 'rgba(255,255,255,.35)'; x.fillRect(16, 18, 18, h * .45); }) }));
+      cab.position.set(-1.5, 4.95, .36); v.root.add(cab);
+      v.root.add(L3.truss([-1.35, 5.0, 0], 'x', 2.9, .26, 10, .014, yel)); // strela
+      v.root.add(L3.truss([-3.0, 5.0, 0], 'x', 1.35, .26, 4, .014, yel)); // qarshi strela
+      [0, 1, 2].forEach(i => { const cw = L3.box(.22, .5, .34, 0xb6b0a5, { roughness: 1 }); cw.position.set(-2.85 + i * .24, 4.75, 0); v.root.add(cw); });
+      const ap = L3.rods([[[-1.68, 5.13, -.13], [-1.5, 6.0, 0]], [[-1.32, 5.13, -.13], [-1.5, 6.0, 0]], [[-1.68, 5.13, .13], [-1.5, 6.0, 0]], [[-1.32, 5.13, .13], [-1.5, 6.0, 0]]], .02, yel); v.root.add(ap);
+      v.root.add(L3.line([[1.5, 5.13, 0], [-1.5, 6.0, 0], [-3.0, 5.13, 0]], 0x334155));
+      const sign = L3.box(.02, .22, .9, L3.M(0xffffff, { map: L3.canvasTex(256, 64, (x, w, h) => { x.fillStyle = '#1e3a5f'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.font = '700 36px Inter, Arial'; x.textAlign = 'center'; x.fillText('FIZIKA-7', w / 2, 45); }) }));
+      sign.rotation.y = Math.PI / 2; sign.position.set(-2.2, 5.25, .14); v.root.add(sign);
+      const trl = L3.box(.3, .08, .3, 0x374151, { metalness: .6 }); trl.position.set(1, 4.83, 0); v.root.add(trl);
+      g.rope = L3.cyl(.012, .012, 1, 0x111827, { metalness: .5 }); v.root.add(g.rope);
+      g.hook = new THREE.Group(); v.root.add(g.hook);
+      const hb = L3.box(.14, .16, .08, Y); hb.position.y = .2; g.hook.add(hb);
+      const hk = new THREE.Mesh(new THREE.TorusGeometry(.04, .012, 8, 16, Math.PI * 1.5), L3.M(0x4b5563, { metalness: .8, roughness: .3 })); hk.position.y = .08; hk.rotation.z = Math.PI / 2; g.hook.add(hk);
+      [[-.27, -.27], [.27, -.27], [.27, .27], [-.27, .27]].forEach(([x, z]) => g.hook.add(L3.line([[0, .06, 0], [x, -.05, z]], 0x1f2937)));
+      g.load = L3.box(.6, .4, .6, L3.M(0xffffff, { map: L3.wood('#b07a43', 4), roughness: .85 })); v.root.add(g.load);
+      [-.18, .18].forEach(x => { const st = L3.box(.05, .41, .61, 0x7c4a1e, { roughness: .9 }); st.position.x = x; g.load.add(st); });
     },
     reset(v) { v.st = { y: 0 }; },
     step(v, dt) { const st = v.st; st.y = Math.min(v.p.h, st.y + v.p.v * dt); if (st.y >= v.p.h) v.done = true; },
-    draw(v) { const g = v.o, y = v.st.y / 12 * 4.2 + .2; g.load.position.set(1, y, 0); g.rope.scale.set(1, 4.9 - y - .2, 1); g.rope.position.set(1, (4.9 + y + .2) / 2, 0); v.label('y', `h = ${fmt(v.st.y, 1)} m`, [1.5, y, 0], 'sm'); },
+    draw(v) { const g = v.o, y = v.st.y / 12 * 4.2 + .2; g.load.position.set(1, y, 0); g.hook.position.set(1, y + .25, 0); g.rope.scale.set(1, 4.8 - y - .53, 1); g.rope.position.set(1, (4.8 + y + .53) / 2, 0); v.label('y', `h = ${fmt(v.st.y, 1)} m`, [1.5, y, 0], 'sm'); },
     meas: v => ({ W: v.p.m * G * v.st.y, t: v.t, P: v.p.m * G * v.p.v }),
     truth: p => { p = Object.assign({}, S.kran.def, p); return { t: p.h / p.v, y: p.h, W: p.m * G * p.h, P: p.m * G * p.v }; }, // yuk h ga yetgandagi qiymatlar
     read(v) { const p = v.p, st = v.st, P = p.m * G * p.v; return [['t', 'Vaqt', v.t, 's', 1], ['y', 'Balandlik', st.y, 'm', 2], ['F', 'Ko‘tarish kuchi F = mg', p.m * G, 'N', 0], ['W', 'Bajarilgan ish W = Fh', p.m * G * st.y, 'J', 0], ['P', 'Foydali quvvat P = W/t', P, 'W', 0], ['Pm', 'Dvigatel iste’mol quvvati P/FIK', P / (p.eta / 100), 'W', 0]]; },
