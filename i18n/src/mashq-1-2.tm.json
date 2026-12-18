@@ -244,6 +244,11 @@
 "ru": "<b>Запишите, что дано.</b> 2 700 кг/м³",
 "uz": "<b>Berilganlarni yozing.</b> 2 700 kg/m³"
 },
+"3a2819fa": {
+"en": "An irregularly shaped metal object — a metal socket with a hexagonal hole (the head of a socket spanner).",
+"ru": "Металлический предмет неправильной формы — металлическая головка с шестигранным отверстием (головка гаечного ключа).",
+"uz": "Notöğri şakldagi metall buyum — teşigi olti qirrali metall kallak (gayka kalitining boşi)."
+},
 "3cf4a17b": {
 "en": "yellow",
 "ru": "жёлтое",
@@ -763,6 +768,11 @@
 "en": "tungsten",
 "ru": "вольфрам",
 "uz": "volfram"
+},
+"b2536504": {
+"en": "The task refers to a figure in the book (Fig. 1.1); the data you need is written in the task.",
+"ru": "Условие опирается на рисунок в книге (рис. 1.1); нужные данные записаны в условии.",
+"uz": "Şart kitobdagi rasmga tayanadi (1.1-rasm); kerakli ma’lumotlar şartga yozib qöyildi."
 },
 "b2eb2ab3": {
 "en": "convert one unit of measurement into another (kg/m³ ↔ g/cm³);",

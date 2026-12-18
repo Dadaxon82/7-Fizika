@@ -167,8 +167,8 @@ Q("M", "1.2-mashq, 4", 11, "1.2", "Amaliy", "Oltin bo‘lagining o‘lchamlari 2
 Q("M", "1.2-mashq, 5", 11, "1.2", "Amaliy", "Usta kumushrang metall bo‘lagini topdi: massasi 0,270 kg, hajmi 14,0 cm³.",
   [S("a", "Bo‘lakning zichligini hisoblang.", (19.3, "g/cm³"), Y("m = 0,270 kg = 270 g; V = 14,0 cm³", "zichlik ρ", "ρ = m/V", "ρ = 270 : 14,0 ≈ 19,3 g/cm³ = 19 300 kg/m³", si="0,270 kg = 270 g"), aniq=False),
    S("b", "Bu qanday metall bo‘lishi mumkin?", model="Zichligi 19 300 kg/m³ — oltin yoki volfram; bo‘lak kumushrang, demak volfram.")]),
-Q("M", "1.2-mashq, 6", 11, "1.2", "Murakkab", "Noto‘g‘ri shakldagi metall buyum (1.1-rasm).",
-  [S("", "Buyum zichligini qanday topishni yozing: asboblar ro‘yxati, ulardan foydalanish, natijalarni qayta ishlash.", model="Asboblar: tarozi, menzurka (buyumdan 3–4 marta katta), suv, ip. 1) Tarozida massani o‘lchang. 2) Menzurkaga suv quyib V₀ ni o‘qing (menisk pasti bo‘yicha). 3) Buyumni ipga bog‘lab to‘liq botiring, V₁ ni o‘qing. 4) V = V₁ − V₀; ρ = m/V. O‘lchashni 2–3 marta takrorlab o‘rtachasini oling.")], tur="tajriba", fig="1.1-rasm (metall buyum)"),
+Q("M", "1.2-mashq, 6", 11, "1.2", "Murakkab", "Noto‘g‘ri shakldagi metall buyum — teshigi olti qirrali metall kallak (gayka kalitining boshi).",
+  [S("", "Buyum zichligini qanday topishni yozing: asboblar ro‘yxati, ulardan foydalanish, natijalarni qayta ishlash.", model="Asboblar: tarozi, menzurka (buyumdan 3–4 marta katta), suv, ip. 1) Tarozida massani o‘lchang. 2) Menzurkaga suv quyib V₀ ni o‘qing (menisk pasti bo‘yicha). 3) Buyumni ipga bog‘lab to‘liq botiring, V₁ ni o‘qing. 4) V = V₁ − V₀; ρ = m/V. O‘lchashni 2–3 marta takrorlab o‘rtachasini oling.")], tur="tajriba", fig="1.1-rasm"),
 ]
 # Mashq kitobi 1.3-mashq — puls bilan vaqt o'lchash (tajriba)
 P += [

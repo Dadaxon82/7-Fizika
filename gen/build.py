@@ -189,7 +189,8 @@ def problem_card(p, h="h3"):
                     f'<div class="fbk" aria-live="polite" hidden></div>'
                     f'<ol class="hints" hidden>{"".join(f"<li hidden>{x}</li>" for x in hs)}</ol>'
                     f'<details class="sol"><summary>Yechish usuli (8 bosqich)</summary>{steps8(s)}</details>')
-            subs.append(f'<div class="sub" data-ans=\'{jattr(s["ans"])}\' data-tol="{s["tol"]}"><p>{lab}{s["q"]}</p>{body}</div>')
+            strict = ' data-strict="1"' if s["tol"] == 0 and units[0] and f" {units[0]} da" in s["q"] else ""  # «g/cm³ da ifodalang»: faqat shu birlikda
+            subs.append(f'<div class="sub" data-ans=\'{jattr(s["ans"])}\' data-tol="{s["tol"]}"{strict}><p>{lab}{s["q"]}</p>{body}</div>')
         else:
             subs.append(f'<div class="sub" data-model="1"><p>{lab}{s["q"]}</p><textarea class="mtext" rows="2" aria-label="Javobingiz"></textarea>'
                         f'<details class="sol"><summary>Namuna javob bilan solishtirish</summary><p>{s["model"]}</p>'

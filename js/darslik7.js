@@ -68,7 +68,8 @@
     return { v, u: m[4].trim() };
   }
   // Javobni tekshirish: exp = [son, birlik], tol — nisbiy
-  function check(input, exp, tol) {
+  // strict — savol javobni aniq birlikda so‘raydi («g/cm³ da ifodalang»): boshqa birlikdagi teng qiymat qabul qilinmaydi
+  function check(input, exp, tol, strict) {
     const r = parseAnswer(input);
     if (r.empty) return { ok: false, msg: 'Javob kiritilmadi. Bo‘sh javob nol deb hisoblanmaydi.' };
     if (r.bad) return { ok: false, msg: 'Sonni tanib bo‘lmadi. Masalan: <code>12,5 m/s</code> yoki <code>4,2 × 10^3 J</code>.' };
@@ -85,6 +86,7 @@
     if (!sameDim(gu.d, U.d)) return { ok: false, msg: `«${r.u}» — ${dimName(gu.d)} birligi. Bu yerda ${dimName(U.d)} kerak. Qaysi kattalikni topayotganingizni tekshiring.` };
     const inExp = r.v * gu.f / U.f;
     if (close(inExp, ev)) {
+      if (strict && r.u && Math.abs(gu.f / U.f - 1) > 1e-9) return { ok: false, msg: `Bu qiymat to‘g‘ri, lekin javob so‘ralgan birlikda emas: uni <b>${eu}</b> da yozing.`, near: true };
       const conv = r.u && r.u.replace(/\s/g, '') !== eu.replace(/\s/g, '') ? ` (${fmt(r.v)} ${r.u} = ${fmt(inExp)} ${eu})` : '';
       return { ok: true, msg: `To‘g‘ri!${conv}` };
     }
@@ -103,7 +105,7 @@
     const st = key && LS.get(key);
     if (st === 'ok') { sub.classList.add('done'); }
     $('[data-check-ans]', sub)?.addEventListener('click', () => {
-      const res = exp.map((e, i) => check(ins[i]?.value ?? '', e, tol));
+      const res = exp.map((e, i) => check(ins[i]?.value ?? '', e, tol, sub.dataset.strict === '1'));
       const ok = res.every(r => r.ok);
       say(fb, ok ? 'ok' : 'no', res.map((r, i) => (exp.length > 1 ? `${i + 1}) ` : '') + r.msg).join('<br>'));
       if (key) { if (ok) LS.set(key, 'ok'); else if (LS.get(key) !== 'ok') LS.set(key, 'no'); }

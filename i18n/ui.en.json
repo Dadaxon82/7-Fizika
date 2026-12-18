@@ -23,6 +23,7 @@
 "84fb0854": "No answer entered. An empty answer does not count as zero.",
 "a2b6853a": "The number could not be recognised. For example: <code>12.5 m/s</code> or <code>4.2 × 10^3 J</code>.",
 "b94dfdc9": "The number is right, but the unit is missing. Write the answer with its unit: <b>{#} {*}</b>.",
+"838c1046": "The value is right, but not in the unit asked for: write it in <b>{*}</b>.",
 "97fdc136": "Include the unit too (here you need {*}).",
 "0d652fd5": "I don’t recognise the unit “{*}”. For example: m, cm, km, s, min, h, m/s, km/h, m/s², kg, g, N, J, kJ, W, Pa, kPa, g/cm³, kg/m³, N/m, %.",
 "804163de": "“{*}” is a unit of {*}. Here you need {*}. Check which quantity you are finding.",
