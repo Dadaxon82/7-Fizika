@@ -129,7 +129,7 @@
     camera.position.set(CAM.t.x + CAM.r * s * Math.sin(CAM.th), CAM.t.y + CAM.r * Math.cos(CAM.ph), CAM.t.z + CAM.r * s * Math.cos(CAM.th));
     camera.lookAt(CAM.t);
   }
-  const FR = [[V3(-50.3, .75, .1), 5.2, .85, 1.42], [V3(-.9, 2.54, 14.48), 6.8, .042, 1.775], [V3(0, .95, 0), 2.4, .25, 1.12], [V3(-.05, 1.3, 0), 2.6, .2, 1.4],
+  const FR = [[V3(-50.3, .75, .1), 5.2, .85, 1.42], [V3(-.9, 2.54, 14.48), 6.8, .042, 1.775], [V3(-.12, .9, -.05), 1.95, -.6, 1.3], [V3(-.05, 1.3, 0), 2.6, .2, 1.4],
     [V3(-.05, 1.6, 0), 3.4, .25, 1.4], [V3(0, 1.35, 0), 3.8, .3, 1.42], [V3(.4, 1.1, .4), 4.4, .5, 1.4]];
   function frame(i) {
     const [t, r, th, ph] = FR[i], k = innerWidth < 760 ? 1.3 : 1;
@@ -709,19 +709,97 @@
   }
   function step2(dt) { if (!S2.run) return; S2.s += dt * 60; while (S2.s >= 60) { S2.s -= 60; S2.m++; } while (S2.m >= 60) { S2.m -= 60; S2.h = S2.h % 12 + 1; } upd2(); }
 
+  // ---------------- maktab fizika laboratoriyasi xonasi (3–7-sahnalar foni) ----------------
+  // zb — orqa devor z koordinatasi. Derazalar chapda, ko‘k shkaflar va asboblar o‘ngda, o‘rtada oq doska.
+  let ROOMTEX = null;
+  function roomTex() {
+    if (ROOMTEX) return ROOMTEX;
+    const floor = canvasTex(512, 512, (x, w, h) => { for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) { x.fillStyle = `hsl(35,${8 + Math.random() * 4}%,${70 + Math.random() * 6}%)`; x.fillRect(c * 128, r * 128, 128, 128); for (let i = 0; i < 400; i++) { x.fillStyle = `rgba(${Math.random() < .5 ? '60,50,40' : '255,255,255'},${Math.random() * .12})`; x.fillRect(c * 128 + Math.random() * 128, r * 128 + Math.random() * 128, 2, 2); } } x.strokeStyle = 'rgba(90,80,70,.35)'; x.lineWidth = 2; for (let i = 0; i <= 4; i++) { x.beginPath(); x.moveTo(i * 128, 0); x.lineTo(i * 128, h); x.moveTo(0, i * 128); x.lineTo(w, i * 128); x.stroke(); } });
+    floor.wrapS = floor.wrapT = THREE.RepeatWrapping; floor.repeat.set(6, 6);
+    const view = canvasTex(512, 512, (x, w, h) => { // deraza ortidagi manzara: osmon, daraxtlar, qarama-qarshi bino
+      const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#9cc9ef'); gr.addColorStop(.55, '#e3f1fb'); gr.addColorStop(1, '#f4efe0'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#d9d2c4'; x.fillRect(300, 190, 212, 200); x.fillStyle = '#b9c6d2'; for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) x.fillRect(318 + i * 48, 210 + j * 58, 30, 38);
+      for (let i = 0; i < 70; i++) { const cx = Math.random() * w, cy = 250 + Math.random() * 200, r = 30 + Math.random() * 50; x.fillStyle = `hsla(${95 + Math.random() * 25},${35 + Math.random() * 20}%,${35 + Math.random() * 20}%,.85)`; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.fill(); }
+      x.fillStyle = 'rgba(255,255,255,.18)'; x.fillRect(0, 0, w, h); });
+    const board = canvasTex(512, 320, (x, w, h) => { x.fillStyle = '#f8fafc'; x.fillRect(0, 0, w, h); x.strokeStyle = '#1e3a8a'; x.lineWidth = 4; x.font = '600 34px Inter, Arial'; x.fillStyle = '#1e3a8a';
+      x.fillText('v = s / t', 40, 70); x.fillText('t = t₂ − t₁', 40, 130); x.fillStyle = '#b91c1c'; x.fillText('T = 2π√(L/g)', 40, 200); x.strokeStyle = '#475569'; x.beginPath(); x.moveTo(300, 260); x.lineTo(300, 60); x.moveTo(300, 260); x.lineTo(480, 260); x.stroke(); x.strokeStyle = '#16a34a'; x.beginPath(); x.moveTo(300, 260); x.quadraticCurveTo(400, 240, 470, 90); x.stroke(); });
+    return ROOMTEX = { floor, view, board };
+  }
+  function makeRoom(g, zb, opt = {}) {
+    const T = roomTex(), W = 10, D = 9, H = 3.3, x0 = -W / 2, x1 = W / 2, zf = zb + D;
+    const wallM = std(0xeee9df, { roughness: .95 }), white = std(0xf5f5f4, { roughness: .6 }), blue = std(0x2f5f8f, { roughness: .55 }), top = std(0xcfd4d8, { roughness: .4 }), chrome = std(0xd1d5db, { metalness: .8, roughness: .25 });
+    const fl = new THREE.Mesh(new THREE.PlaneGeometry(W, D), std(0xffffff, { map: T.floor, roughness: .7 })); fl.rotation.x = -Math.PI / 2; fl.position.set(0, .001, zb + D / 2); fl.receiveShadow = true; g.add(fl);
+    const ceil = new THREE.Mesh(new THREE.PlaneGeometry(W, D), std(0xf4f4f2, { roughness: 1 })); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, H, zb + D / 2); g.add(ceil);
+    for (let i = -1; i <= 1; i++) for (let j = 1; j <= 3; j++) { const lp = new THREE.Mesh(new THREE.PlaneGeometry(1.2, .3), new THREE.MeshBasicMaterial({ color: 0xffffff })); lp.rotation.x = Math.PI / 2; lp.position.set(i * 2.6, H - .01, zb + j * 2.2); g.add(lp); }
+    const wall = (w, x, z, ry) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, H), wallM); m.position.set(x, H / 2, z); m.rotation.y = ry; m.receiveShadow = true; g.add(m); return m; };
+    wall(W, 0, zb, 0); wall(W, 0, zf, Math.PI); wall(D, x0, zb + D / 2, Math.PI / 2); wall(D, x1, zb + D / 2, -Math.PI / 2);
+    const skirt = (w, x, z, ry) => { const b = box(w, .1, .02, std(0x6b7280, { roughness: .7 })); b.position.set(x, .05, z); b.rotation.y = ry; g.add(b); };
+    skirt(W, 0, zb + .01, 0); skirt(D, x0 + .01, zb + D / 2, Math.PI / 2);
+    // derazalar (orqa devorning chap qismi va chap devor): yorug‘ manzara, oq romlar, tokcha
+    const win = (cx, cz, ry, w = 1.3, h = 1.55, y = 1.0) => {
+      const wg = new THREE.Group(); wg.position.set(cx, 0, cz); wg.rotation.y = ry; g.add(wg);
+      const v = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: T.view })); v.position.set(0, y + h / 2, .005); wg.add(v);
+      [[w + .1, .07, 0, y + h + .03], [w + .1, .07, 0, y - .03], [.07, h, -w / 2 - .02, y + h / 2], [.07, h, w / 2 + .02, y + h / 2], [.045, h, 0, y + h / 2], [w, .045, 0, y + h * .68]].forEach(([a, b, x, yy]) => { const f = box(a, b, .06, white); f.position.set(x, yy, .03); wg.add(f); });
+      const sill = box(w + .3, .04, .25, white); sill.position.set(0, y - .07, .12); wg.add(sill);
+      wg.traverse(o => { o.castShadow = false; }); return wg;
+    };
+    win(-3.9, zb, 0); win(-2.35, zb, 0);
+    const pot = cyl(.1, .075, .17, std(0xc2410c, { roughness: .8 }), 16); pot.position.set(-3.55, 1.04, zb + .14); g.add(pot); // tokchadagi gul
+    const lm = std(0x3f8f3a, { roughness: .7 });
+    for (let i = 0; i < 14; i++) { const a = i / 14 * 6.28, lf = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 6), lm); lf.scale.set(.45, .22, 1); lf.position.set(-3.55 + Math.cos(a) * .1, 1.2 + (i % 3) * .05, zb + .14 + Math.sin(a) * .1); lf.rotation.set(rnd(-.6, .6), -a, rnd(.3, .9)); g.add(lf); }
+    // oq doska (o‘rtada)
+    if (opt.board !== false) { const bd = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 1.1), std(0xffffff, { map: T.board, roughness: .35 })); bd.position.set(-.1, 1.75, zb + .015); g.add(bd); const bf = box(1.86, .04, .05, chrome); bf.position.set(-.1, 1.18, zb + .03); g.add(bf); }
+    // o‘ngda: pastki ko‘k shkaflar, ish stoli, ustida oynali osma shkaflar va asboblar
+    const bx = 2.55, bw = 3.6, bz = zb + .32;
+    const cab = box(bw, .84, .6, blue); cab.position.set(bx, .44, bz); g.add(cab);
+    const plinth = box(bw, .08, .56, std(0x1f2937)); plinth.position.set(bx, .04, bz); g.add(plinth);
+    for (let i = 0; i < 6; i++) { const dx = bx - bw / 2 + (i + .5) * bw / 6; const ln = box(.006, .78, .005, std(0x1e3a5f)); ln.position.set(dx + bw / 12, .45, bz + .302); g.add(ln); const hd = box(.012, .14, .02, chrome); hd.position.set(dx + (i % 2 ? -.2 : .2), .62, bz + .31); g.add(hd); }
+    const wt = box(bw + .04, .04, .66, top); wt.position.set(bx, .88, bz + .02); g.add(wt);
+    const glass = new THREE.MeshPhysicalMaterial({ color: 0xdbeafe, transparent: true, opacity: .22, roughness: .05, metalness: 0 });
+    const uc = box(bw, .9, .02, std(0xe7e5e4, { roughness: .7 })); uc.position.set(bx, 2.15, zb + .01); g.add(uc); // orqa panel
+    [[bw, .03, .36, bx, 1.715], [bw, .03, .36, bx, 2.585], [bw - .04, .02, .32, bx, 2.15]].forEach(([a, b, c, x, y]) => { const sh = box(a, b, c, white); sh.position.set(x, y, zb + .18); g.add(sh); });
+    for (let i = 0; i <= 4; i++) { const sd = box(.03, .9, .36, white); sd.position.set(bx - bw / 2 + i * bw / 4, 2.15, zb + .18); g.add(sd); }
+    for (let i = 0; i < 4; i++) { const cx = bx - bw / 2 + (i + .5) * bw / 4; [[bw / 4, .05, 0, .43], [bw / 4, .05, 0, -.43]].forEach(([a, b, dx, dy]) => { const fr = box(a, b, .02, white); fr.position.set(cx + dx, 2.15 + dy, zb + .37); g.add(fr); }); const kn = box(.012, .08, .02, chrome); kn.position.set(cx + (i % 2 ? -1 : 1) * (bw / 8 - .05), 1.9, zb + .39); g.add(kn); }
+    for (let i = 0; i < 4; i++) { const gl = new THREE.Mesh(new THREE.PlaneGeometry(bw / 4 - .05, .82), glass); gl.position.set(bx - bw / 2 + (i + .5) * bw / 4, 2.15, zb + .38); g.add(gl); }
+    const bk = new THREE.MeshPhysicalMaterial({ color: 0xe0f2fe, transparent: true, opacity: .45, roughness: .1 });
+    for (let k = 0; k < 2; k++) for (let i = 0; i < 14; i++) { const r = rnd(.03, .05), hh = rnd(.08, .16), b = cyl(r, r, hh, bk, 12); b.castShadow = false; b.position.set(bx - bw / 2 + .15 + i * .24, 1.73 + k * .435 + hh / 2, zb + .2); g.add(b); }
+    // ish stolidagi asboblar: shtativ, Uimshurst mashinasi, osma sharchalar ramkasi, kolbalar
+    const ax = bx - 1.2, az = bz;
+    const sb = box(.22, .02, .14, std(0x1f2937)); sb.position.set(ax, .91, az); g.add(sb); const sr = cyl(.008, .008, .6, chrome, 10); sr.position.set(ax - .06, 1.2, az); g.add(sr);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(.06, .006, 8, 20), chrome); ring.rotation.x = Math.PI / 2; ring.position.set(ax + .03, 1.25, az); g.add(ring);
+    const wx = bx - .3, wb = box(.4, .04, .2, std(0x7c2d12, { roughness: .6 })); wb.position.set(wx, .92, az); g.add(wb);
+    [-.04, .04].forEach(dz => { const d = new THREE.Mesh(new THREE.CylinderGeometry(.16, .16, .006, 40), std(0x1f2937, { roughness: .3 })); d.rotation.x = Math.PI / 2; d.position.set(wx, 1.13, az + dz); g.add(d); });
+    [-.15, .15].forEach(dx => { const c = cyl(.008, .008, .3, std(0x93c5fd, { transparent: true, opacity: .7 }), 8); c.position.set(wx + dx, 1.08, az + .08); g.add(c); const bl = sph(.02, chrome, 12); bl.position.set(wx + dx, 1.24, az + .08); g.add(bl); });
+    const fx = bx + .75; [[-.15, 0], [.15, 0]].forEach(([dx]) => { const p = cyl(.008, .008, .4, chrome, 8); p.position.set(fx + dx, 1.1, az); g.add(p); });
+    const tb = cyl(.008, .008, .3, chrome, 8); tb.rotation.z = Math.PI / 2; tb.position.set(fx, 1.3, az); g.add(tb);
+    const fb = box(.36, .02, .14, std(0x1f2937)); fb.position.set(fx, .91, az); g.add(fb);
+    for (let i = 0; i < 3; i++) { const st = cyl(.0012, .0012, .22, std(0xe5e7eb), 4); st.position.set(fx - .07 + i * .07, 1.19, az); g.add(st); const bl = sph(.022, chrome, 14); bl.position.set(fx - .07 + i * .07, 1.07, az); g.add(bl); }
+    for (let i = 0; i < 3; i++) { const fl2 = new THREE.Mesh(new THREE.SphereGeometry(.06, 16, 12), bk); fl2.position.set(bx + 1.45 + i * .02, .96, az - .1 + i * .12); g.add(fl2); }
+    // oyna oldidagi radiator
+    const rad = box(2.6, .5, .08, white); rad.castShadow = false; rad.position.set(-3.15, .5, zb + .1); g.add(rad);
+    for (let i = 0; i < 24; i++) { const fin = box(.02, .46, .1, white); fin.castShadow = false; fin.position.set(-4.4 + i * .108, .5, zb + .12); g.add(fin); }
+    return g;
+  }
   // ---------------- 3-sahna: yorug‘lik darvozasi ----------------
   const J3 = { L: 1.4, top: .92 };
   function build3() {
-    const g = G[2];
+    const g = G[2]; makeRoom(g, -2.4);
     // laboratoriya stoli
     const tt = box(2.4, .05, 1, std(0xffffff, { map: woodTex('#b07a45', 1), roughness: .6 })); tt.position.y = .78; g.add(tt);
     [[-1.1, -.42], [1.1, -.42], [-1.1, .42], [1.1, .42]].forEach(([x, z]) => { const l = box(.06, .76, .06, std(0x334155, { metalness: .5 })); l.position.set(x, .38, z); g.add(l); });
     // qiya yo‘l (alyuminiy profil) — burchakka qarab aylanadi
     J3.trk = new THREE.Group(); J3.trk.position.set(-.7, J3.top, 0); g.add(J3.trk);
-    const rail = box(J3.L, .025, .14, std(0xd6dde6, { metalness: .35, roughness: .45 })); rail.position.x = J3.L / 2; J3.trk.add(rail);
+    const brushed = canvasTex(1024, 64, (x, w, h) => { x.fillStyle = '#c9d0d8'; x.fillRect(0, 0, w, h); for (let i = 0; i < 900; i++) { x.fillStyle = `rgba(${Math.random() < .5 ? '255,255,255' : '90,100,110'},${Math.random() * .25})`; x.fillRect(Math.random() * w, Math.random() * h, 40 + Math.random() * 200, 1); } });
+    const alu = std(0xffffff, { map: brushed, metalness: .55, roughness: .38 });
+    const rail = box(J3.L, .05, .14, alu); rail.position.set(J3.L / 2, -.0125, 0); J3.trk.add(rail);
+    const scl = canvasTex(4096, 128, (x, w, h) => { x.fillStyle = '#cfd6de'; x.fillRect(0, 0, w, h); x.fillStyle = '#1f2937'; x.font = '600 34px Inter, Arial'; x.textAlign = 'center';
+      for (let mm = 0; mm <= 1400; mm++) { const X = 30 + mm / 1400 * (w - 60), L = mm % 100 === 0 ? 60 : mm % 10 === 0 ? 40 : mm % 5 === 0 ? 26 : 16; if (mm % 2 && mm % 5) continue; x.fillRect(X - 1, 0, 2, L); if (mm % 100 === 0) x.fillText(String(mm / 10), X, 100); } x.textAlign = 'left'; x.fillText('cm', 50, 100); });
+    const sp = new THREE.Mesh(new THREE.PlaneGeometry(J3.L, .05), std(0xffffff, { map: scl, metalness: .3, roughness: .5 })); sp.position.set(J3.L / 2, -.0125, .0705); J3.trk.add(sp);
+    // rostlanadigan oyoqchalar (yo‘lning ikki uchida)
+    [.06, J3.L - .06].forEach(x => { const br = box(.05, .012, .2, alu); br.position.set(x, -.043, 0); J3.trk.add(br); [-.09, .09].forEach(z => { const sc = cyl(.005, .005, .05, STEEL(), 8); sc.position.set(x, -.065, z); J3.trk.add(sc); const ft = cyl(.018, .018, .01, std(0x111827, { roughness: .8 }), 16); ft.position.set(x, -.09, z); J3.trk.add(ft); const kn = cyl(.012, .012, .008, std(0x111827), 12); kn.position.set(x, -.051, z); J3.trk.add(kn); }); });
     [-.075, .075].forEach(z => { const lip = box(J3.L, .03, .01, std(0xaab4c0, { metalness: .35, roughness: .45 })); lip.position.set(J3.L / 2, .02, z); J3.trk.add(lip); });
     for (let i = 0; i <= 14; i++) { const mk = box(.002, .002, .03, std(0x111827)); mk.position.set(i * .1, .014, .05); J3.trk.add(mk); }
-    J3.sup = box(.04, 1, .04, std(0x475569, { metalness: .5 })); g.add(J3.sup);
+    J3.sup = cyl(.012, .012, 1, STEEL(), 12); g.add(J3.sup); const sb = box(.16, .02, .12, std(0x1f2937, { metalness: .4 })); sb.position.set(-.7, .815, 0); g.add(sb);
     // aravacha
     J3.cart = new THREE.Group(); J3.trk.add(J3.cart);
     // dinamika aravachasi: alyuminiy shassi, qizil korpus, rezina g‘ildiraklar, prujinali bufer, bayroqcha (to‘suvchi kartochka)
@@ -740,22 +818,30 @@
       // fotodarvoza: U-shakldagi qora plastik korpus, bir oyog‘ida nurlantirgich (LED), ikkinchisida qabul qilgich; ushlagich sterjen
       const gg = new THREE.Group(); J3.trk.add(gg);
       const fm = std(0x1f2937, { roughness: .45 }), ac = std(0xf59e0b, { roughness: .5 });
-      const a = box(.03, .2, .035, fm); a.position.set(0, .12, -.115); const b = box(.03, .2, .035, fm); b.position.set(0, .12, .115); const c = box(.03, .035, .265, fm); c.position.set(0, .23, 0);
-      const strip = box(.031, .012, .266, ac); strip.position.set(0, .23, 0);
-      const led = cyl(.006, .006, .006, std(0xef4444, { emissive: 0xdc2626, emissiveIntensity: 1 }), 12); led.rotation.x = Math.PI / 2; led.position.set(0, .1, -.096);
-      const rx = cyl(.008, .008, .006, std(0x0f172a, { metalness: .8, roughness: .1 }), 12); rx.rotation.x = Math.PI / 2; rx.position.set(0, .1, .096);
-      const rod = cyl(.006, .006, .12, STEEL(), 8); rod.position.set(0, .3, 0);
+      const a = box(.04, .22, .04, fm); a.position.set(0, .11, -.115); const b = box(.04, .22, .04, fm); b.position.set(0, .11, .115); const c = box(.04, .04, .27, fm); c.position.set(0, .23, 0);
+      const strip = box(.041, .012, .2, ac); strip.position.set(0, .236, 0);
+      const ch = std(0xd1d5db, { metalness: .85, roughness: .25 });
+      [-1, 1].forEach(q => { for (let i = 0; i < 3; i++) { const sc = cyl(.0035, .0035, .002, ch, 8); sc.rotation.z = Math.PI / 2; sc.position.set(-.021, .04 + i * .07, q * .115); gg.add(sc); }
+        const sh = cyl(.004, .004, .03, ch, 8); sh.rotation.x = Math.PI / 2; sh.position.set(0, .012, q * .15); gg.add(sh); const kn = cyl(.014, .014, .014, std(0x111827, { roughness: .6 }), 14); kn.rotation.x = Math.PI / 2; kn.position.set(0, .012, q * .168); gg.add(kn); });
+      const sock = cyl(.008, .008, .02, std(0x111827), 12); sock.position.set(0, .26, -.08); gg.add(sock);
+      const eye = new THREE.Mesh(new THREE.TorusGeometry(.009, .003, 8, 16), std(0x0b0b0b)); eye.position.set(0, .1, -.094); gg.add(eye); const eye2 = eye.clone(); eye2.position.z = .094; gg.add(eye2);
+      const led = cyl(.006, .006, .006, std(0xef4444, { emissive: 0xdc2626, emissiveIntensity: 1 }), 12); led.rotation.x = Math.PI / 2; led.position.set(0, .1, -.094);
+      const rx = cyl(.008, .008, .006, std(0x0f172a, { metalness: .8, roughness: .1 }), 12); rx.rotation.x = Math.PI / 2; rx.position.set(0, .1, .094);
+      const rod = new THREE.Object3D();
       const beam = new THREE.Mesh(new THREE.CylinderGeometry(.0015, .0015, .19, 6), new THREE.MeshBasicMaterial({ color: 0xff3355, transparent: true, opacity: .8 })); beam.rotation.x = Math.PI / 2; beam.position.y = .1;
       gg.add(a, b, c, strip, led, rx, rod, beam); gg.userData.beam = beam; return gg;
     });
-    // elektron taymer
+    // elektron taymer (yo‘ldan o‘ngda, alohida quti)
+    const n0 = g.children.length;
     const tm = box(.32, .14, .16, std(0x1e293b, { metalness: .3, roughness: .45 })); tm.position.set(.55, .87, -.3); g.add(tm);
     const bez = box(.3, .1, .004, std(0x0b1220)); bez.position.set(.55, .875, -.221); g.add(bez);
-    [[0xef4444, .43], [0x22c55e, .48], [0xe5e7eb, .67]].forEach(([c, x]) => { const bt = cyl(.012, .012, .01, std(c, { roughness: .4 }), 14); bt.position.set(x, .945, -.27); g.add(bt); });
+    [[0x22c55e, .48], [0xef4444, .55], [0x2563eb, .62]].forEach(([c, x]) => { const bt = cyl(.013, .013, .012, std(c, { roughness: .35 }), 16); bt.position.set(x, .946, -.3); g.add(bt); });
+    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => { const sc = cyl(.004, .004, .002, STEEL(), 8); sc.rotation.x = Math.PI / 2; sc.position.set(.55 + a * .145, .875 + b * .055, -.219); g.add(sc); });
     [-1, 1].forEach(q => { const so = cyl(.008, .008, .006, std(0xfacc15, { metalness: .8 }), 12); so.rotation.z = Math.PI / 2; so.position.set(.55 + .163 * q, .86, -.3); g.add(so); });
     [[.42, -.24], [.68, -.24], [.42, -.36], [.68, -.36]].forEach(([x, z]) => { const ft = cyl(.012, .012, .01, std(0x111827), 10); ft.position.set(x, .8, z); g.add(ft); });
     J3.disp = makeDisplay(.26, .08); J3.disp.mesh.position.set(.55, .875, -.219); g.add(J3.disp.mesh);
-    const wire = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V3(.4, .84, -.3), V3(0, .81, -.35), V3(-.3, .9, -.2)]), 20, .004, 6), std(0x111827)); g.add(wire);
+    g.children.slice(n0).forEach(o => o.position.add(V3(.45, 0, -.05)));
+    J3.cables = [0, 1].map(() => { const m = new THREE.Mesh(new THREE.BufferGeometry(), std(0x111111, { roughness: .5 })); m.castShadow = true; g.add(m); return m; }); J3.ckey = '';
     J3.sw = makeStopwatch(.04); J3.sw.g.position.set(.9, .83, .25); J3.sw.g.rotation.x = -Math.PI / 2 + .25; g.add(J3.sw.g);
   }
   const g1x = () => .25, g2x = () => .25 + S3.d;
@@ -765,9 +851,13 @@
     J3.sup.scale.y = Math.max(.02, (J3.top - .8) + 0); J3.sup.position.set(-.7, .8 + (J3.top - .8) / 2, 0);
     J3.trk.position.y = J3.top;
     J3.gates[0].position.x = g1x(); J3.gates[1].position.x = g2x();
+    const ck = S3.d + ':' + S3.ang; if (ck !== J3.ckey) { J3.ckey = ck; J3.trk.updateMatrixWorld(true); // kabellar darvozadan taymerga
+      J3.cables.forEach((m, k) => { const p0 = J3.gates[k].localToWorld(V3(0, .27, -.08)), p3 = V3(.95 + k * .1, .84, -.27), mid = p0.clone().lerp(p3, .5);
+        const cu = new THREE.CatmullRomCurve3([p0, p0.clone().add(V3(0, .08, -.03)), V3(mid.x, Math.max(p0.y, .9) + .02, mid.z - .12), V3(mid.x + .05, .812, -.38 + k * .03), p3.clone().add(V3(-.05, -.02, 0)), p3]);
+        m.geometry.dispose(); m.geometry = new THREE.TubeGeometry(cu, 48, .0035, 6); }); }
     J3.cart.position.x = .08 + S3.x;
     const show = S3.t2 != null ? S3.t2 - S3.t1 : S3.t1 != null ? S3.t - S3.t1 : 0;
-    J3.disp.set(f(show, 3)); J3.sw.set(sec2(S3.hand));
+    J3.disp.set(f(show, 3) + ' s'); J3.sw.set(sec2(S3.hand));
     J3.gates.forEach((gg, k) => { const gx = k ? g2x() : g1x(), on = Math.abs(.08 + S3.x - gx) < .06; gg.userData.beam.material.opacity = on ? .12 : .8; });
   }
   function step3(dt) {
@@ -831,7 +921,7 @@
   // ---------------- 4-sahna: laboratoriya mayatnigi ----------------
   const J4 = {};
   function build4() {
-    const g = G[3]; J4.p = makeLabPendulum(g, 1.0);
+    const g = G[3]; makeRoom(g, -2.4); J4.p = makeLabPendulum(g, 1.0);
     J4.sw = makeStopwatch(.05); J4.sw.g.position.set(.45, .83, .15); J4.sw.g.rotation.x = -Math.PI / 2 + .35; g.add(J4.sw.g);
     // o‘quvchi qo‘li (sekundomer ushlab)
   }
@@ -857,7 +947,7 @@
   // ---------------- 5-sahna: davr va ip uzunligi ----------------
   const J5 = {};
   function build5() {
-    const g = G[4]; J5.p = makeLabPendulum(g, 1.75);
+    const g = G[4]; makeRoom(g, -2.4); J5.p = makeLabPendulum(g, 1.75);
     // pastki yorug‘lik darvozasi
     J5.gate = new THREE.Group(); g.add(J5.gate);
     const fm = std(0x1f2937); [[-.06], [.06]].forEach(([z]) => { const p = box(.015, .12, .015, fm); p.position.set(0, .06, z); J5.gate.add(p); });
@@ -891,8 +981,7 @@
   function gearGeo(r, n, d) { const sh = new THREE.Shape(); for (let i = 0; i < n; i++) { const a0 = i / n * 2 * Math.PI, a1 = (i + .55) / n * 2 * Math.PI, a2 = (i + 1) / n * 2 * Math.PI; sh.lineTo(r * Math.cos(a0), r * Math.sin(a0)); sh.lineTo(r * 1.13 * Math.cos(a0 + .2 / n * 6.28), r * 1.13 * Math.sin(a0 + .2 / n * 6.28)); sh.lineTo(r * Math.cos(a1), r * Math.sin(a1)); sh.lineTo(r * Math.cos(a2), r * Math.sin(a2)); } const g = new THREE.ExtrudeGeometry(sh, { depth: d, bevelEnabled: false }); g.translate(0, 0, -d / 2); return g; }
   function build6() {
     const g = G[5], wd = std(0xffffff, { map: woodTex('#6b3416', 1), roughness: .55 }), wd2 = std(0xffffff, { map: woodTex('#7c3f1a', 2), roughness: .5 });
-    const floor = new THREE.Mesh(new THREE.PlaneGeometry(6, 4), std(0xffffff, { map: (() => { const t = woodTex('#8a5a30', 1); t.repeat.set(4, 3); return t; })(), roughness: .8 })); floor.rotation.x = -Math.PI / 2; floor.position.y = .003; floor.receiveShadow = true; g.add(floor);
-    const wall = new THREE.Mesh(new THREE.PlaneGeometry(6, 3.2), std(0xe7dccb, { roughness: .95 })); wall.position.set(0, 1.6, -.4); wall.receiveShadow = true; g.add(wall);
+    makeRoom(g, -.42, { board: false });
     // korpus: poydevor, tana (oynali eshik), boshcha
     const plinth = box(.62, .3, .34, wd); plinth.position.set(0, .15, 0); g.add(plinth);
     const part = (w, h, d, x, y, z, m = wd2) => { const b = box(w, h, d, m); b.position.set(x, y, z); g.add(b); };
@@ -946,7 +1035,7 @@
   // ---------------- 7-sahna: video kadrlari ----------------
   const J7 = { H: 2.0, ghosts: [] };
   function build7() {
-    const g = G[6];
+    const g = G[6]; makeRoom(g, -1.6, { board: false });
     // metrli reyka
     const rt = canvasTex(128, 2048, (x, w, h) => {
       x.fillStyle = '#f8fafc'; x.fillRect(0, 0, w, h); x.fillStyle = '#111827'; x.font = '600 40px Inter'; x.textAlign = 'left';
@@ -1001,7 +1090,7 @@
   function lupaPose() {
     if (SCENE === 0 && S1.st >= 2) return { t: V3(42, 5.2, -3.8), p: V3(42, 5.2, 6), up: V3(0, 1, 0), name: 'Lupa · elektron tablo' };
     if (SCENE === 1) return { t: V3(0, 8.2, 2.15), p: V3(0, 8.2, 9.5), up: V3(0, 1, 0), name: 'Lupa · siferblat' };
-    if (SCENE === 2) return { t: V3(.55, .875, -.21), p: V3(.55, .9, .5), up: V3(0, 1, 0), name: 'Lupa · elektron taymer' };
+    if (SCENE === 2) return { t: V3(1.0, .875, -.26), p: V3(1.0, .9, .45), up: V3(0, 1, 0), name: 'Lupa · elektron taymer' };
     if (SCENE === 3) return { t: J4.sw.g.getWorldPosition(V3(0, 0, 0)), p: J4.sw.g.getWorldPosition(V3(0, 0, 0)).add(V3(0, .3, .2)), up: V3(0, 1, 0), name: 'Lupa · sekundomer' };
     if (SCENE === 5) return { t: V3(0, 1.93, .17), p: V3(0, 1.93, 1.5), up: V3(0, 1, 0), name: 'Lupa · siferblat' };
     return null;
@@ -1182,7 +1271,7 @@
     lupaCam.aspect = w / h; lupaCam.up.copy(lp.up); lupaCam.position.copy(lp.p); lupaCam.lookAt(lp.t); lupaCam.updateProjectionMatrix();
     STARS.visible = false; scene.fog.far = 1e5;
     renderer.setScissorTest(true); renderer.setScissor(x, yy, w, h); renderer.setViewport(x, yy, w, h); renderer.clear(); renderer.render(scene, lupaCam);
-    renderer.setScissorTest(false); STARS.visible = !DAY; scene.fog.far = FOGF();
+    renderer.setScissorTest(false); STARS.visible = !DAY && SCENE > 1; scene.fog.far = FOGF();
   }
   let last = 0;
   function animate() {
@@ -1200,6 +1289,11 @@
     scene.background = i === 0 ? SKY : dusk ? DUSK : new THREE.Color(0x050a18); scene.fog.color.set(i === 0 ? 0xcfe3f5 : dusk ? 0x3a5283 : 0x050a18); STARS.visible = !DAY; FLOOR.forEach(o => o.visible = !DAY);
     HEMI.color.set(i === 0 ? 0xdbeafe : dusk ? 0x8fa8d8 : 0xbfd6ff); HEMI.groundColor.set(i === 0 ? 0x5a6b3a : dusk ? 0x2a2216 : 0x0b1020); HEMI.intensity = i === 0 ? 1.0 : dusk ? .6 : .85;
     SUN.color.set(dusk ? 0xffb070 : 0xfff1d6); SUN.intensity = dusk ? .55 : .95; camera.fov = dusk ? 62 : 40; camera.updateProjectionMatrix();
+    const lab = i >= 2; DAY = true; STARS.visible = false; FLOOR.forEach(o => o.visible = false); // 3–7: kunduzgi maktab laboratoriyasi
+    if (lab) { scene.background = new THREE.Color(0xe9eef2); scene.fog.color.set(0xe9eef2); HEMI.color.set(0xfff6e8); HEMI.groundColor.set(0x8a7d6b); HEMI.intensity = .95;
+      SUN.color.set(0xffe6bd); SUN.intensity = 1.0; SUN.position.set(-3.2, 4.2, -5.5); }
+    else SUN.position.set(-12, 30, 16);
+    const sc = SUN.shadow.camera, e = lab ? 3.5 : 30; Object.assign(sc, { left: -e, right: e, top: e, bottom: -e }); sc.updateProjectionMatrix();
   }
   function toggleFull() { const d = document; if (d.fullscreenElement) d.exitFullscreen && d.exitFullscreen(); else (d.documentElement.requestFullscreen || d.documentElement.webkitRequestFullscreen || (() => { })).call(d.documentElement); }
   function bindUI() {
