@@ -22,6 +22,8 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | mavzu-1-2 | ✓ 12 bo‘limli nazariya (zichlik), 11 rasm, 10 test, 19 topshiriq, 3D laboratoriya Topshiriqlar ichida | ✓ 869/869 | ✓ 554 bo‘lak × 3 til | main ga tushganda | ✓ (2026-12-17) |
 | model-1-2 (3D) | ✓ 8 sahna: bir xil hajm, kub, tosh, suyuqlik, suzish (RK4), aysberg, zichlik minorasi, temir kema | ✓ 8/8 + 3D matnlari | ✓ 9 bo‘lak × 3 til | main ga tushganda | ✓ (2026-12-17) |
 | mashq-1-2 | ✓ 8 bo‘limli boyitilgan sahifa (mashq kitobi 9–12-betlar), 8 rasm, 5 test savoli, 6 topshiriq (1a: 10 modda) | ✓ 370/370 | ✓ 214 bo‘lak × 3 til | main ga tushganda | — |
+| mavzu-1-3 | ✓ 12 bo‘limli nazariya (vaqtni o‘lchash), 12 rasm, 10 test, 4 topshiriq, laboratoriya F7-L02 | ✓ 588/588 | ✓ 377 bo‘lak × 3 til | main ga tushganda | — |
+| model-1-3 (3D) | ✓ 7 sahna: 100 m yugurish, kurantlar, yorug‘lik darvozasi, mayatnik (RK4), T(L) grafigi, Gyuygens soati, video kadrlari | ✓ 8/8 + 3D matnlari | ✓ 7 bo‘lak × 3 til | main ga tushganda | — |
 | qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
@@ -34,6 +36,7 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 - Sonlar uch tilda bir xil (avtomatik solishtiruv).
 - 1.2 (2026-12-17): RU va EN da tarjimasiz JS matni 0 (model-1-2 ning 8 sahnasi va 3D laboratoriya bosib ko‘rildi); 360/1280 px da siljish yo‘q; konsolda xato yo‘q.
 - mashq-1-2 (2026-12-18): RU/EN da tarjimasiz matn 0; javob tekshiruvchisi (aniq javob) va 3D sahna tugmalari sinab ko‘rildi; konsolda xato yo‘q.
+- 1.3 (2026-12-18): RU va EN da tarjimasiz JS matni 0 (model-1-3 ning 7 sahnasi bosib ko‘rildi); 360/1280 px da siljish yo‘q; konsolda xato yo‘q.
 - Ovoz matni: ρ, π, Δ, kg/m³, g/cm³, kg/dm³, `\lt`, `\tfrac` so‘z bilan o‘qiladi (`python3 tools/ovoz.py test`).
 
 ## Keyingi qadam

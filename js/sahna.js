@@ -178,15 +178,34 @@
     buttons: [['⏱ Start / Stop', v => { v.sw.on = !v.sw.on; if (v.paused && v.sw.on) v.play(); }], ['⏱ Nol', v => { v.sw.on = false; v.sw.t = 0; }]],
     build(v) {
       const g = v.o;
-      const post = L3.box(.06, 2.6, .06, 0x64748b); post.position.set(-.9, 1.3, 0); v.root.add(post);
-      const arm = L3.box(1.1, .06, .06, 0x64748b); arm.position.set(-.4, 2.6, 0); v.root.add(arm);
-      const base = L3.box(.8, .06, .6, 0x475569); base.position.set(-.9, .03, 0); v.root.add(base);
+      // hayotiy shtativ: og‘ir quyma asos, po‘lat sterjenlar, mufta, yog‘och qisqich, transportir
+      const steel = L3.M(0xcbd5e1, { metalness: .85, roughness: .28 }), cast = L3.M(0x334155, { metalness: .5, roughness: .55 });
+      const desk = L3.box(2.6, .08, 1.2, L3.M(0xffffff, { map: L3.wood('#9a6a3c', 3), roughness: .7 })); desk.position.set(-.1, -.04, 0); desk.receiveShadow = true; v.root.add(desk);
+      const base = L3.box(.7, .07, .45, cast); base.position.set(-.9, .035, 0); v.root.add(base);
+      [[-1.2, -.19], [-1.2, .19], [-.6, 0]].forEach(([x, z]) => { const f = L3.cyl(.035, .04, .025, 0x111827, { roughness: .9 }, 12); f.position.set(x, .012, z); v.root.add(f); });
+      const post = L3.cyl(.02, .02, 2.66, steel, null, 16); post.position.set(-.9, 1.36, 0); v.root.add(post);
+      const boss = L3.box(.09, .1, .09, cast); boss.position.set(-.9, 2.6, 0); v.root.add(boss);
+      const scr = L3.cyl(.008, .008, .1, steel, null, 8); scr.rotation.x = Math.PI / 2; scr.position.set(-.9, 2.6, .07); v.root.add(scr);
+      const arm = L3.cyl(.016, .016, 1.05, steel, null, 16); arm.rotation.z = Math.PI / 2; arm.position.set(-.4, 2.6, 0); v.root.add(arm);
+      const wd = L3.M(0xffffff, { map: L3.wood('#b8864e'), roughness: .7 });
+      [-.03, .03].forEach(z => { const c = L3.box(.07, .12, .022, wd); c.position.set(0, 2.57, z); v.root.add(c); });
+      const pt = L3.canvasTex(256, 140, (c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = 'rgba(226,232,240,.18)'; c.beginPath(); c.arc(W / 2, 4, 120, 0, Math.PI); c.fill(); c.strokeStyle = '#e2e8f0'; c.lineWidth = 1.5; c.stroke();
+        for (let d = -60; d <= 60; d += 5) { const r = d * Math.PI / 180, l = d % 10 ? 8 : 15; c.beginPath(); c.moveTo(W / 2 + Math.sin(r) * 120, 4 + Math.cos(r) * 120); c.lineTo(W / 2 + Math.sin(r) * (120 - l), 4 + Math.cos(r) * (120 - l)); c.stroke(); } });
+      const pro = new THREE.Mesh(new THREE.PlaneGeometry(.5, .27), new THREE.MeshBasicMaterial({ map: pt, transparent: true, side: THREE.DoubleSide })); pro.position.set(0, 2.43, .045); v.root.add(pro);
       g.piv = new THREE.Group(); g.piv.position.set(0, 2.57, 0); v.root.add(g.piv);
       g.str = L3.cyl(.005, .005, 1, 0xe5e7eb); g.piv.add(g.str);
-      g.bob = L3.sph(.06, 0xf59e0b, { metalness: .6, roughness: .3 }); g.piv.add(g.bob);
+      g.bob = L3.sph(.06, 0xd4a017, { metalness: .85, roughness: .25 }); g.piv.add(g.bob);
+      { const hk = new THREE.Mesh(new THREE.TorusGeometry(.014, .004, 6, 14), L3.M(0x9ca3af, { metalness: .8, roughness: .3 })); hk.position.y = .07; g.bob.add(hk); }
       g.swT = L3.canvasTex(256, 96, (c, W, H, t, on) => { c.fillStyle = '#111827'; c.fillRect(0, 0, W, H); c.fillStyle = on ? '#f87171' : '#e5e7eb'; c.font = 'bold 52px JetBrains Mono, monospace'; c.textAlign = 'center'; c.fillText(fmt(t || 0, 2), W / 2, 66); });
-      const sw = new THREE.Mesh(new THREE.PlaneGeometry(.5, .19), new THREE.MeshBasicMaterial({ map: g.swT })); sw.position.set(.9, .6, .2); sw.rotation.y = -.3; v.root.add(sw);
-      const swb = L3.box(.56, .25, .05, 0x334155); swb.position.set(.9, .6, .17); swb.rotation.y = -.3; v.root.add(swb);
+      const sw = new THREE.Mesh(new THREE.PlaneGeometry(.5, .19), new THREE.MeshBasicMaterial({ map: g.swT })); sw.position.set(.9, .23, .2); sw.rotation.y = -.3; v.root.add(sw);
+      // sekundomer: dumaloq korpus, toj va tugmalar
+      const swb = new THREE.Group(); swb.position.set(.9, .23, .17); swb.rotation.y = -.3; v.root.add(swb);
+      const bd = L3.cyl(.2, .2, .06, 0x1f2937, { metalness: .3, roughness: .45 }, 40); bd.rotation.x = Math.PI / 2; bd.scale.set(1.45, 1, 1); swb.add(bd);
+      const rim = new THREE.Mesh(new THREE.TorusGeometry(.2, .012, 8, 40), L3.M(0xcbd5e1, { metalness: .85, roughness: .25 })); rim.scale.set(1.45, 1, 1); rim.position.z = .03; swb.add(rim);
+      const cr = L3.cyl(.025, .025, .06, 0xcbd5e1, { metalness: .85, roughness: .25 }, 12); cr.position.y = .23; swb.add(cr);
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(.04, .008, 6, 16), L3.M(0xcbd5e1, { metalness: .85, roughness: .25 })); ring.position.y = .29; swb.add(ring);
+      [-1, 1].forEach(k => { const bt = L3.cyl(.018, .018, .05, k < 0 ? 0x22c55e : 0xef4444, null, 10); bt.position.set(k * .16, .19, 0); bt.rotation.z = -k * .6; swb.add(bt); });
+      sw.position.z += .035;
     },
     reset(v) { v.sw = v.sw || { on: false, t: 0 }; v.sw.on = false; v.sw.t = 0; v.th = v.p.A * RAD; },
     step(v, dt) { if (v.sw.on) v.sw.t += dt; if (v.t > 300) v.done = true; },
@@ -195,7 +214,7 @@
       const g = v.o, L = v.p.L, a = S.mayatnik.ang(v);
       g.piv.rotation.z = a; g.str.scale.set(1, L, 1); g.str.position.y = -L / 2; g.bob.position.y = -L;
       g.swT._redraw(v.sw.t, v.sw.on);
-      v.label('sw', 'sekundomer', [.9, .8, .2], 'sm');
+      v.label('sw', 'sekundomer', [.9, .58, .2], 'sm');
     },
     meas: v => ({ t: 20 * S.mayatnik.T(v.p), sw: v.sw.t }),
     truth: p => ({ t: 20 * S.mayatnik.T(p) }),

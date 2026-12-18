@@ -12,7 +12,7 @@ import mashq11
 import mashq12
 
 PAGES = []  # i18n.Page — tarjima birliklari va ovoz bloklari
-FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html", "mavzu-1-2.html", "model-1-2.html", "mashq-1-2.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
+FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html", "mavzu-1-2.html", "model-1-2.html", "mashq-1-2.html", "mavzu-1-3.html", "model-1-3.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 BOBLAR = []
@@ -490,7 +490,12 @@ def minnatdorlik_page():
 
 # ---------------- Interaktiv 3D modellar (alohida sahifa, mavzuga iframe orqali) ----------------
 MODELS = {"1.1": ("model-1-1.html", "uzunlik va hajmni o‘lchash", "Sakkiz sahna darslik ketma-ketligida: chizg‘ich (nol belgisi va paralaks), yupqa varaqlar, egri chiziq (ip), brusok hajmi, menzurka (menisk), siqib chiqarish usuli, suzuvchi jism va birliklar (1 m³ = 1000 l). Har sahnada ko‘rsatishni lupadan o‘zingiz o‘qing va javobni tekshiring.", "model-olchash.js"),
-          "1.2": ("model-1-2.html", "zichlik", "Sakkiz sahna darslik ketma-ketligida: bir xil hajm — har xil massa, kub (tarozi va chizg‘ich), tosh (siqib chiqarish usuli), suyuqlik (tarozi va menzurka), suzadimi yoki cho‘kadimi, aysberg, zichlik minorasi va temir kema. Tarozi, menzurka va chizg‘ichdan o‘zingiz o‘qing, zichlikni hisoblang va javobni tekshiring.", "model-zichlik.js")}
+          "1.2": ("model-1-2.html", "zichlik", "Sakkiz sahna darslik ketma-ketligida: bir xil hajm — har xil massa, kub (tarozi va chizg‘ich), tosh (siqib chiqarish usuli), suyuqlik (tarozi va menzurka), suzadimi yoki cho‘kadimi, aysberg, zichlik minorasi va temir kema. Tarozi, menzurka va chizg‘ichdan o‘zingiz o‘qing, zichlikni hisoblang va javobni tekshiring.", "model-zichlik.js"),
+          "1.3": ("model-1-3.html", "vaqtni o‘lchash", "Yetti sahna darslik ketma-ketligida: 100 m yugurish (qo‘l sekundomeri va elektron taymer), kurantlar (analog soat), yorug‘lik darvozasi, laboratoriya mayatnigi (20 ta tebranish), davr va ip uzunligi grafigi, Gyuygens mayatnikli soati va yuqori tezlikdagi video kadrlari. Sekundomerni o‘zingiz bosing, natijani o‘qing va davrni hisoblang.", "model-vaqt.js")}
+
+
+# GLTFLoader (MIT) va SkeletonUtils: realistik sportchi modeli (assets/3d/sportchi.glb, CC0) uchun
+GLTF = '<script src="vendor/three/GLTFLoader.js"></script><script src="vendor/three/SkeletonUtils.js"></script>'
 
 
 def model_page(file, title, js):
@@ -502,7 +507,7 @@ def model_page(file, title, js):
 <body><div id="stage"><div id="labels"></div><div id="lupa" hidden><span>Lupa</span></div><div id="hud" aria-live="polite"></div></div>
 <div class="top"><button class="ibtn" id="full" type="button" aria-label="To‘liq ekran" title="To‘liq ekran (F)">⛶</button><nav id="scenes" aria-label="Sahnalar"></nav></div>
 <aside id="side" aria-label="Boshqaruv paneli"></aside><div id="cap" role="status"></div><div id="loader">3D MODEL TAYYORLANMOQDA…</div>
-<script src="vendor/three/three.min.js"></script><script src="js/f7.js?v={V}"></script><script src="js/{js}?v={V}"></script></body></html>
+<script src="vendor/three/three.min.js"></script>{GLTF if js == "model-vaqt.js" else ""}<script src="js/f7.js?v={V}"></script><script src="js/{js}?v={V}"></script></body></html>
 """
 
 

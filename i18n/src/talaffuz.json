@@ -100,6 +100,14 @@
   [
    "re:\\bs\\.(?=\\s*\\d)",
    "bet"
+  ],
+  [
+   "re:kadr/s\\b",
+   "kadr sekundiga"
+  ],
+  [
+   "re:√\\s*",
+   "kvadrat ildiz ostidagi "
   ]
  ],
  "ru": [
@@ -254,6 +262,14 @@
   [
    "параллакса",
    "паралла́кса"
+  ],
+  [
+   "re:(кадр\\w*)/с(?!\\w)",
+   "\\1 в секунду"
+  ],
+  [
+   "re:√\\s*",
+   "корень из "
   ]
  ],
  "en": [
@@ -320,6 +336,14 @@
   [
    "Meliqoziyev",
    "Meli-ko-zi-yev"
+  ],
+  [
+   "re:frames/s\\b",
+   "frames per second"
+  ],
+  [
+   "re:√\\s*",
+   "the square root of "
   ]
  ]
 }
