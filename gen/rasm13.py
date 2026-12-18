@@ -1,65 +1,14 @@
 """1.3-mavzu («Vaqtni o‘lchash») nazariyasi uchun o‘zimiz chizgan hayotiy rasmlar (SVG). Kitob rasmlari ko‘chirilmagan.
-Odamlar — mashq11.person() (oldidan) va runner() (yondan, yugurayotgan) bilan; yorliqlar <text> ichida (i18n tarjima qiladi)."""
+Odamlar — mashq11.odam(): 3D inson modelidan render qilingan rasmlar (tools/odam); yorliqlar <text> ichida (i18n tarjima qiladi)."""
 import math
 from rasm11 import fig, t, AMB, CYN, RED, GRN, VIO
-from mashq11 import person, _dk
+from mashq11 import odam, odam_pt, _dk
 
 GOLD = "#eab308"
 WOOD = "#9a6634"
 
 
 # ---------------- yordamchilar ----------------
-def _limb(pts, w, col, out=None):
-    d = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
-    return (f'<path d="{d}" fill="none" stroke="{out or _dk(col, .6)}" stroke-width="{w + 1}" stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>')
-
-
-def runner(x, yf, h, col="#ef4444", shorts="#1e293b", skin="#c68a5a", hcol="#1c1917", shoe="#f97316", num=None, ph=0):
-    """Yugurayotgan sportchi (yondan, o‘ngga qarab). x — tana o‘qi, yf — yer sathi, h — bo‘yi (px).
-    ph=0: o‘ng oyoq oldinda (itarilish fazasi), ph=1: oyoqlar almashgan."""
-    S = _dk(skin, .82)
-    hip, sh = (0, -50), (5, -77)
-    if ph == 0:
-        nl, fl = [hip, (15, -40), (9, -22)], [hip, (-7, -27), (-19, -8)]          # yaqin oyoq oldinda, uzoq oyoq orqada
-        na, fa = [sh, (-6, -66), (-1, -56)], [sh, (14, -68), (20, -79)]
-        nf, ff = (9, -22, 1), (-19, -8, -1)
-    else:
-        nl, fl = [hip, (-7, -27), (-19, -8)], [hip, (15, -40), (9, -22)]
-        na, fa = [sh, (14, -68), (20, -79)], [sh, (-6, -66), (-1, -56)]
-        nf, ff = (-19, -8, -1), (9, -22, 1)
-
-    def shoe_(ax, ay, d):
-        # poyabzal: tovon (ax, ay), uchi oldinga; d=1 — tekis, d=-1 — uchida tirab turibdi
-        if d > 0:
-            return f'<path d="M{ax - 3} {ay - 2} h9 q4 0 4 3 v2 h-14z" fill="{shoe}" stroke="{_dk(shoe)}" stroke-width=".5"/>'
-        return f'<path d="M{ax - 2} {ay - 3} l9 6 q2 2 0 4 l-3 0 l-9 -5z" fill="{shoe}" stroke="{_dk(shoe)}" stroke-width=".5"/>'
-    o = [f'<g transform="translate({x} {yf}) scale({h / 100:.3f})" stroke-linejoin="round">',
-         '<ellipse cx="0" cy="0" rx="20" ry="2.6" fill="#000" opacity=".25"/>']
-    # uzoq qo‘l va oyoq (soyada)
-    o += [_limb(fl, 6.4, _dk(skin, .8)), _limb(fl[:2] + [((fl[0][0] + fl[1][0]) / 2, (fl[0][1] + fl[1][1]) / 2)], 8.6, _dk(shorts, .8)),
-          shoe_(ff[0], ff[1] + 2, ff[2]), _limb(fa, 4.8, _dk(skin, .8)), _limb(fa[:2], 6, _dk(col, .8))]
-    # tana (mayka) — oldinga egilgan
-    o += [f'<path d="M-6 -50 L-4 -79 Q3 -83 11 -78 L8 -50 Q1 -48 -6 -50z" fill="{col}" stroke="{_dk(col)}" stroke-width=".7"/>',
-          f'<path d="M-7 -53 H9 L9 -43 Q1 -41 -7 -43z" fill="{shorts}"/>']
-    if num:
-        o.append(f'<rect x="-3" y="-71" width="10" height="9" rx="1" fill="#f8fafc" stroke="#94a3b8" stroke-width=".4"/>'
-                 f'<text x="2" y="-64.2" text-anchor="middle" style="fill:#0f172a;font:700 6px Inter,Arial">{num}</text>')
-    # bo‘yin va bosh (profil)
-    o += [f'<path d="M7 -82 L9 -86 L13 -85 L11 -80z" fill="{S}"/>',
-          f'<ellipse cx="11" cy="-91" rx="6.6" ry="7.4" fill="{skin}" stroke="{_dk(skin, .6)}" stroke-width=".5"/>',
-          f'<path d="M17.2 -92 L19.4 -89.4 L17 -88.6z" fill="{skin}" stroke="{_dk(skin, .6)}" stroke-width=".4"/>',
-          f'<path d="M4.6 -90 Q3.8 -99.4 11 -98.8 Q17.4 -98.6 17.6 -94.4 Q13 -96.6 9 -95 Q7.6 -91 6.6 -86.6 Q4.8 -87.4 4.6 -90z" fill="{hcol}"/>',
-          f'<ellipse cx="8.4" cy="-90.6" rx="1.2" ry="1.8" fill="{S}"/>',
-          '<circle cx="14.6" cy="-92.2" r=".8" fill="#1f1a17"/>',
-          f'<path d="M13 -94.4 Q14.6 -95.2 16.4 -94.4" fill="none" stroke="{hcol}" stroke-width=".6"/>',
-          '<path d="M14.6 -87.6 Q16 -86.8 17 -87.6" fill="none" stroke="#7f1d1d" stroke-width=".6" stroke-linecap="round"/>']
-    # yaqin oyoq va qo‘l
-    o += [_limb(nl, 6.6, skin), _limb(nl[:2] + [((nl[0][0] + nl[1][0]) / 2, (nl[0][1] + nl[1][1]) / 2)], 8.8, shorts, _dk(shorts)),
-          shoe_(nf[0], nf[1] + 2, nf[2]), _limb(na, 5, skin), _limb(na[:2], 6.2, col, _dk(col)), '</g>']
-    return "".join(o)
-
-
 def stopwatch(cx, cy, r, txt=None, col="#e2e8f0", hand=None):
     """Qo‘l sekundomeri: tugmali halqa; txt bo‘lsa — raqamli ekran, hand (sekund) bo‘lsa — strelkali."""
     o = [f'<rect x="{cx - r * .18}" y="{cy - r * 1.32}" width="{r * .36}" height="{r * .3}" rx="1.5" fill="#94a3b8" stroke="#475569" stroke-width=".8"/>',
@@ -117,12 +66,12 @@ def f_murabbiy():
     for k in range(4):
         b.append(f'<line x1="0" y1="{178 + k * 17}" x2="560" y2="{178 + k * 17}" stroke="#f8fafc" stroke-opacity=".7" stroke-width="1.4"/>')
     b.append('<rect x="352" y="170" width="8" height="70" fill="#f8fafc"/>' + t(356, 256, "marra", "sm"))
-    b.append(runner(330, 214, 150, "#16a34a", num="7"))
-    b.append(runner(220, 230, 150, "#2563eb", ph=1, skin="#e0ac7e", hcol="#3b2416", num="3"))
-    # murabbiy sekundomer bilan
-    b.append(person(470, 232, 160, "#0f766e", sleeve="long", pants="#1f2937", hcol="#27272a", arm_r=((17, -62), (6, -70))))
-    b.append(stopwatch(476, 116, 12, "9,58"))
-    b.append(f'<path d="M462 108 Q440 96 420 100" fill="none" stroke="{AMB}" stroke-width="1.5" marker-end="url(#ar)" stroke-dasharray="4 3"/>')
+    b.append(odam("sportchi3", 220, 230, 150) + odam("sportchi7", 330, 214, 150))
+    # murabbiy sekundomer bilan (raqam o‘qilishi uchun sekundomer kattalashtirib qo‘yilgan)
+    b.append(odam("murabbiy", 478, 234, 160))
+    wx, wy = odam_pt("murabbiy", "watch", 478, 234, 160)
+    b.append(stopwatch(wx + 2, wy - 6, 12, "9,58"))
+    b.append(f'<path d="M{wx - 14:.0f} {wy - 14:.0f} Q{wx - 36:.0f} {wy - 26:.0f} {wx - 56:.0f} {wy - 22:.0f}" fill="none" stroke="{AMB}" stroke-width="1.5" marker-end="url(#ar)" stroke-dasharray="4 3"/>')
     # tablo
     b.append('<rect x="22" y="22" width="170" height="64" rx="8" fill="#0b1220" stroke="#334155" stroke-width="2"/>'
              '<text x="107" y="68" text-anchor="middle" style="fill:#fbbf24;font:700 34px \'JetBrains Mono\',monospace">9,58</text>')
@@ -164,7 +113,7 @@ def f_analog():
     b.append(clock_face(cx, 126, 32, 10, 9, roman=True, rim="#a16207"))
     b.append(f'<path d="M{cx - 40} 64 Q{cx} 20 {cx + 40} 64z" fill="#0e7490" stroke="#155e75"/>'
              f'<path d="M{cx} 30 V6" stroke="#ca8a04" stroke-width="3"/><circle cx="{cx}" cy="8" r="4" fill="#eab308"/>')
-    b.append(person(352, 240, 62, "#be185d", hair="long", pants="#1e3a8a") + person(372, 240, 70, "#334155", sleeve="long"))
+    b.append(odam("ayol", 352, 240, 62) + odam("erkak", 374, 240, 70))
     # o‘qish izohi
     b.append(f'<path d="M286 116 Q340 100 378 92" fill="none" stroke="{AMB}" stroke-width="1.5" stroke-dasharray="4 3"/>')
     b.append(t(384, 72, "soat mili: 10 dan sal o‘tgan", "sm", "start") + t(384, 92, "minut mili: 9-minut", "sm", "start", AMB)
@@ -194,11 +143,12 @@ def f_raqamli():
 def f_darvoza():
     b = ['<rect x="0" y="196" width="560" height="48" fill="#b45309" opacity=".5"/>']
     # start to‘pponchasi va sensor
-    b.append(person(60, 214, 120, "#f8fafc", sleeve="long", pants="#111827", hcol="#52525b", arm_r=((19, -88), (21, -103))))
-    b.append('<path d="M83 87 v-16 h5 v16z" fill="#1f2937"/><path d="M83 71 h9 v4 h-9z" fill="#334155"/><circle cx="91" cy="66" r="5" fill="#fbbf24" opacity=".8"/><path d="M96 60 l8 -6 M98 66 h10 M95 72 l8 5" stroke="#f59e0b" stroke-width="1.6"/>')
+    b.append(odam("starter", 60, 214, 140))
+    mx, my = odam_pt("starter", "muzzle", 60, 214, 140)  # to‘pponcha uchidagi chaqnash
+    b.append(f'<circle cx="{mx + 4:.0f}" cy="{my - 3:.0f}" r="5" fill="#fbbf24" opacity=".8"/><path d="M{mx + 9:.0f} {my - 9:.0f} l8 -6 M{mx + 11:.0f} {my - 3:.0f} h10 M{mx + 8:.0f} {my + 3:.0f} l8 5" stroke="#f59e0b" stroke-width="1.6"/>')
     b.append(t(60, 238, "start: o‘q uzildi", "sm", col=AMB))
     # yugurayotgan sportchi marra nuri oldida
-    b.append(runner(380, 214, 140, "#dc2626", skin="#8d5a3b", num="1"))
+    b.append(odam("sportchi1", 380, 214, 140))
     # darvoza ustunlari va nur
     for x in (420, 420):
         pass
@@ -331,8 +281,7 @@ def f_gyuygens():
     b.append(f'<line x1="{cx}" y1="160" x2="{cx + 14}" y2="226" stroke="#ca8a04" stroke-width="2"/><circle cx="{cx + 15}" cy="228" r="11" fill="url(#brass)" stroke="#78350f"/>')
     b.append(f'<path d="M{cx - 30} 236 q10 -8 20 0" fill="none" stroke="{AMB}" stroke-width="1.2" marker-end="url(#ar)"/>')
     # olim qiyofasi — XVII asr kiyimi (uzun soch, oq yoqa)
-    b.append(person(300, 246, 150, "#1f2937", hair="long", sleeve="long", pants="#111827", hcol="#3f2a1d"))
-    b.append('<path d="M290 117 L310 117 L306 125 L294 125z" fill="#f8fafc" stroke="#cbd5e1" stroke-width=".6"/>')
+    b.append(odam("gyuygens", 300, 246, 150))
     b.append(t(300, 40, "Kristian Gyuygens, 1656", "b", col=AMB))
     b.append(t(372, 88, "• mayatnik har tebranishda", "sm", "start") + t(384, 106, "tishli g‘ildirakni bir «qadam»", "sm", "start") + t(384, 124, "buradi — millar yuradi;", "sm", "start"))
     b.append(t(372, 152, "• yukni pastga tushirsak,", "sm", "start") + t(384, 170, "davr ortadi — soat sekinlashadi;", "sm", "start"))
@@ -349,7 +298,7 @@ def f_kadr():
         x = 30 + k * 102
         b.append(f'<rect x="{x}" y="48" width="96" height="74" fill="#0c4a6e"/><rect x="{x}" y="104" width="96" height="18" fill="#b45309" opacity=".7"/>')
         b.append(f'<line x1="{x + 80}" y1="48" x2="{x + 80}" y2="122" stroke="#f8fafc" stroke-width="2"/>')
-        b.append(runner(x + 16 + k * 13, 118, 62, "#16a34a", ph=k % 2))
+        b.append(odam(f"kadr{k % 2}", x + 16 + k * 13, 118, 62))
         b.append(t(x + 48, 160, f"{k + 1}-kadr", "sm"))
     b.append(f'<path d="M78 176 h102" stroke="{AMB}" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>' + t(129, 196, "Δt = 1/60 s", "b", col=AMB))
     b.append(t(360, 186, "60 kadr/s: ketma-ket ikki kadr orasida", "sm") + t(360, 204, "sekundning oltmishdan bir ulushi o‘tadi", "sm"))
@@ -358,22 +307,13 @@ def f_kadr():
 
 # ---------------- 12-rasm: puls o‘lchash ----------------
 def f_puls():
-    b = [person(100, 236, 176, "#7c3aed", hair="long", sleeve="short", pants="#1e293b", skin="#e8b48a")]
-    # bilak (kafti yuqoriga) va ikkinchi qo‘lning ikki barmog‘i — katta ko‘rinish
-    sk, so = "#e8b48a", "#b07a52"
-    b.append(f'<path d="M206 196 Q260 170 330 166 L338 200 Q270 206 214 228z" fill="{sk}" stroke="{so}"/>')
-    b.append(f'<path d="M330 164 Q352 150 380 154 Q392 160 388 176 Q384 194 360 200 L338 202z" fill="{sk}" stroke="{so}"/>')
-    for k, (dx, ln) in enumerate([(0, 34), (9, 38), (18, 36), (26, 28)]):
-        b.append(f'<path d="M{380 + dx * .2:.1f} {160 + dx} q{ln * .8:.1f} -4 {ln:.1f} 2" fill="none" stroke="{so}" stroke-width="9.6" stroke-linecap="round"/>'
-                 f'<path d="M{380 + dx * .2:.1f} {160 + dx} q{ln * .8:.1f} -4 {ln:.1f} 2" fill="none" stroke="{sk}" stroke-width="8" stroke-linecap="round"/>')
-    b.append(f'<path d="M352 196 q8 14 26 16" fill="none" stroke="{so}" stroke-width="9.6" stroke-linecap="round"/><path d="M352 196 q8 14 26 16" fill="none" stroke="{sk}" stroke-width="8" stroke-linecap="round"/>')
-    b.append(f'<path d="M262 186 Q266 200 312 196" fill="none" stroke="#3b82f6" stroke-opacity=".35" stroke-width="2"/>')
-    for dx in (0, 13):  # ko‘rsatkich va o‘rta barmoq tomir ustida
-        b.append(f'<path d="M{296 + dx} 112 Q{300 + dx} 150 {302 + dx} 180" fill="none" stroke="#a0704d" stroke-width="12.6" stroke-linecap="round"/>'
-                 f'<path d="M{296 + dx} 112 Q{300 + dx} 150 {302 + dx} 180" fill="none" stroke="#dba67c" stroke-width="11" stroke-linecap="round"/>'
-                 f'<ellipse cx="{302 + dx}" cy="{178}" rx="3.2" ry="2.4" fill="#f5d0b5"/>')
-    b.append('<path d="M286 70 Q300 60 322 66 L324 112 L292 112z" fill="#e8b48a" stroke="#b07a52"/>')
-    b.append(f'<path d="M290 180 q18 10 34 0" fill="none" stroke="{RED}" stroke-width="2" stroke-dasharray="3 2"/>' + t(300, 240, "puls: bilakdagi «urish»", "sm", col=RED))
+    b = [odam("puls", 100, 236, 176)]
+    # bilakdagi puls — yaqindan (o‘ng qo‘l barmoqlari chap bilakda)
+    b.append('<clipPath id="pz"><rect x="214" y="22" width="156" height="200" rx="14"/></clipPath>'
+             '<image href="img/odam/puls_yaqin.webp" x="214" y="22" width="156" height="208" clip-path="url(#pz)"/>'
+             '<rect x="214" y="22" width="156" height="200" rx="14" fill="none" stroke="#94a3b8" stroke-width="1.5"/>')
+    b.append(f'<path d="M140 128 L214 100" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>')
+    b.append(f'<ellipse cx="300" cy="140" rx="26" ry="18" fill="none" stroke="{RED}" stroke-width="2" stroke-dasharray="3 2"/>' + t(292, 240, "puls: bilakdagi «urish»", "sm", col=RED))
     b.append(stopwatch(492, 66, 30, "8,4"))
     b.append(t(492, 120, "10 ta urish ≈ 8,4 s", "sm", col=AMB) + t(492, 140, "1 ta urish ≈ 0,84 s", "b", col=GRN))
     return fig("".join(b), "12-rasm. Puls bilan ham vaqt o‘lchash mumkin: 10 yoki 50 ta urish vaqtini o‘lchab, bitta urishning o‘rtacha vaqtini topamiz. Lekin puls bir tekis emas.", h=250)

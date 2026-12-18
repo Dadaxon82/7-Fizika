@@ -483,7 +483,7 @@ def minnatdorlik_page():
                   "«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton (o‘zbekcha nashr, 2023); tarjimonlar, fan mutaxassislari, taqrizchilar va nashr jamoasi.",
                   "Cambridge Assessment International Education — o‘quv dasturi va darslik majmuasi uchun."])
             + "<p>Saytda ochiq kodli vositalardan foydalanilgan:</p>"
-            + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar;', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', "ochiq litsenziyali shriftlar."])
+            + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar;', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', 'MakeHuman jamoasi va NAVER «Anny» asosidagi skeletli inson modeli (CC0, gamecraft misollaridan) — 3D sahnalar va rasmlardagi odamlar;', "ochiq litsenziyali shriftlar."])
             + "<p>Kitoblardagi rasmlar saytda ishlatilmagan; barcha tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>")
     return end_page("minnatdorlik.html", "Minnatdorlik", "Manbalar va foydalanilgan vositalar mualliflariga rahmat.", body)
 
