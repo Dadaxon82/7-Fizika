@@ -1,1 +1,40 @@
-{"voice": null, "items": {}}
+{
+"voice": "en-GB-RyanNeural",
+"items": {
+"v08f7a1ac": {
+"f": "audio/model-1-3/en/v08f7a1ac.mp3",
+"h": "0555ce89846b",
+"d": 14.76
+},
+"ve0c49dbf": {
+"f": "audio/model-1-3/en/ve0c49dbf.mp3",
+"h": "692af2e7bd4c",
+"d": 15.07
+},
+"vd56aabc5": {
+"f": "audio/model-1-3/en/vd56aabc5.mp3",
+"h": "242bcd68b51b",
+"d": 12.53
+},
+"v4b4cbfd1": {
+"f": "audio/model-1-3/en/v4b4cbfd1.mp3",
+"h": "8dc24f1c6889",
+"d": 17.14
+},
+"vade0efc7": {
+"f": "audio/model-1-3/en/vade0efc7.mp3",
+"h": "9058ee916c8e",
+"d": 14.33
+},
+"vfa54c790": {
+"f": "audio/model-1-3/en/vfa54c790.mp3",
+"h": "f9d32822cf0e",
+"d": 14.57
+},
+"v4ae8abec": {
+"f": "audio/model-1-3/en/v4ae8abec.mp3",
+"h": "faa0efec4f46",
+"d": 13.9
+}
+}
+}
