@@ -225,7 +225,7 @@ def emit(root, pages, tm, full_pages=()):
                     out[k] = uz; continue
                 v = tm.get(k, uz, lang)
                 if v is None and k in p.neutral:
-                    v = uz
+                    v = re.sub(r"(?<=\d),(?=\d)", ".", uz) if lang == "en" else uz  # inglizcha o‘nli nuqta: 1,42 → 1.42
                 if v is None:
                     miss[lang] += 1
                     if p.name in full_pages:
