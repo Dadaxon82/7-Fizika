@@ -5,6 +5,7 @@ from rasm11 import fig, t, ruler, AMB, CYN, RED, GRN, VIO
 from nazariya11 import m3, box, bil, sina
 from common import quiz
 import math
+from odam_data import ODAM
 
 INK = "#7c2d12"
 
@@ -15,82 +16,17 @@ def _dk(c, f=.68):
     return "#" + "".join(f"{int(int(c[i:i + 2], 16) * f):02x}" for i in (0, 2, 4))
 
 
-def person(x, yf, h, col="#60a5fa", lab=None, hair="short", hat=None, apron=None, sleeve="short",
-           skin="#f2c9a0", hcol="#3b2416", pants="#2f4a6d", shoes="#1f2937", arm_r=None, arm_l=None):
-    """Hayotiy odam qiyofasi (oldidan ko‘rinish): x — o‘rta, yf — oyoq sathi, h — bo‘yi (px).
-    Tana 100 birlikli koordinatada chiziladi (oyoq 0, bosh tepasi −100), keyin h/100 ga masshtablanadi.
-    hair: short | long; hat: chef (oshpaz qalpog‘i); apron: fartuk rangi; sleeve: short | long.
-    arm_r / arm_l: ((tirsak x, y), (bilak x, y)) — qo‘lni ko‘tarish yoki bukish (o‘ng qo‘l — rasmda o‘ngda, x > 0)."""
-    S, sd, pd = _dk(skin, .78), _dk(col), _dk(pants)
-    o = [f'<g transform="translate({x} {yf}) scale({h / 100:.3f})" stroke-linejoin="round">',
-         '<ellipse cx="0" cy="0" rx="15" ry="2.6" fill="#000" opacity=".28"/>']
-    if hair == "long" and hat is None:  # yelkagacha tushgan soch — boshdan orqada
-        o.append(f'<path d="M-7.4 -93 Q-8.6 -102 0 -102 Q8.6 -102 7.4 -93 L8.6 -79 Q4 -77.5 0 -80 Q-4 -77.5 -8.6 -79z" fill="{hcol}"/>')
-    # oyoqlar (shim) va poyabzal
-    o += [f'<path d="M-10.4 -52 H10.4 L9.6 -4 H2.4 L.4 -39 H-.4 L-2.4 -4 H-9.6z" fill="{pants}" stroke="{pd}" stroke-width=".7"/>',
-          f'<path d="M1.2 -46 L5.2 -4 H9.6 L10.4 -52z" fill="#000" opacity=".16"/>',
-          f'<path d="M-10.6 -4.6 H-2 Q-.8 -4.6 -.8 -2.6 V-.4 H-12.6 Q-12.8 -4.2 -10.6 -4.6z" fill="{shoes}"/>',
-          f'<path d="M10.6 -4.6 H2 Q.8 -4.6 .8 -2.6 V-.4 H12.6 Q12.8 -4.2 10.6 -4.6z" fill="{shoes}"/>',
-          '<path d="M-12.6 -.9 H-.8 M.8 -.9 H12.6" stroke="#fff" stroke-opacity=".35" stroke-width=".7"/>']
-    # bo‘yin
-    o.append(f'<path d="M-2.6 -86.5 V-80 H2.6 V-86.5z" fill="{S}"/>')
-    # qo‘llar: yelka → tirsak → bilak, oxirida kaft
-    for k in (-1, 1):
-        sh, el, wr = (12.2 * k, -77.5), (15.2 * k, -63), (15.8 * k, -49)
-        if (arm_r if k > 0 else arm_l):
-            el, wr = arm_r if k > 0 else arm_l
-        arm = f"M{sh[0]} {sh[1]} L{el[0]} {el[1]} L{wr[0]} {wr[1]}"
-        o.append(f'<path d="{arm}" fill="none" stroke="{_dk(skin, .6)}" stroke-width="5.6" stroke-linecap="round"/>'
-                 f'<path d="{arm}" fill="none" stroke="{skin}" stroke-width="4.6" stroke-linecap="round"/>')
-        bent = bool(arm_r if k > 0 else arm_l)
-        fx, fy = wr[0] - el[0], wr[1] - el[1]; fn = math.hypot(fx, fy) or 1; ux, uy = fx / fn, fy / fn  # bilak yo‘nalishi
-        if bent:
-            sl = (f"M{sh[0]} {sh[1]} L{el[0]} {el[1]} L{wr[0] - 1.5 * ux:.2f} {wr[1] - 1.5 * uy:.2f}" if sleeve == "long"
-                  else f"M{sh[0]} {sh[1]} L{sh[0] + .62 * (el[0] - sh[0]):.2f} {sh[1] + .62 * (el[1] - sh[1]):.2f}")
-        else:
-            sl = f"{arm[:arm.rindex(' L')]} L{wr[0]} {wr[1] - 1.5}" if sleeve == "long" else f"M{sh[0]} {sh[1]} L{14.2 * k} -68.5"
-        o.append(f'<path d="{sl}" fill="none" stroke="{sd}" stroke-width="7.4" stroke-linecap="round"/>'
-                 f'<path d="{sl}" fill="none" stroke="{col}" stroke-width="6.4" stroke-linecap="round"/>')
-        # kaft va bosh barmoq
-        if bent:
-            hx, hy = wr[0] + 3 * ux, wr[1] + 3 * uy
-            o.append(f'<ellipse cx="{hx:.2f}" cy="{hy:.2f}" rx="2.5" ry="3.4" fill="{skin}" stroke="{_dk(skin, .6)}" stroke-width=".5" transform="rotate({math.degrees(math.atan2(-ux, uy)):.1f} {hx:.2f} {hy:.2f})"/>')
-        else:
-            o.append(f'<ellipse cx="{wr[0] + .2 * k}" cy="{wr[1] + 3.2}" rx="2.5" ry="3.4" fill="{skin}" stroke="{_dk(skin, .6)}" stroke-width=".5"/>'
-                     f'<path d="M{wr[0] - 1.6 * k} {wr[1] + 2} q{-1.2 * k} 1.6 {-.4 * k} 3" fill="none" stroke="{_dk(skin, .6)}" stroke-width=".45"/>')
-    # ko‘ylak (tana)
-    o += [f'<path d="M-11.6 -80.2 Q-13.6 -79.6 -13.2 -75.5 L-10.8 -50.5 Q0 -49 10.8 -50.5 L13.2 -75.5 Q13.6 -79.6 11.6 -80.2 L3.2 -82 Q0 -77.6 -3.2 -82z" '
-          f'fill="{col}" stroke="{sd}" stroke-width=".7"/>',
-          f'<path d="M3 -81 Q8 -79 12 -78 L10.6 -51 Q6 -50.2 2.2 -50 Q6 -66 3 -81z" fill="#000" opacity=".14"/>',
-          f'<path d="M-3.2 -82 Q0 -77.6 3.2 -82" fill="none" stroke="{sd}" stroke-width="1.1"/>',
-          f'<path d="M-10.9 -52.4 Q0 -51 10.9 -52.4" fill="none" stroke="{_dk(pants, .45)}" stroke-width="1.6"/>']
-    if apron:
-        o.append(f'<path d="M-3 -82 L-6 -73 M3 -82 L6 -73" stroke="{_dk(apron)}" stroke-width=".9"/>'
-                 f'<path d="M-6.6 -73.5 H6.6 L8.8 -28 Q0 -26.5 -8.8 -28z" fill="{apron}" stroke="{_dk(apron)}" stroke-width=".7"/>'
-                 f'<path d="M-10.6 -58 H10.6" stroke="{_dk(apron)}" stroke-width=".9"/>'
-                 f'<rect x="-4.2" y="-50" width="8.4" height="6.5" rx="1" fill="none" stroke="{_dk(apron, .55)}" stroke-width=".6"/>')
-    # bosh: quloq, yuz, soch, ko‘z, qosh, burun, og‘iz
-    o += [f'<ellipse cx="-6.7" cy="-92" rx="1.3" ry="2" fill="{S}"/><ellipse cx="6.7" cy="-92" rx="1.3" ry="2" fill="{S}"/>',
-          f'<ellipse cx="0" cy="-92.4" rx="6.6" ry="7.6" fill="{skin}" stroke="{_dk(skin, .6)}" stroke-width=".5"/>',
-          f'<path d="M3.4 -98.6 Q7.4 -93 4.6 -86.4 Q6.6 -88.5 6.6 -92.4 Q6.6 -97 3.4 -98.6z" fill="#000" opacity=".08"/>']
-    if hat is None:
-        fr = ("M-6.8 -90.5 Q-8 -101.8 0 -101.6 Q8 -101.8 6.8 -90.5 Q6 -95.6 2 -96.4 Q-3.6 -95.4 -6.8 -90.5z" if hair == "short"
-              else "M-6.9 -89 Q-8 -101.8 0 -101.6 Q8 -101.8 6.9 -89 Q5.6 -96.8 .6 -96.6 Q-1.6 -95.6 -3.8 -96.2 Q-6.2 -94.6 -6.9 -89z")
-        o.append(f'<path d="{fr}" fill="{hcol}"/><path d="M-3.4 -100.2 Q0 -101.2 3 -100" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width=".8"/>')
-    elif hat == "chef":
-        under = "M-6.7 -93.2 Q-6.4 -97 0 -97.2 Q6.4 -97 6.7 -93.2 Q4 -95.4 0 -95.4 Q-4 -95.4 -6.7 -93.2z"  # qalpoq ostidan chiqqan soch
-        o.append(f'<path d="{under}" fill="{hcol}"/>'
-                 '<path d="M-6.4 -96.2 V-101 Q-11 -104.8 -6.4 -108.6 Q-3.6 -113.4 1 -110.6 Q6 -113.4 7.6 -107.6 Q11 -103.8 6.4 -101 V-96.2z" fill="#f8fafc" stroke="#94a3b8" stroke-width=".7"/>'
-                 '<path d="M-6.4 -99.6 H6.4 M-2 -101 Q-1 -105 -2.6 -108 M2.6 -101 Q3.6 -105 2.2 -108.4" fill="none" stroke="#cbd5e1" stroke-width=".6"/>')
-    o += ['<ellipse cx="-2.5" cy="-92.6" rx="1.35" ry="1" fill="#fff"/><ellipse cx="2.5" cy="-92.6" rx="1.35" ry="1" fill="#fff"/>',
-          '<circle cx="-2.4" cy="-92.6" r=".75" fill="#3b2a1a"/><circle cx="2.6" cy="-92.6" r=".75" fill="#3b2a1a"/>',
-          '<circle cx="-2.2" cy="-92.9" r=".22" fill="#fff"/><circle cx="2.8" cy="-92.9" r=".22" fill="#fff"/>',
-          f'<path d="M-4 -94.6 Q-2.6 -95.5 -1.1 -94.9 M1.1 -94.9 Q2.6 -95.5 4 -94.6" fill="none" stroke="{hcol}" stroke-width=".6" stroke-linecap="round"/>',
-          f'<path d="M-.1 -92 Q-.9 -89.6 .1 -89.4 Q.6 -89.3 .9 -89.7" fill="none" stroke="{_dk(skin, .62)}" stroke-width=".5" stroke-linecap="round"/>',
-          '<path d="M-1.9 -87.9 Q0 -86.3 1.9 -87.9" fill="none" stroke="#a33a3a" stroke-width=".65" stroke-linecap="round"/>',
-          '<circle cx="-3.8" cy="-89.6" r="1.3" fill="#f87171" opacity=".22"/><circle cx="3.8" cy="-89.6" r="1.3" fill="#f87171" opacity=".22"/>',
-          '</g>']
-    return "".join(o) + (t(x, yf + 16, lab, "sm") if lab else "")
+def odam(name, x, yf, h, op=""):
+    """Haqiqiy fotodan qirqilgan odam (img/odam/<name>.webp, tools/odam/foto.py): x — oyoqlar o‘rtasi, yf — yer sathi, h — bo‘yi (px)."""
+    d = ODAM[name]; s = h / (d["foot"][1] - d["head"][1])
+    return (f'<image href="img/odam/{name}.webp" x="{x - d["foot"][0] * s:.1f}" y="{yf - d["foot"][1] * s:.1f}" '
+            f'width="{d["w"] * s:.1f}" height="{d["h"] * s:.1f}"{op}/>')
+
+
+def odam_pt(name, key, x, yf, h):
+    """Render ichidagi tayanch nuqta (qo‘l, sekundomer, to‘pponcha uchi) ning rasmdagi koordinatasi."""
+    d = ODAM[name]; s = h / (d["foot"][1] - d["head"][1])
+    return x + (d[key][0] - d["foot"][0]) * s, yf + (d[key][1] - d["foot"][1]) * s
 
 
 def iso(ox, oy, u):
@@ -126,7 +62,7 @@ def f_si():
         b.append(t(x + 64, 202, n, "b", col=CYN if i != 3 else AMB) + t(x + 64, 222, f"belgisi: {s}", "sm"))
     # uzunlik: eshik va bola
     b.append('<rect x="34" y="62" width="48" height="112" rx="3" fill="#a16207" stroke="#713f12"/><circle cx="74" cy="120" r="3" fill="#fde68a"/>')
-    b.append(person(104, 174, 78, "#22c55e"))
+    b.append(odam("bola", 104, 174, 78))
     b.append(f'<line x1="26" y1="62" x2="26" y2="174" stroke="{AMB}" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/>' + t(44, 54, "≈ 2 m", "sm", col=AMB))
     b.append(f'<line x1="18" y1="174" x2="132" y2="174" stroke="#94a3b8"/>')
     # massa: 1 litr suv = 1 kg, tarozida
@@ -146,7 +82,7 @@ def f_si():
     # hajm: 1 m li kub yonida bola
     pt = iso(432, 166, 34)
     b.append(cube(pt, 1.2, grid=0))
-    b.append(person(530, 174, 74, "#f472b6", hair="long", pants="#475569"))
+    b.append(odam("qiz", 530, 174, 74))
     b.append(t(pt(.6, 0, 0)[0] - 4, pt(.6, 0, 0)[1] + 18, "1 m", "sm", "end", CYN))
     return fig("".join(b), "1-rasm. SI ning asosiy birliklari: uzunlik — metr, massa — kilogramm, vaqt — sekund. Hajm birligi metrdan hosil qilinadi: kubik metr (m³) — qirrasi 1 m bo‘lgan kub.", h=242)
 
@@ -248,7 +184,7 @@ def f_km2():
 def f_kub():
     u = 26; pt = iso(60, 190, u); a = 3.5
     b = [cube(pt, a, ("#a78bfa44", "#a78bfa2a", "#a78bfa66"), "#7c3aed")]
-    b.append(person(pt(a, 0, 0)[0] + 34, pt(a, 0, 0)[1], 1.5 * u, "#22c55e", "1,5 m"))
+    b.append(odam("bola", pt(a, 0, 0)[0] + 34, pt(a, 0, 0)[1], 1.5 * u) + t(pt(a, 0, 0)[0] + 34, pt(a, 0, 0)[1] + 16, "1,5 m", "sm"))
     b.append(t(pt(a / 2, 0, 0)[0] - 8, pt(a / 2, 0, 0)[1] + 22, "a = 3,50 m", "b", "end", VIO))
     # yoyilmasi (6 kvadrat)
     S = 36; X, Y = 330, 40
