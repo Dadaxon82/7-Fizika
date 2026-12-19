@@ -477,13 +477,31 @@ def indeks_page():
     return end_page("indeks.html", "Indeks", "Atamalar alifbo tartibida: mavzu raqami va darslikdagi beti.", body)
 
 
+# Rasmlardagi odamlar fotolari (tools/odam/foto.py): Commons fayli, muallif, litsenziya
+FOTO_MUALLIF = [
+    ("Noah_Lyles_in_the_100m_at_the_2020_Gyulai_Memorial_in_Szekesfehervar,_Hungary.jpg", "Bob Ramsak", "CC BY-SA 4.0"),
+    ("Akani_Simbine_of_South_Africa_at_the_2018_African_Athletics_Championships.jpg", "Bob Ramsak", "CC BY-SA 4.0"),
+    ("Morgan_Ensberg_(54603289106)_(cropped).jpg", "Minda Haas Kuhlmann", "CC BY 2.0"),
+    ("Teacher_raising_starting_pistol_at_the_sports_day_of_Baozhong_Junior_High_School_20121102_01.jpg", "褒忠國中 雲端網", "CC BY 2.0"),
+    ("Bahriddin_Chustiy.jpg", "Laziz Baxtiyorov", "CC BY-SA 4.0"),
+    ("A_Kid_standing_in_front_of_the_Wheel.JPG", "Rakesh.5suthar", "CC BY-SA 3.0"),
+    ("Adolescent_Girl_in_Park_-_Paraty_-_Brazil_(5977190599).jpg", "Adam Jones", "CC BY-SA 2.0"),
+    ("Cairo_Craftsman.jpg", "FischerFotos", "CC BY-SA 4.0"),
+    ("Measuring_pulse.jpg", "AQSh harbiy xizmatchisi", "jamoat mulki"),
+    ("Pulse_evaluation.JPG", "Pia von Lützau", "GFDL 1.2"),
+    ("Christiaan-huygens4.jpg", "Bernard Vaillant (1686, pastel)", "jamoat mulki"),
+]
+
+
 def minnatdorlik_page():
     body = ("<p>Ushbu elektron darslik quyidagi nashrlar asosida tayyorlandi va ularning mualliflari, tarjimonlari hamda mutaxassislariga minnatdorlik bildiramiz:</p>"
             + ul(["«Fizika. 7-sinf. Darslik» — David Sang, Mike Follows, Sheila Tarpey, Kusharbay Suyarov (Cambridge University Press &amp; Assessment, o‘zbekcha mahalliylashtirilgan nashr, «Yosh avlod matbaa», 2023).",
                   "«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton (o‘zbekcha nashr, 2023); tarjimonlar, fan mutaxassislari, taqrizchilar va nashr jamoasi.",
                   "Cambridge Assessment International Education — o‘quv dasturi va darslik majmuasi uchun."])
             + "<p>Saytda ochiq kodli vositalardan foydalanilgan:</p>"
-            + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar;', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', 'MakeHuman jamoasi va NAVER «Anny» asosidagi skeletli inson modeli (CC0, gamecraft misollaridan) — 3D sahnalar va rasmlardagi odamlar;', "ochiq litsenziyali shriftlar."])
+            + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar;', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', 'MakeHuman jamoasi va NAVER «Anny» asosidagi skeletli inson modeli (CC0, gamecraft misollaridan) — 3D sahnalardagi odamlar;', "ochiq litsenziyali shriftlar."])
+            + "<p>Rasmlardagi odamlar — Wikimedia Commons’dagi erkin litsenziyali fotolar (foni olib tashlangan, kesilgan; o‘zgartirilgan nusxalar ham shu litsenziyada):</p>"
+            + ul([f'<a href="https://commons.wikimedia.org/wiki/File:{f}" target="_blank" rel="noopener">{f.replace("_", " ")}</a> — {a}, {l};' for f, a, l in FOTO_MUALLIF])
             + "<p>Kitoblardagi rasmlar saytda ishlatilmagan; barcha tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>")
     return end_page("minnatdorlik.html", "Minnatdorlik", "Manbalar va foydalanilgan vositalar mualliflariga rahmat.", body)
 

@@ -51,7 +51,7 @@ def f_stakan():
 def f_banka():
     """Oshpaz va banka: moy suv ustida."""
     x, y, w, h = 200, 50, 110, 170
-    b = [odam("oshpaz", 80, 222, 150),
+    b = [odam("oshpaz", 86, 250, 200),
          f'<rect x="{x - 6}" y="{y - 16}" width="{w + 12}" height="16" rx="4" fill="#94a3b8" stroke="#475569"/>',
          f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="#cfe8ff14" stroke="#9cc3e6" stroke-width="2.5"/>',
          f'<rect x="{x + 3}" y="{y + 30}" width="{w - 6}" height="60" fill="#facc1599"/>',
@@ -109,7 +109,7 @@ def f_oltin():
     b.append(f'<line x1="{x0}" y1="{y0 + 14}" x2="{x0 + a}" y2="{y0 + 14}" stroke="{AMB}" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/>' + t(x0 + a / 2, y0 + 32, "20 cm", "b", col=AMB))
     b.append(f'<line x1="{x0 - 14}" y1="{y0}" x2="{x0 - 14}" y2="{y0 - hh}" stroke="{AMB}" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/>' + t(x0 - 20, y0 - hh / 2 + 5, "10 cm", "b", "end", AMB))
     b.append(t(x0 + c / 2 - 6, y0 - hh - c / 2 - 4, "15 cm", "b", "end", AMB))
-    b.append(odam("oquvchi", 330, 222, 150))
+    b.append(odam("oquvchi", 330, 228, 150))
     b.append(t(330, 244, "7-sinf o‘quvchisi ≈ 45 kg", "sm"))
     b.append(t(480, 60, "V = 20 · 15 · 10 = ? cm³", "b", col=CYN) + t(480, 92, "m = ρ · V = ?", "b", col=AMB))
     b.append(t(480, 130, "Kichkina «g‘isht»,", "sm") + t(480, 150, "lekin uni bir o‘zingiz", "sm") + t(480, 170, "ko‘tara olmaysiz!", "sm"))
@@ -118,9 +118,11 @@ def f_oltin():
 
 def f_usta():
     """Usta kumushrang metall bo‘lagini tortadi va hajmini o‘lchaydi."""
-    b = [odam("usta", 40, 226, 140)]
-    b.append(f'<rect x="125" y="132" width="30" height="16" rx="3" fill="#cbd5e1" stroke="#64748b"/>' + scale_pan(140, 148, "270,0 g"))
-    b.append(t(140, 214, "1) massa", "b"))
+    b = ['<clipPath id="us"><rect x="4" y="40" width="84" height="186" rx="14"/></clipPath>'
+         '<image href="img/odam/usta.webp" x="4" y="40" width="84" height="186" preserveAspectRatio="xMidYMid slice" clip-path="url(#us)"/>'
+         '<rect x="4" y="40" width="84" height="186" rx="14" fill="none" stroke="#94a3b8" stroke-width="1.5"/>']
+    b.append(f'<rect x="145" y="132" width="30" height="16" rx="3" fill="#cbd5e1" stroke="#64748b"/>' + scale_pan(160, 148, "270,0 g"))
+    b.append(t(160, 214, "1) massa", "b"))
     c1, _ = cyl(240, 40, 60, 160, 20, 50, 40, 70, step=10, minor=5)
     c2, Y2 = cyl(380, 40, 60, 160, 20, 64, 40, 70, step=10, minor=5)
     b += [c1, c2, f'<rect x="396" y="168" width="28" height="16" rx="3" fill="#cbd5e1" stroke="#64748b"/>',

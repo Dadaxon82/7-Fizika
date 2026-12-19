@@ -17,7 +17,7 @@ def _dk(c, f=.68):
 
 
 def odam(name, x, yf, h, op=""):
-    """3D modeldan render qilingan hayotiy odam (img/odam/<name>.webp, tools/odam): x — oyoqlar o‘rtasi, yf — yer sathi, h — bo‘yi (px)."""
+    """Haqiqiy fotodan qirqilgan odam (img/odam/<name>.webp, tools/odam/foto.py): x — oyoqlar o‘rtasi, yf — yer sathi, h — bo‘yi (px)."""
     d = ODAM[name]; s = h / (d["foot"][1] - d["head"][1])
     return (f'<image href="img/odam/{name}.webp" x="{x - d["foot"][0] * s:.1f}" y="{yf - d["foot"][1] * s:.1f}" '
             f'width="{d["w"] * s:.1f}" height="{d["h"] * s:.1f}"{op}/>')

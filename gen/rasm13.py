@@ -1,5 +1,5 @@
 """1.3-mavzu («Vaqtni o‘lchash») nazariyasi uchun o‘zimiz chizgan hayotiy rasmlar (SVG). Kitob rasmlari ko‘chirilmagan.
-Odamlar — mashq11.odam(): 3D inson modelidan render qilingan rasmlar (tools/odam); yorliqlar <text> ichida (i18n tarjima qiladi)."""
+Odamlar — mashq11.odam(): Wikimedia Commons fotolaridan qirqilgan haqiqiy odamlar (tools/odam/foto.py); yorliqlar <text> ichida (i18n tarjima qiladi)."""
 import math
 from rasm11 import fig, t, AMB, CYN, RED, GRN, VIO
 from mashq11 import odam, odam_pt, _dk
@@ -9,6 +9,13 @@ WOOD = "#9a6634"
 
 
 # ---------------- yordamchilar ----------------
+def bib(name, x, yf, h, num):
+    """Sportchi ko‘kragidagi raqam (fotodagi raqam ustidan)."""
+    bx, by = odam_pt(name, "bib", x, yf, h); w, hh = h * .13, h * .08
+    return (f'<rect x="{bx - w / 2:.1f}" y="{by - hh / 2:.1f}" width="{w:.1f}" height="{hh:.1f}" rx="1.5" fill="#f8fafc" stroke="#94a3b8" stroke-width=".6"/>'
+            f'<text x="{bx:.1f}" y="{by + hh * .33:.1f}" text-anchor="middle" style="fill:#0f172a;font:800 {hh * .9:.1f}px Inter,Arial">{num}</text>')
+
+
 def stopwatch(cx, cy, r, txt=None, col="#e2e8f0", hand=None):
     """Qo‘l sekundomeri: tugmali halqa; txt bo‘lsa — raqamli ekran, hand (sekund) bo‘lsa — strelkali."""
     o = [f'<rect x="{cx - r * .18}" y="{cy - r * 1.32}" width="{r * .36}" height="{r * .3}" rx="1.5" fill="#94a3b8" stroke="#475569" stroke-width=".8"/>',
@@ -66,10 +73,10 @@ def f_murabbiy():
     for k in range(4):
         b.append(f'<line x1="0" y1="{178 + k * 17}" x2="560" y2="{178 + k * 17}" stroke="#f8fafc" stroke-opacity=".7" stroke-width="1.4"/>')
     b.append('<rect x="352" y="170" width="8" height="70" fill="#f8fafc"/>' + t(356, 256, "marra", "sm"))
-    b.append(odam("sportchi3", 220, 230, 150) + odam("sportchi7", 330, 214, 150))
+    b.append(odam("lyles", 220, 232, 150) + bib("lyles", 220, 232, 150, 3) + odam("simbine", 330, 216, 150) + bib("simbine", 330, 216, 150, 7))
     # murabbiy sekundomer bilan (raqam o‘qilishi uchun sekundomer kattalashtirib qo‘yilgan)
-    b.append(odam("murabbiy", 478, 234, 160))
-    wx, wy = odam_pt("murabbiy", "watch", 478, 234, 160)
+    b.append(odam("murabbiy", 478, 240, 170))
+    wx, wy = odam_pt("murabbiy", "watch", 478, 240, 170)
     b.append(stopwatch(wx + 2, wy - 6, 12, "9,58"))
     b.append(f'<path d="M{wx - 14:.0f} {wy - 14:.0f} Q{wx - 36:.0f} {wy - 26:.0f} {wx - 56:.0f} {wy - 22:.0f}" fill="none" stroke="{AMB}" stroke-width="1.5" marker-end="url(#ar)" stroke-dasharray="4 3"/>')
     # tablo
@@ -113,7 +120,7 @@ def f_analog():
     b.append(clock_face(cx, 126, 32, 10, 9, roman=True, rim="#a16207"))
     b.append(f'<path d="M{cx - 40} 64 Q{cx} 20 {cx + 40} 64z" fill="#0e7490" stroke="#155e75"/>'
              f'<path d="M{cx} 30 V6" stroke="#ca8a04" stroke-width="3"/><circle cx="{cx}" cy="8" r="4" fill="#eab308"/>')
-    b.append(odam("ayol", 352, 240, 62) + odam("erkak", 374, 240, 70))
+    b.append(odam("qiz", 350, 240, 64) + odam("bola", 378, 240, 66))
     # o‘qish izohi
     b.append(f'<path d="M286 116 Q340 100 378 92" fill="none" stroke="{AMB}" stroke-width="1.5" stroke-dasharray="4 3"/>')
     b.append(t(384, 72, "soat mili: 10 dan sal o‘tgan", "sm", "start") + t(384, 92, "minut mili: 9-minut", "sm", "start", AMB)
@@ -143,12 +150,12 @@ def f_raqamli():
 def f_darvoza():
     b = ['<rect x="0" y="196" width="560" height="48" fill="#b45309" opacity=".5"/>']
     # start to‘pponchasi va sensor
-    b.append(odam("starter", 60, 214, 140))
-    mx, my = odam_pt("starter", "muzzle", 60, 214, 140)  # to‘pponcha uchidagi chaqnash
+    b.append(odam("starter", 66, 214, 150))
+    mx, my = odam_pt("starter", "muzzle", 66, 214, 150)  # to‘pponcha uchidagi chaqnash
     b.append(f'<circle cx="{mx + 4:.0f}" cy="{my - 3:.0f}" r="5" fill="#fbbf24" opacity=".8"/><path d="M{mx + 9:.0f} {my - 9:.0f} l8 -6 M{mx + 11:.0f} {my - 3:.0f} h10 M{mx + 8:.0f} {my + 3:.0f} l8 5" stroke="#f59e0b" stroke-width="1.6"/>')
     b.append(t(60, 238, "start: o‘q uzildi", "sm", col=AMB))
     # yugurayotgan sportchi marra nuri oldida
-    b.append(odam("sportchi1", 380, 214, 140))
+    b.append(odam("lyles", 372, 216, 140) + bib("lyles", 372, 216, 140, 1))
     # darvoza ustunlari va nur
     for x in (420, 420):
         pass
@@ -281,7 +288,9 @@ def f_gyuygens():
     b.append(f'<line x1="{cx}" y1="160" x2="{cx + 14}" y2="226" stroke="#ca8a04" stroke-width="2"/><circle cx="{cx + 15}" cy="228" r="11" fill="url(#brass)" stroke="#78350f"/>')
     b.append(f'<path d="M{cx - 30} 236 q10 -8 20 0" fill="none" stroke="{AMB}" stroke-width="1.2" marker-end="url(#ar)"/>')
     # olim qiyofasi — XVII asr kiyimi (uzun soch, oq yoqa)
-    b.append(odam("gyuygens", 300, 246, 150))
+    b.append('<clipPath id="gy"><ellipse cx="300" cy="150" rx="58" ry="74"/></clipPath>'
+             '<image href="img/odam/gyuygens.webp" x="222" y="72" width="156" height="162" preserveAspectRatio="xMidYMin slice" clip-path="url(#gy)"/>'
+             '<ellipse cx="300" cy="150" rx="58" ry="74" fill="none" stroke="#a16207" stroke-width="6"/><ellipse cx="300" cy="150" rx="62" ry="78" fill="none" stroke="#78350f" stroke-width="2"/>')
     b.append(t(300, 40, "Kristian Gyuygens, 1656", "b", col=AMB))
     b.append(t(372, 88, "• mayatnik har tebranishda", "sm", "start") + t(384, 106, "tishli g‘ildirakni bir «qadam»", "sm", "start") + t(384, 124, "buradi — millar yuradi;", "sm", "start"))
     b.append(t(372, 152, "• yukni pastga tushirsak,", "sm", "start") + t(384, 170, "davr ortadi — soat sekinlashadi;", "sm", "start"))
@@ -298,7 +307,7 @@ def f_kadr():
         x = 30 + k * 102
         b.append(f'<rect x="{x}" y="48" width="96" height="74" fill="#0c4a6e"/><rect x="{x}" y="104" width="96" height="18" fill="#b45309" opacity=".7"/>')
         b.append(f'<line x1="{x + 80}" y1="48" x2="{x + 80}" y2="122" stroke="#f8fafc" stroke-width="2"/>')
-        b.append(odam(f"kadr{k % 2}", x + 16 + k * 13, 118, 62))
+        b.append(odam("simbine", x + 16 + k * 13, 120, 66))
         b.append(t(x + 48, 160, f"{k + 1}-kadr", "sm"))
     b.append(f'<path d="M78 176 h102" stroke="{AMB}" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>' + t(129, 196, "Δt = 1/60 s", "b", col=AMB))
     b.append(t(360, 186, "60 kadr/s: ketma-ket ikki kadr orasida", "sm") + t(360, 204, "sekundning oltmishdan bir ulushi o‘tadi", "sm"))
@@ -307,13 +316,12 @@ def f_kadr():
 
 # ---------------- 12-rasm: puls o‘lchash ----------------
 def f_puls():
-    b = [odam("puls", 100, 236, 176)]
-    # bilakdagi puls — yaqindan (o‘ng qo‘l barmoqlari chap bilakda)
+    b = [odam("puls_odam", 104, 236, 190)]
+    # chapda — bo‘yindagi puls, o‘ngda — bilakdagi puls (ikki barmoq tomir ustida)
     b.append('<clipPath id="pz"><rect x="214" y="22" width="156" height="200" rx="14"/></clipPath>'
-             '<image href="img/odam/puls_yaqin.webp" x="214" y="22" width="156" height="208" clip-path="url(#pz)"/>'
+             '<image href="img/odam/puls_yaqin.webp" x="214" y="22" width="156" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#pz)"/>'
              '<rect x="214" y="22" width="156" height="200" rx="14" fill="none" stroke="#94a3b8" stroke-width="1.5"/>')
-    b.append(f'<path d="M140 128 L214 100" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>')
-    b.append(f'<ellipse cx="300" cy="140" rx="26" ry="18" fill="none" stroke="{RED}" stroke-width="2" stroke-dasharray="3 2"/>' + t(292, 240, "puls: bilakdagi «urish»", "sm", col=RED))
+    b.append(f'<ellipse cx="303" cy="92" rx="24" ry="17" fill="none" stroke="{RED}" stroke-width="2" stroke-dasharray="3 2"/>' + t(292, 240, "puls: bilakdagi «urish»", "sm", col=RED))
     b.append(stopwatch(492, 66, 30, "8,4"))
     b.append(t(492, 120, "10 ta urish ≈ 8,4 s", "sm", col=AMB) + t(492, 140, "1 ta urish ≈ 0,84 s", "b", col=GRN))
     return fig("".join(b), "12-rasm. Puls bilan ham vaqt o‘lchash mumkin: 10 yoki 50 ta urish vaqtini o‘lchab, bitta urishning o‘rtacha vaqtini topamiz. Lekin puls bir tekis emas.", h=250)
