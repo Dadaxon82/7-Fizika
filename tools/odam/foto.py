@@ -19,6 +19,7 @@ FOTO = {
     "puls_yaqin": ("Pulse_evaluation.JPG", None, False, [], {}),
     "gyuygens": ("Christiaan-huygens4.jpg", None, False, [], {}),
     "usta": ("Cairo_Craftsman.jpg", (.25, 0, .85, 1), False, [], {}),
+    "kurant": ("Tashkent_chimes.jpg", None, False, [], {}),
 }
 
 NAMES = []

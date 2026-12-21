@@ -59,15 +59,6 @@ def clock_face(cx, cy, r, hh, mm, ss=None, roman=True, face="#f8fafc", rim="#b45
     return "".join(o)
 
 
-def tree(x, yb, h, col="#166534"):
-    """Chinor kabi keng shoxli daraxt."""
-    return (f'<path d="M{x - h * .04} {yb} L{x - h * .025} {yb - h * .45} L{x + h * .025} {yb - h * .45} L{x + h * .04} {yb}z" fill="#6b4423"/>'
-            f'<ellipse cx="{x}" cy="{yb - h * .62}" rx="{h * .34}" ry="{h * .28}" fill="{col}"/>'
-            f'<ellipse cx="{x - h * .16}" cy="{yb - h * .72}" rx="{h * .2}" ry="{h * .18}" fill="{_dk(col, 1.25) if False else col}" opacity=".9"/>'
-            f'<ellipse cx="{x + h * .12}" cy="{yb - h * .8}" rx="{h * .18}" ry="{h * .16}" fill="#15803d"/>'
-            f'<ellipse cx="{x + h * .05}" cy="{yb - h * .58}" rx="{h * .14}" ry="{h * .1}" fill="#14532d" opacity=".6"/>')
-
-
 def yolka(y, h):
     """Stadion yugurish yo‘lkasi: qizil tartan, oq yo‘lak chiziqlari."""
     b = f'<rect x="0" y="{y}" width="560" height="{h}" fill="#b5523b"/><rect x="0" y="{y}" width="560" height="{h}" fill="#c2603f" opacity=".6"/>'
@@ -117,27 +108,22 @@ def f_asbob():
 
 # ---------------- 3-rasm: Toshkent kurantlari (analog soat) ----------------
 def f_analog():
-    b = ['<rect x="0" y="232" width="560" height="28" fill="#4d7c0f" opacity=".55"/>',
-         '<path d="M0 238 H560" stroke="#a3a3a3" stroke-width="3"/>']
-    b += [tree(40, 236, 150), tree(118, 240, 120, "#15803d"), tree(470, 238, 100), tree(535, 240, 100, "#15803d")]
-    cx = 250
-    # minora: asos, ravoqli ustunlar, soatli qism, gumbaz va shpil
-    b.append(f'<rect x="{cx - 56}" y="196" width="112" height="40" fill="#e7e0d0" stroke="#a8a29e"/>')
-    for k in range(3):
-        x0 = cx - 44 + k * 32
-        b.append(f'<path d="M{x0} 236 V212 Q{x0 + 12} 198 {x0 + 24} 212 V236z" fill="#57534e"/>')
-    b.append(f'<rect x="{cx - 44}" y="70" width="88" height="128" fill="#f5f0e6" stroke="#a8a29e"/>')
-    b.append(f'<rect x="{cx - 50}" y="64" width="100" height="10" fill="#e7e0d0" stroke="#a8a29e"/><rect x="{cx - 50}" y="190" width="100" height="8" fill="#e7e0d0" stroke="#a8a29e"/>')
-    for k in (-1, 1):
-        b.append(f'<rect x="{cx + k * 40 - 3}" y="74" width="6" height="116" fill="#e2dccd"/>')
-    b.append(clock_face(cx, 126, 32, 10, 9, roman=True, rim="#a16207"))
-    b.append(f'<path d="M{cx - 40} 64 Q{cx} 20 {cx + 40} 64z" fill="#0e7490" stroke="#155e75"/>'
-             f'<path d="M{cx} 30 V6" stroke="#ca8a04" stroke-width="3"/><circle cx="{cx}" cy="8" r="4" fill="#eab308"/>')
-    b.append(odam("qiz", 350, 240, 64) + odam("bola", 378, 240, 66))
-    # o‘qish izohi
-    b.append(f'<path d="M286 116 Q340 100 378 92" fill="none" stroke="{AMB}" stroke-width="1.5" stroke-dasharray="4 3"/>')
-    b.append(t(384, 72, "soat mili: 10 dan sal o‘tgan", "sm", "start") + t(384, 92, "minut mili: 9-minut", "sm", "start", AMB)
-             + t(384, 112, "→ 10:09", "b", "start", GRN) + t(384, 132, "aniqlik — 1 minut", "sm", "start", CYN))
+    # haqiqiy foto: Toshkent kurantlari (Wikimedia Commons, tools/odam/foto.py → img/odam/kurant.webp)
+    pw = 240; ph = pw * 4 / 3; px, py = 8, 6
+    b = [f'<clipPath id="kq"><rect x="{px}" y="{py}" width="{pw}" height="250" rx="14"/></clipPath>'
+         f'<image href="img/odam/kurant.webp" x="{px}" y="{py}" width="{pw}" height="{ph:.0f}" clip-path="url(#kq)"/>'
+         f'<rect x="{px}" y="{py}" width="{pw}" height="250" rx="14" fill="none" stroke="#94a3b8" stroke-width="1.5"/>']
+    sx, sy, sr = px + .42 * pw, py + .326 * ph, 6.3  # fotodagi old soat yuzi
+    ah, am = (10 + 9 / 60) / 12 * 2 * math.pi, 9 / 60 * 2 * math.pi  # fotodagi soat ham 10:09 ni ko‘rsatsin
+    b.append(f'<circle cx="{sx:.1f}" cy="{sy:.1f}" r="{sr}" fill="#1e293b" stroke="#e7e0d0" stroke-width="1"/>'
+             f'<path d="M{sx:.1f} {sy:.1f} l{sr * .5 * math.sin(ah):.2f} {-sr * .5 * math.cos(ah):.2f} M{sx:.1f} {sy:.1f} l{sr * .8 * math.sin(am):.2f} {-sr * .8 * math.cos(am):.2f}" stroke="#f8fafc" stroke-width=".9" stroke-linecap="round"/>')
+    # kattalashtirilgan soat yuzi
+    cx, cy, r = 322, 112, 46
+    b.append(f'<path d="M{sx:.0f} {sy - sr:.0f} L{cx - 8} {cy - r} M{sx:.0f} {sy + sr:.0f} L{cx - 8} {cy + r}" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>')
+    b.append(clock_face(cx, cy, r, 10, 9, roman=True, rim="#a16207"))
+    b.append(f'<path d="M{cx + r + 6} {cy - 8} Q{cx + r + 30} {cy - 30} 388 92" fill="none" stroke="{AMB}" stroke-width="1.5" stroke-dasharray="4 3"/>')
+    b.append(t(394, 72, "soat mili: 10 dan sal o‘tgan", "sm", "start") + t(394, 92, "minut mili: 9-minut", "sm", "start", AMB)
+             + t(394, 112, "→ 10:09", "b", "start", GRN) + t(394, 132, "aniqlik — 1 minut", "sm", "start", CYN))
     return fig("".join(b), "3-rasm. Toshkentdagi Amir Temur xiyoboni yonidagi kurantlar — analog soat. Millar siferblat bo‘ylab aylanadi; vaqtni minut aniqligida o‘qiymiz.", h=262)
 
 
