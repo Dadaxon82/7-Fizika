@@ -49,6 +49,13 @@
       dot.setAttribute('cy', 125 - (seconds - 40) * 1.1);
     }
   }
+  function numberSections() {
+    document.querySelectorAll('section.doc-sec > h2 .num').forEach((number, index) => {
+      number.textContent = index + 1;
+    });
+    updateWind();
+  }
+  window.addEventListener('f7:lang', numberSections);
   slider.addEventListener('input', updateWind);
   updateWind();
 })();
