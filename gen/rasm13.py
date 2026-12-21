@@ -68,11 +68,18 @@ def tree(x, yb, h, col="#166534"):
             f'<ellipse cx="{x + h * .05}" cy="{yb - h * .58}" rx="{h * .14}" ry="{h * .1}" fill="#14532d" opacity=".6"/>')
 
 
+def yolka(y, h):
+    """Stadion yugurish yo‘lkasi: qizil tartan, oq yo‘lak chiziqlari."""
+    b = f'<rect x="0" y="{y}" width="560" height="{h}" fill="#b5523b"/><rect x="0" y="{y}" width="560" height="{h}" fill="#c2603f" opacity=".6"/>'
+    for k in range(4):
+        yy = y + 2 + k * (h - 4) / 3
+        b += f'<line x1="0" y1="{yy:.1f}" x2="560" y2="{yy:.1f}" stroke="#fff" stroke-opacity=".9" stroke-width="1.6"/>'
+    return b
+
+
 # ---------------- 1-rasm: murabbiy va sprinter ----------------
 def f_murabbiy():
-    b = ['<rect x="0" y="170" width="560" height="70" fill="#b45309" opacity=".55"/>']
-    for k in range(4):
-        b.append(f'<line x1="0" y1="{178 + k * 17}" x2="560" y2="{178 + k * 17}" stroke="#f8fafc" stroke-opacity=".7" stroke-width="1.4"/>')
+    b = [yolka(170, 70)]
     b.append('<rect x="352" y="170" width="8" height="70" fill="#f8fafc"/>' + t(356, 256, "marra", "sm"))
     b.append(odam("lyles", 220, 232, 150) + bib("lyles", 220, 232, 150, 3) + odam("simbine", 330, 216, 150) + bib("simbine", 330, 216, 150, 7))
     # murabbiy (yarim bo‘yli foto) — alohida ramkada; sekundomer raqami o‘qilishi uchun kattalashtirilgan
@@ -88,7 +95,8 @@ def f_murabbiy():
     b.append('<rect x="22" y="22" width="170" height="64" rx="8" fill="#0b1220" stroke="#334155" stroke-width="2"/>'
              '<text x="107" y="68" text-anchor="middle" style="fill:#fbbf24;font:700 34px \'JetBrains Mono\',monospace">9,58</text>')
     b.append(t(107, 104, "elektron tablo: 0,01 s gacha", "sm", col=AMB))
-    b.append(t(470, 30, "murabbiy: qo‘l sekundomeri", "sm", col=CYN))
+    b.append(t(470, 30, "murabbiy: qo‘l sekundomeri", "sm", col=CYN)
+             + f'<path d="M430 38 Q432 56 {px + 30:.0f} 64" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#ar)"/>')
     return fig("".join(b), "1-rasm. Murabbiy sprinterning vaqtini sekundomer bilan o‘lchaydi. Qisqa masofaga yugurishda sekundning yuzdan bir ulushi ham g‘olibni aniqlaydi.", h=262)
 
 
@@ -153,7 +161,7 @@ def f_raqamli():
 
 # ---------------- 5-rasm: yorug‘lik darvozasi ----------------
 def f_darvoza():
-    b = ['<rect x="0" y="196" width="560" height="48" fill="#b45309" opacity=".5"/>']
+    b = [yolka(196, 54)]
     # start to‘pponchasi va sensor
     b.append(odam("starter", 70, 250, 150))
     mx, my = odam_pt("starter", "muzzle", 70, 250, 150)  # to‘pponcha uchidagi chaqnash
