@@ -3,6 +3,7 @@ Odamlar — mashq11.odam(): Wikimedia Commons fotolaridan qirqilgan haqiqiy odam
 import math
 from rasm11 import fig, t, AMB, CYN, RED, GRN, VIO
 from mashq11 import odam, odam_pt, _dk
+from odam_data import ODAM
 
 GOLD = "#eab308"
 WOOD = "#9a6634"
@@ -74,9 +75,13 @@ def f_murabbiy():
         b.append(f'<line x1="0" y1="{178 + k * 17}" x2="560" y2="{178 + k * 17}" stroke="#f8fafc" stroke-opacity=".7" stroke-width="1.4"/>')
     b.append('<rect x="352" y="170" width="8" height="70" fill="#f8fafc"/>' + t(356, 256, "marra", "sm"))
     b.append(odam("lyles", 220, 232, 150) + bib("lyles", 220, 232, 150, 3) + odam("simbine", 330, 216, 150) + bib("simbine", 330, 216, 150, 7))
-    # murabbiy sekundomer bilan (raqam o‘qilishi uchun sekundomer kattalashtirib qo‘yilgan)
-    b.append(odam("murabbiy", 478, 240, 170))
-    wx, wy = odam_pt("murabbiy", "watch", 478, 240, 170)
+    # murabbiy (yarim bo‘yli foto) — alohida ramkada; sekundomer raqami o‘qilishi uchun kattalashtirilgan
+    d = ODAM["murabbiy"]; ph = 190; pw = ph * d["w"] / d["h"]; px, py = 554 - pw, 44
+    b.append(f'<clipPath id="mb"><rect x="{px:.1f}" y="{py}" width="{pw:.1f}" height="{ph}" rx="14"/></clipPath>'
+             f'<rect x="{px:.1f}" y="{py}" width="{pw:.1f}" height="{ph}" rx="14" fill="#f1f5f9"/>'
+             f'<image href="img/odam/murabbiy.webp" x="{px:.1f}" y="{py}" width="{pw:.1f}" height="{ph}" clip-path="url(#mb)"/>'
+             f'<rect x="{px:.1f}" y="{py}" width="{pw:.1f}" height="{ph}" rx="14" fill="none" stroke="#94a3b8" stroke-width="1.5"/>')
+    wx, wy = px + d["watch"][0] * ph / d["h"], py + d["watch"][1] * ph / d["h"]
     b.append(stopwatch(wx + 2, wy - 6, 12, "9,58"))
     b.append(f'<path d="M{wx - 14:.0f} {wy - 14:.0f} Q{wx - 36:.0f} {wy - 26:.0f} {wx - 56:.0f} {wy - 22:.0f}" fill="none" stroke="{AMB}" stroke-width="1.5" marker-end="url(#ar)" stroke-dasharray="4 3"/>')
     # tablo
@@ -106,7 +111,7 @@ def f_asbob():
 def f_analog():
     b = ['<rect x="0" y="232" width="560" height="28" fill="#4d7c0f" opacity=".55"/>',
          '<path d="M0 238 H560" stroke="#a3a3a3" stroke-width="3"/>']
-    b += [tree(40, 236, 150), tree(118, 240, 120, "#15803d"), tree(470, 238, 140), tree(535, 240, 110, "#15803d")]
+    b += [tree(40, 236, 150), tree(118, 240, 120, "#15803d"), tree(470, 238, 100), tree(535, 240, 100, "#15803d")]
     cx = 250
     # minora: asos, ravoqli ustunlar, soatli qism, gumbaz va shpil
     b.append(f'<rect x="{cx - 56}" y="196" width="112" height="40" fill="#e7e0d0" stroke="#a8a29e"/>')
@@ -150,10 +155,10 @@ def f_raqamli():
 def f_darvoza():
     b = ['<rect x="0" y="196" width="560" height="48" fill="#b45309" opacity=".5"/>']
     # start to‘pponchasi va sensor
-    b.append(odam("starter", 66, 214, 150))
-    mx, my = odam_pt("starter", "muzzle", 66, 214, 150)  # to‘pponcha uchidagi chaqnash
+    b.append(odam("starter", 70, 250, 150))
+    mx, my = odam_pt("starter", "muzzle", 70, 250, 150)  # to‘pponcha uchidagi chaqnash
     b.append(f'<circle cx="{mx + 4:.0f}" cy="{my - 3:.0f}" r="5" fill="#fbbf24" opacity=".8"/><path d="M{mx + 9:.0f} {my - 9:.0f} l8 -6 M{mx + 11:.0f} {my - 3:.0f} h10 M{mx + 8:.0f} {my + 3:.0f} l8 5" stroke="#f59e0b" stroke-width="1.6"/>')
-    b.append(t(60, 238, "start: o‘q uzildi", "sm", col=AMB))
+    b.append(t(250, 236, "start: o‘q uzildi", "sm", col="#fff7ed"))
     # yugurayotgan sportchi marra nuri oldida
     b.append(odam("lyles", 372, 216, 140) + bib("lyles", 372, 216, 140, 1))
     # darvoza ustunlari va nur
@@ -167,7 +172,7 @@ def f_darvoza():
     b.append('<rect x="190" y="26" width="160" height="56" rx="8" fill="#0b1220" stroke="#334155" stroke-width="2"/>'
              '<text x="270" y="66" text-anchor="middle" style="fill:#4ade80;font:700 28px \'JetBrains Mono\',monospace">10,21</text>')
     b.append(t(270, 18, "elektron taymer", "sm", col=CYN))
-    b.append(f'<path d="M190 54 Q130 54 104 64" fill="none" stroke="{AMB}" stroke-width="1.4" stroke-dasharray="5 3" marker-end="url(#ar)"/>'
+    b.append(f'<path d="M190 54 Q{mx + 60:.0f} 54 {mx + 26:.0f} {my - 2:.0f}" fill="none" stroke="{AMB}" stroke-width="1.4" stroke-dasharray="5 3" marker-end="url(#ar)"/>'
              f'<path d="M350 54 Q420 54 420 84" fill="none" stroke="{CYN}" stroke-width="1.4" stroke-dasharray="5 3" marker-end="url(#ar)"/>')
     b.append(t(140, 44, "yoqadi", "sm", col=AMB) + t(400, 44, "to‘xtatadi", "sm", col=CYN))
     return fig("".join(b), "5-rasm. Yorug‘lik darvozasi: start to‘pponchasi o‘q uzganda taymer ishga tushadi; sportchi ko‘kragi nurni to‘sganda u to‘xtaydi. Inson reaksiyasi aralashmaydi.", h=250)
