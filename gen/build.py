@@ -487,6 +487,7 @@ FOTO_MUALLIF = [
     ("A_Kid_standing_in_front_of_the_Wheel.JPG", "Rakesh.5suthar", "CC BY-SA 3.0"),
     ("Adolescent_Girl_in_Park_-_Paraty_-_Brazil_(5977190599).jpg", "Adam Jones", "CC BY-SA 2.0"),
     ("Cairo_Craftsman.jpg", "FischerFotos", "CC BY-SA 4.0"),
+    ("Tashkent_chimes.jpg", "Panpanchik", "CC BY-SA 4.0"),
     ("Measuring_pulse.jpg", "AQSh harbiy xizmatchisi", "jamoat mulki"),
     ("Pulse_evaluation.JPG", "Pia von Lützau", "GFDL 1.2"),
     ("Christiaan-huygens4.jpg", "Bernard Vaillant (1686, pastel)", "jamoat mulki"),
