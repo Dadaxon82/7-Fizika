@@ -5,14 +5,15 @@ Dizayn: «Umumiy fizika» elektron darsligi (github.com/Dadaxon82/Umumiy-fizika)
 import os, sys, re, json, random, csv, io, importlib, zlib
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
-from alifbo import html_to_new
 from mashq import M as MASHQ
 import i18n
+import matn
 import mashq11
 import mashq12
+import boyit
 
 PAGES = []  # i18n.Page — tarjima birliklari va ovoz bloklari
-FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html", "mavzu-1-2.html", "model-1-2.html", "mashq-1-2.html", "mavzu-1-3.html", "model-1-3.html"}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
+FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html", "mavzu-1-2.html", "model-1-2.html", "mashq-1-2.html", "mavzu-1-3.html", "model-1-3.html", "mashq-1-3.html"} | {f"{k}-{n.replace('.', '-')}.html" for n in matn.TAYYOR for k in ("mavzu", "mashq", "model")}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 BOBLAR = []
@@ -23,22 +24,8 @@ for i in range(1, 9):
         pass
 
 # ---------------- Yordamchi funksiyalar ----------------
-def fix_math(html):
-    f = lambda m: m.group(0).replace("<", "\\lt ")
-    html = re.sub(r"\\\(.*?\\\)", f, html, flags=re.S)
-    return re.sub(r"\$\$.*?\$\$", f, html, flags=re.S)
-
-
-SCRIPT_RE = re.compile(r"(<script\b.*?</script>|<style\b.*?</style>)", re.S)
-
-
-def esc_bare_lt(html):
-    parts = SCRIPT_RE.split(html)
-    return "".join(p if i % 2 else re.sub(r"<(?=[\s\d=])", "&lt;", p) for i, p in enumerate(parts))
-
-
 def write(name, html):
-    html = html_to_new(esc_bare_lt(fix_math(html)))
+    html = matn.tayyor(html)
     pg = i18n.Page(name, html).mark(); PAGES.append(pg)
     html = pg.html()
     path = os.path.join(OUT, name)
@@ -90,10 +77,29 @@ for B in BOBLAR:
     for L in B.LABS:
         L["bob"] = b; L["tid"] = tmap[L["topic"]]["id"]; L["file"] = f"lab-{L['id'][-2:]}.html"
         LABS.append(L)
+for p in PROBLEMS:  # hisobda «≈» bo‘lmasa javob aniq (faqat aniq son), bo‘lsa taqribiy (±tol)
+    for s in p["subs"]:
+        if s["ans"] and s["aniq"] is None and s["sol"]:
+            s["aniq"] = "≈" not in s["sol"]["q"] and s["tol"] == 0.02 and "grafikdan" not in s["sol"]["f"]
+            s["tol"] = 0 if s["aniq"] else s["tol"]
 TBYN = {t["n"]: t for t in TOPICS}
 XTRA = {}
 for B in BOBLAR:
     XTRA.update(getattr(B, "X", {}))
+MX = {}
+for n in ["1.3"] + matn.TAYYOR:  # gen/tNN.py: TH (nazariya), X (boyitma), MX (mashq); t13 — faqat MX
+    try:
+        mod = importlib.import_module("t" + n.replace(".", ""))
+    except ModuleNotFoundError:
+        continue
+    MX[n] = mod.MX
+    if not hasattr(mod, "X"):
+        continue
+    if hasattr(mod, "TH"):
+        TBYN[n]["th"] = mod.TH
+    else:  # QOSH: {bo‘lim raqami: qo‘shimcha html}, TH2: yangi bo‘limlar
+        TBYN[n]["th"] = [(h, b + mod.QOSH.get(i, "")) for i, (h, b) in enumerate(TBYN[n]["th"])] + getattr(mod, "TH2", [])
+    XTRA[n] = boyit.x_toldir(TBYN[n], mod.X)
 for t in TOPICS:
     t["x"] = XTRA.get(t["n"])
     t["mashq"] = MASHQ.get(t["n"])
@@ -239,21 +245,24 @@ LEVEL = {"bilish": "bilish", "qo‘llash": "qo‘llash", "tahlil": "tahlil"}
 def quiz10(t):
     """10 savolli test: har noto‘g‘ri variantga izoh; to‘g‘ri javoblar A–D bo‘yicha teng (X["pos"])."""
     x = t["x"]; out = []; qid = t["id"].lower() + "-q"
+    yakka = isinstance(x["test"][0][2], str)  # izoh faqat to‘g‘ri javobga
     assert len(x["test"]) == 10 and len(x["pos"]) == 10
     cnt = {c: x["pos"].count(c) for c in "ABCD"}; assert max(cnt.values()) - min(cnt.values()) <= 1, cnt
     for i, ((qs, opts, why, lvl), pc) in enumerate(zip(x["test"], x["pos"])):
         a = "ABCD".index(pc); order = list(range(1, len(opts))); order.insert(a, 0)
         o = "".join(f'<label><input type="radio" name="{qid}-{i}" value="{j}"> <span>{"ABCD"[j]}) {opts[k]}</span></label>' for j, k in enumerate(order))
-        ow = "".join(f'<p class="ow" data-o="{j}" hidden>{"ABCD"[j]}) {why[k]}</p>' for j, k in enumerate(order) if k)
+        why = [why] if yakka else why
+        ow = "" if yakka else "".join(f'<p class="ow" data-o="{j}" hidden>{"ABCD"[j]}) {why[k]}</p>' for j, k in enumerate(order) if k)
         out.append(f'<div class="q" data-a="{a}"><p>{i + 1}. {qs} <span class="lvl">{LEVEL[lvl]}</span></p>{o}'
                    f'<div class="fb"><p>To‘g‘ri javob: <b>{"ABCD"[a]}</b>. {why[0]}</p>{ow}</div></div>')
-    return (f'<p class="muted">10 savol: bilish (1–3), qo‘llash (4–7), tahlil (8–10). Tekshirgandan keyin to‘g‘ri javob va tanlagan variantingiz izohi chiqadi.</p>'
+    return (f'<p class="muted">10 savol: bilish (1–3), qo‘llash (4–7), tahlil (8–10). {"Tekshirgandan keyin to‘g‘ri javob va izohi chiqadi." if yakka else "Tekshirgandan keyin to‘g‘ri javob va tanlagan variantingiz izohi chiqadi."}</p>'
             f'<div class="quiz" data-tid="{t["id"]}">{"".join(out)}<div class="actions"><button class="primary" type="button" data-check>Tekshirish</button><button class="secondary" type="button" data-reset-quiz>Qayta boshlash</button></div><div class="quiz-result" aria-live="polite"></div></div>')
 
 
 def noan_sec(t):
     n = t["x"]["noan"]; q, v, u, sol = n["task"]
-    sub = (f'<div class="sub" data-ans=\'{jattr([(v, u)])}\' data-tol="0.02"><p><b>Amaliy topshiriq.</b> {q}</p><div class="ans-row"><input type="text" inputmode="decimal" autocomplete="off" aria-label="Javob" placeholder="son va birlik: … {u}"><button class="primary" type="button" data-check-ans>Tekshirish</button>{tol_note(dict(aniq=False, tol=0.02))}</div>'
+    aniq = "≈" not in sol; tol = 0 if aniq else 0.02
+    sub = (f'<div class="sub" data-ans=\'{jattr([(v, u)])}\' data-tol="{tol}"><p><b>Amaliy topshiriq.</b> {q}</p><div class="ans-row"><input type="text" inputmode="decimal" autocomplete="off" aria-label="Javob" placeholder="son va birlik: … {u}"><button class="primary" type="button" data-check-ans>Tekshirish</button>{tol_note(dict(aniq=aniq, tol=tol))}</div>'
            f'<div class="fbk" hidden aria-live="polite"></div><details class="sol"><summary>Yechim</summary><p>{sol}</p></details></div>')
     return "".join(f"<p>{x}</p>" for x in n["p"][:1]) + f'<div class="formula">{n["f"]}</div>' + "".join(f"<p>{x}</p>" for x in n["p"][1:]) + sub
 
@@ -305,7 +314,7 @@ def topic_page(t, prev, nxt):
                   + (f'<h3>Asosiy formulalar</h3>' + "".join(f'<div class="formula">{f}</div>' for f in t["formula"]) if t["formula"] else "")
                   + f'<p class="muted" style="font-size:.85rem">Manba: darslik {t["bet"]}-bet; mashq kitobi — {t["wb"]}. Tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>'
                   + (f'<p><a class="secondary btn" href="{t["mfile"]}">{t["n"]}-mashq: tayanch tushunchalar, formulalar, eslatma →</a></p>' if t["mfile"] else "")))
-    S_.append(sec("nazariya", "2", "Nazariya" if len(t["th"]) > 6 else "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"])))
+    S_.append(sec("nazariya", "2", "Nazariya" if len(t["th"]) > 6 or t["n"] in MX else "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"])))
     M3 = MODELS.get(t["n"])
     if M3:
         S_.append(sec("model3d", "", f"Interaktiv model: {M3[1]} (3D)",
@@ -328,9 +337,9 @@ def topic_page(t, prev, nxt):
                   '<p class="muted">Darslik va mashq kitobidagi topshiriqlar (sharti, sonlari va birliklari kitobdagidek). «O‘zim yechaman» — avval o‘zingiz; «Yechish usulini o‘rganaman» — 8 bosqichli yechim ketma-ket ochiladi.</p>'
                   + "".join(problem_card(p) for p in probs) + f'<p><a class="secondary btn" href="masalalar.html?mavzu={t["n"]}">Barcha topshiriqlar bo‘limida ochish →</a></p>'
                   # boyitilgan sahifada laboratoriya alohida bo‘lim emas (mundarija 12 band): topshiriqlar oxirida
-                  + ('<h3>3D laboratoriya</h3>' + "".join(card_link(L["file"], L["id"], L["title"], L["maqsad"]) for L in labs) if X_ and labs else "")))
+                  + ('<h3>3D laboratoriya</h3>' + "".join(card_link(L["file"], L["id"], L["title"], L["maqsad"]) for L in labs) if X_ and labs and t["bob"] == 1 else "")))
     n = 6
-    if labs and not X_:
+    if labs and (not X_ or t["bob"] > 1):
         S_.append(sec("lab", str(n), "3D laboratoriya", "".join(card_link(L["file"], L["id"], L["title"], L["maqsad"]) for L in labs))); n += 1
     if X_:
         S_.append(sec("adabiyot", "", "Adabiyotlar", ul(X_["adab"]).replace("<ul", "<ul class=\"novoice\"", 1)))
@@ -355,8 +364,8 @@ def mashq_page(t, nxt):
     xato = [r["xato"] for r in t["reja"] if not r["xato"][1]]
     hero_ = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], t["n"]), (None, f"{t['n']}-mashq")],
                  f"{t['bob']}-BOB · {B['title']}", f"{t['n']}-mashq", f"«{t['title']}» mavzusi bo‘yicha mashq: tayanch tushunchalar, asosiy formulalar va eslatmalar.",
-                 [("c", f"{t['id']}-MASHQ"), ("a", f"Mashq kitobi: {t['wb']}"), ("g", f"{len(probs)} ta topshiriq")], read=t["n"] in MASHQ_X)
-    if t["n"] in MASHQ_X:
+                 [("c", f"{t['id']}-MASHQ"), ("a", f"Mashq kitobi: {t['wb']}"), ("g", f"{len(probs)} ta topshiriq")], read=t["n"] in MASHQ_X or t["n"] in MX)
+    if t["n"] in MASHQ_X or t["n"] in MX:
         return mashq11_page(t, nxt, m, probs, xato, hero_)
     S_ = [sec("maqsad", "1", "Ushbu mashqda", ul(m["maq"])),
           sec("tushuncha", "2", "Tayanch tushunchalar", ul([f"<b>{a}</b> — {b}" for a, b in t["terms"]])),
@@ -380,9 +389,12 @@ def mashq11_page(t, nxt, m, probs, xato, hero_):
     mod = (f"Interaktiv model: {M3[1]} (3D)",
            f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="fullscreen"></iframe></div>'
            f'<div class="m3d-bar"><button class="voice-btn" type="button" data-m3d-tour>{SPEAKER}<span>Ovozli namoyish</span></button><a class="secondary btn" href="{M3[0]}" target="_blank" rel="noopener">To‘liq oynada ochish ↗</a></div>') if M3 else None
-    mod_, desc = MASHQ_X[t["n"]]
-    S = mod_.sections(t, probs, mod, problem_card)
-    S.append(("eslatma", "Eslatma", ul(m["es"]) + (f'<h3>Ko‘p uchraydigan xatolar</h3>' + ul([f"<s>{a}</s> — {b}" for a, _, b in xato]) if xato else "")))
+    if t["n"] in MX:
+        S = boyit.mashq_bolimlar(t, MX[t["n"]], probs, mod, problem_card, m, xato); desc = "tayanch tushunchalar, asosiy formulalar, eslatma"
+    else:
+        mod_, desc = MASHQ_X[t["n"]]
+        S = mod_.sections(t, probs, mod, problem_card)
+        S.append(("eslatma", "Eslatma", ul(m["es"]) + (f'<h3>Ko‘p uchraydigan xatolar</h3>' + ul([f"<s>{a}</s> — {b}" for a, _, b in xato]) if xato else "")))
     S_ = [sec(i, str(k), h, b) for k, (i, h, b) in enumerate(S, 1)]
     toc = [(i, h) for i, h, _ in S]
     pg = pager((t["file"], f"{t['n']}. {t['title']}"), (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else ("qoshimcha.html", "Qo‘shimcha ma’lumotlar"))
@@ -500,7 +512,7 @@ def minnatdorlik_page():
                   "«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton (o‘zbekcha nashr, 2023); tarjimonlar, fan mutaxassislari, taqrizchilar va nashr jamoasi.",
                   "Cambridge Assessment International Education — o‘quv dasturi va darslik majmuasi uchun."])
             + "<p>Saytda ochiq kodli vositalardan foydalanilgan:</p>"
-            + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar;', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', 'MakeHuman jamoasi va NAVER «Anny» asosidagi skeletli inson modeli (CC0, gamecraft misollaridan) — 3D sahnalardagi odamlar;', "ochiq litsenziyali shriftlar."])
+            + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar va Yer xaritasi teksturasi (NASA suratlari asosida);', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', 'MakeHuman jamoasi va NAVER «Anny» asosidagi skeletli inson modeli (CC0, gamecraft misollaridan) — 3D sahnalardagi odamlar;', "ochiq litsenziyali shriftlar."])
             + "<p>Rasmlardagi odamlar — Wikimedia Commons’dagi erkin litsenziyali fotolar (foni olib tashlangan, kesilgan; o‘zgartirilgan nusxalar ham shu litsenziyada):</p>"
             + ul([f'<a href="https://commons.wikimedia.org/wiki/File:{f}" target="_blank" rel="noopener">{f.replace("_", " ")}</a> — {a}, {l};' for f, a, l in FOTO_MUALLIF])
             + "<p>Kitoblardagi rasmlar saytda ishlatilmagan; barcha tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>")
@@ -517,6 +529,11 @@ MODELS = {"1.1": ("model-1-1.html", "uzunlik va hajmni o‘lchash", "Sakkiz sahn
 GLTF = '<script src="vendor/three/GLTFLoader.js"></script><script src="vendor/three/SkeletonUtils.js"></script>'
 
 
+# 2.1 dan boshlab modellar: matnlar L() bilan modellar.py da, dvigatel — js/m3d.js
+from modellar import M as _M
+MODELS.update({n: (f"model-{n.replace('.', '-')}.html", a, b, f"model-{n.replace('.', '-')}.js") for n, (a, b) in _M.items()})
+
+
 def model_page(file, title, js):
     return f"""<!doctype html>
 <html lang="uz-Latn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -526,7 +543,7 @@ def model_page(file, title, js):
 <body><div id="stage"><div id="labels"></div><div id="lupa" hidden><span>Lupa</span></div><div id="hud" aria-live="polite"></div></div>
 <div class="top"><button class="ibtn" id="full" type="button" aria-label="To‘liq ekran" title="To‘liq ekran (F)">⛶</button><nav id="scenes" aria-label="Sahnalar"></nav></div>
 <aside id="side" aria-label="Boshqaruv paneli"></aside><div id="cap" role="status"></div><div id="loader">3D MODEL TAYYORLANMOQDA…</div>
-<script src="vendor/three/three.min.js"></script>{GLTF if js == "model-vaqt.js" else ""}<script src="js/f7.js?v={V}"></script><script src="js/{js}?v={V}"></script></body></html>
+<script src="vendor/three/three.min.js"></script>{GLTF if js == "model-vaqt.js" or js.startswith("model-") and js[6].isdigit() else ""}<script src="js/f7.js?v={V}"></script>{f'<script src="js/m3d.js?v={V}"></script>' if js[6].isdigit() else ""}<script src="js/{js}?v={V}"></script></body></html>
 """
 
 
@@ -699,7 +716,10 @@ def main():
     write("404.html", notfound())
     write_raw("QAMROV.csv", "﻿" + qamrov_csv())
     write_raw("MASALALAR.csv", "﻿" + masalalar_csv())
-    rep, todo = i18n.emit(OUT, PAGES, i18n.TM(OUT), FULL)
+    matn.TMX = i18n.TM(OUT)
+    matn.jadval(f"{OUT}/i18n/src/boblar.tsv")
+    rep, todo = i18n.emit(OUT, PAGES, matn.TMX, FULL, matn.tarjima)
+    write_raw("i18n/src/_yoq.json", json.dumps(matn.YOQ, ensure_ascii=False, indent=1) + "\n")  # tarjimasiz bo‘laklar
     print(f"  i18n ui: {i18n.emit_ui(OUT)} ta skript matni")
     for f in sorted(FULL):
         r = rep.get(f)

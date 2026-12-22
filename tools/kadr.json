@@ -1,0 +1,11 @@
+{
+ "2-2-avtobus": ["avtobus", {}, 38, [0, 1.6, 0, 24, 0.5, 1.36]],
+ "2-2-qiyalik": ["qiyalik", {}, 1.2, [0, 1, 0, 24, 0.6, 1.36]],
+ "2-2-moslash": ["moslash", {"m": "A"}, 2.6],
+ "2-3-avtomobil": ["avtomobil", {}, 1.2, [0, 0.9, 0, 11, -0.7, 1.4]],
+ "2-3-poyezd": ["poyezd", {}, 50],
+ "2-3-toxtash": ["toxtash", {}, 3.9],
+ "2-4-samolyot": ["samolyot", {}, 43, [0, 6, 0, 62, -0.7, 1.4]],
+ "2-4-grafik": ["grafik", {}, 44],
+ "2-4-tasma": ["tasma", {}, 1.3]
+}

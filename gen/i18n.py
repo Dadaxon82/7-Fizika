@@ -210,7 +210,7 @@ class TM:
         return e.get(lang)
 
 
-def emit(root, pages, tm, full_pages=()):
+def emit(root, pages, tm, full_pages=(), avto=None):
     """i18n/<sahifa>.{uz,ru,en}.json, voice/<sahifa>.json va qamrov hisobotini yozadi."""
     os.makedirs(os.path.join(root, "i18n"), exist_ok=True)
     os.makedirs(os.path.join(root, "voice"), exist_ok=True)
@@ -224,6 +224,8 @@ def emit(root, pages, tm, full_pages=()):
                 if lang == "uz":
                     out[k] = uz; continue
                 v = tm.get(k, uz, lang)
+                if v is None and avto and p.name in full_pages:  # matn.py: L() ro‘yxati va qoliplar
+                    v = avto(uz, lang, p.name)
                 if v is None and k in p.neutral:
                     v = re.sub(r"(?<=\d),(?=\d)", ".", uz) if lang == "en" else uz  # EN: o‘nli kasr nuqta bilan (14,2 → 14.2)
                 if v is None:

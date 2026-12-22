@@ -132,3 +132,7 @@ a.btn.primary { background:linear-gradient(135deg,#2563eb,#06b6d4); color:#fff; 
 .m3d { display:block; width:100%; height:min(80vh,660px); border:0; }
 .m3d-bar { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin-top:.7rem; }
 @media (max-width:760px){ .m3d { height:1250px; } }
+/* boyitilgan sahifalar (gen/boyit.py): rasm, juft rasm, to‘ldiriladigan jadval */
+.foto { margin:1rem 0; } .foto img { display:block; width:100%; max-height:26rem; object-fit:cover; border-radius:.75rem; background:var(--surface,transparent); } .foto figcaption { margin:.5rem 0 0; font-size:.92em; color:var(--muted,inherit); }
+.foto-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:1rem; margin:1rem 0; } .foto-grid .foto { margin:0; } .foto-grid img { aspect-ratio:3/2; }
+.jad-nom { margin:1rem 0 .3rem; } .katak { width:100%; min-width:7rem; padding:.45rem .6rem; border:1px solid var(--line); border-radius:.5rem; background:var(--card,transparent); color:inherit; font:inherit; }

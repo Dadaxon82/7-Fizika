@@ -830,6 +830,8 @@ if __name__ == "__main__":
         j = a[a.index("--jins") + 1] if "--jins" in a else None
         if j not in ("f", "m"):
             sys.exit("--jins f (ayol) yoki --jins m (erkak) ni tanlang")
+        # MP3 bir sahifaga ~30–80 MB: hamma sahifa GitHub Pages ning 1 GB chegarasiga sig‘maydi, shuning uchun yangi sahifa faqat --sahifa= bilan
+        pages = pg or [p for p in pages if os.path.isdir(os.path.join(ROOT, "audio", p))]
         cmd_audio(pages, j)
     elif cmd == "namuna":
         check_voices("f"); check_voices("m")

@@ -318,7 +318,7 @@
   };
   W.F7V = {
     // 3D namoyish uchun: uz — o'zbekcha manba matni (kalit shundan), page — audio qaysi sahifada
-    say: (uz, page = PAGE) => { V.exclusive(); const s = t(uz); return V.speak('v' + fnv(uz), s.replace(/<[^>]+>/g, ''), page); },
+    say: (uz, page = PAGE, txt) => { V.exclusive(); const s = txt || t(uz); return V.speak('v' + fnv(uz), s.replace(/<[^>]+>/g, ''), page); },
     stop: () => V.halt(), player: V,
   };
   // alifbo.js dagi A() endi tarjimani ham qiladi (eski chaqiruvlar o'zgarmaydi)

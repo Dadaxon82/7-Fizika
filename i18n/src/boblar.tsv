@@ -1,0 +1,522 @@
+Kim tezroq: 100 m ni 9,58 s da yuguradigan sprintermi yoki 1500 m ni 37,5 s da ötadigan velosipedçimi?	Кто быстрее: спринтер, пробегающий 100 м за 9,58 с, или велосипедист, проезжающий 1500 м за 37,5 с?	Who is faster: a sprinter who runs 100 m in 9.58 s or a cyclist who covers 1500 m in 37.5 s?
+Harakatni tavsiflaş	Описание движения	Describing motion
+tezlikni \(v = s/t\) formulasi bilan hisoblayman va formuladan yöl hamda vaqtni ifodalayman;	вычисляю скорость по формуле \(v = s/t\) и выражаю из неё путь и время;	I can calculate speed using \(v = s/t\) and rearrange the formula for distance and time;
+tezlikni m/s va km/h birliklarida yozaman va ularni bir-biriga ötkazaman;	записываю скорость в м/с и км/ч и перевожу одни единицы в другие;	I can write speed in m/s and km/h and convert between them;
+laboratoriyada nurli darçalar yordamida tezlikni ölçaş usulini tuşuntiraman va örtaça tezlikni topaman.	объясняю, как измерить скорость в лаборатории с помощью световых ворот, и нахожу среднюю скорость.	I can explain how to measure speed in the laboratory with light gates and find the average speed.
+vaqt birligi içida bosib ötilgan yöl	путь, пройденный за единицу времени	distance travelled per unit time
+butun yölning butun harakat vaqtiga nisbati	отношение всего пути ко всему времени движения	total distance travelled divided by total time taken
+Nurli darça	Световые ворота	Light gate
+jism nurni tösganda elektron taymerni yoqib-öçiradigan qurilma	устройство, которое включает и выключает электронный таймер, когда тело перекрывает луч	a device that starts and stops an electronic timer when an object breaks its beam
+yönalişi ham körsatilgan tezlik	скорость с указанным направлением	speed in a given direction
+\(\text{tezlik} = \dfrac{\text{masofa}}{\text{vaqt}},\qquad v = \dfrac{s}{t}\)	\(\text{скорость} = \dfrac{\text{расстояние}}{\text{время}},\qquad v = \dfrac{s}{t}\)	\(\text{speed} = \dfrac{\text{distance}}{\text{time}},\qquad v = \dfrac{s}{t}\)
+Nurli darçalar orasida tezlik	Скорость между световыми воротами	Speed between light gates
+Aravaça juda tez ötib ketadi — sekundomerni qölda bosib ulgurmaysiz. Uning tezligini qanday aniq ölçaymiz?	Тележка проезжает очень быстро: вручную нажать секундомер не успеть. Как точно измерить её скорость?	The trolley goes past too quickly to time by hand. How can we measure its speed accurately?
+Darçalar orasi 1,0 m, taymer 1,25 s ni körsatdi. Aravaça tezligi qança?	Расстояние между воротами 1,0 м, таймер показал 1,25 с. Какова скорость тележки?	The gates are 1.0 m apart and the timer reads 1.25 s. What is the speed of the trolley?
+Tezlanişni 0 da qoldiring. Boşlanğiç tezlik va darçalar orasini özgartirib, «Boşlaş»ni bosing. Taymer körsatişini öqib, \(v = d/t\) ni hisoblang.	Оставьте ускорение равным 0. Меняйте начальную скорость и расстояние между воротами, нажимайте «Старт». Снимите показание таймера и вычислите \(v = d/t\).	Leave the acceleration at 0. Change the initial speed and the gate separation, then press “Start”. Read the timer and calculate \(v = d/t\).
+Darçalar orasini 2 marta oşirganda taymer körsatişi qanday özgardi? Hisoblagan tezligingiz özgardimi?	Как изменилось показание таймера, когда расстояние между воротами увеличили в 2 раза? Изменилась ли вычисленная скорость?	How did the timer reading change when you doubled the gate separation? Did the calculated speed change?
+Tekis harakatda yöl vaqtga proporsional: masofa 2 marta ortsa, vaqt ham 2 marta ortadi, nisbat — tezlik — özgarmaydi. Elektron taymer inson reaksiyasi xatosini yöqotadi.	При равномерном движении путь пропорционален времени: если расстояние в 2 раза больше, то и время в 2 раза больше, а их отношение — скорость — не меняется. Электронный таймер устраняет ошибку реакции человека.	In uniform motion distance is proportional to time: double the distance takes double the time, so their ratio, the speed, stays the same. An electronic timer removes human reaction error.
+Darçalar orasidagi masofani kattalaştirsak, aravaça tezligi ham ortadi.	Если увеличить расстояние между воротами, скорость тележки тоже увеличится.	If the gates are moved further apart, the trolley’s speed increases too.
+Darçalar orasi 2,24 m, taymer 0,80 s körsatdi (maşq kitobi). Tezlikni toping.	Расстояние между воротами 2,24 м, таймер показал 0,80 с (рабочая тетрадь). Найдите скорость.	The gates are 2.24 m apart and the timer reads 0.80 s (workbook). Find the speed.
+Örtaça tezlik va tezlik özgarişi	Средняя скорость и изменение скорости	Average speed and changing speed
+Aravaça qiya tekislikdan tuşyapti va tezlaşyapti. Darçalar körsatgan tezlik — bu qaysi paytdagi tezlik?	Тележка съезжает по наклонной плоскости и ускоряется. К какому моменту относится скорость, которую показывают ворота?	A trolley rolls down a ramp and speeds up. At what moment does it have the speed given by the gates?
+Tezlaşayotgan aravaça uçun \(d/t\) qaysi tezlikni beradi?	Какую скорость даёт \(d/t\) для ускоряющейся тележки?	For an accelerating trolley, which speed does \(d/t\) give?
+darçalar orasidagi örtaça tezlikni	среднюю скорость между воротами	the average speed between the gates
+1-darçadagi tezlikni	скорость у 1-х ворот	the speed at gate 1
+2-darçadagi tezlikni	скорость у 2-х ворот	the speed at gate 2
+Tezlanişni 0,4 m/s² qiling. Yorliqdagi oniy tezlik va pastdagi «Örtaça tezlik d/t» ni soliştiring.	Установите ускорение 0,4 м/с². Сравните мгновенную скорость на метке и «Среднюю скорость d/t» внизу.	Set the acceleration to 0.4 m/s². Compare the instantaneous speed on the label with the “Average speed d/t” below.
+Örtaça tezlik 1-darça va 2-darçadagi oniy tezliklar orasida yotadimi?	Лежит ли средняя скорость между мгновенными скоростями у 1-х и 2-х ворот?	Does the average speed lie between the instantaneous speeds at gates 1 and 2?
+Tezlik özgarganda \(d/t\) — örtaça tezlik. Oniy tezlikni topiş uçun masofani juda kiçik oliş kerak (masalan, bitta darça va qisqa karta).	Когда скорость меняется, \(d/t\) — это средняя скорость. Чтобы найти мгновенную, нужно брать очень малое расстояние (например, одни ворота и короткую карточку).	When the speed changes, \(d/t\) is the average speed. To find the instantaneous speed you need a very small distance (for example, one gate and a short card).
+Avtobus 30 km ni 1 soatda ötgan bölsa, u butun yöl davomida 30 km/h tezlikda yurgan.	Если автобус прошёл 30 км за 1 час, то весь путь он ехал со скоростью 30 км/ч.	If a bus covers 30 km in 1 hour, it travels at 30 km/h the whole way.
+Avtomobil 400 km yölni 3,5 soatda ötdi. Örtaça tezlikni km/h da toping.	Автомобиль прошёл 400 км за 3,5 часа. Найдите среднюю скорость в км/ч.	A car travels 400 km in 3.5 hours. Find its average speed in km/h.
+Yöl va vaqtni hisoblaş	Вычисление пути и времени	Calculating distance and time
+Kosmik kema orbitada 8,0 km/s tezlikda uçadi. Yer atrofini 44 000 km aylanib çiqişga qança vaqt ketadi?	Космический корабль летит по орбите со скоростью 8,0 км/с. За какое время он облетит Землю, пройдя 44 000 км?	A spacecraft orbits at 8.0 km/s. How long does it take to travel the 44 000 km around the Earth?
+Tezlik ma’lum, yöl ma’lum. Vaqt qanday topiladi?	Скорость и путь известны. Как найти время?	The speed and distance are known. How do you find the time?
+Avval darçalar orasi va tezlikdan vaqtni özingiz hisoblang: \(t = d/v\). Keyin «Boşlaş»ni bosib, taymer bilan soliştiring.	Сначала сами вычислите время по расстоянию между воротами и скорости: \(t = d/v\). Затем нажмите «Старт» и сравните с таймером.	First work out the time yourself from the gate separation and speed: \(t = d/v\). Then press “Start” and compare with the timer.
+Hisob va model natijasi mos keldimi? Birliklar bir xil (m va m/s) edimi?	Совпали ли расчёт и модель? Были ли единицы согласованы (м и м/с)?	Did your calculation match the model? Were the units consistent (m and m/s)?
+Bitta formuladan uçta: \(v = s/t\), \(s = vt\), \(t = s/v\). Hisoblaşdan oldin birliklarni moslang: km va km/s, yoki m va m/s.	Из одной формулы получаются три: \(v = s/t\), \(s = vt\), \(t = s/v\). Перед вычислением согласуйте единицы: км и км/с или м и м/с.	One formula gives three: \(v = s/t\), \(s = vt\), \(t = s/v\). Match the units before calculating: km and km/s, or m and m/s.
+Avtomobil 72 km/h tezlikda 10 s yursa, 720 m yöl ötadi.	Если автомобиль едет 10 с со скоростью 72 км/ч, он проедет 720 м.	A car travelling at 72 km/h for 10 s covers 720 m.
+Avtomobil 22 m/s tezlikda 35 s yurdi. U qança yöl bosib ötdi?	Автомобиль ехал со скоростью 22 м/с в течение 35 с. Какой путь он прошёл?	A car travels at 22 m/s for 35 s. How far does it go?
+10 savol: biliş (1–3), qöllaş (4–7), tahlil (8–10). Tekşirgandan keyin töğri javob va izohi çiqadi.	10 вопросов: знание (1–3), применение (4–7), анализ (8–10). После проверки появятся правильный ответ и пояснение.	10 questions: knowledge (1–3), application (4–7), analysis (8–10). After checking you will see the correct answer and an explanation.
+Yöl, vaqt va tezlik kattaliklari.	Величины: путь, время и скорость.	The quantities distance, time and speed.
+Har uç kattalikning SI dagi birligini yozing.	Запишите единицу СИ для каждой из трёх величин.	Write the SI unit of each of the three quantities.
+Yöl — metr (m); vaqt — sekund (s); tezlik — metr taqsim sekund (m/s).	Путь — метр (м); время — секунда (с); скорость — метр в секунду (м/с).	Distance — metre (m); time — second (s); speed — metre per second (m/s).
+SI ga kirmaydigan boşqa birliklarini va ölçaş asboblarini yozing.	Запишите другие, внесистемные единицы и измерительные приборы.	Write other, non-SI units and the measuring instruments.
+Yöl: km, cm — çizğiç, ruletka, odometr. Vaqt: min, soat — soat, sekundomer, nurli darça. Tezlik: km/h — spidometr, radar.	Путь: км, см — линейка, рулетка, одометр. Время: мин, ч — часы, секундомер, световые ворота. Скорость: км/ч — спидометр, радар.	Distance: km, cm — ruler, tape measure, odometer. Time: min, h — clock, stopwatch, light gate. Speed: km/h — speedometer, radar.
+1 soatda neça sekund bor?	Сколько секунд в 1 часе?	How many seconds are there in 1 hour?
+sekundlar soni	число секунд	number of seconds
+Aravaça tezligi ikki nurli darça yordamida ölçanmoqda.	Скорость тележки измеряют с помощью двух световых ворот.	The speed of a trolley is being measured with two light gates.
+Tezlikni topiş uçun yana nimani ölçaş kerak?	Что ещё нужно измерить, чтобы найти скорость?	What else must be measured to find the speed?
+Ikki darça orasidagi masofani (çizğiç yoki ruletka bilan).	Расстояние между двумя воротами (линейкой или рулеткой).	The distance between the two gates (with a ruler or tape measure).
+Darçalar orasi 2,24 m, aravaça uni 0,80 s da ötdi. Örtaça tezlikni hisoblang.	Расстояние между воротами 2,24 м, тележка прошла его за 0,80 с. Вычислите среднюю скорость.	The gates are 2.24 m apart and the trolley takes 0.80 s to travel between them. Calculate the average speed.
+örtaça tezlik v	средняя скорость v	average speed v
+Yölga kömilgan ikki detektor orasi 1,2 m; tezlik çegarasi 25 m/s. Avtomobil bu masofani 0,050 s da ötdi.	Два датчика в дороге находятся на расстоянии 1,2 м; ограничение скорости 25 м/с. Автомобиль прошёл это расстояние за 0,050 с.	Two detectors in the road are 1.2 m apart; the speed limit is 25 m/s. A car covers this distance in 0.050 s.
+Avtomobil tezligi qanday hisoblanadi?	Как вычисляется скорость автомобиля?	How is the speed of the car worked out?
+Taymer avtomobil birinçi detektordan ikkinçisigaça ketgan vaqtni ölçaydi; tezlik = detektorlar orasidagi masofa : şu vaqt.	Таймер измеряет время движения автомобиля от первого датчика до второго; скорость = расстояние между датчиками : это время.	The timer measures how long the car takes to go from the first detector to the second; speed = distance between detectors ÷ this time.
+Avtomobil tezligini hisoblang.	Вычислите скорость автомобиля.	Calculate the speed of the car.
+tezlik v	скорость v	speed v
+24 m/s < 25 m/s — çegara buzilmagan.	24 м/с < 25 м/с — ограничение не нарушено.	24 m/s < 25 m/s, so the limit is not broken.
+Çegarani buzmaydigan avtomobil detektorlar orasini kamida qança vaqtda ötişi kerak?	За какое наименьшее время автомобиль может пройти между датчиками, не нарушая ограничения?	What is the shortest time a car can take between the detectors without breaking the limit?
+eng kiçik vaqt t	наименьшее время t	shortest time t
+Tezlik çegarasi buzilganda ogohlantiriş çiroği yonişi kerak.	При превышении скорости должна загораться предупреждающая лампа.	A warning light must come on when the speed limit is broken.
+Bunday tizim qanday işlaşini qisqaça yozing.	Кратко опишите, как работает такая система.	Briefly describe how such a system could work.
+Taymer ölçagan vaqt kompyuterga uzatiladi; u v = s/t ni hisoblaydi va çegaraviy qiymat (25 m/s) bilan soliştiradi. v > 25 m/s bölsa (ya’ni t < 0,048 s), çiroq yonadi va kamera raqamni suratga oladi.	Измеренное время передаётся в компьютер; он вычисляет v = s/t и сравнивает с предельным значением (25 м/с). Если v > 25 м/с (то есть t < 0,048 с), лампа загорается и камера снимает номер.	The measured time is sent to a computer, which calculates v = s/t and compares it with the limit (25 m/s). If v > 25 m/s (that is, t < 0.048 s), the light comes on and a camera records the number plate.
+Uç avtomobil 100 m ni bosib ötdi: qizil — 4,2 s, yaşil — 3,8 s, sariq — 4,7 s.	Три автомобиля проехали 100 м: красный — за 4,2 с, зелёный — за 3,8 с, жёлтый — за 4,7 с.	Three cars travel 100 m: the red one in 4.2 s, the green one in 3.8 s and the yellow one in 4.7 s.
+Qizil avtomobil tezligi.	Скорость красного автомобиля.	Speed of the red car.
+Yaşil avtomobil tezligi.	Скорость зелёного автомобиля.	Speed of the green car.
+Eng qisqa vaqt — eng katta tezlik: yaşil.	Наименьшее время — наибольшая скорость: зелёный.	The shortest time means the greatest speed: the green car.
+Sariq avtomobil tezligi.	Скорость жёлтого автомобиля.	Speed of the yellow car.
+Reaktiv samolyot 1 soat 20 minutda 1200 km uçadi.	Реактивный самолёт пролетает 1200 км за 1 час 20 минут.	A jet aircraft travels 1200 km in 1 hour 20 minutes.
+Masofani metrda ifodalang.	Выразите расстояние в метрах.	Give the distance in metres.
+Parvoz vaqtini minutda ifodalang.	Выразите время полёта в минутах.	Give the flight time in minutes.
+1 soat 20 min	1 час 20 мин	1 hour 20 min
+Parvoz vaqtini sekundda ifodalang.	Выразите время полёта в секундах.	Give the flight time in seconds.
+Örtaça tezlikni hisoblang.	Вычислите среднюю скорость.	Calculate the average speed.
+Toş 20 m balandlikdan 2,0 s da tuşdi; keyingi 1 s da yana 25 m tuşdi.	Камень упал с высоты 20 м за 2,0 с; за следующую 1 с он пролетел ещё 25 м.	A stone falls 20 m in 2.0 s and then a further 25 m in the next 1 s.
+Dastlabki 2,0 s dagi örtaça tezlik.	Средняя скорость за первые 2,0 с.	Average speed during the first 2.0 s.
+3 s davomidagi örtaça tezlik.	Средняя скорость за 3 с.	Average speed during the 3 s.
+Nega faqat örtaça tezlikni hisoblay olamiz?	Почему мы можем вычислить только среднюю скорость?	Why can we only calculate the average speed?
+Bizda faqat oraliqlar boşidagi va oxiridagi yöl va vaqt bor; toş tezlaşib bormoqda, uning har bir paytdagi tezligi har xil.	Нам известны путь и время только в начале и конце промежутков; камень ускоряется, и его скорость в каждый момент разная.	We know the distance and time only at the start and end of each interval; the stone is accelerating, so its speed is different at every moment.
+Toşning vektor tezligi haqida yozing.	Напишите о векторе скорости камня.	Write about the velocity of the stone.
+Vektor tezlik pastga yönalgan va kattaligi ortib bormoqda; yönaliş körsatilmasa, faqat tezlik (skalyar) aytilgan böladi.	Вектор скорости направлен вниз и растёт по модулю; если направление не указано, названа только скорость как скаляр.	The velocity is directed downwards and is increasing; if no direction is given, only the speed (a scalar) has been stated.
+Radar 300 000 km/s tezlikdagi mikrotölqin yuboradi; buyum 200 m uzoqlikda.	Радар посылает микроволны со скоростью 300 000 км/с; предмет находится на расстоянии 200 м.	A radar sends out microwaves at 300 000 km/s; the object is 200 m away.
+Tölqin buyumga borib, qaytib kelişi uçun qança vaqt ketadi?	За какое время волна дойдёт до предмета и вернётся?	How long does the wave take to reach the object and return?
+Tölqin masofani ikki marta ötadi.	Волна проходит расстояние дважды.	The wave travels the distance twice.
+vaqt t	время t	time t
+Tezlik formulasidan yöl va vaqtni topiş.	Нахождение пути и времени из формулы скорости.	Finding distance and time from the speed formula.
+Avtomobil 22 m/s tezlikda 35 s da qança masofa ötadi?	Какое расстояние пройдёт автомобиль за 35 с со скоростью 22 м/с?	How far does a car travel in 35 s at 22 m/s?
+Qaldirğoç 25 m/s tezlikda 1,0 km ni qança vaqtda uçadi?	За какое время ласточка пролетит 1,0 км со скоростью 25 м/с?	How long does a swallow take to fly 1.0 km at 25 m/s?
+Uzunligi 180 m bölgan tezyurar poyezd 50 m/s tezlikda harakatlanmoqda.	Скорый поезд длиной 180 м движется со скоростью 50 м/с.	An express train 180 m long is travelling at 50 m/s.
+Çorrahada turgan odam yonidan qança vaqtda ötadi?	За какое время он проедет мимо человека, стоящего на переезде?	How long does it take to pass a person standing at a crossing?
+Uzunligi 220 m stansiyadan töliq ötib ketişi uçun-çi?	А чтобы полностью проехать станцию длиной 220 м?	How long does it take to pass completely through a station 220 m long?
+Poyezd boşi stansiyaga kirgandan dumi çiqqunça: stansiya + poyezd uzunligi.	От въезда головы поезда на станцию до выезда хвоста: длина станции + длина поезда.	From the front entering the station to the rear leaving it: length of station + length of train.
+100 m poygada ğolib 10,00 s da, ikkinçi örin 10,20 s da marraga yetdi (ikkalasi örtaça tezlikda yugurgan deb oling).	В забеге на 100 м победитель финишировал за 10,00 с, второй — за 10,20 с (считайте, что оба бежали со своей средней скоростью).	In a 100 m race the winner finishes in 10.00 s and the runner-up in 10.20 s (assume both run at their average speed).
+Ğolib marrani kesgan paytda ikkinçi poygaçi neça metr orqada edi?	На сколько метров отставал второй бегун, когда победитель пересёк финиш?	How many metres behind was the second runner when the winner crossed the line?
+10,00 s dagi orqada qoliş	отставание в момент 10,00 с	distance behind at 10.00 s
+ikkinçisi: s = 100 m, t = 10,20 s	второй: s = 100 м, t = 10,20 с	second runner: s = 100 m, t = 10.20 s
+v = 100 : 10,20 ≈ 9,80 m/s; 10,00 s da 98,04 m; orqada 100 − 98,04 ≈ 1,96 m	v = 100 : 10,20 ≈ 9,80 м/с; за 10,00 с — 98,04 м; отставание 100 − 98,04 ≈ 1,96 м	v = 100 ÷ 10.20 ≈ 9.80 m/s; in 10.00 s, 98.04 m; behind by 100 − 98.04 ≈ 1.96 m
+2.1-masala yeçiş namunasi	образец решения задачи 2.1	worked example 2.1
+Velosipedçi 1500 m ni 37,5 s da ötdi.	Велосипедист проехал 1500 м за 37,5 с.	A cyclist covers 1500 m in 37.5 s.
+Örtaça tezlikni toping.	Найдите среднюю скорость.	Find the average speed.
+2.2-masala yeçiş namunasi	образец решения задачи 2.2	worked example 2.2
+Kosmik kema 8,0 km/s tezlikda 44 000 km orbitani aylanadi.	Космический корабль облетает орбиту длиной 44 000 км со скоростью 8,0 км/с.	A spacecraft travels round a 44 000 km orbit at 8.0 km/s.
+Bir aylaniş vaqtini toping.	Найдите время одного оборота.	Find the time for one orbit.
+Sprinter va qoplon tezligi.	Скорость спринтера и гепарда.	Speeds of a sprinter and a cheetah.
+Usain Bolt 100 m ni 9,58 s da yugurdi. Örtaça tezligi?	Усэйн Болт пробежал 100 м за 9,58 с. Какова его средняя скорость?	Usain Bolt ran 100 m in 9.58 s. What was his average speed?
+Uning eng katta tezligi bundan katta bölganini qanday bilamiz?	Откуда мы знаем, что его наибольшая скорость была больше этой?	How do we know that his top speed was greater than this?
+Start paytida tezlik nol edi; örtaça 10,4 m/s bölişi uçun keyingi qismida tezlik örtaçadan katta bölişi kerak.	На старте скорость была равна нулю; чтобы средняя получилась 10,4 м/с, дальше скорость должна быть больше средней.	At the start his speed was zero; for the average to be 10.4 m/s, he must have run faster than the average later on.
+Qoplon 100 m ni 3,11 s da ötadi. Tezligi?	Гепард пробегает 100 м за 3,11 с. Какова его скорость?	A cheetah runs 100 m in 3.11 s. What is its speed?
+Tezlik, yöl va vaqtni hisoblaş.	Вычисление скорости, пути и времени.	Calculating speed, distance and time.
+Samolyot 3,0 s da 900 m uçdi. Tezligi?	Самолёт за 3,0 с пролетел 900 м. Какова его скорость?	An aircraft flies 900 m in 3.0 s. What is its speed?
+Avtomobil 400 km ni 3,5 soatda ötdi. Tezligi km/h da?	Автомобиль прошёл 400 км за 3,5 часа. Какова его скорость в км/ч?	A car travels 400 km in 3.5 hours. What is its speed in km/h?
+Xuddi şu tezlik m/s da?	А эта же скорость в м/с?	What is this speed in m/s?
+«Voyajer» 17 000 m/s tezlikda bir yilda qança km uçadi?	Сколько километров за год пролетает «Вояджер» со скоростью 17 000 м/с?	How many kilometres does Voyager travel in a year at 17 000 m/s?
+taqribiy	приближённо	approximate
+Yoruğlik (3 × 10⁸ m/s) Quyoşdan (149 mln km) qança vaqtda yetib keladi?	За какое время свет (3 × 10⁸ м/с) доходит от Солнца (149 млн км)?	How long does light (3 × 10⁸ m/s) take to reach us from the Sun (149 million km)?
+Qoplon 31 m/s tezligini 100 m gaça saqlaydi; kiyik 25 m/s da yuguradi.	Гепард держит скорость 31 м/с на протяжении 100 м; олень бежит со скоростью 25 м/с.	A cheetah can keep up 31 m/s for 100 m; a deer runs at 25 m/s.
+Qoplon 100 m ni qança vaqtda ötadi?	За какое время гепард пробежит 100 м?	How long does the cheetah take to run 100 m?
+Yaqinlaşiş tezligi (tezliklar farqi).	Скорость сближения (разность скоростей).	Closing speed (difference in speeds).
+farq	разность	difference
+31 va 25 m/s	31 и 25 м/с	31 and 25 m/s
+Kiyik qoçib qutulişi uçun qoplondan kamida qança uzoqda bölişi kerak?	На каком наименьшем расстоянии от гепарда должен быть олень, чтобы спастись?	How far from the cheetah must the deer be, at least, to escape?
+masofa	расстояние	distance
+Husniya: uydan bekatgaça 0,3 km piyoda (5 km/h), 3 min kutadi, poyezdda 22 km (88 km/h), bekatdan maktabgaça 0,7 km piyoda. Sindorni onasi maşinada 40 km/h örtaça tezlikda olib boradi (22 km deb oling).	Хусния идёт от дома до станции 0,3 км пешком (5 км/ч), ждёт 3 мин, едет на поезде 22 км (88 км/ч) и идёт от станции до школы 0,7 км. Синдора мама везёт на машине со средней скоростью 40 км/ч (считайте 22 км).	Husniya walks 0.3 km from home to the station (5 km/h), waits 3 min, travels 22 km by train (88 km/h) and walks 0.7 km from the station to school. Sindor’s mother drives him at an average speed of 40 km/h (take the distance as 22 km).
+2.12-rasm	рис. 2.12	Fig. 2.12
+Sindor maktabga neça minutda yetadi?	За сколько минут Синдор доедет до школы?	How many minutes does Sindor take to get to school?
+Husniya neça minutda yetadi?	За сколько минут доберётся Хусния?	How many minutes does Husniya take?
+jami vaqt	общее время	total time
+piyoda 1,0 km, 5 km/h; poyezd 22 km, 88 km/h; kutiş 3 min	пешком 1,0 км, 5 км/ч; поезд 22 км, 88 км/ч; ожидание 3 мин	on foot 1.0 km, 5 km/h; train 22 km, 88 km/h; waiting 3 min
+Nazorat 3	Проверка 3	Exam-style question 3
+Şilliqqurt 180 cm yölni 7,0 minutda ötdi.	Улитка проползла 180 см за 7,0 минуты.	A snail travels 180 cm in 7.0 minutes.
+Örtaça tezligini toping.	Найдите её среднюю скорость.	Find its average speed.
+1,80 : 420 ≈ 0,0043 m/s (E javob)	1,80 : 420 ≈ 0,0043 м/с (ответ E)	1.80 ÷ 420 ≈ 0.0043 m/s (answer E)
+Barça topşiriqlar bölimida oçiş →	Открыть в разделе всех заданий →	Open in the full problem list →
+Nurli darçalar yordamida tezlikni ölçaş	Измерение скорости с помощью световых ворот	Measuring speed with light gates
+Aravaçaning ikki nurli darça orasidagi harakat vaqtini ölçab, örtaça tezligini topiş va tezlik masofaga boğliq emasligini tekşiriş.	Измерить время движения тележки между двумя световыми воротами, найти её среднюю скорость и проверить, что скорость не зависит от расстояния.	Measure the time a trolley takes between two light gates, find its average speed and check that the speed does not depend on the distance.
+Adabiyotlar	Литература	References
+Maşq kitobi 2.1–2.3-maşqlar. Uyda: uydan maktabgaça yölni qadamlar bilan ölçab, sarflagan vaqtingizdan örtaça tezligingizni toping.	Рабочая тетрадь, упражнения 2.1–2.3. Дома: измерьте шагами путь до школы и по затраченному времени найдите свою среднюю скорость.	Workbook Exercises 2.1–2.3. At home: pace out the distance to school and use your time to find your average speed.
+Masofa-vaqt grafiklari	Графики «расстояние — время»	Distance–time graphs
+Masofa tezlikka ta’sir qilmaydi: o‘tish vaqti ortadi, nisbati esa o‘sha-o‘sha.	Расстояние не влияет на скорость: время прохождения растёт, а отношение остаётся тем же.	Distance does not affect the speed: the time increases but the ratio stays the same.
+Bir oraliq bo‘yicha hisoblangan tezlik har doim o‘rtacha tezlik.	Скорость, вычисленная по одному промежутку, — всегда средняя.	A speed calculated over an interval is always an average speed.
+30 km/h — o‘rtacha tezlik; avtobus to‘xtagan ham, tezroq ham yurgan.	30 км/ч — средняя скорость; автобус и останавливался, и ехал быстрее.	30 km/h is the average speed; the bus also stopped and went faster at times.
+v = s/t dan t = s/v.	Из v = s/t получаем t = s/v.	From v = s/t we get t = s/v.
+72 km/h = 20 m/s; s = 20 × 10 = 200 m. Birliklarni moslash kerak edi.	72 км/ч = 20 м/с; s = 20 × 10 = 200 м. Нужно было согласовать единицы.	72 km/h = 20 m/s; s = 20 × 10 = 200 m. The units had to be matched.
+2.1-maşq: tayanç tuşunçalar, asosiy formulalar, eslatma	Упражнение 2.1: понятия, основные формулы, памятка	Exercise 2.1: key ideas, main formulas, reminders
+harakatdagi jism tezligini qanday ölçaş va hisoblaşni örganasiz;	научитесь измерять и вычислять скорость движущегося тела;	learn how to measure and calculate the speed of a moving object;
+tezlik formulasidan masofa va vaqtni topiş formulalarini keltirib çiqarasiz;	выведете из формулы скорости формулы для расстояния и времени;	rearrange the speed formula to find distance and time;
+tezlik (skalyar) va vektor tezlik farqini bilib olasiz.	узнаете, чем скорость (скаляр) отличается от вектора скорости.	learn the difference between speed (a scalar) and velocity (a vector).
+Hisoblaşdagi uç xil xato: formulani notöğri almaştiriş, birliklarni ötkazmaslik yoki notöğri ötkaziş, javobga birlik yozmaslik.	Три типичные ошибки: неверно преобразовать формулу, не перевести единицы или перевести их неправильно, не записать единицу в ответе.	Three common errors: rearranging the formula wrongly, not converting units or converting them wrongly, and leaving the unit off the answer.
+Formulani töğri almaştirganingizni oddiy sonlar bilan tekşiring: 7 m/s tezlik — 5 s da 35 m demak; \(s = vt\) va \(t = s/v\) şu sonlarda tenglikni beradimi?	Проверьте преобразованную формулу на простых числах: 7 м/с — это 35 м за 5 с; дают ли \(s = vt\) и \(t = s/v\) верные равенства?	Check your rearranged formula with easy numbers: 7 m/s means 35 m in 5 s; do \(s = vt\) and \(t = s/v\) work with these numbers?
+1 km = 1000 m, 1 h = 3600 s; km/h dan m/s ga ötiş uçun 3,6 ga böling.	1 км = 1000 м, 1 ч = 3600 с; чтобы перевести км/ч в м/с, делите на 3,6.	1 km = 1000 m, 1 h = 3600 s; divide by 3.6 to change km/h to m/s.
+Tölqin (radar, exo) bilan masofa ölçaganda signal borib-qaytadi: yöl ikki marta uzun, vaqt ikki marta köp.	При измерении расстояния волной (радар, эхо) сигнал идёт туда и обратно: путь вдвое длиннее, время вдвое больше.	When a wave (radar, echo) measures distance, the signal goes there and back: twice the distance and twice the time.
+Bitta çiziq butun safarni hikoya qilib bera oladimi: qayerda tez yurilgan, qayerda töxtalgan?	Может ли одна линия рассказать обо всей поездке: где ехали быстро, а где стояли?	Can a single line tell the story of a whole journey: where it was fast and where it stopped?
+yöl–vaqt grafigini jadval ma’lumotlari böyiça çizaman;	строю график «путь — время» по данным таблицы;	I can plot a distance–time graph from a table of data;
+grafik şaklidan tinç holat, tekis harakat, tezlaşiş va sekinlaşişni ajrataman;	по форме графика отличаю покой, равномерное движение, ускорение и замедление;	I can recognise rest, constant speed, speeding up and slowing down from the shape of the graph;
+grafik qiyaligi (gradiyenti) orqali tezlikni hisoblayman.	вычисляю скорость по наклону (градиенту) графика.	I can calculate speed from the gradient of the graph.
+Yöl–vaqt grafigi	График «путь — время»	Distance–time graph
+bosib ötilgan yölning vaqtga boğliqligini körsatuvçi çiziq	линия, показывающая зависимость пройденного пути от времени	a line showing how the distance travelled depends on time
+Gradiyent (qiyalik)	Градиент (наклон)	Gradient (slope)
+grafikdagi vertikal özgarişning gorizontal özgarişga nisbati	отношение изменения по вертикали к изменению по горизонтали на графике	the vertical change divided by the horizontal change on a graph
+Tekis harakat	Равномерное движение	Motion at constant speed
+teng vaqtlarda teng yöl ötiladigan harakat	движение, при котором за равные промежутки времени проходят равные пути	motion in which equal distances are covered in equal times
+\(v = \text{qiyalik} = \dfrac{\Delta s}{\Delta t}\)	\(v = \text{наклон} = \dfrac{\Delta s}{\Delta t}\)	\(v = \text{gradient} = \dfrac{\Delta s}{\Delta t}\)
+Grafikni öqiş	Чтение графика	Reading a graph
+Gorizontal öqda vaqt, vertikal öqda yöl. <b>Gorizontal çiziq</b> — jism turibdi (yöl özgarmayapti). <b>Qiya töğri çiziq</b> — tekis harakat. Çiziq qançalik tik bölsa, tezlik şunçalik katta. <b>Egilib boruvçi çiziq</b> — tezlik özgaryapti: tikroq bölib borsa — tezlaşiş, yotiqroq bölib borsa — sekinlaşiş.	По горизонтальной оси — время, по вертикальной — путь. <b>Горизонтальная линия</b> — тело стоит (путь не меняется). <b>Наклонная прямая</b> — равномерное движение. Чем круче линия, тем больше скорость. <b>Кривая линия</b> — скорость меняется: становится круче — ускорение, более пологой — замедление.	Time is on the horizontal axis and distance on the vertical axis. A <b>horizontal line</b> means the object is stationary (the distance is not changing). A <b>sloping straight line</b> means constant speed. The steeper the line, the greater the speed. A <b>curved line</b> means the speed is changing: getting steeper means speeding up, getting less steep means slowing down.
+Qiyalikdan tezlik	Скорость по наклону	Speed from the gradient
+Grafikning töğri qismida töğri burçakli uçburçak çizamiz. Vertikal tomon — yöl özgarişi \(\Delta s\), gorizontal tomon — vaqt özgarişi \(\Delta t\). Tezlik \(v = \Delta s/\Delta t\). Uçburçakni katta oliş aniqroq natija beradi. Birliklarni öqlardan oling (km va h bölsa — km/h).	На прямом участке графика строим прямоугольный треугольник. Вертикальная сторона — изменение пути \(\Delta s\), горизонтальная — изменение времени \(\Delta t\). Скорость \(v = \Delta s/\Delta t\). Чем больше треугольник, тем точнее результат. Единицы берите с осей (если км и ч, то км/ч).	Draw a right-angled triangle on a straight part of the graph. The vertical side is the change in distance \(\Delta s\) and the horizontal side is the change in time \(\Delta t\). The speed is \(v = \Delta s/\Delta t\). A large triangle gives a more accurate result. Take the units from the axes (km and h give km/h).
+Grafik çiziş qoidalari	Правила построения графиков	Rules for drawing graphs
+Öqlarni nomlang va birlikni yozing; masştabni grafik qoğozning yarmidan köpini egallaydigan qilib tanlang; nuqtalarni aniq qöying va ular orqali silliq çiziq ötkazing (nuqtalarni siniq çiziq bilan tutaştirmang).	Подпишите оси и укажите единицы; выберите масштаб так, чтобы график занимал больше половины листа; точно нанесите точки и проведите через них плавную линию (не соединяйте точки ломаной).	Label the axes and give the units; choose scales so that the graph fills more than half of the paper; plot the points accurately and draw a smooth line through them (do not join them dot to dot).
+Grafik çiziladi	Строим график	Drawing the graph
+Aravaça tekis yuryapti. Uning yöl–vaqt grafigi qanday körinişda böladi deb öylaysiz?	Тележка движется равномерно. Как, по-вашему, выглядит её график «путь — время»?	A trolley moves at constant speed. What do you think its distance–time graph looks like?
+Tekis harakatning yöl–vaqt grafigi:	График «путь — время» равномерного движения:	The distance–time graph for constant speed is:
+koordinata boşidan çiquvçi töğri çiziq	прямая, выходящая из начала координат	a straight line through the origin
+gorizontal çiziq	горизонтальная линия	a horizontal line
+egri çiziq	кривая линия	a curved line
+vertikal çiziq	вертикальная линия	a vertical line
+«Boşlaş»ni bosing va grafikda s(t) çiziğini kuzating. Keyin tezlikni 2 marta oşirib qayta boşlang.	Нажмите «Старт» и следите за линией s(t) на графике. Затем увеличьте скорость в 2 раза и запустите снова.	Press “Start” and watch the s(t) line on the graph. Then double the speed and run it again.
+Tezlik ortganda grafik çiziği qanday özgardi? Grafikdan 1 s dagi yölni öqing — u tezlikka tengmi?	Как изменилась линия графика при увеличении скорости? Снимите с графика путь за 1 с: равен ли он скорости?	How did the line change when the speed increased? Read off the distance after 1 s: is it equal to the speed?
+Tekis harakatda grafik töğri çiziq; uning qiyaligi tezlikka teng. Tezroq jism grafigi tikroq böladi.	При равномерном движении график — прямая; её наклон равен скорости. У более быстрого тела график круче.	At constant speed the graph is a straight line whose gradient equals the speed. A faster object has a steeper graph.
+Yöl–vaqt grafigi qançalik baland bölsa, jism şunçalik tez harakatlanadi.	Чем выше график «путь — время», тем быстрее движется тело.	The higher a distance–time graph is, the faster the object moves.
+Grafikda yöl 4,0 s da 0 dan 10 m ga yetgan (töğri çiziq). Tezlik qança?	На графике путь за 4,0 с вырос от 0 до 10 м (прямая линия). Какова скорость?	On a graph the distance rises from 0 to 10 m in 4.0 s (a straight line). What is the speed?
+Tezlaşiş va sekinlaşiş grafigi	График ускорения и замедления	Graphs of speeding up and slowing down
+Svetofordan qözğalayotgan avtomobilning yöl–vaqt grafigi töğri çiziq böladimi?	Будет ли прямой линией график «путь — время» автомобиля, трогающегося со светофора?	Is the distance–time graph of a car pulling away from traffic lights a straight line?
+Tezlaşayotgan jism grafigi qanday?	Каков график ускоряющегося тела?	What does the graph of an accelerating object look like?
+tobora tiklaşib boruvçi egri çiziq	кривая, которая становится всё круче	a curve that gets steeper and steeper
+töğri çiziq	прямая линия	a straight line
+tobora yotiqlaşib boruvçi egri çiziq	кривая, которая становится всё более пологой	a curve that gets less and less steep
+Avval a > 0, söng a < 0 (v₀ = 1,5 m/s, a = −0,4 m/s²) qilib, s(t) grafigini kuzating.	Установите сначала a > 0, затем a < 0 (v₀ = 1,5 м/с, a = −0,4 м/с²) и наблюдайте за графиком s(t).	First set a > 0, then a < 0 (v₀ = 1.5 m/s, a = −0.4 m/s²) and watch the s(t) graph.
+Qaysi holda çiziq tiklaşdi, qaysi holda yotiqlaşdi? Aravaça töxtaganda çiziq qanday böldi?	В каком случае линия становилась круче, в каком — положе? Какой стала линия, когда тележка остановилась?	In which case did the line get steeper and in which less steep? What did the line do when the trolley stopped?
+Grafik egriligi tezlik özgarayotganini bildiradi. Töxtagandan söng çiziq gorizontal böladi — yöl endi özgarmaydi.	Кривизна графика означает, что скорость меняется. После остановки линия горизонтальна — путь больше не меняется.	A curved graph means the speed is changing. After the trolley stops the line is horizontal: the distance no longer changes.
+Yöl–vaqt grafigidagi gorizontal qism jism doimiy tezlik bilan harakatlanayotganini bildiradi.	Горизонтальный участок графика «путь — время» означает, что тело движется с постоянной скоростью.	A horizontal section of a distance–time graph means the object is moving at constant speed.
+Avtobus grafigi: 0–40 s da 700 m, 40–100 s da yana 300 m. Butun harakatdagi örtaça tezlikni toping.	График автобуса: 700 м за 0–40 с и ещё 300 м за 40–100 с. Найдите среднюю скорость всего движения.	A bus graph: 700 m in 0–40 s and a further 300 m in 40–100 s. Find the average speed for the whole journey.
+Qiyalikdan tezlikni topiş	Определение скорости по наклону	Finding speed from the gradient
+Grafik bor, lekin tezlik yozilmagan. Uni qanday «suğurib olamiz»?	График есть, а скорость не написана. Как её «извлечь»?	We have the graph but the speed is not given. How can we get it out?
+Grafikda 20 s da yöl 100 m dan 300 m ga özgargan. Tezlik:	На графике за 20 с путь изменился от 100 м до 300 м. Скорость:	On a graph the distance changes from 100 m to 300 m in 20 s. The speed is:
+Grafikdagi s(t) çiziğida ikkita nuqtani tanlang va \(\Delta s/\Delta t\) ni hisoblang. Natijani slayderdagi v₀ bilan soliştiring.	Выберите две точки на линии s(t) и вычислите \(\Delta s/\Delta t\). Сравните результат со значением v₀ на ползунке.	Pick two points on the s(t) line and calculate \(\Delta s/\Delta t\). Compare your result with v₀ on the slider.
+Kattaroq uçburçak olganingizda natija aniqroq böldimi?	Стал ли результат точнее, когда вы взяли треугольник побольше?	Was the result more accurate when you used a larger triangle?
+Tezlik = yöl–vaqt grafigining qiyaligi. Kiçik uçburçakda öqiş xatosi nisbatan katta böladi.	Скорость = наклон графика «путь — время». При маленьком треугольнике ошибка чтения относительно велика.	Speed = gradient of the distance–time graph. With a small triangle the reading error is relatively large.
+Qiyalikni hisoblaşda öqlarning birliklarini e’tiborga oliş şart emas.	При вычислении наклона единицы на осях можно не учитывать.	You can ignore the units on the axes when you calculate a gradient.
+Avtomobil grafigining töğri qismida 1,0 h da 80 km ötilgan. Tezlikni toping.	На прямом участке графика автомобиль проехал 80 км за 1,0 ч. Найдите скорость.	On the straight part of its graph a car covers 80 km in 1.0 h. Find the speed.
+Bilimingizni tekşiring	Проверьте свои знания	Check what you know
+Yöl–vaqt grafigidagi gorizontal çiziq:	Горизонтальная линия на графике «путь — время»:	A horizontal line on a distance–time graph means that:
+jism sekinlaşyapti	тело замедляется	the object is slowing down
+jism tekis harakatda	тело движется равномерно	the object is moving at constant speed
+jism tinç turibdi	тело покоится	the object is at rest
+jism tezlaşyapti	тело ускоряется	the object is speeding up
+Yöl özgarmayapti.	Путь не меняется.	The distance is not changing.
+Tikroq töğri çiziq nimani bildiradi?	Что означает более крутая прямая?	What does a steeper straight line mean?
+töxtaşni	остановку	stopping
+kiçikroq tezlikni	меньшую скорость	a lower speed
+tezlanişni	ускорение	acceleration
+kattaroq tezlikni	большую скорость	a higher speed
+Qiyalik — tezlik.	Наклон — это скорость.	The gradient is the speed.
+Qiyalik = ?	Наклон = ?	Gradient = ?
+Yöl özgarişi vaqt özgarişiga bölinadi.	Изменение пути делят на изменение времени.	The change in distance is divided by the change in time.
+Tobora yotiqlaşib boruvçi çiziq:	Линия, которая становится всё более пологой:	A line that becomes less and less steep shows:
+tinç holat	покой	rest
+tekis harakat	равномерное движение	constant speed
+tezlaşiş	ускорение	speeding up
+sekinlaşiş	замедление	slowing down
+Tezlik kamaymoqda.	Скорость уменьшается.	The speed is decreasing.
+Grafik qoğozda nuqtalardan qanday çiziq ötkaziladi?	Какую линию проводят через точки на миллиметровке?	What kind of line do you draw through the points on graph paper?
+nuqtadan nuqtaga siniq çiziq	ломаную от точки к точке	a zigzag from point to point
+silliq (eng mos) çiziq	плавную (наилучшую) линию	a smooth line of best fit
+heç qanday	никакую	none
+faqat gorizontal çiziqlar	только горизонтальные линии	only horizontal lines
+Eng mos çiziq tasodifiy xatolarni tekislaydi.	Линия наилучшего соответствия сглаживает случайные ошибки.	A line of best fit evens out random errors.
+Törtta yöl–vaqt grafigi (2.1-rasm): A — koordinata boşidan çiquvçi qiya töğri çiziq; B — gorizontal çiziq; D — tobora yotiqlaşib boruvçi egri; E — tobora tiklaşib boruvçi egri.	Четыре графика «путь — время» (рис. 2.1): A — наклонная прямая из начала координат; B — горизонтальная линия; D — кривая, которая становится всё более пологой; E — кривая, которая становится всё круче.	Four distance–time graphs (Fig. 2.1): A — a sloping straight line from the origin; B — a horizontal line; D — a curve that gets less steep; E — a curve that gets steeper.
+Har bir harakat turiga mos grafikni toping: özgarmas tezlik; tinç holat; sekinlaniş; tezligi özgaradigan harakat.	Подберите график к каждому виду движения: постоянная скорость; покой; замедление; движение с изменяющейся скоростью.	Match a graph to each type of motion: constant speed; at rest; slowing down; changing speed.
+Özgarmas tezlik — A; tinç holat — B; sekinlaniş — D; tezligi özgaradigan harakat — D va E.	Постоянная скорость — A; покой — B; замедление — D; изменяющаяся скорость — D и E.	Constant speed — A; at rest — B; slowing down — D; changing speed — D and E.
+Yuguruvçi (2.1-jadval): 0; 2,0; 4,0; 6,0; 8,0; 10,0; 12,0 s da masofa 0; 10,0; 25,0; 45,0; 65,0; 85,0; 105,0 m.	Бегун (табл. 2.1): в моменты 0; 2,0; 4,0; 6,0; 8,0; 10,0; 12,0 с расстояние равно 0; 10,0; 25,0; 45,0; 65,0; 85,0; 105,0 м.	A runner (Table 2.1): at 0, 2.0, 4.0, 6.0, 8.0, 10.0 and 12.0 s the distance is 0, 10.0, 25.0, 45.0, 65.0, 85.0 and 105.0 m.
+Yöl–vaqt grafigini çizing.	Постройте график «путь — время».	Draw the distance–time graph.
+Öqlar: gorizontal — vaqt, s (0–12); vertikal — masofa, m (0–110). Boşida egri (tezlaşiş), 4 s dan keyin töğri çiziq.	Оси: горизонтальная — время, с (0–12); вертикальная — расстояние, м (0–110). В начале кривая (ускорение), после 4 с — прямая.	Axes: horizontal — time in s (0–12); vertical — distance in m (0–110). A curve at the start (speeding up), a straight line after 4 s.
+bi)	bi)	bi)
+Dastlabki 9,0 s da ötilgan masofa.	Расстояние, пройденное за первые 9,0 с.	Distance travelled in the first 9.0 s.
+Ruxsat etilgan farq ±4 %. Birlikni ham yozing.	Допустимое отклонение ±4 %. Укажите и единицу.	Allowed difference ±4%. Give the unit too.
+9,0 s dagi masofa	расстояние в момент 9,0 с	distance at 9.0 s
+grafikdan (töğri qism)	из графика (прямой участок)	from the graph (straight section)
+8,0 s da 65 m; 10,0 s da 85 m	в 8,0 с — 65 м; в 10,0 с — 85 м	65 m at 8.0 s; 85 m at 10.0 s
+bii)	bii)	bii)
+Dastlabki 50,0 m ga ketgan vaqt.	Время прохождения первых 50,0 м.	Time taken for the first 50.0 m.
+50 m dagi vaqt	время на отметке 50 м	time at 50 m
+grafikdan	из графика	from the graph
+6,0 s da 45 m; 8,0 s da 65 m	в 6,0 с — 45 м; в 8,0 с — 65 м	45 m at 6.0 s; 65 m at 8.0 s
+biii)	biii)	biii)
+100 m ga ketgan vaqt.	Время прохождения 100 м.	Time taken for 100 m.
+100 m dagi vaqt	время на отметке 100 м	time at 100 m
+10,0 s da 85 m; 12,0 s da 105 m	в 10,0 с — 85 м; в 12,0 с — 105 м	85 m at 10.0 s; 105 m at 12.0 s
+4,0 s dan 10,0 s gaça örtaça tezlik (gradiyentdan).	Средняя скорость от 4,0 с до 10,0 с (по градиенту).	Average speed from 4.0 s to 10.0 s (from the gradient).
+4,0 s da 25 m; 10,0 s da 85 m	в 4,0 с — 25 м; в 10,0 с — 85 м	25 m at 4.0 s; 85 m at 10.0 s
+Avtomobil 20 s özgarmas tezlikda, keyin 40 s kattaroq tezlikda yurdi, söng svetoforda 20 s turib, kiçik özgarmas tezlikda davom etdi.	Автомобиль 20 с ехал с постоянной скоростью, затем 40 с — с большей скоростью, 20 с стоял на светофоре и продолжил путь с небольшой постоянной скоростью.	A car travels at constant speed for 20 s, then at a higher speed for 40 s, waits at traffic lights for 20 s and then continues at a low constant speed.
+Yöl–vaqt grafigining körinişini tavsiflang.	Опишите вид графика «путь — время».	Describe the shape of the distance–time graph.
+0–20 s: qiya töğri çiziq; 20–60 s: tikroq töğri çiziq; 60–80 s: gorizontal çiziq; 80 s dan keyin: eng yotiq qiya çiziq.	0–20 с: наклонная прямая; 20–60 с: более крутая прямая; 60–80 с: горизонтальная линия; после 80 с: самая пологая наклонная прямая.	0–20 s: a sloping straight line; 20–60 s: a steeper straight line; 60–80 s: a horizontal line; after 80 s: the least steep sloping line.
+Avtobus grafigi (2.2-rasm): 0–40 s da masofa 0 dan 700 m gaça, 40–100 s da 700 dan 1000 m gaça töğri çiziq böylab ortadi.	График автобуса (рис. 2.2): за 0–40 с расстояние растёт по прямой от 0 до 700 м, за 40–100 с — от 700 до 1000 м.	Bus graph (Fig. 2.2): in 0–40 s the distance rises in a straight line from 0 to 700 m, and in 40–100 s from 700 to 1000 m.
+Avtobus qaysi qismda tezroq harakatlangan?	На каком участке автобус двигался быстрее?	In which section was the bus faster?
+0–40 s qismida — grafik tikroq.	На участке 0–40 с — график круче.	From 0 to 40 s, where the graph is steeper.
+Tezroq qismdagi tezlik.	Скорость на быстром участке.	Speed in the faster section.
+Butun harakatdagi örtaça tezlik.	Средняя скорость всего движения.	Average speed for the whole journey.
+2.18-rasm: avtomobil grafigining töğri qismida 1,0 h da 80 km ötilgan.	Рис. 2.18: на прямом участке графика автомобиль проехал 80 км за 1,0 ч.	Fig. 2.18: on the straight part of the graph a car covers 80 km in 1.0 h.
+Grafik qiyaligidan tezlikni toping.	Найдите скорость по наклону графика.	Find the speed from the gradient.
+Maşq kitobi 2.4-maşq: 2.1-jadval böyiça grafik çizing va savollarga grafikdan javob bering.	Рабочая тетрадь, упражнение 2.4: постройте график по таблице 2.1 и ответьте на вопросы по графику.	Workbook Exercise 2.4: draw a graph from Table 2.1 and use it to answer the questions.
+Tezlanişni tuşuniş	Что такое ускорение	Understanding acceleration
+s = vt — vaqtga proporsional.	s = vt — пропорционально времени.	s = vt is proportional to time.
+Balandlik — o‘tilgan yo‘l; tezlikni chiziqning qiyaligi ko‘rsatadi.	Высота — пройденный путь; скорость показывает наклон линии.	The height is the distance travelled; the gradient of the line shows the speed.
+Har sekundda avvalgidan ko‘proq yo‘l o‘tiladi.	Каждую секунду проходится больший путь, чем за предыдущую.	Each second it covers more distance than in the second before.
+Gorizontal qism — jism tinch turibdi (tezlik nol).	Горизонтальный участок — тело покоится (скорость равна нулю).	A horizontal section means the object is at rest (zero speed).
+Birliklar natija birligini beradi: km va h bo‘lsa — km/h.	Единицы осей дают единицу результата: если км и ч, то км/ч.	The axis units give the unit of the answer: km and h give km/h.
+masofa-vaqt grafiklarini çizasiz va öqiysiz;	строите и читаете графики «расстояние — время»;	draw and read distance–time graphs;
+grafik böyiça tinç holat, tekis va özgaruvçan harakatni ajratasiz;	по графику отличаете покой, равномерное и неравномерное движение;	use a graph to tell apart rest, constant speed and changing speed;
+grafik gradiyentidan tezlikni hisoblaysiz.	вычисляете скорость по градиенту графика.	calculate speed from the gradient of a graph.
+Eslatma	Памятка	Reminders
+Masofa-vaqt grafigining gradiyenti (qiyaligi) tezlikka teng: qiyalik katta — tezlik katta, gorizontal çiziq — jism tinç turibdi.	Градиент (наклон) графика «расстояние — время» равен скорости: больше наклон — больше скорость, горизонтальная линия — тело покоится.	The gradient of a distance–time graph equals the speed: a steeper line means a higher speed and a horizontal line means the object is at rest.
+Gradiyentni topiş uçun grafikda katta töğri burçakli uçburçak çizing: gradiyent = vertikal katet (masofa özgarişi) : gorizontal katet (vaqt özgarişi).	Чтобы найти градиент, постройте на графике большой прямоугольный треугольник: градиент = вертикальный катет (изменение расстояния) : горизонтальный катет (изменение времени).	To find the gradient draw a large right-angled triangle on the graph: gradient = vertical side (change in distance) ÷ horizontal side (change in time).
+Grafikni çizişdan oldin masştabni rejalang: nuqtalar katakning kamida yarmini egallasin, öqlarga kattalik va birlikni yozing.	Перед построением продумайте масштаб: точки должны занимать не менее половины сетки, на осях подпишите величину и единицу.	Plan the scales before drawing: the points should fill at least half of the grid, and each axis needs a quantity and a unit.
+Maşq kitobidagi topşiriqlar (şarti, sonlari va birliklari kitobdagidek). Avval özingiz yeçing, keyin javobni tekşiring.	Задания из рабочей тетради (условия, числа и единицы как в книге). Сначала решите сами, затем проверьте ответ.	Problems from the workbook (with the same conditions, numbers and units). Solve them yourself first, then check your answer.
+Avtomobil reklamasida «0 dan 100 km/h gaça 8 sekundda» deyiladi. Bu nimani anglatadi?	В рекламе автомобиля говорят: «от 0 до 100 км/ч за 8 секунд». Что это означает?	A car advert says “0 to 100 km/h in 8 seconds”. What does this mean?
+tezlanişni tezlikning özgariş tezligi sifatida tuşuntiraman;	объясняю ускорение как быстроту изменения скорости;	I can explain acceleration as the rate of change of velocity;
+tezlik–vaqt grafigidan tekis harakat, tezlanuvçan va sekinlanuvçan harakatni taniyman;	по графику «скорость — время» узнаю равномерное, ускоренное и замедленное движение;	I can recognise constant speed, acceleration and deceleration on a speed–time graph;
+tezlik–vaqt grafigi ostidagi yuza böyiça bosib ötilgan yölni hisoblayman.	вычисляю пройденный путь по площади под графиком «скорость — время».	I can calculate distance travelled from the area under a speed–time graph.
+Tezlaniş	Ускорение	Acceleration
+tezlikning vaqt birligidagi özgarişi	изменение скорости за единицу времени	change in velocity per unit time
+Sekinlaniş	Замедление	Deceleration
+tezlik kamayadigan harakat (manfiy tezlaniş)	движение с уменьшением скорости (отрицательное ускорение)	motion with decreasing speed (negative acceleration)
+Tezlik–vaqt grafigi	График «скорость — время»	Speed–time graph
+tezlikning vaqtga boğliqligini körsatuvçi çiziq	линия, показывающая зависимость скорости от времени	a line showing how speed depends on time
+Töxtaş masofasi	Остановочный путь	Stopping distance
+öylaş masofasi + tormozlaniş masofasi	путь реакции + тормозной путь	thinking distance + braking distance
+\(s = \text{grafik ostidagi yuza}\)	\(s = \text{площадь под графиком}\)	\(s = \text{area under the graph}\)
+\(S_\text{to‘rtburchak} = a \cdot b,\quad S_\text{uchburchak} = \tfrac12 \cdot \text{asos} \cdot \text{balandlik}\)	\(S_\text{прямоуг.} = a \cdot b,\quad S_\text{треуг.} = \tfrac12 \cdot \text{основание} \cdot \text{высота}\)	\(A_\text{rectangle} = a \cdot b,\quad A_\text{triangle} = \tfrac12 \cdot \text{base} \cdot \text{height}\)
+Jism tezligi özgarsa, u <b>tezlaniş</b> bilan harakatlanadi. Tezlik har sekundda bir xil miqdorga özgarsa — tezlaniş özgarmas. Tezlik kamaysa — sekinlaniş (manfiy tezlaniş).	Если скорость тела меняется, оно движется с <b>ускорением</b>. Если скорость за каждую секунду меняется на одну и ту же величину, ускорение постоянно. Если скорость уменьшается — это замедление (отрицательное ускорение).	If the speed of an object changes, it has an <b>acceleration</b>. If the speed changes by the same amount every second, the acceleration is constant. If the speed decreases, it is decelerating (negative acceleration).
+Gorizontal çiziq — özgarmas tezlik; yuqoriga qiya — tezlaniş; pastga qiya — sekinlaniş; vaqt öqida yotgan çiziq — tinç holat. Qiyalik qançalik katta bölsa, tezlaniş şunçalik katta.	Горизонтальная линия — постоянная скорость; наклон вверх — ускорение; наклон вниз — замедление; линия на оси времени — покой. Чем больше наклон, тем больше ускорение.	A horizontal line means constant speed; sloping up means acceleration; sloping down means deceleration; a line on the time axis means at rest. The steeper the line, the greater the acceleration.
+Grafik ostidagi yuza	Площадь под графиком	Area under the graph
+Tezlik–vaqt grafigi ostidagi yuza bosib ötilgan yölga teng. Yuzani törtburçak va uçburçaklarga bölib hisoblaymiz. Öqlardagi birliklarni oliş şart: (m/s) × s = m.	Площадь под графиком «скорость — время» равна пройденному пути. Разбиваем её на прямоугольники и треугольники. Обязательно берите единицы с осей: (м/с) × с = м.	The area under a speed–time graph equals the distance travelled. Split it into rectangles and triangles. Always use the axis units: (m/s) × s = m.
+Haydovçi xavfni körgaç, tormozni bosguniça avtomobil özgarmas tezlikda yuradi — bu <b>öylaş masofasi</b> (reaksiya vaqti ≈ 0,7 s). Keyin <b>tormozlaniş masofasi</b> keladi. Çarçoq, telefon, höl yöl bu masofalarni uzaytiradi.	Пока водитель не нажал на тормоз после того, как увидел опасность, автомобиль едет с постоянной скоростью — это <b>путь реакции</b> (время реакции ≈ 0,7 с). Затем идёт <b>тормозной путь</b>. Усталость, телефон, мокрая дорога увеличивают эти расстояния.	After the driver sees a hazard and before the brakes are pressed, the car keeps moving at constant speed: this is the <b>thinking distance</b> (reaction time ≈ 0.7 s). Then comes the <b>braking distance</b>. Tiredness, phones and wet roads make these distances longer.
+Ikki aravaça: biri tekis yuradi, biri tezlaşadi. Ularning tezlik–vaqt grafiklari qanday farq qiladi?	Две тележки: одна движется равномерно, другая ускоряется. Чем отличаются их графики «скорость — время»?	Two trolleys: one moves at constant speed, the other accelerates. How do their speed–time graphs differ?
+Özgarmas tezlanişli harakatning v(t) grafigi:	График v(t) движения с постоянным ускорением:	The v(t) graph for constant acceleration is:
+qiya töğri çiziq	наклонная прямая	a sloping straight line
+parabola	парабола	a parabola
+Grafikda ikkinçi çiziq — v(t). Tezlanişni 0, 0,4 va −0,3 m/s² qilib, v(t) çiziğini kuzating.	Вторая линия на графике — v(t). Установите ускорение 0, 0,4 и −0,3 м/с² и наблюдайте за линией v(t).	The second line on the graph is v(t). Set the acceleration to 0, 0.4 and −0.3 m/s² and watch the v(t) line.
+a = 0 bölganda v(t) qanday? a manfiy bölganda-çi?	Какой вид имеет v(t) при a = 0? А при отрицательном a?	What does v(t) look like when a = 0? And when a is negative?
+v(t) grafigining qiyaligi — tezlaniş. Gorizontal çiziq — tezlaniş nol, pastga qiya — sekinlaniş.	Наклон графика v(t) — это ускорение. Горизонтальная линия — ускорение равно нулю, наклон вниз — замедление.	The gradient of a v(t) graph is the acceleration. A horizontal line means zero acceleration; sloping down means deceleration.
+Tezlik–vaqt grafigidagi gorizontal çiziq jism töxtab turganini bildiradi.	Горизонтальная линия на графике «скорость — время» означает, что тело стоит.	A horizontal line on a speed–time graph means that the object is stationary.
+Tezlik 4 s da 12 m/s dan 20 m/s gaça tekis ortdi. Tezlik har sekundda qançaga ortgan?	Скорость за 4 с равномерно выросла с 12 м/с до 20 м/с. На сколько она росла каждую секунду?	The speed rises steadily from 12 m/s to 20 m/s in 4 s. By how much does it increase each second?
+(20 − 12) : 4 = 2 m/s har sekundda (a = 2 m/s²).	(20 − 12) : 4 = 2 м/с каждую секунду (a = 2 м/с²).	(20 − 12) ÷ 4 = 2 m/s every second (a = 2 m/s²).
+Grafik ostidagi yuza — yöl	Площадь под графиком — это путь	The area under the graph is the distance
+Spidometr faqat tezlikni körsatadi. Tezlik grafigidan qança yöl yurganimizni bilsa böladimi?	Спидометр показывает только скорость. Можно ли по графику скорости узнать, какой путь мы проехали?	A speedometer shows only speed. Can a graph of speed tell us how far we have gone?
+Tezlik 10 m/s da 20 s özgarmadi. Grafik ostidagi yuza:	Скорость 10 м/с не менялась 20 с. Площадь под графиком:	The speed stays at 10 m/s for 20 s. The area under the graph is:
+«Boşlaş»ni bosing. Model töxtaganda vaqt t va tezliklarni yozing, grafik ostidagi yuzani (törtburçak + uçburçak) hisoblang va «Yöl s» bilan soliştiring.	Нажмите «Старт». Когда модель остановится, запишите время t и скорости, вычислите площадь под графиком (прямоугольник + треугольник) и сравните с «Путь s».	Press “Start”. When the model stops, note the time t and the speeds, work out the area under the graph (rectangle + triangle) and compare it with “Distance s”.
+Yuza böyiça hisob va model körsatgan yöl mosmi?	Совпал ли путь, найденный по площади, с показанием модели?	Does the distance from the area agree with the distance shown by the model?
+\(s = v_0 t + \tfrac12 (v - v_0) t\) — törtburçak va uçburçak yuzalari yiğindisi. Bu örtaça tezlik × vaqt bilan bir xil.	\(s = v_0 t + \tfrac12 (v - v_0) t\) — сумма площадей прямоугольника и треугольника. Это то же самое, что средняя скорость × время.	\(s = v_0 t + \tfrac12 (v - v_0) t\) is the sum of the areas of the rectangle and the triangle. It is the same as average speed × time.
+Yölni topiş uçun oxirgi tezlikni vaqtga köpaytiriş kifoya.	Чтобы найти путь, достаточно умножить конечную скорость на время.	To find the distance you just multiply the final speed by the time.
+Poyezd 20 s davomida 6,0 m/s da, keyingi 40 s da 6,0 dan 14,0 m/s gaça tekis tezlaşdi. 60 s dagi yöl?	Поезд 20 с ехал со скоростью 6,0 м/с, а следующие 40 с равномерно ускорялся от 6,0 до 14,0 м/с. Какой путь пройден за 60 с?	A train travels at 6.0 m/s for 20 s, then accelerates steadily from 6.0 to 14.0 m/s in the next 40 s. How far does it go in 60 s?
+Öylaş va tormozlaniş masofasi	Путь реакции и тормозной путь	Thinking distance and braking distance
+Nima uçun yölda «telefonda gaplaşmang» deyiladi — axir maşinani qöl emas, oyoq töxtatadi-ku?	Почему за рулём нельзя говорить по телефону, ведь машину останавливает нога, а не рука?	Why must drivers not use a phone? After all, it is the foot, not the hand, that stops the car.
+Reaksiya vaqti 0,7 s, tezlik 20 m/s. Öylaş masofasi:	Время реакции 0,7 с, скорость 20 м/с. Путь реакции:	The reaction time is 0.7 s and the speed is 20 m/s. The thinking distance is:
+Tezlanişni manfiy qiling (tormozlaş). Tezlik va tormozlaş kuçini özgartirib, aravaça qança yölda töxtaşini kuzating.	Сделайте ускорение отрицательным (торможение). Меняйте скорость и силу торможения и наблюдайте, на каком пути тележка остановится.	Make the acceleration negative (braking). Change the speed and the braking and see how far the trolley goes before it stops.
+Boşlanğiç tezlik 2 marta ortganda tormozlaniş yöli qanday özgardi?	Как изменился тормозной путь, когда начальную скорость увеличили в 2 раза?	How did the braking distance change when the initial speed was doubled?
+Tormozlaniş masofasi tezlikka kuçli boğliq: tezlik 2 marta ortsa, (bir xil sekinlanişda) u 4 marta ortadi. Öylaş masofasi esa tezlikka proporsional.	Тормозной путь сильно зависит от скорости: если скорость в 2 раза больше, он (при том же замедлении) в 4 раза больше. Путь реакции пропорционален скорости.	The braking distance depends strongly on speed: double the speed gives four times the distance (for the same deceleration). The thinking distance is proportional to the speed.
+Haydovçi qança tez reaksiya qilmasin, töxtaş masofasi faqat tormozga boğliq.	Как бы быстро ни реагировал водитель, остановочный путь зависит только от тормозов.	However quickly the driver reacts, the stopping distance depends only on the brakes.
+Maşina 20 m/s da; reaksiya 0,7 s, söng 3,3 s da tekis töxtadi. Umumiy töxtaş masofasi?	Машина едет 20 м/с; реакция 0,7 с, затем равномерное торможение до остановки за 3,3 с. Каков остановочный путь?	A car travels at 20 m/s; the reaction time is 0.7 s and it then slows steadily to rest in 3.3 s. What is the stopping distance?
+Tezlik–vaqt grafigi ostidagi yuza:	Площадь под графиком «скорость — время»:	The area under a speed–time graph:
+vaqtga teng	равна времени	equals the time
+massaga teng	равна массе	equals the mass
+tezlanişga teng	равна ускорению	equals the acceleration
+yölga teng	равна пути	equals the distance
+v(t) grafigi pastga qiya töğri çiziq:	График v(t) — наклонённая вниз прямая:	A v(t) graph that is a straight line sloping down shows:
+tekis sekinlaniş	равномерное замедление	constant deceleration
+Töxtaş masofasi = ?	Остановочный путь = ?	Stopping distance = ?
+faqat tormozlaniş masofasi	только тормозной путь	braking distance only
+tezlik × massa	скорость × масса	speed × mass
+öylaş + tormozlaniş masofasi	путь реакции + тормозной путь	thinking distance + braking distance
+reaksiya vaqti	время реакции	reaction time
+Ikki qismdan iborat.	Состоит из двух частей.	It has two parts.
+10 m/s da 5 s yurilgan yöl:	Путь за 5 с при скорости 10 м/с:	Distance covered in 5 s at 10 m/s:
+0 dan 10 m/s gaça 4 s da tekis tezlaşgan jism yöli:	Путь тела, равномерно разогнавшегося от 0 до 10 м/с за 4 с:	Distance covered by an object accelerating steadily from 0 to 10 m/s in 4 s:
+Uçburçak: ½ × 4 × 10 = 20 m.	Треугольник: ½ × 4 × 10 = 20 м.	Triangle: ½ × 4 × 10 = 20 m.
+Törtta tezlik–vaqt grafigi (2.3-rasm): A — gorizontal; B — qiya töğri çiziq yuqoriga; D — avval kötarilib, keyin tuşuvçi; E — kötarilib, gorizontalga ötuvçi.	Четыре графика «скорость — время» (рис. 2.3): A — горизонтальный; B — прямая с наклоном вверх; D — сначала растёт, затем падает; E — растёт и переходит в горизонтальный.	Four speed–time graphs (Fig. 2.3): A — horizontal; B — a straight line sloping up; D — rises and then falls; E — rises and then becomes horizontal.
+Har bir harakatga mos grafikni körsating.	Укажите график для каждого движения.	Match a graph to each motion.
+Özgarmas tezlik — A; avval tezlaşib, keyin sekinlaşiş — D; özgarmas tezlaniş — B; özgarmas tezlikka erişgunça tezlaşiş — E.	Постоянная скорость — A; сначала ускорение, затем замедление — D; постоянное ускорение — B; ускорение до достижения постоянной скорости — E.	Constant speed — A; speeding up then slowing down — D; constant acceleration — B; speeding up until a constant speed is reached — E.
+Avtomobil 20 s özgarmas tezlikda yurdi, 10 s da tezlaşdi, 20 s yangi tezlikda yurdi, söng 10 s da töxtadi.	Автомобиль 20 с ехал с постоянной скоростью, за 10 с ускорился, 20 с ехал с новой скоростью и за 10 с остановился.	A car travels at constant speed for 20 s, accelerates for 10 s, travels at the new speed for 20 s and then stops in 10 s.
+v(t) grafigini tavsiflang.	Опишите график v(t).	Describe the v(t) graph.
+0–20 s: gorizontal çiziq; 20–30 s: yuqoriga qiya töğri çiziq; 30–50 s: balandroq gorizontal çiziq; 50–60 s: vaqt öqigaça pastga qiya çiziq.	0–20 с: горизонтальная линия; 20–30 с: прямая с наклоном вверх; 30–50 с: горизонтальная линия выше; 50–60 с: наклон вниз до оси времени.	0–20 s: horizontal line; 20–30 s: straight line sloping up; 30–50 s: a higher horizontal line; 50–60 s: sloping down to the time axis.
+Maşina 20 m/s da; 0,7 s reaksiya vaqtidan söng tormoz bosildi va maşina yana 3,3 s da töxtadi.	Машина едет 20 м/с; через 0,7 с (время реакции) нажат тормоз, и ещё через 3,3 с машина остановилась.	A car travels at 20 m/s; after a reaction time of 0.7 s the brakes are applied and the car stops in a further 3.3 s.
+0–0,7 s: 20 m/s da gorizontal çiziq; 0,7–4,0 s: 20 m/s dan 0 gaça pastga qiya töğri çiziq.	0–0,7 с: горизонтальная линия на 20 м/с; 0,7–4,0 с: прямая с наклоном вниз от 20 м/с до 0.	0–0.7 s: horizontal line at 20 m/s; 0.7–4.0 s: straight line sloping down from 20 m/s to 0.
+Öylaş masofasi.	Путь реакции.	Thinking distance.
+Tormozlaniş masofasi.	Тормозной путь.	Braking distance.
+S = ½ · asos · balandlik	S = ½ · основание · высота	A = ½ · base · height
+uçburçak: 3,3 s × 20 m/s	треугольник: 3,3 с × 20 м/с	triangle: 3.3 s × 20 m/s
+Poyezd 20 s davomida 6,0 m/s da, keyingi 40 s da 6,0 dan 14,0 m/s gaça tekis tezlaşdi (2.16-rasm).	Поезд 20 с ехал со скоростью 6,0 м/с, а следующие 40 с равномерно ускорялся от 6,0 до 14,0 м/с (рис. 2.16).	A train travels at 6.0 m/s for 20 s, then accelerates steadily from 6.0 to 14.0 m/s in the next 40 s (Fig. 2.16).
+60 s dagi yölni toping.	Найдите путь за 60 с.	Find the distance travelled in 60 s.
+s = törtburçak + uçburçak	s = прямоугольник + треугольник	s = rectangle + triangle
+törtburçak 60 s × 6,0 m/s; uçburçak 40 s × 8,0 m/s	прямоугольник 60 с × 6,0 м/с; треугольник 40 с × 8,0 м/с	rectangle 60 s × 6.0 m/s; triangle 40 s × 8.0 m/s
+Avtomobil 6 m/s dan 5 s davomida tekis tezlaşib 12 m/s ga yetdi, söng 5 s da 12 m/s da yurdi.	Автомобиль за 5 с равномерно ускорился с 6 м/с до 12 м/с, затем 5 с ехал со скоростью 12 м/с.	A car accelerates steadily from 6 m/s to 12 m/s in 5 s, then travels at 12 m/s for 5 s.
+10 s dagi yölni hisoblang.	Вычислите путь за 10 с.	Calculate the distance travelled in 10 s.
+s = v_ört·t	s = v_ср·t	s = v_av·t
+0–5 s: örtaça 9 m/s; 5–10 s: 12 m/s	0–5 с: в среднем 9 м/с; 5–10 с: 12 м/с	0–5 s: average 9 m/s; 5–10 s: 12 m/s
+Tezlik–vaqt grafigi: boşida qiya çiziq, söng gorizontal qism, oxirida pastga qiya çiziq.	График «скорость — время»: в начале наклонная линия, затем горизонтальный участок, в конце линия с наклоном вниз.	A speed–time graph: a sloping line at first, then a horizontal section, then a line sloping down.
+Özgarmas tezlik grafikning qaysi qismida?	На каком участке графика скорость постоянна?	In which part of the graph is the speed constant?
+B — gorizontal qismda.	B — на горизонтальном участке.	B — in the horizontal section.
+Bosib ötilgan yöl qanday topiladi?	Как найти пройденный путь?	How is the distance travelled found?
+D — grafik ostidagi yuza orqali.	D — по площади под графиком.	D — from the area under the graph.
+«Formula-1» avtomobili tinç holatdan 7,33 s tezlaşdi, söng 2,69 s da töxtadi; jami 520 m yöl ötdi (v(t) grafigi — uçburçak).	Болид «Формулы-1» 7,33 с разгонялся из состояния покоя, затем за 2,69 с остановился; всего он прошёл 520 м (график v(t) — треугольник).	A Formula 1 car accelerates from rest for 7.33 s and then stops in 2.69 s, covering 520 m in all (the v(t) graph is a triangle).
+Taqribiy maksimal tezlikni toping.	Найдите приблизительную максимальную скорость.	Find the approximate maximum speed.
+v_max	v_max	v_max
+s = ½ · t · v_max	s = ½ · t · v_max	s = ½ · t · v_max
+v_max = 2 × 520 : 10,02 ≈ 104 m/s (D javob)	v_max = 2 × 520 : 10,02 ≈ 104 м/с (ответ D)	v_max = 2 × 520 ÷ 10.02 ≈ 104 m/s (answer D)
+Maşq kitobi 2.5–2.6-maşqlar. 13-savol: töxtaş jarayoni uçun v(t) grafigini çizing.	Рабочая тетрадь, упражнения 2.5–2.6. Вопрос 13: постройте график v(t) для процесса остановки.	Workbook Exercises 2.5–2.6. Question 13: draw the v(t) graph for the stopping process.
+Tezlik va tezlanişni hisoblaş	Вычисление скорости и ускорения	Calculating speed and acceleration
+Tezlik har sekundda bir xil miqdorga ortadi.	Скорость каждую секунду растёт на одну и ту же величину.	The speed increases by the same amount every second.
+Gorizontal chiziq — tezlik o‘zgarmas; to‘xtash bu chiziq vaqt o‘qida (v = 0) yotganda bo‘ladi.	Горизонтальная линия — скорость постоянна; остановке соответствует линия на оси времени (v = 0).	A horizontal line means constant speed; the object is stopped only when the line lies on the time axis (v = 0).
+To‘rtburchak: 10 × 20 = 200 m.	Прямоугольник: 10 × 20 = 200 м.	Rectangle: 10 × 20 = 200 m.
+Tezlik o‘zgargan bo‘lsa, o‘rtacha tezlikni (yoki grafik ostidagi yuzani) olish kerak.	Если скорость менялась, нужно брать среднюю скорость (или площадь под графиком).	If the speed has changed you must use the average speed (or the area under the graph).
+To‘xtash masofasi = o‘ylash + tormozlanish; reaksiya vaqti birinchisini belgilaydi.	Остановочный путь = путь реакции + тормозной путь; первую часть определяет время реакции.	Stopping distance = thinking distance + braking distance; the reaction time sets the first part.
+tezlaniş nima ekanini qanday tuşunganingizni tekşirasiz;	проверите, как вы поняли, что такое ускорение;	check that you understand what acceleration is;
+tezlaniş formulasini eslaysiz va qöllaysiz;	вспомните и примените формулу ускорения;	recall and use the formula for acceleration;
+tezlik-vaqt grafigini öqiysiz va çizasiz.	читаете и строите график «скорость — время».	read and draw speed–time graphs.
+\(\Delta\) (delta) belgisi «özgariş» degani: \(a = \Delta v / \Delta t\) — tezlik özgarişini şu özgarişga ketgan vaqtga bölamiz.	Знак \(\Delta\) (дельта) означает «изменение»: \(a = \Delta v / \Delta t\) — изменение скорости делим на время этого изменения.	The symbol \(\Delta\) (delta) means “change in”: \(a = \Delta v / \Delta t\), the change in velocity divided by the time taken for that change.
+Tezlaniş birligi m/s² — tezlik har sekundda neça m/s ga özgarişini bildiradi.	Единица ускорения м/с² показывает, на сколько м/с меняется скорость каждую секунду.	The unit of acceleration, m/s², tells you by how many m/s the velocity changes every second.
+Sekinlanişda tezlaniş manfiy böladi (tezlik kamayadi).	При замедлении ускорение отрицательно (скорость уменьшается).	When an object slows down its acceleration is negative (the speed decreases).
+Poyezd 300 s da 300 km/h tezlikka erişadi, samolyot 100 s da tezligini 100 dan 300 m/s ga oşiradi. Qaysi biri «kuçliroq» tezlaşadi?	Поезд достигает 300 км/ч за 300 с, а самолёт за 100 с увеличивает скорость со 100 до 300 м/с. Кто ускоряется «сильнее»?	A train reaches 300 km/h in 300 s; an aircraft goes from 100 to 300 m/s in 100 s. Which has the greater acceleration?
+tezlanişni \(a = (v - v_0)/\Delta t\) formulasi bilan hisoblayman va uning birligi m/s² ekanini tuşuntiraman;	вычисляю ускорение по формуле \(a = (v - v_0)/\Delta t\) и объясняю, что его единица — м/с²;	I can calculate acceleration using \(a = (v - v_0)/\Delta t\) and explain why its unit is m/s²;
+tezlik–vaqt grafigi qiyaligidan tezlanişni, egri grafikda urinma yordamida oniy tezlanişni topaman;	нахожу ускорение по наклону графика «скорость — время», а на кривой — мгновенное ускорение с помощью касательной;	I can find acceleration from the gradient of a speed–time graph, and use a tangent to find the instantaneous acceleration on a curve;
+sekinlanuvçan harakatda tezlaniş manfiy bölişini tuşuntiraman.	объясняю, почему при замедленном движении ускорение отрицательно.	I can explain why the acceleration is negative when an object slows down.
+Tezlaniş birligi	Единица ускорения	Unit of acceleration
+m/s² — tezlik har sekundda neça m/s ga özgarişi	м/с² — на сколько м/с меняется скорость каждую секунду	m/s² — by how many m/s the velocity changes each second
+Manfiy tezlaniş	Отрицательное ускорение	Negative acceleration
+sekinlaniş: tezlik harakat yönalişiga qarama-qarşi özgaradi	замедление: изменение скорости направлено против движения	deceleration: the change in velocity is opposite to the motion
+Urinma	Касательная	Tangent
+egri çiziqqa bitta nuqtada tegib ötuvçi töğri çiziq	прямая, касающаяся кривой в одной точке	a straight line that touches a curve at one point
+Terminal tezlik	Установившаяся скорость	Terminal velocity
+tuşayotgan jism erişadigan eng katta özgarmas tezlik	наибольшая постоянная скорость, которой достигает падающее тело	the greatest constant velocity reached by a falling object
+\(a = \text{tezlik–vaqt grafigi qiyaligi}\)	\(a = \text{наклон графика «скорость — время»}\)	\(a = \text{gradient of the speed–time graph}\)
+Tezlaniş formulasi	Формула ускорения	Formula for acceleration
+Tezlaniş = tezlik özgarişi : sarflangan vaqt. Tezlik m/s da, vaqt s da bölsa, tezlaniş m/s² da çiqadi: «har sekundda neça m/s». Masalan, samolyot 100 s da 100 dan 300 m/s ga tezlaşsa, \(a = 200 : 100 = 2{,}0\ \text{m/s}^2\).	Ускорение = изменение скорости : затраченное время. Если скорость в м/с, а время в с, ускорение получается в м/с²: «на сколько м/с каждую секунду». Например, если самолёт за 100 с разгоняется со 100 до 300 м/с, то \(a = 200 : 100 = 2{,}0\ \text{м/с}^2\).	Acceleration = change in velocity ÷ time taken. With velocity in m/s and time in s, the acceleration is in m/s²: “how many m/s every second”. For example, if an aircraft goes from 100 to 300 m/s in 100 s, \(a = 200 ÷ 100 = 2.0\ \text{m/s}^2\).
+\(a = (v - v_0)/\Delta t\) da oxirgi tezlik kiçik bölsa, natija manfiy: jism sekinlaşmoqda. Samolyot 300 dan 100 m/s ga 100 s da sekinlaşsa, \(a = -2\ \text{m/s}^2\). Tezlaniş yönalişga ega — vektor kattalik.	Если в формуле \(a = (v - v_0)/\Delta t\) конечная скорость меньше, результат отрицательный: тело замедляется. Если самолёт за 100 с замедляется с 300 до 100 м/с, то \(a = -2\ \text{м/с}^2\). У ускорения есть направление — это векторная величина.	If the final velocity in \(a = (v - v_0)/\Delta t\) is smaller, the answer is negative: the object is slowing down. If an aircraft slows from 300 to 100 m/s in 100 s, \(a = -2\ \text{m/s}^2\). Acceleration has a direction, so it is a vector quantity.
+Grafikdan tezlaniş	Ускорение по графику	Acceleration from a graph
+Tezlik–vaqt grafigining qiyaligi tezlanişni beradi. Egri grafikda biror paytdagi tezlanişni topiş uçun şu nuqtada <b>urinma</b> ötkazib, uning qiyaligini hisoblaymiz. Paraşyutçi sakraganda boşida \(a \approx 9{,}8\ \text{m/s}^2\), keyin havo qarşiligi tufayli tezlaniş kamayib, tezlik terminal qiymatga yetadi.	Наклон графика «скорость — время» даёт ускорение. Чтобы найти ускорение в некоторый момент на кривом графике, проводим в этой точке <b>касательную</b> и вычисляем её наклон. Сразу после прыжка у парашютиста \(a \approx 9{,}8\ \text{м/с}^2\), затем из-за сопротивления воздуха ускорение уменьшается и скорость достигает установившегося значения.	The gradient of a speed–time graph gives the acceleration. To find the acceleration at one moment on a curved graph, draw the <b>tangent</b> at that point and calculate its gradient. When a parachutist jumps, \(a \approx 9.8\ \text{m/s}^2\) at first; then air resistance reduces the acceleration and the speed reaches its terminal value.
+Işonçli ölçaş	Надёжное измерение	Reliable measurement
+Laboratoriyada tezlanişni telegraf-taymer tasmasi (sekundiga 50 nuqta), ikki nurli darça yoki video yordamida topamiz: ikki paytdagi tezlikni ölçab, ular orasidagi vaqtga bölamiz.	В лаборатории ускорение находят с помощью ленты отметчика времени (50 точек в секунду), двух световых ворот или видео: измеряют скорость в два момента и делят изменение на время между ними.	In the laboratory we find acceleration with ticker tape (50 dots per second), two light gates or video: measure the velocity at two moments and divide the change by the time between them.
+Tezlanişni ölçaş	Измерение ускорения	Measuring acceleration
+Aravaça bir darçadan sekin, ikkinçisidan tezroq ötyapti. Uning tezlanişini qanday hisoblaymiz?	Тележка проходит первые ворота медленнее, а вторые быстрее. Как вычислить её ускорение?	A trolley passes the first gate slowly and the second gate faster. How do we calculate its acceleration?
+Tezlik 2 s da 0,2 dan 1,2 m/s gaça ortdi. Tezlaniş:	Скорость за 2 с выросла с 0,2 до 1,2 м/с. Ускорение:	The speed rises from 0.2 to 1.2 m/s in 2 s. The acceleration is:
+Model töxtaganda oxirgi tezlik v va vaqt t ni yozing. \(a = (v - v_0)/t\) ni hisoblab, slayderdagi a bilan soliştiring.	Когда модель остановится, запишите конечную скорость v и время t. Вычислите \(a = (v - v_0)/t\) и сравните с a на ползунке.	When the model stops, note the final speed v and the time t. Calculate \(a = (v - v_0)/t\) and compare it with a on the slider.
+Hisob va slayder qiymati mosmi? v(t) grafigining qiyaligi ham şuni körsatadimi?	Совпали ли расчёт и значение ползунка? Показывает ли то же самое наклон графика v(t)?	Does your calculation match the slider? Does the gradient of the v(t) graph give the same value?
+Tezlaniş har sekunddagi tezlik ösişi. v(t) grafigidagi istalgan ikki nuqtadan topilgan qiyalik bir xil çiqadi — tezlaniş özgarmas.	Ускорение — это прирост скорости за каждую секунду. Наклон, найденный по любым двум точкам графика v(t), одинаков: ускорение постоянно.	Acceleration is the gain in speed every second. The gradient is the same between any two points on this v(t) graph, so the acceleration is constant.
+Tezlaniş katta bölsa, jism albatta katta tezlikda harakatlanadi.	Если ускорение большое, тело обязательно движется с большой скоростью.	If the acceleration is large, the object must be moving fast.
+Velosipedçi tezligini 5,6 s da 4,0 m/s dan 16 m/s ga oşirdi. Tezlanişni toping.	Велосипедист за 5,6 с увеличил скорость с 4,0 м/с до 16 м/с. Найдите ускорение.	A cyclist increases speed from 4.0 m/s to 16 m/s in 5.6 s. Find the acceleration.
+Sekinlaniş: manfiy tezlaniş	Замедление: отрицательное ускорение	Deceleration: negative acceleration
+Tormozlanayotgan avtomobilning tezlanişi musbatmi yoki manfiymi?	Ускорение тормозящего автомобиля положительное или отрицательное?	Is the acceleration of a braking car positive or negative?
+Tezlik 4 s da 20 m/s dan 0 gaça kamaydi. Tezlaniş:	Скорость за 4 с уменьшилась с 20 м/с до 0. Ускорение:	The speed falls from 20 m/s to 0 in 4 s. The acceleration is:
+Tezlanişni manfiy qiling. Aravaça töxtagunça ketgan vaqtni va v₀ ni yozib, a ni hisoblang.	Сделайте ускорение отрицательным. Запишите время до остановки тележки и v₀ и вычислите a.	Make the acceleration negative. Note the time the trolley takes to stop and v₀, then calculate a.
+Hisobingizda işora qanday çiqdi? v(t) çiziği qaysi tomonga qiya?	Какой знак получился в расчёте? В какую сторону наклонена линия v(t)?	What sign did you get? Which way does the v(t) line slope?
+Sekinlanişda \(v \lt v_0\), şuning uçun \(a \lt 0\). Manfiy işora — tezlaniş harakatga qarşi yönalgan degani.	При замедлении \(v \lt v_0\), поэтому \(a \lt 0\). Знак «минус» означает, что ускорение направлено против движения.	When slowing down \(v \lt v_0\), so \(a \lt 0\). The minus sign means that the acceleration is opposite to the motion.
+Manfiy tezlaniş jism orqaga harakatlanayotganini bildiradi.	Отрицательное ускорение означает, что тело движется назад.	Negative acceleration means that the object is moving backwards.
+Samolyot tezligini 100 s da 300 m/s dan 100 m/s gaça kamaytirdi. Tezlanişni toping.	Самолёт за 100 с уменьшил скорость с 300 м/с до 100 м/с. Найдите ускорение.	An aircraft slows from 300 m/s to 100 m/s in 100 s. Find the acceleration.
+Paraşyutçi: özgaruvçan tezlaniş	Парашютист: переменное ускорение	Parachutist: changing acceleration
+Paraşyutçi sakraşi bilan tezligi çeksiz ortadimi?	Растёт ли скорость парашютиста после прыжка бесконечно?	Does a parachutist’s speed keep increasing forever after the jump?
+Sakraşdan keyin paraşyutçi tezlanişi vaqt ötişi bilan:	После прыжка ускорение парашютиста с течением времени:	After the jump, the parachutist’s acceleration:
+kamayib, nolga yaqinlaşadi	уменьшается и приближается к нулю	decreases towards zero
+özgarmaydi (9,8 m/s²)	не меняется (9,8 м/с²)	stays the same (9.8 m/s²)
+ortib boradi	растёт	increases
+«Boşlaş»ni bosing va v(t) grafigini kuzating. Köndalang yuzani oşirib (paraşyut oçildi) qaytaring.	Нажмите «Старт» и наблюдайте за графиком v(t). Увеличьте площадь сечения (парашют раскрылся) и повторите.	Press “Start” and watch the v(t) graph. Increase the cross-sectional area (parachute open) and repeat.
+Grafik qiyaligi boşida qanday, oxirida qanday? Terminal tezlik yuzaga qanday boğliq?	Каков наклон графика в начале и в конце? Как установившаяся скорость зависит от площади?	What is the gradient at the start and at the end? How does the terminal velocity depend on the area?
+Boşida faqat oğirlik ta’sir qiladi — tezlaniş ≈ 9,8 m/s². Tezlik ortgan sari havo qarşiligi ortadi, tezlaniş kamayadi va tezlik özgarmas — terminal qiymatga yetadi. Yuza katta bölsa, terminal tezlik kiçik.	В начале действует только сила тяжести — ускорение ≈ 9,8 м/с². С ростом скорости растёт сопротивление воздуха, ускорение уменьшается, и скорость становится постоянной, то есть установившейся. Чем больше площадь, тем меньше эта скорость.	At first only weight acts, so the acceleration is ≈ 9.8 m/s². As the speed grows, air resistance grows, the acceleration falls and the speed becomes constant: the terminal velocity. A larger area gives a smaller terminal velocity.
+Paraşyut oçilganda paraşyutçi yuqoriga uça boşlaydi.	Когда раскрывается парашют, парашютист начинает лететь вверх.	When the parachute opens, the parachutist starts to move upwards.
+Toş 9,8 m/s² tezlaniş bilan tinç holatdan tuşmoqda. 3,5 s dan keyingi tezligi?	Камень падает из состояния покоя с ускорением 9,8 м/с². Какова его скорость через 3,5 с?	A stone falls from rest with an acceleration of 9.8 m/s². What is its speed after 3.5 s?
+Tezlaniş birligi:	Единица ускорения:	The unit of acceleration is:
+Tezlik 10 s da 0 dan 21 m/s ga ortdi. a = ?	Скорость за 10 с выросла с 0 до 21 м/с. a = ?	The speed rises from 0 to 21 m/s in 10 s. a = ?
+v(t) grafigi qiyaligi:	Наклон графика v(t):	The gradient of a v(t) graph is the:
+yöl	путь	distance
+tezlaniş	ускорение	acceleration
+Qaysi biri tezlaniş birligi böla olmaydi?	Что не может быть единицей ускорения?	Which of these cannot be a unit of acceleration?
+mph/s	миля/ч за с	mph/s
+km/s — tezlik birligi.	км/с — единица скорости.	km/s is a unit of speed.
+Egri v(t) grafigida biror paytdagi tezlaniş qanday topiladi?	Как найти ускорение в некоторый момент по кривой v(t)?	How do you find the acceleration at one moment on a curved v(t) graph?
+aniqlab bölmaydi	определить нельзя	it cannot be found
+grafik ostidagi yuzadan	по площади под графиком	from the area under the graph
+vertikal öqdan öqib	по вертикальной оси	by reading the vertical axis
+şu nuqtadagi urinma qiyaligidan	по наклону касательной в этой точке	from the gradient of the tangent at that point
+Urinma qiyaligi oniy tezlanişni beradi.	Наклон касательной даёт мгновенное ускорение.	The gradient of the tangent gives the instantaneous acceleration.
+Reklama: «Avtomobil 10 sekundda 0 dan 80 km/h gaça tezlaşadi».	Реклама: «Автомобиль разгоняется от 0 до 80 км/ч за 10 секунд».	Advert: “This car accelerates from 0 to 80 km/h in 10 seconds.”
+Tezligi har sekundda örtaça qançaga ortadi?	На сколько в среднем растёт его скорость каждую секунду?	By how much does its speed increase each second, on average?
+har sekunddagi tezlik ösişi	прирост скорости за каждую секунду	increase in speed each second
+80 : 10 = 8 km/h har sekundda (≈ 2,2 m/s²)	80 : 10 = 8 км/ч каждую секунду (≈ 2,2 м/с²)	80 ÷ 10 = 8 km/h every second (≈ 2.2 m/s²)
+Tezlaniş formulasidan foydalaning.	Используйте формулу ускорения.	Use the formula for acceleration.
+Velosipedçi tezligini 5,6 s da 4,0 m/s dan 16 m/s gaça oşirdi. Tezlanişi?	Велосипедист за 5,6 с увеличил скорость с 4,0 м/с до 16 м/с. Каково его ускорение?	A cyclist increases speed from 4.0 m/s to 16 m/s in 5.6 s. What is the acceleration?
+Toş 9,8 m/s² tezlaniş bilan tuşa boşladi. 3,5 s dan keyingi tezligi?	Камень начал падать с ускорением 9,8 м/с². Какова его скорость через 3,5 с?	A stone starts to fall with an acceleration of 9.8 m/s². What is its speed after 3.5 s?
+Oyda toş 1,6 m/s² tezlaniş bilan tuşadi.	На Луне камень падает с ускорением 1,6 м/с².	On the Moon a stone falls with an acceleration of 1.6 m/s².
+Toş 10 m/s tezlikka erişişi uçun qança vaqt kerak?	Сколько времени нужно камню, чтобы достичь скорости 10 м/с?	How long does the stone take to reach 10 m/s?
+Toş vertikal yuqoriga 10 m/s tezlikda otildi: Yerda (g = 9,8 m/s²) va Plutonda (0,62 m/s²). Havo qarşiligi yöq.	Камень бросили вертикально вверх со скоростью 10 м/с на Земле (g = 9,8 м/с²) и на Плутоне (0,62 м/с²). Сопротивления воздуха нет.	A stone is thrown vertically upwards at 10 m/s on Earth (g = 9.8 m/s²) and on Pluto (0.62 m/s²). There is no air resistance.
+Plutonda toşning uçiş vaqti Yerdagidan neça marta köp?	Во сколько раз время полёта камня на Плутоне больше, чем на Земле?	How many times longer is the stone in flight on Pluto than on Earth?
+nisbat	отношение	ratio
+9,8 : 0,62 ≈ 15,8 marta (Yerda ≈ 2,0 s, Plutonda ≈ 32 s)	9,8 : 0,62 ≈ 15,8 раза (на Земле ≈ 2,0 с, на Плутоне ≈ 32 с)	9.8 ÷ 0.62 ≈ 15.8 times (≈ 2.0 s on Earth, ≈ 32 s on Pluto)
+kötariliş vaqti t = v/g; uçiş vaqti 2v/g	время подъёма t = v/g; время полёта 2v/g	time to rise t = v/g; time of flight 2v/g
+Avtomobil v(t) grafigi (2.4-rasm): 0–15 s da tezlik 0 dan 24 m/s gaça tekis ortadi, söng 45 s gaça 24 m/s da özgarmaydi.	График v(t) автомобиля (рис. 2.4): за 0–15 с скорость равномерно растёт от 0 до 24 м/с, затем до 45 с остаётся равной 24 м/с.	v(t) graph of a car (Fig. 2.4): from 0 to 15 s the speed rises steadily from 0 to 24 m/s, then stays at 24 m/s until 45 s.
+Birinçi qismdagi tezlaniş.	Ускорение на первом участке.	Acceleration in the first part.
+Tezlaşişdagi yöl (A soha).	Путь при разгоне (область A).	Distance while accelerating (area A).
+uçburçak: asos 15 s, balandlik 24 m/s	треугольник: основание 15 с, высота 24 м/с	triangle: base 15 s, height 24 m/s
+Özgarmas tezlikdagi yöl (B soha, 15–45 s).	Путь с постоянной скоростью (область B, 15–45 с).	Distance at constant speed (area B, 15–45 s).
+törtburçak: 30 s × 24 m/s	прямоугольник: 30 с × 24 м/с	rectangle: 30 s × 24 m/s
+Umumiy yöl.	Общий путь.	Total distance.
+2.5-rasm: 1-jism O dan A gaça (0–3 s) tezligini 0 dan 5,5 m/s gaça tekis oşiradi, A–B oraliğida tezlanişi kamayib 8 m/s ga yetadi (7 s), B–D (7–13 s) da 8 m/s, D–E da keskin sekinlaşib 2 m/s ga tuşadi (15 s), E–F da 2 m/s da yuradi.	Рис. 2.5: тело 1 на участке O–A (0–3 с) равномерно увеличивает скорость от 0 до 5,5 м/с, на участке A–B его ускорение уменьшается и скорость достигает 8 м/с (7 с), на B–D (7–13 с) она равна 8 м/с, на D–E резко падает до 2 м/с (15 с), на E–F равна 2 м/с.	Fig. 2.5: object 1 increases its speed steadily from 0 to 5.5 m/s in O–A (0–3 s), its acceleration decreases in A–B as it reaches 8 m/s (7 s), it moves at 8 m/s in B–D (7–13 s), slows sharply to 2 m/s in D–E (15 s) and moves at 2 m/s in E–F.
+1-jism harakatini oraliqlar böyiça tavsiflang.	Опишите движение тела 1 по участкам.	Describe the motion of object 1 section by section.
+O–A: özgarmas tezlaniş; A–B: kamayuvçi tezlaniş; B–D: özgarmas tezlik; D–E: ortib boruvçi sekinlaniş; E–F: kiçik özgarmas tezlik.	O–A: постоянное ускорение; A–B: уменьшающееся ускорение; B–D: постоянная скорость; D–E: нарастающее замедление; E–F: небольшая постоянная скорость.	O–A: constant acceleration; A–B: decreasing acceleration; B–D: constant speed; D–E: increasing deceleration; E–F: low constant speed.
+O–A oraliğidagi tezlaniş.	Ускорение на участке O–A.	Acceleration in O–A.
+Ruxsat etilgan farq ±5 %. Birlikni ham yozing.	Допустимое отклонение ±5 %. Укажите и единицу.	Allowed difference ±5%. Give the unit too.
+B–D oraliğidagi tezlaniş.	Ускорение на участке B–D.	Acceleration in B–D.
+tezlik özgarmagan	скорость не меняется	the speed does not change
+Paraşyutçi samolyotdan sakradi, paraşyutni oçdi va yerga tuşdi.	Парашютист прыгнул из самолёта, раскрыл парашют и приземлился.	A parachutist jumps from an aircraft, opens the parachute and lands.
+Uning harakatini v(t) grafigi yordamida tuşuntiring.	Объясните его движение с помощью графика v(t).	Explain the motion using a v(t) graph.
+Boşida tezlaniş ≈ 9,8 m/s², havo qarşiligi ösib, tezlik terminal qiymatga (≈ 50 m/s) yetadi. Paraşyut oçilgaç qarşilik keskin ortadi — keskin sekinlaniş, keyin kiçik terminal tezlik (≈ 5 m/s). Yerga tuşganda tezlik nolga tuşadi.	В начале ускорение ≈ 9,8 м/с²; сопротивление воздуха растёт, и скорость достигает установившегося значения (≈ 50 м/с). Когда парашют раскрывается, сопротивление резко возрастает — резкое замедление, затем небольшая установившаяся скорость (≈ 5 м/с). При приземлении скорость падает до нуля.	At first the acceleration is ≈ 9.8 m/s²; air resistance grows until the terminal velocity (≈ 50 m/s) is reached. When the parachute opens the resistance rises sharply, giving a rapid deceleration and then a small terminal velocity (≈ 5 m/s). On landing the speed drops to zero.
+Samolyot 100 s da tezligini 100 m/s dan 300 m/s ga oşirdi.	Самолёт за 100 с увеличил скорость со 100 м/с до 300 м/с.	An aircraft increases its speed from 100 m/s to 300 m/s in 100 s.
+Tezlanişni toping.	Найдите ускорение.	Find the acceleration.
+Tezlanişni hisoblaş.	Вычисление ускорения.	Calculating acceleration.
+Avtomobil svetofordan 10 s da 21 m/s ga erişdi. Tezlanişi?	Автомобиль, тронувшись со светофора, за 10 с достиг 21 м/с. Каково его ускорение?	A car pulls away from traffic lights and reaches 21 m/s in 10 s. What is its acceleration?
+Poyezd 120 s da 15 m/s dan 39 m/s gaça tezlaşdi. Tezlanişi?	Поезд за 120 с разогнался с 15 м/с до 39 м/с. Каково его ускорение?	A train accelerates from 15 m/s to 39 m/s in 120 s. What is its acceleration?
+Avtomobil 4 s da 12 m/s dan 20 m/s gaça tekis tezlaşdi. Tezlanişi?	Автомобиль за 4 с равномерно разогнался с 12 м/с до 20 м/с. Каково его ускорение?	A car accelerates steadily from 12 m/s to 20 m/s in 4 s. What is its acceleration?
+Şu 4 s dagi yöl?	Каков путь за эти 4 с?	How far does it travel in these 4 s?
+s = yuza	s = площадь	s = area
+törtburçak 4 × 12; uçburçak ½ × 4 × 8	прямоугольник 4 × 12; треугольник ½ × 4 × 8	rectangle 4 × 12; triangle ½ × 4 × 8
+Poyezd tezligi 20 s dan 60 s gaça 6,0 m/s dan 14,0 m/s gaça tekis ortdi (2.19-rasm).	Скорость поезда с 20-й по 60-ю секунду равномерно выросла с 6,0 м/с до 14,0 м/с (рис. 2.19).	The speed of a train rises steadily from 6.0 m/s to 14.0 m/s between 20 s and 60 s (Fig. 2.19).
+Grafik qiyaligidan tezlanişni toping.	Найдите ускорение по наклону графика.	Find the acceleration from the gradient of the graph.
+Haydovçi xavfni körganda tezlik 20 m/s; reaksiya vaqti 0,7 s; xavfni körgandan 4,0 s ötib maşina töxtadi (tormozlaniş tekis).	Когда водитель увидел опасность, скорость была 20 м/с; время реакции 0,7 с; через 4,0 с после этого машина остановилась (торможение равномерное).	When the driver sees a hazard the speed is 20 m/s; the reaction time is 0.7 s; the car stops 4.0 s after the hazard is seen (steady braking).
+Tormozlanişdagi tezlaniş.	Ускорение при торможении.	Acceleration while braking.
+4,0 s davomidagi yöl.	Путь за 4,0 с.	Distance travelled in the 4.0 s.
+törtburçak 0,7 × 20; uçburçak ½ × 3,3 × 20	прямоугольник 0,7 × 20; треугольник ½ × 3,3 × 20	rectangle 0.7 × 20; triangle ½ × 3.3 × 20
+Usain Bolt (Berlin, 2009) birinçi 10 m ni 1,89 s da ötdi; bu vaqtga 0,146 s reaksiya vaqti kiradi.	Усэйн Болт (Берлин, 2009) пробежал первые 10 м за 1,89 с; в это время входит время реакции 0,146 с.	Usain Bolt (Berlin, 2009) covered the first 10 m in 1.89 s; this includes a reaction time of 0.146 s.
+10 m lik oraliqlar vaqti jadvali (darslikda)	таблица времён для отрезков по 10 м (в учебнике)	table of times for 10 m sections (in the textbook)
+Harakat boşlagaç birinçi 10 m ga ketgan vaqt.	Время на первые 10 м после начала движения.	Time for the first 10 m once he is moving.
+harakat vaqti	время движения	time in motion
+t = 1,89 s; reaksiya 0,146 s	t = 1,89 с; реакция 0,146 с	t = 1.89 s; reaction 0.146 s
+Şu qismdagi örtaça tezlik.	Средняя скорость на этом участке.	Average speed for this section.
+Birinçi 10 m dagi maksimal tezlik (tezlaniş özgarmas).	Наибольшая скорость на первых 10 м (ускорение постоянно).	Maximum speed in the first 10 m (constant acceleration).
+v_max = 2s/t	v_max = 2s/t	v_max = 2s/t
+tekis tezlanişda v_max = 2·v_ört	при равномерном ускорении v_max = 2·v_ср	for constant acceleration v_max = 2·v_av
+Birinçi 10 m dagi tezlaniş.	Ускорение на первых 10 м.	Acceleration in the first 10 m.
+v_max = 11,47 m/s; t = 1,744 s	v_max = 11,47 м/с; t = 1,744 с	v_max = 11.47 m/s; t = 1.744 s
+Maşq kitobi 2.7	Рабочая тетрадь 2.7	Workbook 2.7
+Loyiha: 4 × 100 m estafeta uçun tayoq almaşiş rejasini tuzing.	Проект: составьте план передачи палочки в эстафете 4 × 100 м.	Project: plan the baton changes for a 4 × 100 m relay.
+Tortişiş kuçini yengiş	Преодоление силы притяжения	Overcoming gravity
+Tezlanish — tezlik qanchalik tez o‘zgarishi; tinch holatdan qo‘zg‘alayotgan jism kichik tezlikda bo‘lsa ham katta tezlanishga ega bo‘lishi mumkin.	Ускорение показывает, насколько быстро меняется скорость; тело, трогающееся с места, может иметь большое ускорение даже при малой скорости.	Acceleration is how quickly the velocity changes; an object just starting from rest can have a large acceleration even at low speed.
+Manfiy tezlanish — tezlik kamaymoqda; jism hali oldinga harakatlanayotgan bo‘lishi mumkin.	Отрицательное ускорение означает, что скорость уменьшается; тело при этом может всё ещё двигаться вперёд.	Negative acceleration means the speed is decreasing; the object may still be moving forwards.
+Havo qarshiligi tezlik bilan ortadi.	Сопротивление воздуха растёт со скоростью.	Air resistance increases with speed.
+U faqat keskin sekinlashadi; tezlik hamon pastga yo‘nalgan, faqat kichraygan.	Он только резко замедляется; скорость по-прежнему направлена вниз, но стала меньше.	The parachutist only slows down sharply; the velocity is still downwards, just smaller.
+tezlik-vaqt grafiklarini çizasiz va izohlaysiz;	строите и объясняете графики «скорость — время»;	draw and interpret speed–time graphs;
+tezlanişni grafik gradiyentidan hisoblaysiz;	вычисляете ускорение по градиенту графика;	calculate acceleration from the gradient of a graph;
+grafik ostidagi yuzadan bosib ötilgan masofani topasiz.	находите пройденное расстояние по площади под графиком.	find the distance travelled from the area under a graph.
+Tezlik-vaqt grafigida: gradiyent = tezlaniş, grafik ostidagi yuza = bosib ötilgan masofa.	На графике «скорость — время»: градиент = ускорение, площадь под графиком = пройденное расстояние.	On a speed–time graph: gradient = acceleration, area under the graph = distance travelled.
+Grafik ostidagi yuzani bölaklarga ajrating: töğri törtburçak (asos × balandlik) va töğri burçakli uçburçak (½ × asos × balandlik).	Разбейте площадь под графиком на части: прямоугольник (основание × высота) и прямоугольный треугольник (½ × основание × высота).	Split the area under the graph into parts: a rectangle (base × height) and a right-angled triangle (½ × base × height).
+Erkin tuşayotgan jism tezligi havo qarşiligi oğirlik kuçiga tenglaşgunça ortadi, söng özgarmas — terminal tezlikka erişadi.	Скорость свободно падающего тела растёт, пока сопротивление воздуха не сравняется с силой тяжести; затем она не меняется — тело достигло установившейся скорости.	The speed of a falling object increases until air resistance equals its weight; it then stays constant at the terminal velocity.
+Vaqtni ölçaş	Измерение времени	Measuring time
+vaqt oraliğini ölçaşda puls (tomir urişi) qançalik işonçli ekanini tekşirasiz;	проверите, насколько надёжен пульс для измерения промежутка времени;	check how reliable a pulse is for measuring a time interval;
+takroriy ölçaşlarning örtaça qiymatini hisoblaysiz;	вычислите среднее значение повторных измерений;	calculate the mean of repeated readings;
+mayatnik bilan puls «soati»ni taqqoslaysiz.	сравните маятник с «часами» пульса.	compare a pendulum with the pulse “clock”.
+Puls bilan ham vaqt ölçaş mumkin: 10 yoki 50 ta uriş vaqtini ölçab, bitta urişning örtaça vaqtini topamiz. Lekin puls bir tekis emas.	Пульсом тоже можно измерять время: измеряем время 10 или 50 ударов и находим среднее время одного удара. Но пульс неравномерен.	A pulse can also measure time: time 10 or 50 beats and find the mean time for one beat. But a pulse is not perfectly regular.
+Zarblarni sanaşni noldan boşlang: 0, 1, 2, …, 10 — şunda 10 ta oraliq ölçanadi.	Начинайте считать удары с нуля: 0, 1, 2, …, 10. Тогда измеряется 10 промежутков.	Start counting beats from zero: 0, 1, 2, …, 10. Then you time 10 intervals.
+Bitta qisqa oraliqni emas, köp oraliqni birga ölçab, natijani oraliqlar soniga böling: sekundomerni bosişdagi keçikiş uluşi kamayadi.	Измеряйте не один короткий промежуток, а много промежутков вместе и делите результат на их число: доля задержки при нажатии секундомера уменьшается.	Time many intervals together rather than one short interval, and divide by the number of intervals: the delay in pressing the stopwatch then matters less.
+Örtaça qiymat = ölçaşlar yiğindisi : ölçaşlar soni. Bir-biridan keskin farq qiladigan natijani tekşirib, kerak bölsa takrorlang.	Среднее значение = сумма измерений : число измерений. Результат, который резко отличается от других, проверьте и при необходимости повторите измерение.	Mean = sum of readings ÷ number of readings. Check any reading that is very different from the others and repeat it if needed.
+Sekundomerni bosiş xatosi 0,2 s bölsa, 20 ta tebranişda ham bitta davr xatosi 0,2 s böladi.	Если ошибка нажатия секундомера 0,2 с, то и при 20 колебаниях ошибка одного периода будет 0,2 с.	If the stopwatch error is 0.2 s, the error in one period is still 0.2 s when 20 oscillations are timed.
+Davr t/20 bölgani uçun xato ham 20 marta kiçik: 0,01 s.	Период равен t/20, поэтому и ошибка в 20 раз меньше: 0,01 с.	The period is t/20, so the error is also 20 times smaller: 0.01 s.
+Mayatnikni köproq oğdirsak, u tezroq harakatlanadi va davri kamayadi.	Если отклонить маятник сильнее, он движется быстрее и период уменьшается.	If a pendulum is pulled further aside, it moves faster and its period gets shorter.
+Kiçik burçaklarda tezlik ortadi, lekin yöl ham uzayadi — davr deyarli özgarmaydi.	При малых углах скорость растёт, но и путь длиннее, поэтому период почти не меняется.	At small angles the speed increases but so does the path, so the period hardly changes.
+Raqamli sekundomer 0,01 s ni körsatgani uçun qölda ölçangan natija ham 0,01 s aniqlikda böladi.	Цифровой секундомер показывает 0,01 с, поэтому и измерение вручную имеет точность 0,01 с.	A digital stopwatch shows 0.01 s, so a hand-timed result is also accurate to 0.01 s.
+Qölda yoqiş-öçirişdagi reaksiya xatosi (≈0,2 s) asbob aniqligidan ança katta.	Ошибка реакции при ручном включении и выключении (≈0,2 с) намного больше погрешности прибора.	The reaction error in starting and stopping by hand (≈0.2 s) is much larger than the instrument’s precision.

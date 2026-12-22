@@ -24,6 +24,9 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | mashq-1-2 | ✓ 8 bo‘limli boyitilgan sahifa (mashq kitobi 9–12-betlar), 8 rasm, 5 test savoli, 6 topshiriq (1a: 10 modda) | ✓ 370/370 | ✓ 214 bo‘lak × 3 til | main ga tushganda | — |
 | mavzu-1-3 | ✓ 12 bo‘limli nazariya (vaqtni o‘lchash), 12 rasm, 10 test, 4 topshiriq, laboratoriya F7-L02 | ✓ 588/588 | ✓ 377 bo‘lak × 3 til | main ga tushganda | — |
 | model-1-3 (3D) | ✓ 7 sahna: 100 m yugurish, kurantlar, yorug‘lik darvozasi, mayatnik (RK4), T(L) grafigi, Gyuygens soati, video kadrlari | ✓ 8/8 + 3D matnlari | ✓ 7 bo‘lak × 3 til | main ga tushganda | — |
+| mashq-1-3 | ✓ mashq kitobi 12–14-betlar, jadvallar, xavfsizlik eslatmasi | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| mavzu-2-1 … 2-4, mashq-2-1 … 2-4 | ✓ 2-1 dagi tuzilma va tartib, grafiklar, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| model-2-1 … 2-4 (3D) | ✓ 7 + 4 + 5 + 5 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
@@ -42,3 +45,9 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 ## Keyingi qadam
 
 Foydalanuvchi pilotni ko‘rib chiqishi: matn sifati, ovoz namunalari (kalit bo‘lgach), ayol/erkak ovoz tanlovi. Shundan so‘ng C bosqich: boblar bo‘yicha, har bobdan keyin alohida commit.
+
+## 2-bobdan boshlab ish tartibi (2026-12-22)
+
+- Mavzu matni `gen/bN.py`, boyitma `gen/tNN.py` (QOSH/TH2/X/MX), model `js/model-N-N.js` + `gen/modellar.py`, tarjima `i18n/src/boblar.tsv` (uz⇥ru⇥en) yoki matn ichida `L(uz, ru, en)`. Tayyor mavzu `matn.TAYYOR` ga qo‘shiladi.
+- Tarjimasiz bo‘laklar: `i18n/src/_yoq.json` (build yozadi). 3D manzaralardan rasm: `node tools/kadr.js 2-2` (odamsiz sahnalar).
+- MP3 faqat `audio/` da papkasi bor sahifalar uchun yangilanadi; yangi sahifalar qurilma ovozida o‘qiladi (GitHub Pages 1 GB chegarasi).

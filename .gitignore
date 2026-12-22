@@ -4,3 +4,4 @@ __pycache__/
 # Ovoz xizmati kaliti — hech qachon repoga tushmasin
 .env
 .env.*
+i18n/src/_yoq.json
