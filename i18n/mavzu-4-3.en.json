@@ -71,6 +71,8 @@
 "3d3eecb5": "Why are buses tested at 28°?",
 "b982a102": "Before a double-decker bus goes into service it is tested on a tilting platform. It must stay upright at 28° or more. Sandbags are placed on the upper deck because this is the most dangerous case: the centre of gravity is as high as it can be.",
 "ba1f034a": "The platform is tilted to 28°. The line of the weight still falls between the wheels.",
+"a8eecab5": "θ, °",
+"4a929d5a": "h, m",
 "e1d937aa": "tan θ = 1.15 ÷ h",
 "9e215be0": "The limiting angle depends on the height of the centre of gravity (the wheels are 2.3 m apart).",
 "91fdd74e": "<a class=\"btn secondary\" data-m3d-scene=\"avtobus\" href=\"#model3d\">▶ See it in the 3D model: the bus test</a>",

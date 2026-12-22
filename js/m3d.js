@@ -14,7 +14,7 @@
   // son yozuvi: EN — nuqta, UZ/RU — vergul; minglar ajratiladi
   const f = (v, d = 1) => { let s = (+v).toFixed(d); if (/^-0([.]0*)?$/.test(s)) s = s.slice(1); s = s.replace('-', '−'); if (Math.abs(v) >= 10000) s = s.replace(/\B(?=(\d{3})+(?!\d))(?<![.]\d*)/g, ' '); return lang() === 'en' ? s : s.replace('.', ','); };
   // birliklar uch tilda va hisob satri: eq('v = 6 : 3 = 2 m/s') → RU «м/с», EN «÷»
-  const U = Object.fromEntries('m м|s с|km км|cm см|mm мм|min мин|h ч|ms мс|m/s м/с|km/h км/ч|km/s км/с|cm/s см/с|m/s² м/с²|kg кг|g г|t т|N Н|kN кН|J Дж|kJ кДж|MJ МДж|W Вт|kW кВт|MW МВт|Pa Па|kPa кПа|MPa МПа|N/m Н/м|N/cm Н/см|N/kg Н/кг|N·m Н·м|kN·m кН·м|kW·h кВт·ч|N/m² Н/м²|N·s Н·с|kg·m/s кг·м/с|kg/m³ кг/м³|g/cm³ г/см³|m² м²|m³ м³|cm² см²|cm³ см³|l л'.split('|').map(x => { const [a, b] = x.split(' '); return [a, [a, b, a]]; }));
+  const U = Object.fromEntries('m м|s с|km км|cm см|mm мм|min мин|h ч|ms мс|m/s м/с|km/h км/ч|km/s км/с|cm/s см/с|m/s² м/с²|kg кг|g г|t т|N Н|kN кН|J Дж|kJ кДж|MJ МДж|W Вт|kW кВт|MW МВт|Pa Па|kPa кПа|MPa МПа|N/m Н/м|N/cm Н/см|N/kg Н/кг|N·m Н·м|kN·m кН·м|kW·h кВт·ч|N/m² Н/м²|N·s Н·с|kg·m/s кг·м/с|kg/m³ кг/м³|g/cm³ г/см³|m² м²|m³ м³|cm² см²|mm² мм²|cm³ см³|l л'.split('|').map(x => { const [a, b] = x.split(' '); return [a, [a, b, a]]; }));
   const UR = new RegExp('(^|[\\d\\s(>])(' + Object.keys(U).sort((a, b) => b.length - a.length).map(x => x.replace(/[/·]/g, '\\$&')).join('|') + ')(?![\\w²³/·’‘=]|\\s*[=(])', 'g');
   const eq = s => { const l = lang(); return l === 'ru' ? String(s).replace(UR, (m, a, b) => a + U[b][1]) : l === 'en' ? String(s).replace(/(\S) : (?=\S)/g, '$1 ÷ ') : String(s); };
   const num = s => parseFloat(String(s).replace(/\s/g, '').replace(',', '.').replace('−', '-'));
@@ -432,5 +432,15 @@
     else { g.add(at(box(L * .22, L * .06, W * .7, wt), L * .06, y + L * .03, 0)); const ws = box(L * .02, L * .12, W * .68, glass(.4)); ws.rotation.z = .5; at(ws, L * .14, y + L * .1, 0); g.add(ws); [-.06, -.24].forEach(x => g.add(at(box(L * .1, L * .05, W * .66, std(0xb45309, { roughness: .7 })), x * L, y + L * .025, 0), at(box(L * .025, L * .1, W * .66, std(0xb45309, { roughness: .7 })), x * L - L * .05, y + L * .07, 0))); g.add(at(box(L * .07, L * .17, W * .22, dk), -L * .5, y - L * .01, 0), at(box(L * .09, L * .06, W * .26, std(0xe5e7eb, { roughness: .3 })), -L * .5, y + L * .08, 0)); }
     g.userData = { W, H, len: L, y }; return g;
   };
+  // prujina: osilish nuqtasi y = 0, pastga cho‘ziladi; userData.set(uzunlik) sim qalinligini buzmaydi
+  K3.coil = (r, n, w, m) => {
+    const M = n * 22, Q = 7, G = new THREE.BufferGeometry(), P = new Float32Array((M + 1) * (Q + 1) * 3), N = new Float32Array(P.length), I = []; for (let i = 0; i < M; i++) for (let j = 0; j < Q; j++) { const a = i * (Q + 1) + j, b = a + Q + 1; I.push(a, b, a + 1, b, b + 1, a + 1); }
+    G.setAttribute('position', new THREE.BufferAttribute(P, 3)); G.setAttribute('normal', new THREE.BufferAttribute(N, 3)); G.setIndex(I); m.side = THREE.DoubleSide; const o = cast(new THREE.Mesh(G, m)); o.frustumCulled = false;
+    o.userData.set = l => { const e = .04 * M; for (let i = 0; i <= M; i++) { const a = i / 22 * 2 * PI, k = clamp(Math.min(i, M - i) / e, .02, 1), y = -l * i / M, c = Math.cos(a), q = Math.sin(a); for (let j = 0; j <= Q; j++) { const b = j / Q * 2 * PI, nr = Math.cos(b), ny = Math.sin(b), t = (i * (Q + 1) + j) * 3; P[t] = (r * k + w * nr) * c; P[t + 1] = y + w * ny; P[t + 2] = (r * k + w * nr) * q; N[t] = nr * c; N[t + 1] = ny; N[t + 2] = nr * q; } } G.attributes.position.needsUpdate = G.attributes.normal.needsUpdate = true; }; o.userData.set(1); return o;
+  };
+  // shtativ: ustun x = 0, z = −.1; ilgak (0, h, 0) da
+  K3.stand = (h, w = .3) => { const st = metal(0xb6bec9, .3), dk = std(0x27303c, { roughness: .5, metalness: .4 }); return grp(at(box(w, .02, .2, dk), 0, .01, -.06), at(cyl(.007, .007, h + .06, st), 0, h / 2 + .03, -.1), rod([0, h + .006, -.12], [0, h + .006, .02], .005, st), at(box(.03, .036, .03, dk), 0, h + .006, -.1)); };
+  // tirqishli yuklar: ilgak y = 0; userData.n(k) — k ta 100 g disk
+  K3.slots = (N, r = .021, t = .0105) => { const br = metal(0xc99a3f, .28), st = metal(0xb6bec9, .3), g = grp(rod([0, 0, 0], [0, -.05 - N * t * 1.12, 0], .0016, st), at(cyl(r * .9, r * .9, .004, st, 30), 0, -.052 - N * t * 1.12, 0)), d = Array.from({ length: N }, (_, i) => { const o = grp(cyl(r, r, t, br, 34), box(.003, t * 1.02, r, std(0x2b2115))); o.children[1].position.z = r * .55; o.children[1].scale.y = 1; at(o, 0, -.05 - N * t * 1.12 + t / 2 + i * t * 1.06, 0); o.rotation.y = i * 1.9; g.add(o); return o; }); g.userData = { n: k => d.forEach((o, i) => { o.visible = i < k; }), y: -.054 - N * t * 1.12 }; return g; };
   window.M3D = cfg => { CFG = cfg; (window.F7I ? F7I.ready : Promise.resolve()).then(init); };
 })();

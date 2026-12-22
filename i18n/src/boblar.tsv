@@ -1465,3 +1465,433 @@ muvozanat va unga ta’sir qiluvçi omillar haqidagi tuşunçangizni tekşirasiz
 jism qaçon ağdarilişini oğirlik markazi orqali tuşuntirasiz.	объясните через центр тяжести, когда тело опрокидывается.	use the centre of gravity to explain when an object topples.
 Oğirlik markazidan ötgan vertikal çiziq tayanç yuzasi içiga tuşsa, oğirlik kuçining momenti jismni joyiga qaytaradi; taşqariga çiqsa — jism ağdariladi.	Если вертикаль через центр тяжести проходит внутри площади опоры, момент веса возвращает тело; если вне её — тело опрокидывается.	If the vertical line through the centre of gravity falls inside the base, the moment of the weight brings the object back; if it falls outside, the object topples.
 Turğunlikni oşiriş: oğirlik markazini pasaytiriş va tayanç yuzasini kengaytiriş.	Как повысить устойчивость: опустить центр тяжести и расширить опору.	To increase stability, lower the centre of gravity and widen the base.
+Mantis qisqiçbaqasining kiçkina «qöli» akvarium şişasini sindira oladi. Kuç jismning şaklini qanday özgartiradi?	Рак-богомол маленькой «клешнёй» может разбить стекло аквариума. Как сила меняет форму тела?	A mantis shrimp can break aquarium glass with its small “arm”. How does a force change the shape of an object?
+Kuçlar va modda	Силы и вещество	Forces and matter
+kuç jismning şakli va ölçamini özgartirişi (çöziş, siqiş, egiş, buraliş) mumkinligini misollar bilan tuşuntiraman;	объясняю на примерах, что сила может изменить форму и размер тела (растяжение, сжатие, изгиб, кручение);	explain with examples that a force can change the shape and size of an object (stretching, compressing, bending, twisting);
+elastik va plastik deformatsiyani farqlayman;	различаю упругую и пластическую деформацию;	tell elastic deformation from plastic deformation;
+çözilişni «çözilgan uzunlik − dastlabki uzunlik» sifatida hisoblayman.	вычисляю удлинение как «длина после растяжения − начальная длина».	calculate extension as “stretched length − original length”.
+Deformatsiya	Деформация	Deformation
+kuç ta’sirida jism şakli yoki ölçamining özgarişi	изменение формы или размера тела под действием силы	a change in the shape or size of an object caused by a force
+Elastik deformatsiya	Упругая деформация	Elastic deformation
+kuç olingaç jism asl holiga qaytadi	после снятия силы тело возвращается к прежней форме	the object returns to its original shape when the force is removed
+Plastik deformatsiya	Пластическая деформация	Plastic deformation
+kuç olingaç ham jism özgargan holda qoladi	после снятия силы тело остаётся изменённым	the object stays changed after the force is removed
+Yuklaniş	Нагрузка	Load
+prujinani çözuvçi kuç (osilgan yuk oğirligi)	сила, растягивающая пружину (вес подвешенного груза)	the force that stretches a spring (the weight of the hanging mass)
+yuklaniş ta’sirida uzunlikning ortişi	увеличение длины под действием нагрузки	the increase in length caused by a load
+Manba: darslik 107-bet; maşq kitobi — 5.1	Источник: учебник, с. 107; рабочая тетрадь — 5.1	Source: textbook p. 107; workbook 5.1
+1 (62-bet). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	1 (с. 62). Объяснения написаны нашими словами.	1 (p. 62). The explanations are written in our own words.
+Kuç şaklni özgartiradi	Сила меняет форму	A force changes shape
+Juft kuçlar jismni çözadi (arqon), siqadi (tayanç ustun), egadi (köprik) yoki buraydi (kalit). Hatto köprik va şişa ham kuç ostida ozgina egiladi — biz uni körmaymiz, lekin asboblar sezadi.	Пара сил растягивает тело (канат), сжимает (опорная колонна), изгибает (мост) или скручивает (ключ). Даже мост и стекло немного прогибаются под действием силы: мы этого не видим, но приборы замечают.	A pair of forces can stretch an object (a rope), compress it (a supporting column), bend it (a bridge) or twist it (a key). Even a bridge or a sheet of glass bends slightly under a force: we do not see it, but instruments do.
+Elastik va plastik	Упругое и пластичное	Elastic and plastic
+Rezina tasma, prujina, kamon — elastik: kuç olinsa, asl holiga qaytadi. Plastilin, yumşoq sim — plastik: şakli özgargança qoladi. Köp material kiçik kuçda elastik, katta kuçda plastik böladi.	Резинка, пружина, лук — упругие: если убрать силу, они вернут форму. Пластилин, мягкая проволока — пластичные: они остаются изменёнными. Многие материалы при малой силе упруги, а при большой — пластичны.	A rubber band, a spring and a bow are elastic: when the force is removed, they return to their shape. Modelling clay and soft wire are plastic: they stay changed. Many materials are elastic under a small force and plastic under a large one.
+Çözilişni ölçaş	Измерение удлинения	Measuring extension
+Çöziliş = çözilgan uzunlik − çözilmagan uzunlik. Uzunlikni emas, aynan <b>uzunlik özgarişini</b> grafikka qöyamiz. Elastik şnur 75 cm dan 97 cm gaça çözilsa, çöziliş 22 cm.	Удлинение = длина после растяжения − длина без растяжения. На график наносим не длину, а именно <b>изменение длины</b>. Если эластичный шнур растянулся с 75 до 97 см, удлинение равно 22 см.	Extension = stretched length − unstretched length. On the graph we plot not the length but the <b>change in length</b>. If an elastic cord stretches from 75 cm to 97 cm, the extension is 22 cm.
+Prujinaga yuk osdik. Uning qançalik çözilganini qanday aniq aytamiz?	Мы подвесили груз к пружине. Как точно сказать, насколько она растянулась?	We hang a load on a spring. How can we say exactly how much it has stretched?
+Prujina uzunligi 25,0 cm edi, yuk osilgaç 28,5 cm böldi. Çöziliş:	Длина пружины была 25,0 см, с грузом стала 28,5 см. Удлинение:	A spring was 25.0 cm long and became 28.5 cm with a load. The extension is:
+Yuklanişni özgartiring. «Körsatkiç yaqindan» oynasida uzunlikni öqing va çözilişni hisoblang.	Меняйте нагрузку. В окне «Указатель вблизи» прочитайте длину и вычислите удлинение.	Change the load. Read the length in the “Pointer close-up” window and calculate the extension.
+Yuklaniş 0 bölganda uzunlik qança edi? Har gal şu qiymatni ayirdingizmi?	Какой была длина при нулевой нагрузке? Каждый ли раз вы вычитали это значение?	What was the length with no load? Did you subtract this value every time?
+Çöziliş har doim boşlanğiç (yuksiz) uzunlikdan hisoblanadi. Körsatkiçni köz bilan bir sathda öqiymiz.	Удлинение всегда считают от начальной длины (без груза). Смотрим на указатель на уровне глаз.	Extension is always measured from the original length (with no load). Read the pointer at eye level.
+Prujinaning çözilişi — bu yuk osilgandagi uzunligi.	Удлинение пружины — это её длина с грузом.	The extension of a spring is its length with a load.
+Elastik şnur 75 cm dan 97 cm gaça çözildi. Çöziliş?	Эластичный шнур растянулся с 75 до 97 см. Удлинение?	An elastic cord stretched from 75 cm to 97 cm. What is the extension?
+Prujinani juda qattiq tortsak, u qöyib yuborilgaç avvalgi uzunligiga qaytadimi?	Если растянуть пружину слишком сильно, вернётся ли она к прежней длине, когда её отпустят?	If we pull a spring very hard, does it return to its original length when released?
+Proporsionallik çegarasidan ötgan prujina yuk olingaç:	Пружина, растянутая за предел пропорциональности, после снятия груза:	After unloading, a spring stretched beyond the limit of proportionality:
+asl uzunligiga töliq qaytmasligi mumkin	может не вернуться полностью к начальной длине	may not return fully to its original length
+har doim aniq qaytadi	всегда точно возвращается	always returns exactly
+qisqarib ketadi	укорачивается	becomes shorter
+Yuklanişni proporsionallik çegarasidan oşiring. Holat yozuvini va F(x) grafigini kuzating.	Увеличьте нагрузку выше предела пропорциональности. Следите за надписью и графиком F(x).	Increase the load beyond the limit of proportionality. Watch the status text and the F(x) graph.
+Çegaradan keyin grafik qiyaligi qanday özgardi?	Как изменился наклон графика после предела?	How did the gradient of the graph change beyond the limit?
+Kiçik yuklanişda deformatsiya elastik. Çegaradan keyin prujina kuçliroq çöziladi va qoldiq (plastik) deformatsiya qoladi.	При малой нагрузке деформация упругая. После предела пружина растягивается сильнее и остаётся остаточная (пластическая) деформация.	With a small load the deformation is elastic. Beyond the limit the spring stretches more and a permanent (plastic) deformation remains.
+Barça materiallar har qanday kuçda elastik böladi.	Все материалы упруги при любой силе.	All materials are elastic under any force.
+Prujina 25,0 cm edi; yuk olib taşlangaç 25,6 cm bölib qoldi. Qoldiq deformatsiya neça mm?	Пружина была 25,0 см; после снятия груза осталась 25,6 см. Сколько мм составляет остаточная деформация?	A spring was 25.0 cm long and stayed 25.6 cm after unloading. What is the permanent extension in mm?
+Siqiliş	Сжатие	Compression
+Köprik ustunlari, oyoq suyaklari, divan prujinalari siqiladi. Siqiliş ham çözilişga öxşaydimi?	Опоры моста, кости ног, пружины дивана сжимаются. Похоже ли сжатие на растяжение?	Bridge piers, leg bones and sofa springs are compressed. Is compression similar to stretching?
+Bikrroq (qattiqroq) prujina bir xil yukda:	Более жёсткая пружина при той же нагрузке:	With the same load, a stiffer spring:
+kamroq çöziladi	растягивается меньше	stretches less
+köproq çöziladi	растягивается больше	stretches more
+bir xil çöziladi	растягивается одинаково	stretches by the same amount
+Bir xil yuklanişda bikrlik k ni özgartiring va çözilişni soliştiring.	При одной и той же нагрузке меняйте жёсткость k и сравнивайте удлинение.	Keep the load the same, change the stiffness k and compare the extensions.
+k 2 marta ortganda çöziliş qanday özgardi?	Как изменилось удлинение, когда k выросла в 2 раза?	How did the extension change when k was doubled?
+Siqiliş ham elastik deformatsiya; kiçik kuçlarda u ham kuçga proporsional. Avtomobil amortizatorlari, divan va matras prujinalari siqilişda işlaydi.	Сжатие — тоже упругая деформация; при малых силах и оно пропорционально силе. Амортизаторы автомобиля, пружины дивана и матраса работают на сжатие.	Compression is an elastic deformation too, and for small forces it is also proportional to the force. Car suspension, sofa and mattress springs work in compression.
+Qattiq jismlar kuç ta’sirida umuman deformatsiyalanmaydi.	Твёрдые тела под действием силы вообще не деформируются.	Solid objects do not deform at all under a force.
+4 kişi (har biri 90 kg) avtomobilga çiqdi, kuzov 1,1 cm pastladi. Umumiy oğirlik (g = 9,8 N/kg)?	4 человека (по 90 кг) сели в автомобиль, кузов опустился на 1,1 см. Каков их общий вес (g = 9,8 Н/кг)?	Four people (90 kg each) got into a car and the body sank by 1.1 cm. What is their total weight (g = 9.8 N/kg)?
+Prujinaga qöyilgan yuklaniş bilan uning çözilişi orasidagi boğliqlikni örganmoqçisiz.	Вы хотите изучить, как удлинение пружины зависит от нагрузки.	You want to find out how the extension of a spring depends on the load.
+Tajriba rejasini yozing va qurilma sxemasini çizing.	Напишите план опыта и нарисуйте схему установки.	Write a plan for the experiment and draw the apparatus.
+Prujina ştativga osiladi, yoniga vertikal çizğiç mahkamlanadi. Yuksiz uzunlik yoziladi. Ilgiçga 100 g (1 N) yuklar birma-bir qöşiladi va har safar uzunlik yoziladi. Çöziliş = uzunlik − dastlabki uzunlik. Yuklaniş–çöziliş grafigi çiziladi. Prujina va çizğiç holati özgarmaydi, közoynak taqiladi.	Пружину подвешивают к штативу, рядом закрепляют вертикальную линейку. Записывают длину без груза. На подвес по одному добавляют грузы 100 г (1 Н) и каждый раз записывают длину. Удлинение = длина − начальная длина. Строят график удлинения от нагрузки. Пружину и положение линейки не меняют, работают в очках.	Hang the spring from a stand and fix a vertical ruler beside it. Record the length with no load. Add 100 g (1 N) weights to the hanger one at a time and record the length each time. Extension = length − original length. Plot a graph of extension against load. Keep the same spring and the same ruler position, and wear goggles.
+Muhokama uçun savol, 2	Вопрос для обсуждения, 2	Discussion question 2
+Massasi 50 g bölgan mantis qisqiçbaqasi öljasiga 700 N kuç bilan zarba beradi (g = 9,8 N/kg).	Рак-богомол массой 50 г бьёт добычу с силой 700 Н (g = 9,8 Н/кг).	A mantis shrimp with a mass of 50 g strikes its prey with a force of 700 N (g = 9.8 N/kg).
+Qisqiçbaqaning oğirligi neça nyuton?	Сколько ньютонов весит рак-богомол?	What is the weight of the mantis shrimp in newtons?
+700 N — massasi neça kilogramm bölgan odamning oğirligi?	700 Н — это вес человека какой массы (в килограммах)?	A force of 700 N is the weight of a person of what mass in kilograms?
+Ruxsat etilgan farq ±1 %. Birlikni ham yozing.	Допустимое отклонение ±1 %. Запишите и единицу.	A difference of ±1 % is accepted. Write the unit too.
+Zarba beruvçi «qöl» qaysi turdagi deformatsiya energiyasidan foydalanadi?	Энергию какой деформации использует бьющая «клешня»?	Energy from which kind of deformation does the striking “arm” use?
+Elastik deformatsiyadan: ekzoskeletning egarsimon qismi siqilgan prujina kabi şaklini özgartiradi va bir onda asl holiga qaytadi.	Упругой: седловидная часть панциря меняет форму, как сжатая пружина, и мгновенно возвращается обратно.	Elastic deformation: the saddle-shaped part of the shell changes shape like a compressed spring and springs back in an instant.
+5.1-bölim böyiça	По разделу 5.1	Based on section 5.1
+Qöşimça maşq	Дополнительное задание	Extra exercise
+Jismlarga kuç ta’sir qildi: rezina tasma 8,0 cm dan 14,5 cm gaça çözildi, yuk olingaç yana 8,0 cm böldi; mis sim 50,0 cm dan 51,2 cm gaça çözildi, yuk olingaç 51,0 cm bölib qoldi.	На тела подействовала сила: резинка растянулась с 8,0 до 14,5 см, а после снятия груза снова стала 8,0 см; медная проволока растянулась с 50,0 до 51,2 см, а после снятия груза осталась 51,0 см.	Forces acted on two objects: a rubber band stretched from 8.0 cm to 14.5 cm and was 8.0 cm again after unloading; a copper wire stretched from 50.0 cm to 51.2 cm and stayed 51.0 cm after unloading.
+Rezina tasmaning çözilişi.	Удлинение резинки.	The extension of the rubber band.
+Mis simning qoldiq deformatsiyasi (mm).	Остаточная деформация медной проволоки (мм).	The permanent extension of the copper wire (mm).
+Qaysi biri elastik, qaysi biri plastik deformatsiyalandi?	Что деформировалось упруго, а что пластически?	Which deformed elastically and which plastically?
+Rezina tasma — elastik, çunki asl uzunligiga qaytdi. Mis sim — asosan plastik: 12 mm çözilişdan 10 mm saqlanib qoldi.	Резинка — упруго, потому что вернулась к начальной длине. Медная проволока — в основном пластически: из 12 мм удлинения осталось 10 мм.	The rubber band deformed elastically because it returned to its original length. The copper wire deformed mostly plastically: 10 mm of the 12 mm extension remained.
+Maşq kitobi 5.1	Рабочая тетрадь 5.1	Workbook 5.1
+1: tajriba rejasini tuzing.	1: составьте план опыта.	1: plan the experiment.
+Prujinalarni çöziş	Растяжение пружин	Stretching springs
+Cho‘zilish — uzunlik o‘zgarishi: L − L₀.	Удлинение — изменение длины: L − L₀.	Extension is the change in length: L − L₀.
+Qoldiq deformatsiya paydo bo‘ladi.	Появляется остаточная деформация.	A permanent deformation appears.
+Har bir materialning chegarasi bor; undan keyin plastik deformatsiya yoki uzilish boshlanadi.	У каждого материала есть предел; за ним начинается пластическая деформация или разрыв.	Every material has a limit; beyond it plastic deformation or breaking begins.
+Katta k — kichik x.	Большая k — малое x.	Large k means small x.
+Har qanday jism ozgina bo‘lsa ham deformatsiyalanadi; ba’zan uni faqat asbob bilan sezamiz.	Любое тело хоть немного деформируется; иногда это замечает только прибор.	Every object deforms at least slightly; sometimes only an instrument can detect it.
+prujinaga qöyilgan yuklaniş bilan uning çözilişi orasidagi boğliqlikni tavsiflaysiz;	опишете, как удлинение пружины зависит от приложенной нагрузки;	describe how the extension of a spring depends on the load;
+tajriba natijalaridan grafik çizişni va xulosa çiqarişni örganasiz.	научитесь строить график по результатам опыта и делать вывод.	learn to plot a graph from experimental results and draw a conclusion.
+Kuç jism şaklini özgartirişi (çözişi, siqişi, egişi, buralişi) mumkin.	Сила может изменить форму тела (растянуть, сжать, изогнуть, скрутить).	A force can change the shape of an object (stretch, compress, bend or twist it).
+Tajribani rejalaştirişda nimani özgartirasiz (yuklaniş), nimani ölçaysiz (uzunlik) va nimani özgarmas qoldirasiz (öşa prujina) — oldindan yozib qöying.	Планируя опыт, заранее запишите, что вы меняете (нагрузку), что измеряете (длину) и что оставляете постоянным (ту же пружину).	When you plan an experiment, write down in advance what you change (the load), what you measure (the length) and what you keep the same (the spring).
+Tarozilar va dinamometrlar nega prujina bilan işlaydi?	Почему весы и динамометры работают на пружине?	Why do scales and newton-meters use springs?
+prujinaning çözilişini yuklanişga boğliq holda ölçaş tajribasini rejalaştiraman va bajaraman (erkli va erksiz özgaruvçilar);	планирую и провожу опыт по измерению удлинения пружины в зависимости от нагрузки (независимая и зависимая переменные);	plan and carry out an experiment to measure how the extension of a spring depends on the load (independent and dependent variables);
+natijalarni jadval va «yuklaniş–çöziliş» grafigi körinişida ifodalayman;	представляю результаты в таблице и на графике «нагрузка–удлинение»;	present the results in a table and on a load–extension graph;
+Guk qonunini söz bilan aytaman: proporsionallik çegarasigaça çöziliş yuklanişga töğri proporsional.	формулирую закон Гука: до предела пропорциональности удлинение прямо пропорционально нагрузке.	state Hooke’s law in words: up to the limit of proportionality, extension is directly proportional to load.
+Guk qonuni	Закон Гука	Hooke’s law
+proporsionallik çegarasigaça çöziliş yuklanişga töğri proporsional	до предела пропорциональности удлинение прямо пропорционально нагрузке	up to the limit of proportionality, extension is directly proportional to load
+Erkli özgaruvçi	Независимая переменная	Independent variable
+tajribada biz özgartiradigan kattalik (yuklaniş)	величина, которую мы меняем в опыте (нагрузка)	the quantity we change in an experiment (the load)
+Erksiz özgaruvçi	Зависимая переменная	Dependent variable
+ölçanadigan kattalik (çöziliş)	величина, которую измеряют (удлинение)	the quantity we measure (the extension)
+Tirqişli yuk	Груз с прорезью	Slotted mass
+ilgiçga ketma-ket qöyiladigan 100 g (≈ 1 N) yuklar	грузы по 100 г (≈ 1 Н), которые по одному надевают на подвес	100 g (≈ 1 N) masses added to a hanger one after another
+\(x \propto F\) (proporsionallik çegarasigaça)	\(x \propto F\) (до предела пропорциональности)	\(x \propto F\) (up to the limit of proportionality)
+2 (63–64-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	2 (с. 63–64). Объяснения написаны нашими словами.	2 (pp. 63–64). The explanations are written in our own words.
+Tajriba	Опыт	The experiment
+Prujinani ştativga osamiz, yoniga vertikal çizğiç qöyamiz. Ilgiçga 100 g (≈ 1,0 N) yuklarni birma-bir qöşib, har gal körsatkiç holatini yozamiz. Çöziliş = uzunlik − boşlanğiç uzunlik. Xavfsizlik: közoynak taqing, prujina uzilsa yuk oyoqqa tuşmasligi uçun pastga yumşoq narsa qöying.	Подвешиваем пружину к штативу, рядом ставим вертикальную линейку. По одному добавляем на подвес грузы 100 г (≈ 1,0 Н) и каждый раз записываем положение указателя. Удлинение = длина − начальная длина. Безопасность: наденьте очки и положите вниз что-нибудь мягкое, чтобы груз не упал на ногу, если пружина оборвётся.	Hang the spring from a stand and put a vertical ruler beside it. Add 100 g (≈ 1.0 N) masses to the hanger one at a time and record the pointer position each time. Extension = length − original length. Safety: wear goggles and put something soft underneath so that the load does not fall on your foot if the spring breaks.
+Grafik	График	The graph
+Gorizontal öqqa yuklaniş, vertikal öqqa çöziliş (yoki aksinça) qöyiladi. Dastlabki qism koordinata boşidan ötuvçi töğri çiziq: yuk 2 marta ortsa, çöziliş ham 2 marta ortadi. Buni Robert Guk XVII asrda kaşf qilgan va «ut tensio, sic vis» — «çöziliş qança bölsa, kuç şunça» deb yozgan.	По горизонтальной оси откладывают нагрузку, по вертикальной — удлинение (или наоборот). Начальный участок — прямая через начало координат: если нагрузка вырастет в 2 раза, удлинение тоже вырастет в 2 раза. Это открыл Роберт Гук в XVII веке и записал: «ut tensio, sic vis» — «каково растяжение, такова и сила».	The load goes on the horizontal axis and the extension on the vertical axis (or the other way round). The first part is a straight line through the origin: if the load doubles, the extension doubles. Robert Hooke discovered this in the 17th century and wrote “ut tensio, sic vis”: “as the extension, so the force”.
+Rezina	Резина	Rubber
+Rezina tasma grafigi töğri çiziq emas, S şaklida: çöziliş yuklanişga proporsional emas, va yuk olinganda ham grafik aynan nolga qaytmaydi.	График резинки не прямая, а S-образная кривая: удлинение не пропорционально нагрузке, и даже после снятия груза график не возвращается точно в ноль.	The graph for a rubber band is not a straight line but an S-shaped curve: the extension is not proportional to the load, and even after unloading the graph does not return exactly to zero.
+Yuklaniş–çöziliş jadvali	Таблица «нагрузка–удлинение»	A load–extension table
+Prujinaga yuklarni birma-bir qöşsak, çöziliş qanday ösadi?	Как растёт удлинение, если добавлять грузы к пружине по одному?	How does the extension grow as we add weights to a spring one by one?
+1 N yuk prujinani 4 cm çözdi. 3 N yuk (çegaragaça):	Груз 1 Н растянул пружину на 4 см. Груз 3 Н (до предела):	A 1 N load stretches a spring by 4 cm. A 3 N load (below the limit) gives:
+Yuklanişni 0 dan 1 N qadam bilan oşiring. Har birida çözilişni yozib boring va F(x) grafigidagi nuqtani kuzating.	Увеличивайте нагрузку от 0 шагами по 1 Н. Каждый раз записывайте удлинение и следите за точкой на графике F(x).	Increase the load from 0 in steps of 1 N. Record the extension each time and watch the point on the F(x) graph.
+Har 1 N qöşilganda çöziliş bir xil miqdorga ortdimi?	На одинаковую ли величину росло удлинение с каждым 1 Н?	Did the extension increase by the same amount for each 1 N?
+Çegaragaça har 1 N qöşilganda çöziliş bir xil ortadi — boğlaniş çiziqli. Grafik koordinata boşidan ötuvçi töğri çiziq.	До предела каждый добавленный 1 Н даёт одинаковое удлинение: зависимость линейная. График — прямая через начало координат.	Below the limit each extra 1 N gives the same extension: the relationship is linear. The graph is a straight line through the origin.
+Grafik töğri çiziq bölsa, u albatta proporsionallikni bildiradi.	Если график — прямая, это обязательно пропорциональность.	If a graph is a straight line, the quantities must be proportional.
+Jadvalda 0 N da 25,0 cm, 5,0 N da 27,0 cm. 1 N ga töğri keladigan çöziliş (mm)?	В таблице при 0 Н — 25,0 см, при 5,0 Н — 27,0 см. Какое удлинение приходится на 1 Н (мм)?	The table shows 25.0 cm at 0 N and 27.0 cm at 5.0 N. What is the extension for each 1 N (in mm)?
+Özgaruvçilarni boşqariş	Управление переменными	Controlling variables
+Tajribani adolatli qiliş uçun nimani özgartiramiz, nimani özgarmas saqlaymiz?	Чтобы опыт был честным, что мы меняем, а что держим постоянным?	To make the experiment a fair test, what do we change and what do we keep constant?
+Bu tajribada erkli özgaruvçi:	Независимая переменная в этом опыте:	The independent variable in this experiment is:
+Bitta prujina (k özgarmas) bilan F ni özgartiring. Söng boşqa prujina olib (k ni özgartirib) takrorlang.	С одной пружиной (k постоянна) меняйте F. Затем возьмите другую пружину (измените k) и повторите.	Use one spring (constant k) and change F. Then take another spring (change k) and repeat.
+Ikki prujinaning grafiklari qanday farq qildi?	Чем отличались графики двух пружин?	How did the graphs of the two springs differ?
+Erkli özgaruvçi — yuklaniş; erksiz — çöziliş; nazorat qilinadigan — öşa prujina, harorat, çizğiç holati. Turli prujinalar turli qiyalikdagi töğri çiziqlar beradi.	Независимая переменная — нагрузка; зависимая — удлинение; контролируемые — та же пружина, температура, положение линейки. Разные пружины дают прямые с разным наклоном.	The independent variable is the load; the dependent variable is the extension; the controlled variables are the spring, the temperature and the position of the ruler. Different springs give straight lines with different gradients.
+Tajriba davomida çizğiçni surib qöysak ham natija buzilmaydi.	Если сдвинуть линейку во время опыта, результат не испортится.	Moving the ruler during the experiment does not spoil the results.
+Prujina 5,0 cm ga 7,5 N bilan çözildi. 12 cm ga qança kuç kerak (çegaragaça)?	Чтобы растянуть пружину на 5,0 см, нужно 7,5 Н. Какая сила нужна для 12 см (до предела)?	A force of 7.5 N stretches a spring by 5.0 cm. What force is needed for 12 cm (below the limit)?
+Guk tarozisi	Весы Гука	Hooke’s scales
+Prujinali tarozining şkalasi nega teng bölinadi?	Почему деления шкалы пружинных весов одинаковы?	Why are the divisions on spring scales equal?
+Prujinali tarozi (dinamometr) aslida nimani ölçaydi?	Что на самом деле измеряют пружинные весы (динамометр)?	What do spring scales (a newton-meter) really measure?
+kuçni	силу	force
+massani bevosita	непосредственно массу	mass directly
+hajmni	объём	volume
+ziçlikni	плотность	density
+Yuklanişni özgartirib, çöziliş va F/x nisbatini kuzating.	Меняйте нагрузку и следите за удлинением и отношением F/x.	Change the load and watch the extension and the ratio F/x.
+F/x nisbati özgardimi?	Изменилось ли отношение F/x?	Did the ratio F/x change?
+Çöziliş kuçga proporsional bölgani uçun şkala teng bölinadi — bu dinamometr. Guk aniq tarozi va prujinali soat yaratiş uçun prujinalarni örgangan.	Удлинение пропорционально силе, поэтому шкала равномерная — это динамометр. Гук изучал пружины, чтобы создать точные весы и пружинные часы.	The extension is proportional to the force, so the scale is even: this is a newton-meter. Hooke studied springs in order to make accurate scales and spring-driven watches.
+Prujinali tarozi Oyda ham Yerdagidek körsatadi.	Пружинные весы на Луне показывают то же, что и на Земле.	Spring scales show the same on the Moon as on Earth.
+Dinamometr 1 N da 0,5 cm çöziladi. 4,0 N da çöziliş?	Динамометр растягивается на 0,5 см при 1 Н. Каково удлинение при 4,0 Н?	A newton-meter stretches by 0.5 cm for 1 N. What is the extension for 4.0 N?
+5.1-jadval: yuklaniş 0; 1,0; 2,0; … 10,0 N da prujina uzunligi 25,0; 25,4; 25,8; 26,2; 26,6; 27,0; 27,4; 27,8; 28,5; 29,2; 29,9 cm.	Таблица 5.1: при нагрузке 0; 1,0; 2,0; … 10,0 Н длина пружины 25,0; 25,4; 25,8; 26,2; 26,6; 27,0; 27,4; 27,8; 28,5; 29,2; 29,9 см.	Table 5.1: with loads of 0; 1.0; 2.0; … 10.0 N the length of the spring is 25.0; 25.4; 25.8; 26.2; 26.6; 27.0; 27.4; 27.8; 28.5; 29.2; 29.9 cm.
+4,0 N dagi çöziliş (mm).	Удлинение при 4,0 Н (мм).	The extension at 4.0 N (mm).
+10,0 N dagi çöziliş (mm).	Удлинение при 10,0 Н (мм).	The extension at 10.0 N (mm).
+Prujinani 1,0 cm çöziş uçun kerakli kuç (töğri qism).	Сила, растягивающая пружину на 1,0 см (прямой участок).	The force needed to stretch the spring by 1.0 cm (straight part).
+1,0 cm uçun F	F для 1,0 см	F for 1.0 cm
+har 1,0 N da 0,4 cm	0,4 см на каждый 1,0 Н	0.4 cm for each 1.0 N
+Çöziliş–yuklaniş grafigini çizing.	Постройте график удлинения от нагрузки.	Plot a graph of extension against load.
+Nuqtalar (0; 0) dan (7,0 N; 28 mm) gaça töğri çiziqda yotadi. Undan keyin çiziq egiladi: 8,0 N da 35 mm, 9,0 N da 42 mm, 10,0 N da 49 mm.	Точки от (0; 0) до (7,0 Н; 28 мм) лежат на прямой. Дальше линия изгибается: 35 мм при 8,0 Н, 42 мм при 9,0 Н, 49 мм при 10,0 Н.	The points from (0; 0) to (7.0 N; 28 mm) lie on a straight line. After that the line bends: 35 mm at 8.0 N, 42 mm at 9.0 N and 49 mm at 10.0 N.
+Elastik şnur 75 cm uzunlikda. Unga yuk osilganda uzunligi 97 cm böldi.	Длина эластичного шнура 75 см. С грузом он стал длиной 97 см.	An elastic cord is 75 cm long. With a load its length becomes 97 cm.
+Şnurning çözilişi qança?	Каково удлинение шнура?	What is the extension of the cord?
+5.2-jadval: elastik şnur uzunligi 0; 2; 4; 6; 8; 10; 12; 14; 16 N da 75; 81; 87; 93; 99; 105; 118; 135; 156 cm.	Таблица 5.2: при 0; 2; 4; 6; 8; 10; 12; 14; 16 Н длина эластичного шнура 75; 81; 87; 93; 99; 105; 118; 135; 156 см.	Table 5.2: at 0; 2; 4; 6; 8; 10; 12; 14; 16 N the length of the elastic cord is 75; 81; 87; 93; 99; 105; 118; 135; 156 cm.
+8 N dagi çöziliş.	Удлинение при 8 Н.	The extension at 8 N.
+16 N dagi çöziliş.	Удлинение при 16 Н.	The extension at 16 N.
+Qaysi yuklanişgaça çöziliş bir tekis ortadi?	До какой нагрузки удлинение растёт равномерно?	Up to what load does the extension increase evenly?
+bir xil qadamlar tugagan joy	место, где кончаются одинаковые шаги	the place where the equal steps end
+har 2 N da 6 cm (10 N gaça); keyin 13; 17; 21 cm	6 см на каждые 2 Н (до 10 Н); затем 13; 17; 21 см	6 cm for each 2 N (up to 10 N); then 13; 17; 21 cm
+5.1-amaliy könikma	Практическая работа 5.1	Practical skills 5.1
+Prujina bilan tajriba: G-simon qisqiç, şoqul, közoynak va yumşoq töşama ham kerak böladi.	Опыт с пружиной: понадобятся также струбцина, отвес, очки и мягкий коврик.	The spring experiment: you also need a G-clamp, a plumb line, goggles and a soft mat.
+G-simon qisqiç va şoqul nima uçun kerak?	Зачем нужны струбцина и отвес?	What are the G-clamp and the plumb line for?
+Qisqiç ştativni stolga mahkamlaydi, oğir yukda u ağdarilmaydi. Şoqul çizğiçning aniq vertikal turganini tekşiradi.	Струбцина крепит штатив к столу, чтобы он не опрокинулся под тяжёлым грузом. Отвес проверяет, что линейка строго вертикальна.	The clamp fixes the stand to the bench so that a heavy load does not tip it over. The plumb line checks that the ruler is exactly vertical.
+100 g massali yukning oğirligi (g = 10 N/kg).	Вес груза массой 100 г (g = 10 Н/кг).	The weight of a 100 g mass (g = 10 N/kg).
+Erkli va erksiz özgaruvçini ayting.	Назовите независимую и зависимую переменные.	Name the independent and dependent variables.
+Erkli — yuklaniş (biz özgartiramiz), erksiz — çöziliş (ölçaymiz).	Независимая — нагрузка (её меняем мы), зависимая — удлинение (его измеряем).	Independent: the load (we change it). Dependent: the extension (we measure it).
+Prujinaning çözilişi va bikrligi (Guk qonuni)	Удлинение и жёсткость пружины (закон Гука)	Extension and stiffness of a spring (Hooke’s law)
+Prujinaga yuklarni ketma-ket osib, uzunlikni çizğiçda öqiş, çözilişni topiş va bikrlikni hisoblaş.	Последовательно подвешивая грузы к пружине, прочитать длину по линейке, найти удлинение и вычислить жёсткость.	Hang weights on a spring one after another, read the length on a ruler, find the extension and calculate the stiffness.
+2: 5.1-jadvalni töldiring va grafik çizing.	2: заполните таблицу 5.1 и постройте график.	2: complete table 5.1 and plot the graph.
+0625 · AO3	0625 · AO3	0625 · AO3
+Proporsionallik çegarasi va bikrlik	Предел пропорциональности и жёсткость	The limit of proportionality and the spring constant
+Proporsional: 3 × 4 = 12 cm.	Пропорционально: 3 × 4 = 12 см.	Proportional: 3 × 4 = 12 cm.
+Proporsionallik uchun to‘g‘ri chiziq koordinata boshidan o‘tishi ham kerak.	Для пропорциональности прямая должна ещё и проходить через начало координат.	For proportionality the straight line must also pass through the origin.
+Biz yuklanishni o‘zgartiramiz.	Мы меняем нагрузку.	We change the load.
+Chizg‘ich siljisa, barcha o‘qishlar o‘zgaradi — u qimirlamasligi kerak.	Если линейка сдвинется, изменятся все отсчёты: она должна быть неподвижна.	If the ruler moves, all the readings change: it must stay still.
+Cho‘zilish kuchga proporsional.	Удлинение пропорционально силе.	The extension is proportional to the force.
+U og‘irlik kuchini o‘lchaydi; Oyda og‘irlik ≈ 6 marta kichik.	Они измеряют силу тяжести; на Луне вес ≈ в 6 раз меньше.	They measure weight; on the Moon weight is about 6 times smaller.
+prujina çözilişini uzunliklar ayirmasi sifatida hisoblaysiz;	вычислите удлинение пружины как разность длин;	calculate the extension of a spring as a difference in length;
+çöziliş-yuklaniş grafigini çizasiz.	построите график удлинения от нагрузки.	plot an extension–load graph.
+Çöziliş = çözilgan uzunlik − dastlabki (çözilmagan) uzunlik. Uzunlikning özini emas, çözilişni grafikka qöying.	Удлинение = длина после растяжения − начальная длина. На график наносите не длину, а удлинение.	Extension = stretched length − original (unstretched) length. Plot the extension, not the length.
+Grafik çiziş — maşq talab qiladigan könikma: masştabni oldindan rejalang va qalam bilan çizing, xatoni tuzatiş oson bölsin.	Построение графика требует навыка: заранее продумайте масштаб и чертите карандашом, чтобы легко исправить ошибку.	Plotting graphs takes practice: plan the scale in advance and use a pencil so that mistakes are easy to correct.
+Avtomobil amortizatori qançalik «qattiq» bölişi kerak?	Насколько «жёсткой» должна быть подвеска автомобиля?	How stiff should a car’s suspension be?
+grafikdan proporsionallik çegarasini topaman va undan keyin nima bölişini tuşuntiraman;	нахожу предел пропорциональности на графике и объясняю, что происходит после него;	find the limit of proportionality on a graph and explain what happens beyond it;
+prujina bikrligini \(k = F/x\) formulasi bilan va grafik qiyaligidan hisoblayman;	вычисляю жёсткость пружины по формуле \(k = F/x\) и по наклону графика;	calculate the spring constant from \(k = F/x\) and from the gradient of a graph;
+\(F = kx\) formulasi bilan kuç yoki çözilişni topaman.	нахожу силу или удлинение по формуле \(F = kx\).	find the force or the extension using \(F = kx\).
+Proporsionallik çegarasi	Предел пропорциональности	Limit of proportionality
+çöziliş yuklanişga proporsional bölib qoladigan eng katta yuklaniş	наибольшая нагрузка, при которой удлинение ещё пропорционально ей	the largest load for which the extension is still proportional to the load
+Bikrlik k	Жёсткость k	Spring constant k
+prujinani birlik uzunlikka çöziş uçun kerak bölgan kuç; N/m yoki N/cm	сила, нужная для растяжения пружины на единицу длины; Н/м или Н/см	the force needed for each unit of extension; N/m or N/cm
+Qoldiq deformatsiya	Остаточная деформация	Permanent deformation
+yuk olingaç qolgan çöziliş	удлинение, оставшееся после снятия груза	the extension that remains after unloading
+Manba: darslik 109-bet; maşq kitobi — 5.1	Источник: учебник, с. 109; рабочая тетрадь — 5.1	Source: textbook p. 109; workbook 5.1
+3; 5.2-maşq (64–66-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	3; упражнение 5.2 (с. 64–66). Объяснения написаны нашими словами.	3; exercise 5.2 (pp. 64–66). The explanations are written in our own words.
+Grafikning töğri qismidan keyin çiziq egiladi — bu <b>proporsionallik çegarasi</b>. Çegaragaça yuk olinsa, prujina asl holiga qaytadi. Undan keyin prujina köproq çöziladi va doimiy deformatsiyalanadi.	После прямого участка линия графика изгибается — это <b>предел пропорциональности</b>. Если снять груз до предела, пружина вернётся к прежней длине. За пределом пружина растягивается сильнее и деформируется необратимо.	After the straight part the line curves: this is the <b>limit of proportionality</b>. If the load is removed below the limit, the spring returns to its original length. Beyond it the spring stretches more and is permanently deformed.
+Bikrlik	Жёсткость	Stiffness
+Töğri qismda \(F = kx\). k — bikrlik: qança katta bölsa, prujina şunça «qattiq». Birligi N/m (yoki N/cm). Bikrlik 20 N/cm bölsa, 2,5 cm çöziş uçun 50 N kerak.	На прямом участке \(F = kx\). k — жёсткость: чем она больше, тем «жёстче» пружина. Единица — Н/м (или Н/см). При жёсткости 20 Н/см для растяжения на 2,5 см нужно 50 Н.	On the straight part \(F = kx\). Here k is the spring constant: the larger it is, the stiffer the spring. Its unit is N/m (or N/cm). With k = 20 N/cm, a force of 50 N is needed for an extension of 2.5 cm.
+Grafik qiyaligi	Наклон графика	The gradient of the graph
+Vertikal öqda kuç, gorizontalda çöziliş bölsa, töğri qism qiyaligi bikrlikka teng. Bikr prujina grafigi tikroq. Öqlar almaşsa (vertikalda çöziliş), qiyalik 1/k böladi.	Если по вертикали отложена сила, а по горизонтали удлинение, наклон прямого участка равен жёсткости. График жёсткой пружины круче. Если оси поменять (по вертикали удлинение), наклон будет 1/k.	With force on the vertical axis and extension on the horizontal axis, the gradient of the straight part equals the spring constant. A stiffer spring gives a steeper graph. If the axes are swapped (extension vertical), the gradient is 1/k.
+Proporsionallik çegarasini topiş	Поиск предела пропорциональности	Finding the limit of proportionality
+Prujinani tobora köproq yuklasak, grafik qaçongaça töğri çiziq bölib qoladi?	Если нагружать пружину всё сильнее, до каких пор график остаётся прямым?	If we keep adding load to a spring, how long does the graph stay straight?
+Grafik egila boşlagan nuqta:	Точка, где график начинает изгибаться:	The point where the graph starts to curve is:
+proporsionallik çegarasi	предел пропорциональности	the limit of proportionality
+uziliş nuqtasi	точка разрыва	the breaking point
+nol nuqtasi	нулевая точка	the zero point
+bikrlik	жёсткость	the spring constant
+Yuklanişni 0 dan 10 N gaça oşiring. Sariq uzuq çiziq — çegara. Undan keyin grafik qanday?	Увеличьте нагрузку от 0 до 10 Н. Жёлтый пунктир — предел. Как выглядит график после него?	Increase the load from 0 to 10 N. The yellow dashed line is the limit. What does the graph look like beyond it?
+Çegaradan keyin har 1 N qöşilganda çöziliş köproq böldimi?	Стало ли удлинение на каждый 1 Н больше после предела?	Beyond the limit, was the extension for each 1 N larger?
+Çegaradan keyin çöziliş tezroq ösadi, grafik qiyaligi (F/x) kamayadi.	После предела удлинение растёт быстрее, а наклон графика (F/x) уменьшается.	Beyond the limit the extension grows faster and the gradient of the graph (F/x) falls.
+Proporsionallik çegarasidan keyin ham F = kx öşa k bilan töğri.	За пределом пропорциональности формула F = kx верна с той же k.	Beyond the limit of proportionality F = kx still works with the same k.
+Jadval: 7,0 N da 27,8 cm, 8,0 N da 28,5 cm (oldin har 1 N da 0,4 cm). Çegara taxminan qaysi yuklanişda?	Таблица: 27,8 см при 7,0 Н и 28,5 см при 8,0 Н (раньше 0,4 см на каждый 1 Н). При какой нагрузке примерно предел?	Table: 27.8 cm at 7.0 N and 28.5 cm at 8.0 N (before that 0.4 cm for each 1 N). At about what load is the limit?
+7 N gaça har 1 N da 0,4 cm; keyin 0,7 cm — çegara ≈ 7 N.	До 7 Н — 0,4 см на каждый 1 Н, потом 0,7 см: предел ≈ 7 Н.	Up to 7 N there is 0.4 cm for each 1 N, then 0.7 cm: the limit is ≈ 7 N.
+Bikrlikni hisoblaş	Вычисление жёсткости	Calculating the spring constant
+Qaysi prujina qattiqroq ekanini bitta son bilan qanday ifodalaymiz?	Как одним числом выразить, какая пружина жёстче?	How can one number tell us which spring is stiffer?
+10 N kuç prujinani 0,02 m çözdi. Bikrlik:	Сила 10 Н растянула пружину на 0,02 м. Жёсткость:	A force of 10 N stretches a spring by 0.02 m. The spring constant is:
+Çözilişni öqing (cm → m), \(k = F/x\) ni hisoblang va slayderdagi k bilan soliştiring.	Прочитайте удлинение (см → м), вычислите \(k = F/x\) и сравните с k на ползунке.	Read the extension (cm → m), calculate \(k = F/x\) and compare it with k on the slider.
+Turli yuklanişlarda hisoblagan k bir xil çiqdimi?	Одинаковой ли получилась k при разных нагрузках?	Did you get the same k for different loads?
+Çegaragaça k özgarmas — u prujinaning xossasi. Hisoblaşda x ni metrda olsak, k N/m da çiqadi.	До предела k постоянна: это свойство пружины. Если брать x в метрах, k получается в Н/м.	Below the limit k is constant: it is a property of the spring. If x is in metres, k comes out in N/m.
+Bikrlik prujinaga osilgan yukka boğliq.	Жёсткость зависит от груза, подвешенного к пружине.	The spring constant depends on the load hung on the spring.
+10 N kuç prujinani 3 cm çözdi. Bikrlik (N/m)?	Сила 10 Н растянула пружину на 3 см. Жёсткость (Н/м)?	A force of 10 N stretches a spring by 3 cm. What is the spring constant (N/m)?
+F = kx bilan başorat	Предсказание по формуле F = kx	Predicting with F = kx
+Bikrlik ma’lum. Prujina berilgan kuçda qança çözilişini oldindan ayta olamizmi?	Жёсткость известна. Можно ли заранее сказать, насколько растянется пружина при данной силе?	We know the spring constant. Can we predict how much the spring will stretch under a given force?
+k = 12 N/m, x = 0,10 m. Kuç:	k = 12 Н/м, x = 0,10 м. Сила:	k = 12 N/m, x = 0.10 m. The force is:
+k = 12 N/m da avval x = F/k ni hisoblang, söng modelda tekşiring.	При k = 12 Н/м сначала вычислите x = F/k, затем проверьте на модели.	With k = 12 N/m, first calculate x = F/k, then check with the model.
+Başoratingiz va model natijasi mosmi?	Совпали ли ваш прогноз и результат модели?	Did your prediction match the model?
+Formula bitta, körinişlari uçta: \(F = kx\), \(k = F/x\), \(x = F/k\). Birliklarni moslang: N/cm va cm, yoki N/m va m.	Формула одна, а записей три: \(F = kx\), \(k = F/x\), \(x = F/k\). Согласуйте единицы: Н/см и см или Н/м и м.	It is one formula written in three ways: \(F = kx\), \(k = F/x\), \(x = F/k\). Match the units: N/cm with cm, or N/m with m.
+k N/cm da berilgan bölsa ham, x ni metrda qöyiş kerak.	Даже если k дана в Н/см, x надо подставлять в метрах.	Even if k is given in N/cm, x must be in metres.
+Prujina 13 cm, k = 7,0 N/cm. 18 cm gaça çöziş uçun kuç?	Пружина 13 см, k = 7,0 Н/см. Какая сила растянет её до 18 см?	A spring is 13 cm long and k = 7.0 N/cm. What force stretches it to 18 cm?
+F = kx bilan hisoblaş.	Расчёты по формуле F = kx.	Calculations with F = kx.
+Çözilgan uzunlik, dastlabki uzunlik va çöziliş orasidagi ikki formula.	Две формулы, связывающие длину после растяжения, начальную длину и удлинение.	Two formulas linking stretched length, original length and extension.
+çöziliş = çözilgan uzunlik − dastlabki uzunlik; çözilgan uzunlik = dastlabki uzunlik + çöziliş.	удлинение = длина после растяжения − начальная длина; длина после растяжения = начальная длина + удлинение.	extension = stretched length − original length; stretched length = original length + extension.
+k = 12 N/m, çöziliş 10 cm. Kuç?	k = 12 Н/м, удлинение 10 см. Сила?	k = 12 N/m and the extension is 10 cm. What is the force?
+10 N kuç prujinani 3 cm çözdi. Bikrlik?	Сила 10 Н растянула пружину на 3 см. Жёсткость?	A force of 10 N stretches a spring by 3 cm. What is the spring constant?
+4 × 90 kg yölovçi; kuzov 1,1 cm pastladi (4 ta amortizator). Bitta amortizator bikrligi (g = 9,8)?	4 пассажира по 90 кг; кузов опустился на 1,1 см (4 амортизатора). Какова жёсткость одного (g = 9,8)?	Four passengers of 90 kg each; the body sinks by 1.1 cm (4 springs). What is the stiffness of one spring (g = 9.8)?
+Oğirlik törtta amortizatorga teng bölinadi.	Вес делится поровну между четырьмя амортизаторами.	The weight is shared equally by the four springs.
+F = 4 × 90 × 9,8 = 3528 N; har biriga 882 N; x = 0,011 m	F = 4 × 90 × 9,8 = 3528 Н; на каждый 882 Н; x = 0,011 м	F = 4 × 90 × 9.8 = 3528 N; 882 N on each; x = 0.011 m
+k = 12 N/m li ikki prujina: a) ketma-ket; b) parallel ulandi.	Две пружины с k = 12 Н/м соединили: а) последовательно; б) параллельно.	Two springs with k = 12 N/m are joined: a) in series; b) in parallel.
+Ketma-ket ulanganda umumiy bikrlik.	Общая жёсткость при последовательном соединении.	The combined stiffness in series.
+har biri bir xil F bilan çöziladi; umumiy x ikki baravar	каждая растягивается одной и той же силой F; общее x вдвое больше	the same force F stretches each one; the total x is doubled
+Parallel ulanganda umumiy bikrlik.	Общая жёсткость при параллельном соединении.	The combined stiffness in parallel.
+yuk ikkiga bölinadi; x yarmi	груз делится пополам; x вдвое меньше	the load is shared equally; x is halved
+5.1-jadvaldagi prujina: 7,0 N gaça har 1,0 N da 0,4 cm, undan keyin har 1,0 N da 0,7 cm çöziladi.	Пружина из таблицы 5.1: до 7,0 Н она растягивается на 0,4 см на каждый 1,0 Н, затем на 0,7 см на каждый 1,0 Н.	The spring in table 5.1 stretches by 0.4 cm for each 1.0 N up to 7.0 N, and then by 0.7 cm for each 1.0 N.
+Töğri qism gradiyenti (bikrlik) N/m da.	Градиент прямого участка (жёсткость) в Н/м.	The gradient of the straight part (spring constant) in N/m.
+7,0 N da x = 2,8 cm = 0,028 m	при 7,0 Н x = 2,8 см = 0,028 м	at 7.0 N, x = 2.8 cm = 0.028 m
+Proporsionallik çegarasiga mos yuklaniş.	Нагрузка, соответствующая пределу пропорциональности.	The load at the limit of proportionality.
+çegara	предел	the limit
+grafik egilgan nuqta	точка изгиба графика	the point where the graph curves
+7,0 N gaça har 1 N da 0,4 cm; keyin 0,7 cm	до 7,0 Н — 0,4 см на каждый 1 Н; затем 0,7 см	0.4 cm for each 1 N up to 7.0 N; then 0.7 cm
+Juda baland binolar liftlari pölat troslarga osilgan; troslar prujina kabi çöziladi.	Лифты очень высоких зданий висят на стальных тросах; тросы растягиваются, как пружины.	The lifts in very tall buildings hang on steel cables, and the cables stretch like springs.
+Qanday çeklovlar bölişi mumkin va ularning yeçimi?	Какие здесь могут быть ограничения и как их преодолеть?	What limits might there be and how can they be overcome?
+Uzun tros öz oğirligi bilan ham çöziladi va proporsionallik çegarasiga yaqinlaşadi; lift kabinasi «sakraydi». Yeçimlar: liftni bir neça bosqiçga böliş (qayta ötiriş qavatlari), yengil va bikr materiallar (uglerod tolali tros).	Длинный трос растягивается и от собственного веса и приближается к пределу пропорциональности; кабина лифта «подпрыгивает». Решения: разделить подъём на несколько участков (этажи пересадки), использовать лёгкие и жёсткие материалы (трос из углеродного волокна).	A long cable also stretches under its own weight and gets close to the limit of proportionality, and the lift car bounces. Solutions: split the journey into several stages (transfer floors) and use light, stiff materials (carbon-fibre cable).
+5.1-masala namunasi	Образец решения 5.1	Worked example 5.1
+Bikrligi 20 N/cm bölgan prujina.	Пружина жёсткостью 20 Н/см.	A spring with k = 20 N/cm.
+Uni 2,5 cm çöziş uçun qança kuç kerak?	Какая сила растянет её на 2,5 см?	What force stretches it by 2.5 cm?
+5,0 cm uçun 7,5 N kerak. 12 cm uçun?	Для 5,0 см нужно 7,5 Н. А для 12 см?	7.5 N is needed for 5.0 cm. What about 12 cm?
+Prujina 13 cm, k = 7,0 N/cm. 18 cm gaça çöziş uçun?	Пружина 13 см, k = 7,0 Н/см. Какая сила нужна, чтобы растянуть её до 18 см?	A spring is 13 cm long and k = 7.0 N/cm. What force is needed to stretch it to 18 cm?
+5.3-jadval: yuklaniş 0; 2,6; 5,3; 7,9; 10,6; 13,2; 15,9 N da prujina uzunligi 1,396; 1,422; 1,448; 1,475; 1,501; 1,536; 1,579 m.	Таблица 5.3: при нагрузке 0; 2,6; 5,3; 7,9; 10,6; 13,2; 15,9 Н длина пружины 1,396; 1,422; 1,448; 1,475; 1,501; 1,536; 1,579 м.	Table 5.3: with loads of 0; 2.6; 5.3; 7.9; 10.6; 13.2; 15.9 N the length of the spring is 1.396; 1.422; 1.448; 1.475; 1.501; 1.536; 1.579 m.
+10,6 N dagi çöziliş (mm).	Удлинение при 10,6 Н (мм).	The extension at 10.6 N (mm).
+bir xil qadamlar tugagan nuqta	точка, где кончаются одинаковые шаги	the point where the equal steps end
+har qadamda ≈ 26 mm; 10,6 N dan keyin 35 mm va 43 mm	на каждом шаге ≈ 26 мм; после 10,6 Н — 35 мм и 43 мм	≈ 26 mm at each step; 35 mm and 43 mm after 10.6 N
+Töğri qismda bikrlik.	Жёсткость на прямом участке.	The spring constant on the straight part.
+Guk qonuniga böysunuvçi prujina 20 N ta’sirida 8 cm dan 18 cm gaça çözildi.	Пружина, подчиняющаяся закону Гука, под действием 20 Н растянулась с 8 до 18 см.	A spring that obeys Hooke’s law stretches from 8 cm to 18 cm with a force of 20 N.
+30 N da umumiy uzunligi neça cm?	Сколько сантиметров будет её полная длина при 30 Н?	What is its total length in centimetres with 30 N?
+20 N → 10 cm; demak 30 N → 15 cm	20 Н → 10 см; значит, 30 Н → 15 см	20 N → 10 cm; so 30 N → 15 cm
+Maşq kitobi 5.2	Рабочая тетрадь 5.2	Workbook 5.2
+Murakkab: ketma-ket va parallel ulangan prujinalar bikrligi.	Сложное: жёсткость последовательно и параллельно соединённых пружин.	Challenge: the stiffness of springs in series and in parallel.
+Bosim	Давление	Pressure
+Ta’rif.	Определение.	This is the definition.
+Chegaradan keyin bog‘lanish chiziqli emas, formula qo‘llanmaydi.	За пределом зависимость не линейная, формула не применяется.	Beyond the limit the relationship is not linear, so the formula does not apply.
+k — prujina xossasi (material, o‘ram soni, sim qalinligi); yuk o‘zgarsa, faqat x o‘zgaradi.	k — свойство пружины (материал, число витков, толщина проволоки); если меняется груз, меняется только x.	k is a property of the spring (material, number of turns, wire thickness); if the load changes, only x changes.
+k N/cm da bo‘lsa, x cm da qo‘yiladi; birliklar mos bo‘lishi kerak.	Если k в Н/см, x подставляют в см; единицы должны согласоваться.	If k is in N/cm, x is in cm; the units must match.
+grafikning töğri çiziqli qismidan prujina bikrligini topasiz;	найдёте жёсткость пружины по прямому участку графика;	find the spring constant from the straight part of a graph;
+proporsionallik çegarasini grafikdan aniqlaysiz;	определите предел пропорциональности по графику;	identify the limit of proportionality on a graph;
+\(F = kx\) formulasi bilan hisoblaysiz.	выполните расчёты по формуле \(F = kx\).	calculate with \(F = kx\).
+Gradiyentni hisoblaganda uning birligini ham öylang: N/m yoki N/cm — bu prujina bikrligi ekanini körsatadi.	Вычисляя градиент, подумайте и о его единице: Н/м или Н/см показывает, что это жёсткость пружины.	When you calculate a gradient, think about its unit: N/m or N/cm shows that it is the spring constant.
+Proporsionallik çegarasigaça grafik töğri çiziq; undan keyin egiladi va \(F = kx\) bajarilmaydi.	До предела пропорциональности график — прямая; дальше он изгибается, и \(F = kx\) не выполняется.	Up to the limit of proportionality the graph is a straight line; beyond it the graph curves and \(F = kx\) does not hold.
+Formulaga qöyişdan oldin çözilişni metrga ötkazing (10 cm = 0,10 m).	Перед подстановкой в формулу переведите удлинение в метры (10 см = 0,10 м).	Change the extension to metres before you use the formula (10 cm = 0.10 m).
+Nega ötkir piçoq yaxşi kesadi, çanği esa qorga botmaydi?	Почему острый нож хорошо режет, а лыжи не проваливаются в снег?	Why does a sharp knife cut well, while skis do not sink into snow?
+bosimni yuza birligiga tik ta’sir qiluvçi kuç sifatida ta’riflayman; birligi paskal (Pa);	определяю давление как силу, действующую перпендикулярно на единицу площади; единица — паскаль (Па);	define pressure as the force acting at right angles on each unit of area; the unit is the pascal (Pa);
+bosim kuç va yuzaga qanday boğliqligini misollar bilan tuşuntiraman;	объясняю на примерах, как давление зависит от силы и площади;	explain with examples how pressure depends on force and area;
+suyuqlik bosimi çuqurlik va ziçlik bilan ortişini tuşuntiraman.	объясняю, что давление жидкости растёт с глубиной и плотностью.	explain that the pressure in a liquid increases with depth and density.
+yuza birligiga tik ta’sir qiluvçi kuç	сила, действующая перпендикулярно на единицу площади	the force acting at right angles on each unit of area
+Paskal (Pa)	Паскаль (Па)	Pascal (Pa)
+1 m² yuzaga tik ta’sir qiluvçi 1 N kuç hosil qiladigan bosim	давление, которое создаёт сила 1 Н, действующая перпендикулярно на площадь 1 м²	the pressure produced by a force of 1 N acting at right angles on an area of 1 m²
+Atmosfera bosimi	Атмосферное давление	Atmospheric pressure
+havo oğirligi tufayli bosim; Yer sirtida ≈ 100 000 Pa	давление из-за веса воздуха; у поверхности Земли ≈ 100 000 Па	pressure due to the weight of the air; ≈ 100 000 Pa at the Earth’s surface
+Gidrostatik bosim	Гидростатическое давление	Hydrostatic pressure
+suyuqlik oğirligi tufayli bosim	давление из-за веса жидкости	pressure due to the weight of a liquid
+Manba: darslik 114-bet; maşq kitobi — 5.3	Источник: учебник, с. 114; рабочая тетрадь — 5.3	Source: textbook p. 114; workbook 5.3
+1–2 (67–68-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	1–2 (с. 67–68). Объяснения написаны нашими словами.	1–2 (pp. 67–68). The explanations are written in our own words.
+Kuç va yuza	Сила и площадь	Force and area
+Bir xil kuç kiçik yuzaga ta’sir qilsa, bosim katta (igna, piçoq, ştiletto poşnasi); katta yuzaga ta’sir qilsa, bosim kiçik (çanği, traktor zanjiri, fil oyoği). Muz ustida yotib emaklaş tik turişdan xavfsizroq.	Если одна и та же сила действует на малую площадь, давление большое (игла, нож, каблук-шпилька); если на большую — давление малое (лыжи, гусеница трактора, нога слона). Ползти по льду лёжа безопаснее, чем идти стоя.	If the same force acts on a small area the pressure is high (a needle, a knife, a stiletto heel); on a large area the pressure is low (skis, tractor tracks, an elephant’s foot). Crawling flat on ice is safer than standing on it.
+Suyuqlikdagi bosim	Давление в жидкости	Pressure in a liquid
+Suyuqlik ustidagi suyuqlik oğirligi pastdagi qatlamlarni bosadi. Şuning uçun çuqurlaşgan sari bosim ortadi: töğon asosi qalin, ğavvos çuqurda quloqlarida oğriq sezadi. Bosim barça yönalişda ta’sir qiladi va ziçroq suyuqlikda kattaroq.	Вес верхних слоёв жидкости давит на нижние. Поэтому с глубиной давление растёт: основание плотины толстое, а у водолаза на глубине болят уши. Давление действует во всех направлениях и больше в более плотной жидкости.	The weight of the liquid above presses on the layers below. So the pressure increases with depth: the base of a dam is thick, and a diver’s ears hurt in deep water. The pressure acts in all directions and is greater in a denser liquid.
+Biz ~10 km qalinlikdagi havo «okeani» tubida yaşaymiz. Uning bosimi ≈ 100 kPa. Suvli stakanni karton bilan yopib tönkarsak, suv tökilmaydi — atmosfera kartonni pastdan bosib turadi. Somonça bilan içganda ham atmosfera suyuqlikni oğzimizga itaradi.	Мы живём на дне воздушного «океана» толщиной ~10 км. Его давление ≈ 100 кПа. Если накрыть стакан с водой картоном и перевернуть, вода не выльется: атмосфера давит на картон снизу. Когда мы пьём через соломинку, атмосфера тоже толкает жидкость в рот.	We live at the bottom of an “ocean” of air about 10 km deep. Its pressure is ≈ 100 kPa. If you cover a glass of water with a card and turn it over, the water stays in: the atmosphere pushes the card from below. When you drink through a straw, the atmosphere pushes the liquid into your mouth too.
+Ğişt qumga botadi	Кирпич погружается в песок	A brick sinks into sand
+Bir xil ğiştni qumga turli yoği bilan qöysak, qaysi holda çuqurroq botadi?	Если положить один и тот же кирпич на песок разными гранями, когда он погрузится глубже?	If we place the same brick on sand on different faces, when does it sink deepest?
+Ğişt qaysi yoğida turganda bosim eng katta?	На какой грани кирпич создаёт наибольшее давление?	On which face does the brick give the greatest pressure?
+eng kiçik yoğida	на самой маленькой	on the smallest face
+eng katta yoğida	на самой большой	on the largest face
+hammasida bir xil	на всех одинаковое	the same on all
+Tayanç yoğini almaştiring va botiş çuqurligini kuzating. Keyin massani özgartiring.	Меняйте опорную грань и следите за глубиной погружения. Затем измените массу.	Change the face the brick rests on and watch how deep it sinks. Then change the mass.
+Yuza 2 marta kamayganda bosim qanday özgardi? Massa 2 marta ortganda-çi?	Как изменилось давление, когда площадь уменьшилась в 2 раза? А когда масса выросла в 2 раза?	How did the pressure change when the area was halved? And when the mass was doubled?
+Bosim kuçga töğri, yuzaga teskari proporsional: \(p = F/A\). Oğirlik özgarmasa ham, yuza kiçraysa bosim ortadi.	Давление прямо пропорционально силе и обратно пропорционально площади: \(p = F/A\). Даже при том же весе давление растёт, если площадь уменьшается.	Pressure is directly proportional to force and inversely proportional to area: \(p = F/A\). Even if the weight stays the same, a smaller area gives a higher pressure.
+Oğir jism har doim yengildan katta bosim beradi.	Тяжёлое тело всегда создаёт большее давление, чем лёгкое.	A heavy object always gives a higher pressure than a light one.
+Oğirligi 600 N raqqosa 1 cm² poşnada turibdi. Bosim (MPa)?	Танцовщица весом 600 Н стоит на каблуке 1 см². Давление (МПа)?	A dancer weighing 600 N stands on a heel of area 1 cm². What is the pressure (MPa)?
+Çuqurlik bilan bosim	Давление с глубиной	Pressure and depth
+Nega töğonning pastki qismi yuqorisidan ança qalin quriladi?	Почему низ плотины строят намного толще верха?	Why is the bottom of a dam built much thicker than the top?
+Çuqurlik 2 marta ortsa, suyuqlik bosimi:	Если глубина вырастет в 2 раза, давление жидкости:	If the depth is doubled, the pressure of the liquid:
+Çuqurlik h ni özgartiring, keyin suyuqlikni almaştiring. Bosim qanday özgaryapti?	Меняйте глубину h, затем жидкость. Как меняется давление?	Change the depth h and then the liquid. How does the pressure change?
+Qaysi suyuqlikda bir xil çuqurlikda bosim eng katta?	В какой жидкости давление на той же глубине наибольшее?	Which liquid gives the greatest pressure at the same depth?
+Suyuqlik bosimi çuqurlikka va ziçlikka proporsional. Simob suvdan 13,6 marta ziç — bosim ham şunça katta.	Давление жидкости пропорционально глубине и плотности. Ртуть в 13,6 раза плотнее воды, и давление во столько же раз больше.	The pressure of a liquid is proportional to its depth and density. Mercury is 13.6 times denser than water, so its pressure is that many times larger.
+Suyuqlik bosimi faqat pastga ta’sir qiladi.	Давление жидкости действует только вниз.	The pressure of a liquid acts only downwards.
+Suv 0,5 m çuqurlikda 5000 Pa bosim beradi. 2,0 m da (atmosferasiz)?	На глубине 0,5 м вода создаёт давление 5000 Па. А на 2,0 м (без атмосферы)?	Water gives a pressure of 5000 Pa at 0.5 m. What is it at 2.0 m (without the atmosphere)?
+Çuqurlik 4 marta ⇒ bosim 4 marta: 20 000 Pa.	Глубина в 4 раза больше ⇒ давление в 4 раза больше: 20 000 Па.	4 times the depth ⇒ 4 times the pressure: 20 000 Pa.
+Atmosfera har kvadrat metrga ~100 000 N bilan bosadi. Nega biz ezilib qolmaymiz?	Атмосфера давит с силой ~100 000 Н на каждый квадратный метр. Почему нас не раздавливает?	The atmosphere pushes with ~100 000 N on every square metre. Why are we not crushed?
+Tom yuzasi 50 m², atmosfera bosimi 100 kPa. Tomga havo kuçi:	Площадь крыши 50 м², атмосферное давление 100 кПа. Сила воздуха на крышу:	A roof has an area of 50 m² and atmospheric pressure is 100 kPa. The force of the air on the roof is:
+«Atmosfera bosimi»ni qöşing va çuqurlikni özgartiring. Suv qanday çuqurlikda atmosfera bosimiça qöşimça bosim beradi?	Включите «Атмосферное давление» и меняйте глубину. На какой глубине вода добавляет столько же, сколько атмосфера?	Switch on “Atmospheric pressure” and change the depth. At what depth does the water add as much pressure as the atmosphere?
+Taxminan neça metr suv ustuni 100 kPa beradi?	Примерно сколько метров воды дают 100 кПа?	About how many metres of water give 100 kPa?
+Içimizdagi va binolar içidagi havo ham xuddi şunday bosim beradi — kuçlar muvozanatlaşadi. Taxminan 10 m suv ustuni bir atmosfera bosimiga teng.	Воздух внутри нас и внутри зданий давит так же, поэтому силы уравновешены. Примерно 10 м воды дают давление одной атмосферы.	The air inside us and inside buildings pushes with the same pressure, so the forces balance. About 10 m of water gives the pressure of one atmosphere.
+Bino içidagi havo sörib olinsa ham tom ustiga bosim özgarmaydi, demak xavf yöq.	Если откачать воздух из здания, давление на крышу не изменится, значит, опасности нет.	If the air is pumped out of a building, the pressure on the roof does not change, so there is no danger.
+Atmosfera 100 000 Pa; tom yuzasi 50 m². Havoning tomga kuçi?	Атмосфера 100 000 Па; площадь крыши 50 м². Сила воздуха на крышу?	The atmosphere gives 100 000 Pa; the roof has an area of 50 m². What is the force of the air on the roof?
+p = F/A formulasi.	Формула p = F/A.	The formula p = F/A.
+Kattaliklar va birliklarini yozing; F va A ni ifodalang.	Запишите величины и их единицы; выразите F и A.	Write down the quantities and their units; rearrange for F and A.
+p — bosim, Pa; F — kuç, N; A — yuza, m². F = pA; A = F/p.	p — давление, Па; F — сила, Н; A — площадь, м². F = pA; A = F/p.	p is pressure, Pa; F is force, N; A is area, m². F = pA; A = F/p.
+Muz ustida bir oyoqda turiş nega xavfliroq? Hayvon qanday yuradi?	Почему на льду опаснее стоять на одной ноге? Как ходят животные?	Why is it more dangerous to stand on one foot on ice? How do animals move?
+Bir oyoqda yuza kiçik — bosim katta, muz yoriladi. Hayvon oyoqlarini keng yoyib yoki qorni bilan sudralib, yuzani oşiradi.	На одной ноге площадь мала, давление велико, и лёд трескается. Животное широко расставляет лапы или ползёт на животе, увеличивая площадь.	On one foot the area is small, the pressure is high and the ice cracks. An animal spreads its legs wide or slides on its belly to increase the area.
+5.2-faollaştiruvçi maşğulot	Занятие 5.2	Activity 5.2
+Somonça bilan içganda suyuqlikni nima yuqoriga kötaradi?	Что поднимает жидкость, когда мы пьём через соломинку?	What lifts the liquid when you drink through a straw?
+Oğizda havo bosimi kamayadi. Stakandagi suyuqlik sirtini esa atmosfera bosadi va suyuqlikni somonça böylab yuqoriga itaradi.	Давление воздуха во рту уменьшается. А на поверхность жидкости в стакане давит атмосфера и толкает её вверх по соломинке.	The air pressure in your mouth falls. The atmosphere presses on the surface of the liquid in the glass and pushes it up the straw.
+Ikkinçi somonçaning uçi suyuqlikdan taşqarida bölsa, nega içiş qiyin?	Почему трудно пить, если конец второй соломинки снаружи?	Why is it hard to drink if the end of a second straw is outside the liquid?
+Taşqaridagi somonçadan oğizga havo kiradi, oğizdagi bosim atmosfera bosimiga tenglaşadi va suyuqlikni itaruvçi farq qolmaydi.	Через неё в рот входит воздух, давление во рту сравнивается с атмосферным, и разности давлений, толкающей жидкость, не остаётся.	Air enters your mouth through it, the pressure in your mouth becomes equal to atmospheric pressure, and there is no difference left to push the liquid.
+Nega juda uzun snorkel bilan çuqurda nafas olib bölmaydi?	Почему нельзя дышать на глубине через очень длинную трубку?	Why can you not breathe in deep water through a very long snorkel?
+Suv kökrak qafasini atmosferadan kattaroq bosim bilan siqadi, naydagi havo esa atmosfera bosimida. Nafas muşaklari bu farqni yengolmaydi, şuning uçun snorkel qisqa qilinadi.	Вода сжимает грудную клетку сильнее атмосферы, а воздух в трубке остаётся при атмосферном давлении. Дыхательные мышцы не справляются с этой разницей, поэтому трубку делают короткой.	The water squeezes the chest with more than atmospheric pressure, while the air in the tube is at atmospheric pressure. The breathing muscles cannot overcome this difference, so snorkels are short.
+5.4-bölim böyiça	По разделу 5.4	Based on section 5.4
+Suvosti kemasi 600 m çuqurlikda suv sirtidagidan 61 marta katta bosimga bardoş beradi. Sirtda bosim 100 kPa.	Подводный аппарат на глубине 600 м выдерживает давление в 61 раз больше, чем у поверхности. У поверхности 100 кПа.	A submersible at 600 m withstands a pressure 61 times that at the surface. The pressure at the surface is 100 kPa.
+600 m çuqurlikdagi umumiy bosim (kPa).	Полное давление на глубине 600 м (кПа).	The total pressure at 600 m (kPa).
+p₀ = 100 kPa; 61 marta	p₀ = 100 кПа; в 61 раз	p₀ = 100 kPa; 61 times
+Uning suv hosil qilgan qismi (kPa).	Часть, которую создаёт вода (кПа).	The part produced by the water (kPa).
+Nega kema korpusi şarsimon va qalin?	Почему корпус аппарата шарообразный и толстый?	Why is the hull spherical and thick?
+Bosim har tomondan ta’sir qiladi. Egri sirt kuçni butun korpusga teng taqsimlaydi, tekis devor esa içkariga egiladi. Qalin devor katta kuçga çidaydi.	Давление действует со всех сторон. Изогнутая поверхность равномерно распределяет силу по корпусу, а плоская стенка прогнулась бы внутрь. Толстая стенка выдерживает большую силу.	The pressure acts from all sides. A curved surface spreads the force evenly over the hull, while a flat wall would bend inwards. A thick wall withstands a larger force.
+Maşq kitobi 5.3	Рабочая тетрадь 5.3	Workbook 5.3
+1–2. Faollaştiruvçi maşğulot: «atmosferik tiqin».	1–2. Занятие: «атмосферная пробка».	1–2. Activity: “An atmospheric cork”.
+Bosimni hisoblaş	Расчёт давления	Calculating pressure
+Kuch bir xil, yuza kichik.	Сила та же, площадь мала.	The force is the same and the area is small.
+Fil (katta oyoq yuzasi) shtiletto poshnasidagi ayoldan kam bosim beradi.	Слон (большая площадь ступни) создаёт меньшее давление, чем женщина на шпильке.	An elephant (large foot area) gives a lower pressure than a woman on a stiletto heel.
+Suyuqlik bosimi barcha yo‘nalishlarda, jumladan yon devorlarga va yuqoriga ham ta’sir qiladi.	Давление жидкости действует во всех направлениях, в том числе на боковые стенки и вверх.	The pressure of a liquid acts in all directions, including on the side walls and upwards.
+Ichkaridan bosim yo‘qoladi, tashqaridan esa 5 000 000 N kuch tomni ichkariga bosib qulatadi.	Изнутри давление исчезает, а снаружи сила 5 000 000 Н вдавливает крышу внутрь и обрушивает её.	The pressure from inside disappears, and the 5 000 000 N from outside pushes the roof in and it collapses.
+bosimni hisoblaşni amalda bajarasiz;	потренируетесь вычислять давление;	practise calculating pressure;
+bosim formulasini hayotiy vaziyatlarga qöllaysiz.	примените формулу давления к жизненным ситуациям.	apply the pressure formula to everyday situations.
+Bosim kuçga töğri, yuzaga teskari proporsional: bir xil kuç kiçik yuzaga katta bosim beradi (şuning uçun muz ustida bir oyoqda turiş xavfliroq).	Давление прямо пропорционально силе и обратно пропорционально площади: одна и та же сила на малой площади даёт большое давление (поэтому стоять на льду на одной ноге опаснее).	Pressure is directly proportional to force and inversely proportional to area: the same force on a small area gives a high pressure (so standing on one foot on ice is more dangerous).
+1 Pa = 1 N/m². Yuzani m² da yozing: 1 cm² = 0,0001 m².	1 Па = 1 Н/м². Площадь записывайте в м²: 1 см² = 0,0001 м².	1 Pa = 1 N/m². Write the area in m²: 1 cm² = 0.0001 m².
+Formulani almaştiring: \(F = pA\), \(A = F/p\).	Преобразуйте формулу: \(F = pA\), \(A = F/p\).	Rearrange the formula: \(F = pA\), \(A = F/p\).
+Filmi yoki ştiletto poşnali ayolmi — kim polga köproq zarar yetkazadi?	Кто сильнее повредит пол: слон или женщина на шпильках?	Which damages a floor more: an elephant or a woman in stiletto heels?
+\(p = F/A\) bilan bosim, kuç va yuzani hisoblayman (cm², mm² → m²);	вычисляю давление, силу и площадь по формуле \(p = F/A\) (см², мм² → м²);	calculate pressure, force and area with \(p = F/A\) (cm², mm² → m²);
+suyuqlikdagi bosim özgarişini \(\Delta p = \rho g \Delta h\) bilan hisoblayman;	вычисляю изменение давления в жидкости по формуле \(\Delta p = \rho g \Delta h\);	calculate the change in pressure in a liquid with \(\Delta p = \rho g \Delta h\);
+ikki usul (oğirlik : yuza va ρgh) bir xil natija berişini körsataman.	показываю, что два способа (вес : площадь и ρgh) дают один результат.	show that two methods (weight ÷ area and ρgh) give the same result.
+Bosim özgarişi	Изменение давления	Change in pressure
+Δp = ρgΔh — çuqurlik Δh ga özgarganda suyuqlik bosimining özgarişi	Δp = ρgΔh — изменение давления жидкости при изменении глубины на Δh	Δp = ρgΔh is the change in liquid pressure when the depth changes by Δh
+Yuza birliklari	Единицы площади	Units of area
+Manba: darslik 115-bet; maşq kitobi — 5.3	Источник: учебник, с. 115; рабочая тетрадь — 5.3	Source: textbook p. 115; workbook 5.3
+3–5; 5.4-maşq (68–70-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	3–5; упражнение 5.4 (с. 68–70). Объяснения написаны нашими словами.	3–5; exercise 5.4 (pp. 68–70). The explanations are written in our own words.
+Birliklarga e’tibor	Внимание к единицам	Watch the units
+Yuza m² da bölişi şart. 1 cm² = 0,0001 m², 1 mm² = 0,000 001 m². Ştiletto poşnasi 1 cm² va oğirlik 600 N bölsa: p = 600 : 0,0001 = 6 000 000 Pa = 6 MPa.	Площадь должна быть в м². 1 см² = 0,0001 м², 1 мм² = 0,000 001 м². Если площадь каблука-шпильки 1 см², а вес 600 Н: p = 600 : 0,0001 = 6 000 000 Па = 6 МПа.	The area must be in m². 1 cm² = 0.0001 m², 1 mm² = 0.000 001 m². If a stiletto heel has an area of 1 cm² and the weight is 600 N: p = 600 ÷ 0.0001 = 6 000 000 Pa = 6 MPa.
+Suyuqlik bosimi formulasi	Формула давления жидкости	The formula for liquid pressure
+\(\Delta p = \rho g \Delta h\): ρ — ziçlik (kg/m³), g — 9,8 (ba’zan 10) N/kg, Δh — çuqurlik (m). 2,5 m çuqur hovuz tubida: 1000 × 10 × 2,5 = 25 000 Pa — atmosfera bosimining törtdan biri.	\(\Delta p = \rho g \Delta h\): ρ — плотность (кг/м³), g — 9,8 (иногда 10) Н/кг, Δh — глубина (м). На дне бассейна глубиной 2,5 м: 1000 × 10 × 2,5 = 25 000 Па — четверть атмосферного давления.	\(\Delta p = \rho g \Delta h\): ρ is density (kg/m³), g is 9.8 (sometimes 10) N/kg and Δh is depth (m). At the bottom of a pool 2.5 m deep: 1000 × 10 × 2.5 = 25 000 Pa, a quarter of atmospheric pressure.
+Ikki usul — bir natija	Два способа — один результат	Two methods, one result
+Idişdagi suyuqlik oğirligini (m = ρV, W = mg) tub yuzasiga bölsak ham, ρgh formulasi ham bir xil bosim beradi (töğri devorli idişda). Bu formulaning töğriligini tekşiriş usuli.	Если разделить вес жидкости в сосуде (m = ρV, W = mg) на площадь дна, получится то же давление, что и по формуле ρgh (в сосуде с прямыми стенками). Так проверяют формулу.	If you divide the weight of the liquid in a container (m = ρV, W = mg) by the area of its base, you get the same pressure as from ρgh (for a container with straight sides). This is a way to check the formula.
+Qattiq jism bosimini hisoblaş	Расчёт давления твёрдого тела	Calculating the pressure of a solid
+Fil (5000 kg, oyoq tagi 0,13 m²) va ayol (60 kg, poşna 25 mm²). Kim katta bosim beradi?	Слон (5000 кг, площадь ступни 0,13 м²) и женщина (60 кг, каблук 25 мм²). Кто создаёт большее давление?	An elephant (5000 kg, foot area 0.13 m²) and a woman (60 kg, heel 25 mm²). Which gives the higher pressure?
+Ştiletto poşnasidagi bosim fil oyoğidagi bosimdan:	Давление под шпилькой по сравнению с давлением под ногой слона:	Compared with the pressure under the elephant’s foot, the pressure under the stiletto heel is:
+ança katta	намного больше	much larger
+kiçik	меньше	smaller
+teng	равно	equal
+Ğişt massasi va tayanç yoğini özgartiring. Avval özingiz \(p = mg/A\) ni hisoblang, keyin panel bilan tekşiring.	Меняйте массу кирпича и опорную грань. Сначала сами вычислите \(p = mg/A\), затем проверьте по панели.	Change the mass of the brick and the face it rests on. First calculate \(p = mg/A\) yourself, then check with the panel.
+Hisobingiz töğri çiqdimi? Yuzani m² ga töğri ötkazdingizmi?	Верен ли ваш расчёт? Правильно ли вы перевели площадь в м²?	Was your calculation correct? Did you change the area to m² correctly?
+Kuç — oğirlik (W = mg), yuza — tayanç yuzasi. Yuzani m² ga ötkaziş eng köp xato qilinadigan joy.	Сила — это вес (W = mg), площадь — площадь опоры. Чаще всего ошибаются при переводе площади в м².	The force is the weight (W = mg) and the area is the area of the base. Changing the area to m² is where most mistakes are made.
+Yuzani cm² da qöysak ham bosim Pa da çiqadi.	Если подставить площадь в см², давление всё равно получится в Па.	If the area is in cm², the pressure still comes out in Pa.
+Ayol 60 kg, poşna 25 mm². Bosim (g = 9,8 N/kg)?	Женщина 60 кг, каблук 25 мм². Давление (g = 9,8 Н/кг)?	A 60 kg woman stands on a heel of 25 mm². What is the pressure (g = 9.8 N/kg)?
+ρgh formulasi	Формула ρgh	The formula ρgh
+Moy tankerining tubidagi bosimni ikki usul bilan hisoblaymiz.	Вычислим давление на дне бака с маслом двумя способами.	We calculate the pressure at the bottom of an oil tank in two ways.
+Suv (1000 kg/m³) 25 m çuqurlikda (g = 9,8):	Вода (1000 кг/м³) на глубине 25 м (g = 9,8):	Water (1000 kg/m³) at a depth of 25 m (g = 9.8) gives:
+Suyuqlik va çuqurlikni tanlang. \(\rho g h\) ni hisoblab, model körsatgan bosim bilan soliştiring.	Выберите жидкость и глубину. Вычислите \(\rho g h\) и сравните с давлением, которое показывает модель.	Choose a liquid and a depth. Calculate \(\rho g h\) and compare it with the pressure shown by the model.
+Hisob va model mos keldimi? Qaysi kattalik özgarişi bosimni eng köp özgartirdi?	Совпали ли расчёт и модель? Изменение какой величины сильнее всего изменило давление?	Did the calculation match the model? Which quantity changed the pressure the most?
+Suyuqlik bosimi idiş şakliga boğliq emas — faqat ziçlik, g va çuqurlikka boğliq.	Давление жидкости не зависит от формы сосуда, а только от плотности, g и глубины.	The pressure of a liquid does not depend on the shape of the container, only on density, g and depth.
+Keng idişdagi suyuqlik tubiga tor idişdagidan katta bosim beradi (çuqurlik bir xil).	Жидкость в широком сосуде давит на дно сильнее, чем в узком (глубина одна и та же).	A liquid in a wide container gives a higher pressure on the base than in a narrow one (same depth).
+Neft (980 kg/m³) sisternasida 2,50 m çuqurlikdagi bosim (g = 10 N/kg)?	Давление на глубине 2,50 м в цистерне с нефтью (980 кг/м³, g = 10 Н/кг)?	What is the pressure at a depth of 2.50 m in a tank of crude oil (980 kg/m³, g = 10 N/kg)?
+Atmosfera qalinligini baholaş	Оценка толщины атмосферы	Estimating the height of the atmosphere
+Havo ziçligi va atmosfera bosimini bilib, atmosfera «çuqurligini» topa olamizmi?	Можно ли найти «глубину» атмосферы, зная плотность воздуха и атмосферное давление?	Can we find the “depth” of the atmosphere from the density of air and atmospheric pressure?
+100 kPa va 1,29 kg/m³ böyiça atmosfera balandligi (g = 10):	Высота атмосферы при 100 кПа и 1,29 кг/м³ (g = 10):	The height of the atmosphere from 100 kPa and 1.29 kg/m³ (g = 10):
+Atmosfera bosimini qöşib, suv çuqurligi bilan umumiy bosim qanday ösişini kuzating.	Включите атмосферное давление и посмотрите, как растёт полное давление с глубиной.	Switch on atmospheric pressure and watch how the total pressure increases with the depth of the water.
+Suv sirtida (h = 0) bosim nolmi?	Равно ли нулю давление на поверхности воды (h = 0)?	Is the pressure zero at the surface of the water (h = 0)?
+\(h = p/(\rho g)\). Haqiqiy atmosfera ança baland, çunki havo ziçligi balandlik oşgan sari kamayadi — biz uni özgarmas deb oldik, şuning uçun baho kiçik çiqdi.	\(h = p/(\rho g)\). Настоящая атмосфера намного выше, потому что плотность воздуха с высотой уменьшается. Мы считали её постоянной, поэтому оценка получилась заниженной.	\(h = p/(\rho g)\). The real atmosphere is much taller because the density of air decreases with height. We took it as constant, so our estimate is too small.
+Havoning ziçligi barça balandlikda bir xil.	Плотность воздуха одинакова на любой высоте.	The density of air is the same at every height.
+Atmosfera bosimi 100 kPa, havo ziçligi 1,29 kg/m³, g = 10 N/kg. Baholangan balandlik?	Атмосферное давление 100 кПа, плотность воздуха 1,29 кг/м³, g = 10 Н/кг. Какова оценка высоты?	Atmospheric pressure is 100 kPa, the density of air is 1.29 kg/m³ and g = 10 N/kg. What is the estimated height?
+Δp = ρVg	Δp = ρVg	Δp = ρVg
+Δp = ρgΔh	Δp = ρgΔh	Δp = ρgΔh
+Bosim, kuç va yuza.	Давление, сила и площадь.	Pressure, force and area.
+0,40 m² yuzaga 200 N kuç. Bosim?	Сила 200 Н на площадь 0,40 м². Давление?	A force of 200 N acts on 0.40 m². What is the pressure?
+Şina içidagi bosim 250 kPa, içki yuza 0,64 m². Umumiy kuç?	Давление в шине 250 кПа, внутренняя площадь 0,64 м². Общая сила?	The pressure in a tyre is 250 kPa and its inside area is 0.64 m². What is the total force?
+111 m balandlik, 3 100 000 kg raketani taşuvçi maşina qanday kötaradi?	Как транспортёр перевозит ракету высотой 111 м и массой 3 100 000 кг?	How can a transporter carry a rocket 111 m tall with a mass of 3 100 000 kg?
+Oğirlik ≈ 3 × 10⁷ N; maşina juda köp ğildirak yoki keng zanjirlarga ega — tayanç yuzasi katta, şuning uçun yerga bosim ruxsat etilgan çegaradan oşmaydi.	Вес ≈ 3 × 10⁷ Н; у машины очень много колёс или широкие гусеницы: площадь опоры большая, поэтому давление на грунт не превышает допустимого.	The weight is ≈ 3 × 10⁷ N; the transporter has very many wheels or wide tracks, so the area is large and the pressure on the ground stays within the allowed limit.
+Neft (980 kg/m³) 2,50 m çuqurlikda, g = 10 N/kg. Bosim?	Нефть (980 кг/м³) на глубине 2,50 м, g = 10 Н/кг. Давление?	Crude oil (980 kg/m³) at a depth of 2.50 m, g = 10 N/kg. What is the pressure?
+Atmosfera bosimi 100 kPa, havo ziçligi 1,29 kg/m³. Atmosfera balandligi (g = 10)?	Атмосферное давление 100 кПа, плотность воздуха 1,29 кг/м³. Высота атмосферы (g = 10)?	Atmospheric pressure is 100 kPa and the density of air is 1.29 kg/m³. What is the height of the atmosphere (g = 10)?
+h = p/(ρg)	h = p/(ρg)	h = p/(ρg)
+Brusok (gorizontal yoğlari 2 m², qirrasi 1 m) suvda, tubi 6 m çuqurlikda. Havodagi va suvdagi vazn farqi (g = 10)?	Брусок (горизонтальные грани 2 м², ребро 1 м) в воде, низ на глубине 6 м. Какова разница его веса в воздухе и в воде (g = 10)?	A block (horizontal faces 2 m², height 1 m) is in water with its base at a depth of 6 m. What is the difference between its weight in air and in water (g = 10)?
+F_köt	F_выт	F_up
+pastda p = 60 000 Pa; tepada (5 m) 50 000 Pa	внизу p = 60 000 Па; вверху (5 м) 50 000 Па	p = 60 000 Pa at the bottom; 50 000 Pa at the top (5 m)
+Bu siqib çiqarilgan 2 m³ suv oğirligiga teng (Arximed).	Это равно весу вытесненных 2 м³ воды (закон Архимеда).	This equals the weight of the 2 m³ of water displaced (Archimedes).
+5.2-masala namunasi va 8–9	Образец решения 5.2 и вопросы 8–9	Worked example 5.2 and questions 8–9
+600 N raqqosa 1 cm² poşnada. Bosim?	Танцовщица весом 600 Н на каблуке 1 см². Давление?	A 600 N dancer stands on a 1 cm² heel. What is the pressure?
+6,0 × 10⁶ Pa = 6 MPa > 5 MPa — pol şikastlanadi	6,0 × 10⁶ Па = 6 МПа > 5 МПа — пол повредится	6.0 × 10⁶ Pa = 6 MPa > 5 MPa, so the floor is damaged
+200 N kuç 1,0 m² yoki 2,0 m² ga — qaysi holda bosim katta?	Сила 200 Н на 1,0 м² или на 2,0 м²: когда давление больше?	A 200 N force acts on 1.0 m² or on 2.0 m²: when is the pressure larger?
+1,0 m² da: 200 Pa > 100 Pa.	На 1,0 м²: 200 Па > 100 Па.	On 1.0 m²: 200 Pa > 100 Pa.
+50 000 N kuç 2,5 m² ga. Bosim?	Сила 50 000 Н на 2,5 м². Давление?	A force of 50 000 N acts on 2.5 m². What is the pressure?
+10: hovuz tubi 25,0 m × 5,0 m, tubdagi suv bosimi 15 000 Pa. 11: fil 5000 kg, oyoq tagi yuzasi 0,13 m²; ayol 60 kg, poşna 25 mm² (g = 9,8).	10: дно бассейна 25,0 м × 5,0 м, давление воды у дна 15 000 Па. 11: слон 5000 кг, площадь ступни 0,13 м²; женщина 60 кг, каблук 25 мм² (g = 9,8).	10: the bottom of a pool is 25.0 m × 5.0 m and the water pressure there is 15 000 Pa. 11: an elephant of 5000 kg with a foot area of 0.13 m²; a woman of 60 kg with a heel of 25 mm² (g = 9.8).
+Hovuz tubiga suvning umumiy kuçi (= suv oğirligi).	Полная сила воды на дно бассейна (= вес воды).	The total force of the water on the bottom of the pool (= the weight of the water).
+Fil beradigan bosim.	Давление слона.	The pressure from the elephant.
+Ayol beradigan bosim.	Давление женщины.	The pressure from the woman.
+≈ 2,4 × 10⁷ Pa — fildan 60 marta katta	≈ 2,4 × 10⁷ Па — в 60 раз больше, чем у слона	≈ 2.4 × 10⁷ Pa, 60 times larger than for the elephant
+5.3-masala namunasi va 12–15	Образец решения 5.3 и вопросы 12–15	Worked example 5.3 and questions 12–15
+Suyuqlikdagi bosim (g = 10 N/kg, suv 1000 kg/m³).	Давление в жидкости (g = 10 Н/кг, вода 1000 кг/м³).	Pressure in a liquid (g = 10 N/kg, water 1000 kg/m³).
+2,5 m çuqur hovuz tubidagi bosim.	Давление на дне бассейна глубиной 2,5 м.	The pressure at the bottom of a pool 2.5 m deep.
+25 000 Pa — atmosferaning ¼ qismi	25 000 Па — ¼ атмосферного	25 000 Pa, ¼ of atmospheric pressure
+Ğavvos 25 m çuqurlikda. Suv bosimi?	Водолаз на глубине 25 м. Давление воды?	A diver is at a depth of 25 m. What is the pressure of the water?
+Moy tankeri 2,0 m × 1,5 m × 1,0 m (balandligi 1,0 m), moy 920 kg/m³. Tubdagi bosim?	Бак с маслом 2,0 м × 1,5 м × 1,0 м (высота 1,0 м), масло 920 кг/м³. Давление на дно?	An oil tank is 2.0 m × 1.5 m × 1.0 m (height 1.0 m); the oil has a density of 920 kg/m³. What is the pressure at the bottom?
+9200 Pa (W/A bilan ham: 27 600 N : 3,0 m²	9200 Па (и по W/A: 27 600 Н : 3,0 м²	9200 Pa (also from W/A: 27 600 N : 3.0 m²
+9200 Pa (W/A bilan ham: 27 600 N : 3,0 m² = 9200 Pa)	9200 Па (и по W/A: 27 600 Н : 3,0 м² = 9200 Па)	9200 Pa (also from W/A: 27 600 N ÷ 3.0 m² = 9200 Pa)
+Atmosfera 100 000 Pa, tom 50 m². Kuç?	Атмосфера 100 000 Па, крыша 50 м². Сила?	The atmosphere gives 100 000 Pa and the roof is 50 m². What is the force?
+10-savoldagi hovuz çuqurligi (p = 15 000 Pa).	Глубина бассейна из вопроса 10 (p = 15 000 Па).	The depth of the pool in question 10 (p = 15 000 Pa).
+5: atmosfera bosimi 10⁵ Pa, havo ziçligi 1,3 kg/m³. 6: boçka asosi 0,07 m², suv 80 cm çuqurlikda. 7: boşqaruv porşeni 2,0 cm², 50 N; bosuvçi porşenlar jami 40 cm².	5: атмосферное давление 10⁵ Па, плотность воздуха 1,3 кг/м³. 6: дно бочки 0,07 м², глубина воды 80 см. 7: главный поршень 2,0 см², 50 Н; рабочие поршни всего 40 см².	5: atmospheric pressure is 10⁵ Pa and the density of air is 1.3 kg/m³. 6: the base of a barrel is 0.07 m² and the water is 80 cm deep. 7: the control piston is 2.0 cm² with 50 N; the brake pistons have a total area of 40 cm².
+Atmosfera balandligi (g = 10).	Высота атмосферы (g = 10).	The height of the atmosphere (g = 10).
+Boçka tubidagi bosim (g = 10).	Давление на дне бочки (g = 10).	The pressure at the bottom of the barrel (g = 10).
+Tormoz suyuqligidagi bosim.	Давление в тормозной жидкости.	The pressure in the brake fluid.
+Tormoz diskidagi kuç.	Сила на тормозном диске.	The force on the brake disc.
+1000 N — kuç 20 marta oşdi	1000 Н — сила выросла в 20 раз	1000 N, so the force is 20 times larger
+Maşq kitobi 5.3–5.4-maşqlar. Loyiha: «Bosim ostida» — bosim ataylab oşirilgan va kamaytirilgan vaziyatlar haqida taqdimot.	Рабочая тетрадь, упражнения 5.3–5.4. Проект «Под давлением»: презентация о случаях, когда давление специально увеличивают или уменьшают.	Workbook exercises 5.3–5.4. Project “Under pressure”: a presentation about situations where pressure is deliberately increased or reduced.
+Energiyaning turlari	Виды энергии	Types of energy
+Juda kichik yuza.	Очень маленькая площадь.	The area is very small.
+cm² da qo‘yilsa, N/cm² chiqadi; Pa uchun m² kerak.	Если подставить см², получится Н/см²; для Па нужны м².	With cm² you get N/cm²; for Pa you need m².
+Bosim faqat ρ, g, h ga bog‘liq; keng idishda kuch katta, lekin yuza ham katta.	Давление зависит только от ρ, g, h; в широком сосуде сила больше, но и площадь больше.	Pressure depends only on ρ, g and h; in a wide container the force is larger, but so is the area.
+Yuqoriga ko‘tarilgan sari havo siyraklashadi; shuning uchun ρgh bilan baho taqribiy.	С высотой воздух разрежается, поэтому оценка по ρgh приблизительная.	Air gets thinner with height, so the estimate from ρgh is only approximate.
+suyuqlikdagi bosim formulasini amalda qöllaysiz;	примените формулу давления в жидкости на практике;	use the formula for pressure in a liquid;
+çuqurlik ortişi bilan bosim qanday özgarişini hisoblaysiz.	вычислите, как меняется давление с глубиной.	calculate how pressure changes with depth.
+Suyuqlik bosimi faqat ziçlik, \(g\) va çuqurlikka boğliq; idiş şakli va kengligi ta’sir qilmaydi.	Давление жидкости зависит только от плотности, \(g\) и глубины; форма и ширина сосуда не влияют.	The pressure of a liquid depends only on density, \(g\) and depth; the shape and width of the container do not matter.
+Ziçlikni kg/m³ da, çuqurlikni m da oling; natija Pa da çiqadi. 1 kPa = 1000 Pa.	Берите плотность в кг/м³, глубину в м; ответ получится в Па. 1 кПа = 1000 Па.	Use density in kg/m³ and depth in m; the answer is in Pa. 1 kPa = 1000 Pa.
+Botirilgan jismning ostki yuzasiga yuqoridagidan katta bosim ta’sir etadi — itaruvçi kuç şundan kelib çiqadi.	На нижнюю грань погружённого тела действует большее давление, чем на верхнюю: отсюда и возникает выталкивающая сила.	The pressure on the bottom of a submerged object is greater than on its top: this is where the upthrust comes from.

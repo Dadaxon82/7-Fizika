@@ -65,6 +65,8 @@
 "7f8c6e40": "Resultant force",
 "d9f838ef": "For forces along one line, add those in the same direction and subtract opposite ones. If a car has a driving force of 600 N and air resistance of 400 N, the resultant force is 200 N forwards. If the forces are equal the resultant is zero: the forces are <b>balanced</b>.",
 "787bb0a2": "car",
+"8b78e257": "600 N",
+"53f1c7bd": "400 N",
 "87e4741e": "The forces are not equal. The resultant is 200 N to the right: the car accelerates.",
 "11dd5a6c": "The forces are equal. The resultant is zero: the speed does not change.",
 "8a2d819d": "The green arrow is the driving force, the red arrow is the air resistance and the yellow arrow is the resultant.",

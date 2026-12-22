@@ -140,7 +140,7 @@ class Page:
                 continue
             if c.name == "svg":  # rasm yorliqlari ham tarjima qilinadi
                 for tx in c.find_all("text"):
-                    if has_words(tx.get_text()):
+                    if re.search(r"[^\W\d_]", tx.get_text()):  # «600 N» ham: RU da birlik «Н»
                         tx["data-i"] = self._add(inner(tx))
                 continue
             if c.name in SKIP:

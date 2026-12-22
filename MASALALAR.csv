@@ -273,18 +273,33 @@ F7-B04-M02-T10,Darslik,103,Nazorat 7–8,4,4.2,Nazorat,hisob,8d,Syorfingchi og�
 F7-B04-M02-T10,Darslik,103,Nazorat 7–8,4,4.2,Nazorat,hisob,8e,"Shamol susaysa, syorfingchi nima qilishi kerak?","namuna: Og‘irlik markazini o‘qqa yaqinlashtirishi (tikroq turishi) kerak, aks holda uning og‘irlik momenti katta bo‘lib, yiqiladi.",—
 F7-B04-M01-T04,Darslik,103,Nazorat 5–6,4,4.1,Nazorat,sifat,5,Momentni oshirishning ikki usuli.,namuna: Kuchni oshirish; kuchni o‘qdan uzoqroqqa (va tik) qo‘yish.,—
 F7-B04-M01-T04,Darslik,103,Nazorat 5–6,4,4.1,Nazorat,sifat,6,Jism muvozanatda emasligini ko‘rsatuvchi ikki belgi.,namuna: U tezlashyapti (natijaviy kuch bor) yoki aylana boshlaydi (natijaviy moment bor).,—
-F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,a,"4,0 N dagi cho‘zilish (mm).",16 mm,±0 %
-F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,a2,"10,0 N dagi cho‘zilish (mm).",49 mm,±0 %
-F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,b,"Prujinani 1,0 cm cho‘zish uchun kerakli kuch (to‘g‘ri qism).","2,5 N",±0 %
-F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,3a,To‘g‘ri qism gradiyenti (bikrlik) N/m da.,250 N/m,±0 %
-F7-B05-M03-T01,Mashq kitobi,63,"5.1-mashq, 2–3",5,5.3,Amaliy,grafik,3b,Proporsionallik chegarasiga mos yuklanish.,7 N,±8 %
-F7-B05-M03-T02,Mashq kitobi,65,"5.1-mashq, 4",5,5.3,Murakkab,sifat,,Qanday cheklovlar bo‘lishi mumkin va ularning yechimi?,"namuna: Uzun tros o‘z og‘irligi bilan ham cho‘ziladi va proporsionallik chegarasiga yaqinlashadi; lift kabinasi «sakraydi». Yechimlar: liftni bir necha bosqichga bo‘lish (qayta o‘tirish qavatlari), yengil va bikr materiallar (uglerod tolali tros).",—
-F7-B05-M03-T03,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,1,"Cho‘zilgan uzunlik, dastlabki uzunlik va cho‘zilish orasidagi ikki formula.",namuna: cho‘zilish = cho‘zilgan uzunlik − dastlabki uzunlik; cho‘zilgan uzunlik = dastlabki uzunlik + cho‘zilish.,—
-F7-B05-M03-T03,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,2,"k = 12 N/m, cho‘zilish 10 cm. Kuch?","1,2 N",±0 %
-F7-B05-M03-T03,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,3,10 N kuch prujinani 3 cm cho‘zdi. Bikrlik?,333 N/m,±2 %
-F7-B05-M03-T03,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,4,"4 × 90 kg yo‘lovchi; kuzov 1,1 cm pastladi (4 ta amortizator). Bitta amortizator bikrligi (g = 9,8)?",80 182 N/m,±3 %
-F7-B05-M03-T04,Mashq kitobi,66,"5.2-mashq, 5",5,5.3,Murakkab,hisob,a,Ketma-ket ulanganda umumiy bikrlik.,6 N/m,±0 %
-F7-B05-M03-T04,Mashq kitobi,66,"5.2-mashq, 5",5,5.3,Murakkab,hisob,b,Parallel ulanganda umumiy bikrlik.,24 N/m,±0 %
+F7-B05-M01-T01,Mashq kitobi,62,"5.1-mashq, 1",5,5.1,Diqqat,tajriba,,Tajriba rejasini yozing va qurilma sxemasini chizing.,"namuna: Prujina shtativga osiladi, yoniga vertikal chizg‘ich mahkamlanadi. Yuksiz uzunlik yoziladi. Ilgichga 100 g (1 N) yuklar birma-bir qo‘shiladi va har safar uzunlik yoziladi. Cho‘zilish = uzunlik − dastlabki uzunlik. Yuklanish–cho‘zilish grafigi chiziladi. Prujina va chizg‘ich holati o‘zgarmaydi, ko‘zoynak taqiladi.",—
+F7-B05-M01-T02,Darslik,106,"Muhokama uchun savol, 2",5,5.1,Savol,hisob,a,Qisqichbaqaning og‘irligi necha nyuton?,"0,49 N",±0 %
+F7-B05-M01-T02,Darslik,106,"Muhokama uchun savol, 2",5,5.1,Savol,hisob,b,700 N — massasi necha kilogramm bo‘lgan odamning og‘irligi?,"71,4 kg",±1 %
+F7-B05-M01-T02,Darslik,106,"Muhokama uchun savol, 2",5,5.1,Savol,hisob,d,Zarba beruvchi «qo‘l» qaysi turdagi deformatsiya energiyasidan foydalanadi?,namuna: Elastik deformatsiyadan: ekzoskeletning egarsimon qismi siqilgan prujina kabi shaklini o‘zgartiradi va bir onda asl holiga qaytadi.,—
+F7-B05-M01-T03,Darslik,107,5.1-bo‘lim bo‘yicha,5,5.1,Amaliy,hisob,a,Rezina tasmaning cho‘zilishi.,"6,5 cm",±0 %
+F7-B05-M01-T03,Darslik,107,5.1-bo‘lim bo‘yicha,5,5.1,Amaliy,hisob,b,Mis simning qoldiq deformatsiyasi (mm).,10 mm,±0 %
+F7-B05-M01-T03,Darslik,107,5.1-bo‘lim bo‘yicha,5,5.1,Amaliy,hisob,d,"Qaysi biri elastik, qaysi biri plastik deformatsiyalandi?","namuna: Rezina tasma — elastik, chunki asl uzunligiga qaytdi. Mis sim — asosan plastik: 12 mm cho‘zilishdan 10 mm saqlanib qoldi.",—
+F7-B05-M02-T01,Mashq kitobi,63,"5.1-mashq, 2",5,5.2,Amaliy,grafik,a,"4,0 N dagi cho‘zilish (mm).",16 mm,±0 %
+F7-B05-M02-T01,Mashq kitobi,63,"5.1-mashq, 2",5,5.2,Amaliy,grafik,a2,"10,0 N dagi cho‘zilish (mm).",49 mm,±0 %
+F7-B05-M02-T01,Mashq kitobi,63,"5.1-mashq, 2",5,5.2,Amaliy,grafik,b,"Prujinani 1,0 cm cho‘zish uchun kerakli kuch (to‘g‘ri qism).","2,5 N",±0 %
+F7-B05-M02-T01,Mashq kitobi,63,"5.1-mashq, 2",5,5.2,Amaliy,grafik,d,Cho‘zilish–yuklanish grafigini chizing.,"namuna: Nuqtalar (0; 0) dan (7,0 N; 28 mm) gacha to‘g‘ri chiziqda yotadi. Undan keyin chiziq egiladi: 8,0 N da 35 mm, 9,0 N da 42 mm, 10,0 N da 49 mm.",—
+F7-B05-M02-T02,Darslik,109,1-savol,5,5.2,Savol,hisob,,Shnurning cho‘zilishi qancha?,22 cm,±0 %
+F7-B05-M02-T03,Darslik,109,2-savol,5,5.2,Savol,grafik,a,8 N dagi cho‘zilish.,24 cm,±0 %
+F7-B05-M02-T03,Darslik,109,2-savol,5,5.2,Savol,grafik,b,16 N dagi cho‘zilish.,81 cm,±0 %
+F7-B05-M02-T03,Darslik,109,2-savol,5,5.2,Savol,grafik,d,Qaysi yuklanishgacha cho‘zilish bir tekis ortadi?,10 N,±0 %
+F7-B05-M02-T04,Darslik,110,5.1-amaliy ko‘nikma,5,5.2,Amaliy,tajriba,1,G-simon qisqich va shoqul nima uchun kerak?,"namuna: Qisqich shtativni stolga mahkamlaydi, og‘ir yukda u ag‘darilmaydi. Shoqul chizg‘ichning aniq vertikal turganini tekshiradi.",—
+F7-B05-M02-T04,Darslik,110,5.1-amaliy ko‘nikma,5,5.2,Amaliy,tajriba,2,100 g massali yukning og‘irligi (g = 10 N/kg).,1 N,±0 %
+F7-B05-M02-T04,Darslik,110,5.1-amaliy ko‘nikma,5,5.2,Amaliy,tajriba,3,Erkli va erksiz o‘zgaruvchini ayting.,"namuna: Erkli — yuklanish (biz o‘zgartiramiz), erksiz — cho‘zilish (o‘lchaymiz).",—
+F7-B05-M03-T01,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,1,"Cho‘zilgan uzunlik, dastlabki uzunlik va cho‘zilish orasidagi ikki formula.",namuna: cho‘zilish = cho‘zilgan uzunlik − dastlabki uzunlik; cho‘zilgan uzunlik = dastlabki uzunlik + cho‘zilish.,—
+F7-B05-M03-T01,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,2,"k = 12 N/m, cho‘zilish 10 cm. Kuch?","1,2 N",±0 %
+F7-B05-M03-T01,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,3,10 N kuch prujinani 3 cm cho‘zdi. Bikrlik?,333 N/m,±2 %
+F7-B05-M03-T01,Mashq kitobi,65,"5.2-mashq, 1–4",5,5.3,Amaliy,hisob,4,"4 × 90 kg yo‘lovchi; kuzov 1,1 cm pastladi (4 ta amortizator). Bitta amortizator bikrligi (g = 9,8)?",80 182 N/m,±3 %
+F7-B05-M03-T02,Mashq kitobi,66,"5.2-mashq, 5",5,5.3,Murakkab,hisob,a,Ketma-ket ulanganda umumiy bikrlik.,6 N/m,±0 %
+F7-B05-M03-T02,Mashq kitobi,66,"5.2-mashq, 5",5,5.3,Murakkab,hisob,b,Parallel ulanganda umumiy bikrlik.,24 N/m,±0 %
+F7-B05-M03-T03,Mashq kitobi,64,"5.1-mashq, 3",5,5.3,Amaliy,grafik,3a,To‘g‘ri qism gradiyenti (bikrlik) N/m da.,250 N/m,±0 %
+F7-B05-M03-T03,Mashq kitobi,64,"5.1-mashq, 3",5,5.3,Amaliy,grafik,3b,Proporsionallik chegarasiga mos yuklanish.,7 N,±0 %
+F7-B05-M03-T04,Mashq kitobi,65,"5.1-mashq, 4",5,5.3,Murakkab,sifat,,Qanday cheklovlar bo‘lishi mumkin va ularning yechimi?,"namuna: Uzun tros o‘z og‘irligi bilan ham cho‘ziladi va proporsionallik chegarasiga yaqinlashadi; lift kabinasi «sakraydi». Yechimlar: liftni bir necha bosqichga bo‘lish (qayta o‘tirish qavatlari), yengil va bikr materiallar (uglerod tolali tros).",—
 F7-B05-M04-T01,Mashq kitobi,67,"5.3-mashq, 1–2",5,5.4,Diqqat,sifat,1,Kattaliklar va birliklarini yozing; F va A ni ifodalang.,"namuna: p — bosim, Pa; F — kuch, N; A — yuza, m². F = pA; A = F/p.",—
 F7-B05-M04-T01,Mashq kitobi,67,"5.3-mashq, 1–2",5,5.4,Diqqat,sifat,2,Muz ustida bir oyoqda turish nega xavfliroq? Hayvon qanday yuradi?,"namuna: Bir oyoqda yuza kichik — bosim katta, muz yoriladi. Hayvon oyoqlarini keng yoyib yoki qorni bilan sudralib, yuzani oshiradi.",—
 F7-B05-M05-T01,Mashq kitobi,68,"5.3-mashq, 3–5",5,5.5,Amaliy,hisob,3,"0,40 m² yuzaga 200 N kuch. Bosim?",500 Pa,±0 %
@@ -293,10 +308,18 @@ F7-B05-M05-T01,Mashq kitobi,68,"5.3-mashq, 3–5",5,5.5,Amaliy,hisob,5,"111 m ba
 F7-B05-M05-T02,Mashq kitobi,69,"5.4-mashq, 1–4",5,5.5,Murakkab,hisob,2,"Neft (980 kg/m³) 2,50 m chuqurlikda, g = 10 N/kg. Bosim?",24 500 Pa,±0 %
 F7-B05-M05-T02,Mashq kitobi,69,"5.4-mashq, 1–4",5,5.5,Murakkab,hisob,3,"Atmosfera bosimi 100 kPa, havo zichligi 1,29 kg/m³. Atmosfera balandligi (g = 10)?",7 752 m,±2 %
 F7-B05-M05-T02,Mashq kitobi,69,"5.4-mashq, 1–4",5,5.5,Murakkab,hisob,4,"Brusok (gorizontal yog‘lari 2 m², qirrasi 1 m) suvda, tubi 6 m chuqurlikda. Havodagi va suvdagi vazn farqi (g = 10)?",20 000 N,±0 %
-F7-B05-M03-T05,Darslik,112,1-savol va 5.1-masala namunasi,5,5.3,Namuna,hisob,1,Shnur 75 cm dan 97 cm gacha cho‘zildi. Cho‘zilish?,22 cm,±0 %
-F7-B05-M03-T05,Darslik,112,1-savol va 5.1-masala namunasi,5,5.3,Namuna,hisob,n,"Bikrlik 20 N/cm; 2,5 cm cho‘zish uchun kuch?",50 N,±0 %
+F7-B05-M03-T05,Darslik,113,5.1-masala namunasi,5,5.3,Namuna,hisob,n,"Uni 2,5 cm cho‘zish uchun qancha kuch kerak?",50 N,±0 %
 F7-B05-M03-T06,Darslik,113,3–4-savollar,5,5.3,Savol,hisob,3,"5,0 cm uchun 7,5 N kerak. 12 cm uchun?",18 N,±0 %
 F7-B05-M03-T06,Darslik,113,3–4-savollar,5,5.3,Savol,hisob,4,"Prujina 13 cm, k = 7,0 N/cm. 18 cm gacha cho‘zish uchun?",35 N,±0 %
+F7-B05-M03-T07,Darslik,113,5-savol,5,5.3,Savol,grafik,a,"10,6 N dagi cho‘zilish (mm).",105 mm,±0 %
+F7-B05-M03-T07,Darslik,113,5-savol,5,5.3,Savol,grafik,b,Proporsionallik chegarasiga mos yuklanish.,"10,6 N",±0 %
+F7-B05-M03-T07,Darslik,113,5-savol,5,5.3,Savol,grafik,d,To‘g‘ri qismda bikrlik.,101 N/m,±1 %
+F7-B05-M04-T02,Darslik,115,5.2-faollashtiruvchi mashg‘ulot,5,5.4,Savol,sifat,1,Somoncha bilan ichganda suyuqlikni nima yuqoriga ko‘taradi?,namuna: Og‘izda havo bosimi kamayadi. Stakandagi suyuqlik sirtini esa atmosfera bosadi va suyuqlikni somoncha bo‘ylab yuqoriga itaradi.,—
+F7-B05-M04-T02,Darslik,115,5.2-faollashtiruvchi mashg‘ulot,5,5.4,Savol,sifat,2,"Ikkinchi somonchaning uchi suyuqlikdan tashqarida bo‘lsa, nega ichish qiyin?","namuna: Tashqaridagi somonchadan og‘izga havo kiradi, og‘izdagi bosim atmosfera bosimiga tenglashadi va suyuqlikni itaruvchi farq qolmaydi.",—
+F7-B05-M04-T02,Darslik,115,5.2-faollashtiruvchi mashg‘ulot,5,5.4,Savol,sifat,3,Nega juda uzun snorkel bilan chuqurda nafas olib bo‘lmaydi?,"namuna: Suv ko‘krak qafasini atmosferadan kattaroq bosim bilan siqadi, naydagi havo esa atmosfera bosimida. Nafas mushaklari bu farqni yengolmaydi, shuning uchun snorkel qisqa qilinadi.",—
+F7-B05-M04-T03,Darslik,114,5.4-bo‘lim bo‘yicha,5,5.4,Savol,hisob,a,600 m chuqurlikdagi umumiy bosim (kPa).,6 100 kPa,±0 %
+F7-B05-M04-T03,Darslik,114,5.4-bo‘lim bo‘yicha,5,5.4,Savol,hisob,b,Uning suv hosil qilgan qismi (kPa).,6 000 kPa,±0 %
+F7-B05-M04-T03,Darslik,114,5.4-bo‘lim bo‘yicha,5,5.4,Savol,hisob,d,Nega kema korpusi sharsimon va qalin?,"namuna: Bosim har tomondan ta’sir qiladi. Egri sirt kuchni butun korpusga teng taqsimlaydi, tekis devor esa ichkariga egiladi. Qalin devor katta kuchga chidaydi.",—
 F7-B05-M05-T03,Darslik,116,5.2-masala namunasi va 8–9-savollar,5,5.5,Namuna,hisob,n,600 N raqqosa 1 cm² poshnada. Bosim?,6 × 10^6 Pa,±0 %
 F7-B05-M05-T03,Darslik,116,5.2-masala namunasi va 8–9-savollar,5,5.5,Namuna,hisob,8,"200 N kuch 1,0 m² yoki 2,0 m² ga — qaysi holda bosim katta?","namuna: 1,0 m² da: 200 Pa > 100 Pa.",—
 F7-B05-M05-T03,Darslik,116,5.2-masala namunasi va 8–9-savollar,5,5.5,Namuna,hisob,9,"50 000 N kuch 2,5 m² ga. Bosim?",20 000 Pa,±0 %
@@ -308,7 +331,7 @@ F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,h
 F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,hisob,13,"Moy tankeri 2,0 m × 1,5 m × 1,0 m (balandligi 1,0 m), moy 920 kg/m³. Tubdagi bosim?",9 200 Pa,±0 %
 F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,hisob,14,"Atmosfera 100 000 Pa, tom 50 m². Kuch?",5 × 10^6 N,±0 %
 F7-B05-M05-T05,Darslik,117,5.3-masala namunasi va 12–15-savollar,5,5.5,Savol,hisob,15,10-savoldagi hovuz chuqurligi (p = 15 000 Pa).,"1,5 m",±0 %
-F7-B05-M03-T07,Darslik,120,Nazorat 2,5,5.3,Nazorat,hisob,,30 N da umumiy uzunligi necha cm?,23 cm,±0 %
+F7-B05-M03-T08,Darslik,120,Nazorat 2,5,5.3,Nazorat,hisob,,30 N da umumiy uzunligi necha cm?,23 cm,±0 %
 F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,5d,Atmosfera balandligi (g = 10).,7 692 m,±2 %
 F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,6g,Bochka tubidagi bosim (g = 10).,8 000 Pa,±0 %
 F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,7a,Tormoz suyuqligidagi bosim.,250 000 Pa,±0 %
