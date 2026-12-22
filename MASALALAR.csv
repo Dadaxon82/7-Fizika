@@ -336,52 +336,64 @@ F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,5d,Atmosfera baland
 F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,6g,Bochka tubidagi bosim (g = 10).,8 000 Pa,±0 %
 F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,7a,Tormoz suyuqligidagi bosim.,250 000 Pa,±0 %
 F7-B05-M05-T06,Darslik,120,Nazorat 5–7,5,5.5,Nazorat,hisob,7b,Tormoz diskidagi kuch.,1 000 N,±0 %
-F7-B06-M01-T01,Mashq kitobi,71,"6.1-mashq, 1",6,6.1,Diqqat,sifat,,Uran yadrosi; dizel yoqilg‘isi; bosh ustida ushlangan to‘p; issiq qahva — energiya turlari.,namuna: yadro energiyasi; kimyoviy energiya; gravitatsiya potensial energiya; ichki (issiqlik) energiya.,—
-F7-B06-M02-T01,Mashq kitobi,72,"6.1-mashq, 2–3",6,6.2,Amaliy,sifat,2,Har bir o‘tishni qanday bilamiz?,namuna: tovush — kuchli shovqin; yorug‘lik — alanga ko‘rinadi; issiqlik — gazlar va atrof qiziydi; g.p.e. — raketa ko‘tariladi; k.e. — raketa tezlashadi.,—
-F7-B06-M02-T01,Mashq kitobi,72,"6.1-mashq, 2–3",6,6.2,Amaliy,sifat,3,Saqlanish qonuni diagrammada qanday ko‘rinadi?,namuna: Kirgan kimyoviy energiya strelkasining eni chiqqan barcha strelkalar enlari yig‘indisiga teng: umumiy energiya o‘zgarmaydi.,—
+F7-B06-M01-T01,Mashq kitobi,71,"6.1-mashq, 1",6,6.1,Diqqat,sifat,1a,Uran atomi yadrosidagi energiya.,namuna: Yadro energiyasi.,—
+F7-B06-M01-T01,Mashq kitobi,71,"6.1-mashq, 1",6,6.1,Diqqat,sifat,1b,Dizel yoqilg‘isidagi energiya.,namuna: Kimyoviy energiya.,—
+F7-B06-M01-T01,Mashq kitobi,71,"6.1-mashq, 1",6,6.1,Diqqat,sifat,1d,Bosh ustida ushlab turilgan to‘pning energiyasi.,"namuna: Gravitatsiya potensial energiya: to‘p balandda, lekin harakatlanmayapti.",—
+F7-B06-M01-T01,Mashq kitobi,71,"6.1-mashq, 1",6,6.1,Diqqat,sifat,1e,Bir finjon issiq qahvaning energiyasi.,namuna: Ichki energiya: zarralari tez harakatlanadi.,—
+F7-B06-M01-T02,Mashq kitobi,72,"6.1-mashq, 2",6,6.1,Amaliy,sifat,2a,Yorug‘lik.,namuna: Dvigateldan chiqayotgan alanga yorqin ko‘rinadi.,—
+F7-B06-M01-T02,Mashq kitobi,72,"6.1-mashq, 2",6,6.1,Amaliy,sifat,2b,Issiqlik energiyasi.,namuna: Chiqayotgan gazlar va atrofdagi havo juda qizib ketadi.,—
+F7-B06-M01-T02,Mashq kitobi,72,"6.1-mashq, 2",6,6.1,Amaliy,sifat,2d,Gravitatsiya potensial energiya.,namuna: Raketa yerdan tobora balandlashadi.,—
+F7-B06-M01-T02,Mashq kitobi,72,"6.1-mashq, 2",6,6.1,Amaliy,sifat,2e,Kinetik energiya.,namuna: Raketaning tezligi ortib boradi.,—
+F7-B06-M02-T01,Mashq kitobi,72,"6.1-mashq, 3",6,6.2,Diqqat,sifat,3,Energiyaning saqlanish qonuni bu diagrammada qanday ko‘rinadi?,namuna: Kirgan strelkaning eni chiqqan barcha strelkalar enlari yig‘indisiga teng: umumiy energiya o‘zgarmaydi.,—
 F7-B06-M02-T02,Mashq kitobi,73,"6.1-mashq, 4–5",6,6.2,Amaliy,hisob,4,Har sekundda issiqlikka ketgan energiya.,300 J,±0 %
 F7-B06-M02-T02,Mashq kitobi,73,"6.1-mashq, 4–5",6,6.2,Amaliy,hisob,5,Har sekunddagi yorug‘lik energiyasi.,"3,6 J",±0 %
-F7-B06-M03-T01,Mashq kitobi,73,"6.1-mashq, 6–7",6,6.3,Murakkab,hisob,6,Nega dvigatelli mashina qishda «samaraliroq» tuyuladi?,"namuna: Dvigatel issiqligi salonni isitishga ishlatiladi — qishda bu issiqlik foydali, yozda isrof.",—
-F7-B06-M03-T01,Mashq kitobi,73,"6.1-mashq, 6–7",6,6.3,Murakkab,hisob,b1,Tejamkor chiroq bilan butun tizim FIKi.,"46,9 %",±2 %
-F7-B06-M03-T01,Mashq kitobi,73,"6.1-mashq, 6–7",6,6.3,Murakkab,hisob,b2,Cho‘g‘lanma chiroq bilan butun tizim FIKi.,"5,52 %",±2 %
-F7-B06-M03-T02,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,1,Har sekunddagi issiqlik.,300 J,±0 %
-F7-B06-M03-T02,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,2a,FIK (%).,75 %,±0 %
-F7-B06-M03-T02,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,2b,Nega issiqlik «isrof» deyiladi?,"namuna: Mashinaning vazifasi — barabanni aylantirish; issiqlik bu maqsadga xizmat qilmaydi va atrofga tarqalib, qayta foydalanib bo‘lmaydi.",—
-F7-B06-M03-T03,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,3g,Gaz stansiyasi FIKi.,45 %,±0 %
-F7-B06-M03-T03,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,3k,Ko‘mir stansiyasi FIKi.,25 %,±0 %
-F7-B06-M03-T03,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,4,Chiroq FIKi.,30 %,±0 %
-F7-B06-M03-T04,Mashq kitobi,75,"6.2-mashq, 5",6,6.3,Murakkab,hisob,e,Iste’molchiga yetib borgan energiya.,163 J,±2 %
-F7-B06-M03-T04,Mashq kitobi,75,"6.2-mashq, 5",6,6.3,Murakkab,hisob,b,Tizimning umumiy FIKi.,"16,3 %",±2 %
-F7-B06-M04-T01,Mashq kitobi,76,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,2,Mashinaning k.e.si.,187 500 J,±0 %
-F7-B06-M04-T01,Mashq kitobi,76,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,3,Cho‘qqida ryukzakning g.p.e.si.,500 000 J,±0 %
-F7-B06-M04-T01,Mashq kitobi,76,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,4,Mashina 12 m/s gacha sekinlashdi. K.e. kamayishi.,144 300 J,±0 %
-F7-B06-M04-T02,Mashq kitobi,77,"6.3-mashq, 5–6",6,6.4,Murakkab,hisob,5,To‘pning ko‘tarilish balandligi.,"3,2 m",±0 %
-F7-B06-M04-T02,Mashq kitobi,77,"6.3-mashq, 5–6",6,6.4,Murakkab,hisob,6,Mashinaning pastdagi tezligi (g = 10).,"6,32 m/s",±3 %
-F7-B06-M01-T02,Darslik,129,1–5-savollar,6,6.1,Savol,sifat,1,Harakatlanayotgan jism energiyasi nima deb ataladi?,namuna: Kinetik energiya (k.e.).,—
-F7-B06-M01-T02,Darslik,129,1–5-savollar,6,6.1,Savol,sifat,2,G.p.e. nimani anglatadi va jismga qanday beriladi?,namuna: Gravitatsiya potensial energiya; jismni yuqoriga ko‘tarish orqali.,—
-F7-B06-M01-T02,Darslik,129,1–5-savollar,6,6.1,Savol,sifat,3,Cho‘zilgan prujinada qanday energiya to‘planadi?,namuna: Elastik potensial energiya.,—
-F7-B06-M01-T02,Darslik,129,1–5-savollar,6,6.1,Savol,sifat,4,Nega bug‘ qaynoq suvga nisbatan qattiqroq kuydiradi?,"namuna: Bug‘ teriga tegib suvga aylanganda qo‘shimcha ichki energiya ajratadi, shundan keyin ham qaynoq suv sifatida issiqlik beradi.",—
+F7-B06-M02-T03,Mashq kitobi,73,"6.1-mashq, 6 va 7 a",6,6.2,Murakkab,hisob,6,"O‘quvchi: «Benzinli mashina qishda samaraliroq», dedi. Nega bunday deyish mumkin?","namuna: Qishda dvigatel issiqligining bir qismi salonni isitadi, ya’ni foydali bo‘ladi. Yozda bu issiqlik isrof.",—
+F7-B06-M02-T03,Mashq kitobi,73,"6.1-mashq, 6 va 7 a",6,6.2,Murakkab,hisob,7s,Stansiyadagi isrof.,40 J,±0 %
+F7-B06-M02-T03,Mashq kitobi,73,"6.1-mashq, 6 va 7 a",6,6.2,Murakkab,hisob,7t,Tarmoqdagi isrof.,"4,8 J",±0 %
+F7-B06-M02-T03,Mashq kitobi,73,"6.1-mashq, 6 va 7 a",6,6.2,Murakkab,hisob,7y,Chiroqdan chiqqan yorug‘lik energiyasi.,"46,9 J",±2 %
+F7-B06-M03-T01,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,1,Har sekunddagi issiqlik.,300 J,±0 %
+F7-B06-M03-T01,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,2a,FIK (%).,75 %,±0 %
+F7-B06-M03-T01,Mashq kitobi,74,"6.2-mashq, 1–2",6,6.3,Diqqat,hisob,2b,Nega issiqlik «isrof» deyiladi?,"namuna: Mashinaning vazifasi — barabanni aylantirish; issiqlik bu maqsadga xizmat qilmaydi va atrofga tarqalib, qayta foydalanib bo‘lmaydi.",—
+F7-B06-M03-T02,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,3g,Gaz stansiyasi FIKi.,45 %,±0 %
+F7-B06-M03-T02,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,3k,Ko‘mir stansiyasi FIKi.,25 %,±0 %
+F7-B06-M03-T02,Mashq kitobi,75,"6.2-mashq, 3–4",6,6.3,Amaliy,hisob,4,Chiroq FIKi.,30 %,±0 %
+F7-B06-M03-T03,Mashq kitobi,75,"6.2-mashq, 5",6,6.3,Murakkab,hisob,e,Iste’molchiga yetib borgan energiya.,163 J,±2 %
+F7-B06-M03-T03,Mashq kitobi,75,"6.2-mashq, 5",6,6.3,Murakkab,hisob,b,Tizimning umumiy FIKi.,"16,3 %",±2 %
+F7-B06-M03-T04,Mashq kitobi,73,"6.1-mashq, 7 b",6,6.3,Murakkab,hisob,7b,Tejamkor chiroq bilan butun tizim FIKi.,"46,9 %",±2 %
+F7-B06-M03-T04,Mashq kitobi,73,"6.1-mashq, 7 b",6,6.3,Murakkab,hisob,7c,Cho‘g‘lanma chiroq bilan butun tizim FIKi.,"5,52 %",±2 %
+F7-B06-M04-T01,Mashq kitobi,77,"6.3-mashq, 1",6,6.4,Diqqat,hisob,1a,Kinetik energiya formulasidan massa.,namuna: Eₖ = ½mv² ⇒ m = 2Eₖ/v².,—
+F7-B06-M04-T01,Mashq kitobi,77,"6.3-mashq, 1",6,6.4,Diqqat,hisob,1b,G.p.e. o‘zgarishi formulasidan massa.,namuna: ΔEₚ = mgΔh ⇒ m = ΔEₚ/(gΔh).,—
+F7-B06-M04-T01,Mashq kitobi,77,"6.3-mashq, 1",6,6.4,Diqqat,hisob,1d,100 J kinetik energiyaga ega jism 10 m/s tezlikda harakatlanmoqda. Massasi qancha?,2 kg,±0 %
+F7-B06-M04-T02,Mashq kitobi,77,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,2,Mashinaning k.e.si.,187 500 J,±0 %
+F7-B06-M04-T02,Mashq kitobi,77,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,3,Cho‘qqida ryukzakning g.p.e.si.,500 000 J,±0 %
+F7-B06-M04-T02,Mashq kitobi,77,"6.3-mashq, 2–4",6,6.4,Amaliy,hisob,4,Mashina 12 m/s gacha sekinlashdi. K.e. kamayishi.,144 300 J,±0 %
+F7-B06-M04-T03,Mashq kitobi,77,"6.3-mashq, 5–6",6,6.4,Murakkab,hisob,5,To‘pning ko‘tarilish balandligi.,"3,2 m",±0 %
+F7-B06-M04-T03,Mashq kitobi,77,"6.3-mashq, 5–6",6,6.4,Murakkab,hisob,6,Mashinaning pastdagi tezligi (g = 10).,"6,32 m/s",±3 %
+F7-B06-M01-T03,Darslik,130,1–4-savollar,6,6.1,Savol,sifat,1,Harakatlanayotgan jism energiyasi nima deb ataladi?,namuna: Kinetik energiya (k.e.).,—
+F7-B06-M01-T03,Darslik,130,1–4-savollar,6,6.1,Savol,sifat,2,G.p.e. nimani anglatadi va jismga qanday beriladi?,namuna: Gravitatsiya potensial energiya; jismni yuqoriga ko‘tarish orqali.,—
+F7-B06-M01-T03,Darslik,130,1–4-savollar,6,6.1,Savol,sifat,3,Cho‘zilgan prujinada qanday energiya to‘planadi?,namuna: Elastik potensial energiya.,—
+F7-B06-M01-T03,Darslik,130,1–4-savollar,6,6.1,Savol,sifat,4,Nega bug‘ qaynoq suvga nisbatan qattiqroq kuydiradi?,"namuna: Bug‘ teriga tegib suvga aylanganda qo‘shimcha ichki energiya ajratadi, shundan keyin ham qaynoq suv sifatida issiqlik beradi.",—
 F7-B06-M03-T05,Darslik,134,6.1-masala namunasi va 8-savol,6,6.3,Namuna,hisob,n,Avtomobil har sekundda qancha issiqlik chiqaradi?,100 000 J,±0 %
 F7-B06-M03-T05,Darslik,134,6.1-masala namunasi va 8-savol,6,6.3,Namuna,hisob,8a,Lampadan har sekundda qancha energiya chiqadi?,60 J,±0 %
 F7-B06-M03-T05,Darslik,134,6.1-masala namunasi va 8-savol,6,6.3,Namuna,hisob,8b,Har sekundda qancha issiqlik?,56 J,±0 %
 F7-B06-M03-T06,Darslik,137,12–14-savollar,6,6.3,Savol,hisob,12,Tejamkor lampa FIKi.,60 %,±0 %
 F7-B06-M03-T06,Darslik,137,12–14-savollar,6,6.3,Savol,hisob,13,To‘lqin stansiyasi FIKi.,32 %,±0 %
 F7-B06-M03-T06,Darslik,137,12–14-savollar,6,6.3,Savol,hisob,14,Har sekundda beriladigan elektr energiya.,150 J,±0 %
-F7-B06-M04-T03,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,n,Atletning g.p.e. ortishi.,400 kJ,±0 %
-F7-B06-M04-T03,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,16,Qahramon g.p.e.si ortishi (g = 10).,200 000 J,±0 %
-F7-B06-M04-T03,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,17,Bulut balandligi.,800 m,±0 %
-F7-B06-M04-T04,Darslik,142,15-savol,6,6.4,Savol,sifat,,a) havo shari ko‘tarilmoqda; b) qush o‘zgarmas balandlikda uchmoqda; d) yomg‘ir tomchisi tushmoqda.,namuna: a) ortadi; b) o‘zgarmaydi; d) kamayadi.,—
-F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,na,Mashinaning k.e.si.,100 kJ,±0 %
-F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,nb,20 m/s gacha tezlashganda k.e. ortishi.,300 kJ,±0 %
-F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,19,O‘qning k.e.si.,1 605 J,±2 %
-F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,20,Yuguruvchining k.e.si.,6 192 J,±2 %
-F7-B06-M04-T05,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,21,Qaysi hasharotning k.e.si katta?,"namuna: Asalari: ½ × 0,002 × 1² = 0,001 J; ari: ½ × 0,001 × 2² = 0,002 J — arining k.e.si 2 marta katta (tezlik kvadrati!).",—
-F7-B06-M04-T06,Darslik,146,Nazorat 1,6,6.4,Nazorat,hisob,d,R nuqtaning balandligi.,30 m,±0 %
+F7-B06-M04-T04,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,n,Atletning g.p.e. ortishi.,400 kJ,±0 %
+F7-B06-M04-T04,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,16,Qahramon g.p.e.si ortishi (g = 10).,200 000 J,±0 %
+F7-B06-M04-T04,Darslik,139,6.2-masala namunasi va 16–17-savollar,6,6.4,Namuna,hisob,17,Bulut balandligi.,800 m,±0 %
+F7-B06-M04-T05,Darslik,142,15-savol,6,6.4,Savol,sifat,,a) havo shari ko‘tarilmoqda; b) qush o‘zgarmas balandlikda uchmoqda; d) yomg‘ir tomchisi tushmoqda.,namuna: a) ortadi; b) o‘zgarmaydi; d) kamayadi.,—
+F7-B06-M04-T06,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,na,Mashinaning k.e.si.,100 kJ,±0 %
+F7-B06-M04-T06,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,nb,20 m/s gacha tezlashganda k.e. ortishi.,300 kJ,±0 %
+F7-B06-M04-T06,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,19,O‘qning k.e.si.,1 605 J,±2 %
+F7-B06-M04-T06,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,20,Yuguruvchining k.e.si.,6 192 J,±2 %
+F7-B06-M04-T06,Darslik,142,6.3-masala namunasi va 19–21-savollar,6,6.4,Namuna,hisob,21,Qaysi hasharotning k.e.si katta?,"namuna: Asalari: ½ × 0,002 × 1² = 0,001 J; ari: ½ × 0,001 × 2² = 0,002 J — arining k.e.si 2 marta katta (tezlik kvadrati!).",—
+F7-B06-M04-T07,Darslik,146,Nazorat 1,6,6.4,Nazorat,hisob,d,R nuqtaning balandligi.,30 m,±0 %
 F7-B06-M03-T07,Darslik,146,Nazorat 3–4,6,6.3,Nazorat,sifat,3,Qaysi mulohaza saqlanish qonuniga yaqin: A) faqat to‘plash yoki uzatish mumkin; B) zaxiralar energiya yaratadi; D) uzatish bilan yo‘q qilish mumkin; E) faqat uzatish mumkin.,"namuna: A — energiya yaratilmaydi va yo‘q qilinmaydi, faqat to‘planadi yoki uzatiladi.",—
 F7-B06-M03-T07,Darslik,146,Nazorat 3–4,6,6.3,Nazorat,sifat,4,isrof energiya = ?; FIK = ?,namuna: isrof = berilgan − foydali; FIK = foydali/berilgan (× 100 %).,—
-F7-B06-M04-T07,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,b,Blokning k.e.si.,"3,61 J",±2 %
-F7-B06-M04-T07,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,e,Blokning eng katta ko‘tarilish balandligi.,"0,0785 m",±3 %
-F7-B06-M04-T07,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,g,Blokka o‘tmagan k.e. qayerga ketadi?,"namuna: Snaryad va blokning deformatsiyasiga, ichki energiyaga (qizishga) va tovushga.",—
+F7-B06-M04-T08,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,b,Blokning k.e.si.,"3,61 J",±2 %
+F7-B06-M04-T08,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,e,Blokning eng katta ko‘tarilish balandligi.,"0,0785 m",±3 %
+F7-B06-M04-T08,Darslik,147,Nazorat 5,6,6.4,Nazorat,hisob,g,Blokka o‘tmagan k.e. qayerga ketadi?,"namuna: Snaryad va blokning deformatsiyasiga, ichki energiyaga (qizishga) va tovushga.",—
 F7-B06-M03-T08,Darslik,148,Nazorat 6,6,6.3,Nazorat,hisob,a,Stansiyaga kirgan energiya.,312 J,±0 %
 F7-B06-M03-T08,Darslik,148,Nazorat 6,6,6.3,Nazorat,hisob,b,Stansiya FIKi.,"33,3 %",±2 %
 F7-B06-M03-T08,Darslik,148,Nazorat 6,6,6.3,Nazorat,hisob,d,Lampa FIKi.,7 %,±0 %

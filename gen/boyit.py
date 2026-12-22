@@ -150,3 +150,42 @@ def richag(x0, x1, tay, S, dims, cap):
         d = 1 if y == "p" else -1; a = yb + (10 if d > 0 else 0); b = a + d * 52
         o.append(f'<path d="M{X(x):.0f} {a}V{b - d * 9}" stroke="{c}" stroke-width="4"/><path d="M{X(x):.0f} {b}l-7 {-d * 12}h14z" fill="{c}"/><text x="{X(x):.0f}" y="{b + (17 if d > 0 else -7)}" text-anchor="middle" font-size="12.5" font-weight="700" fill="{c}">{m}</text>')
     return f'<figure class="foto">{"".join(o)}</svg><figcaption>{L(*cap)}</figcaption></figure>'
+
+
+def sankey(E, out, cap, birlik="J", kir=None):
+    """Energiya oqimi (Sankey) diagrammasi, strelka eni energiyaga proporsional. out: [(nom, qiymat, rang, foydalimi)]; cap: (uz, ru, en). Isrof ikkitadan ko‘p bo‘lsa, foydali yozuv strelka ustida turadi."""
+    T, y0, x0, r = 92, 40 + 14 * (sum(not q[3] for q in out) > 1), 150, 12
+    son = lambda v: f"{v:g}".replace(".", ",")
+    w = lambda v: max(1, v / E * T)
+    us, ws, o = [q for q in out if q[3]], [q for q in out if not q[3]][::-1], []
+    tx = lambda x, y, a, c, n, v: f'<text x="{x:.0f}" y="{y:.0f}" text-anchor="{a}" font-size="12.5" fill="{c}">{n}</text><text x="{x:.0f}" y="{y + 15:.0f}" text-anchor="{a}" font-size="13" font-weight="700" fill="{c}">{son(v)} {birlik}</text>'
+    P_, xc = [], x0  # har bir isrof strelkasi burilish joyi
+    for i, q in enumerate(ws):
+        xc = P_[-1] + r + w(ws[i - 1][1]) + max(6, w(ws[i - 1][1]) * .25) + 86 if i else x0; P_.append(xc)
+    ust = len(ws) > 1; xr = max(290, xc + r + w(ws[-1][1]) + 26 if ust else 0); y, sp = y0, 26 if len(us) > 1 else 0
+    for i, (n, v, c, _) in enumerate(us):
+        h = w(v); Y = y + i * sp; m = (x0 + xr) / 2; d = max(6, h * .25)
+        o.append(f'<path fill="{c}" d="M{x0} {y:.1f}C{m} {y:.1f} {m} {Y:.1f} {xr} {Y:.1f}V{Y - d:.1f}L{xr + h / 2 + d:.1f} {Y + h / 2:.1f}L{xr} {Y + h + d:.1f}V{Y + h:.1f}C{m} {Y + h:.1f} {m} {y + h:.1f} {x0} {y + h:.1f}Z"/>' + (tx(xr + h / 2 + d, y0 - 32, "end", c, n, v) if ust else tx(xr + h / 2 + d + 7, Y + h / 2 - 3, "start", c, n, v))); W = max(500, xr + h / 2 + d + 12 if ust else 0); y += h
+    b, yb, H = y0 + T, y0 + T + 44, 0
+    for i, (n, v, c, _) in enumerate(ws):
+        h = w(v); a = b - h; d = max(6, h * .25); xc = P_[i]; xi = xc + r; xo = xi + h
+        o.append(f'<path fill="{c}" d="M{x0} {a:.1f}H{xc}A{r + h:.1f} {r + h:.1f} 0 0 1 {xo:.1f} {b + r:.1f}V{yb}H{xo + d:.1f}L{(xi + xo) / 2:.1f} {yb + h / 2 + d:.1f}L{xi - d:.1f} {yb}H{xi}V{b + r:.1f}A{r} {r} 0 0 0 {xc} {b:.1f}H{x0}Z"/>' + tx((xi + xo) / 2, yb + h / 2 + d + 16, "middle", c, n, v)); b = a; H = max(H, yb + h / 2 + d + 42)
+    H = H or y0 + T + 20
+    return (f'<figure class="foto"><svg viewBox="0 0 {W:.0f} {H:.0f}" role="img" aria-label="{cap[0]}"><rect width="{W:.0f}" height="{H:.0f}" rx="12" fill="#0b1226"/><rect x="14" y="{y0}" width="{x0 - 13.5}" height="{T}" fill="#f5c45e"/>'
+            f'<text x="82" y="{y0 + T / 2 - 4}" text-anchor="middle" font-size="12.5" fill="#1a1204">{kir or L("berilgan", "подведено", "input")}</text><text x="82" y="{y0 + T / 2 + 13}" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1204">{son(E)} {birlik}</text>{"".join(o)}</svg><figcaption>{L(*cap)}</figcaption></figure>')
+
+
+def blok(zanjir, isrof, cap):
+    """Energiya blok-sxemasi. zanjir: navbat bilan zaxira (ko‘k) va uzatish (yashil strelka) matnlari; isrof: (uzatish, zaxira) yoki None; cap: (uz, ru, en). Pastga o‘qiladi — telefonda ham sig‘adi."""
+    W, bw, h, o = 460, 228, 40, []; x = 124 if isrof else W / 2; H = 16 + len(zanjir) * (h + 8) + 6
+    for i, m in enumerate(zanjir):
+        y = 16 + i * (h + 8)
+        if i % 2:
+            o.append(f'<path d="M{x - 82} {y - 6}H{x + 82}V{y + h - 10}H{x + 94}L{x} {y + h + 7}L{x - 94} {y + h - 10}H{x - 82}Z" fill="#15803d"/>')
+        else:
+            o.append(f'<rect x="{x - bw / 2}" y="{y}" width="{bw}" height="{h}" rx="8" fill="#1d4ed8"/>')
+        o.append(f'<text x="{x}" y="{y + (h / 2 + 5 if not i % 2 else h / 2 + 1)}" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">{m}</text>')
+    if isrof:
+        y = 16 + (len(zanjir) - 3) * (h + 8); X2 = 352
+        o.append(f'<path d="M{x + bw / 2} {y + 8}H{X2 - 6}V{y + h + 8}" fill="none" stroke="#b91c1c" stroke-width="6"/><path d="M{X2 - 6} {y + 2 * h + 4}l-13 -20h26z" fill="#b91c1c"/><path d="M{X2 - 6} {y + h}V{y + 2 * h - 14}" stroke="#b91c1c" stroke-width="6"/><text x="{X2 - 18}" y="{y + 1.5 * h}" text-anchor="end" font-size="12.5" font-weight="700" fill="#fca5a5">{isrof[0]}</text><rect x="{X2 - 98}" y="{y + 2 * h + 16}" width="196" height="{h}" rx="8" fill="#7f1d1d"/><text x="{X2}" y="{y + 2.5 * h + 21}" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">{isrof[1]}</text>')
+    return f'<figure class="foto"><svg viewBox="0 0 {W} {H}" role="img" aria-label="{cap[0]}"><rect width="{W}" height="{H}" rx="12" fill="#0b1226"/>{"".join(o)}</svg><figcaption>{L(*cap)}</figcaption></figure>'

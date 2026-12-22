@@ -1895,3 +1895,386 @@ suyuqlikdagi bosim formulasini amalda qöllaysiz;	примените форму�
 Suyuqlik bosimi faqat ziçlik, \(g\) va çuqurlikka boğliq; idiş şakli va kengligi ta’sir qilmaydi.	Давление жидкости зависит только от плотности, \(g\) и глубины; форма и ширина сосуда не влияют.	The pressure of a liquid depends only on density, \(g\) and depth; the shape and width of the container do not matter.
 Ziçlikni kg/m³ da, çuqurlikni m da oling; natija Pa da çiqadi. 1 kPa = 1000 Pa.	Берите плотность в кг/м³, глубину в м; ответ получится в Па. 1 кПа = 1000 Па.	Use density in kg/m³ and depth in m; the answer is in Pa. 1 kPa = 1000 Pa.
 Botirilgan jismning ostki yuzasiga yuqoridagidan katta bosim ta’sir etadi — itaruvçi kuç şundan kelib çiqadi.	На нижнюю грань погружённого тела действует большее давление, чем на верхнюю: отсюда и возникает выталкивающая сила.	The pressure on the bottom of a submerged object is greater than on its top: this is where the upthrust comes from.
+Fonar yonadi, murvatli öyinçoq yuradi, kometa qaytib keladi. Bularning barçasida qanday umumiy «narsa» bor?	Фонарь горит, заводная игрушка едет, комета возвращается. Что общего у всех этих явлений?	A torch shines, a wind-up toy moves, a comet comes back. What do they all have in common?
+Energiya turlari va uning bir turdan boşqa turga ötişi	Виды энергии и её превращения	Energy stores and energy transfers
+energiya zaxiralarini (kimyoviy, yadro, elastik, gravitatsiya potensial, içki/issiqlik) ajrataman;	различаю запасы энергии (химическая, ядерная, упругая, гравитационная потенциальная, внутренняя);	I can tell energy stores apart (chemical, nuclear, elastic, gravitational potential, internal/thermal);
+energiya uzatiş usullarini (mexanik iş, elektr toki, yoruğlik, tovuş, issiqlik) zaxiralardan farqlayman;	отличаю способы передачи энергии (механическая работа, электрический ток, свет, звук, теплота) от запасов;	I can tell energy transfers (mechanical work, electric current, light, sound, heating) from stores;
+kundalik hodisalarda qaysi zaxira kamayib, qaysi biri ortayotganini aytaman.	объясняю, какой запас уменьшается, а какой растёт в повседневных явлениях.	I can say which store decreases and which increases in everyday events.
+Energiya	Энергия	Energy
+özgarişlarni (harakat, qiziş, yoruğlik) yuzaga keltira oladigan kattalik; birligi joul (J)	величина, благодаря которой возможны изменения (движение, нагревание, свет); единица — джоуль (Дж)	a quantity that makes changes happen (movement, heating, light); its unit is the joule (J)
+Kinetik energiya (k.e.)	Кинетическая энергия (к. э.)	Kinetic energy (k.e.)
+harakatlanayotgan jism energiyasi	энергия движущегося тела	the energy of a moving object
+Gravitatsiya potensial energiya (g.p.e.)	Гравитационная потенциальная энергия (п. э.)	Gravitational potential energy (g.p.e.)
+jismning Yer sirtidan balandligi bilan boğliq zaxira	запас, связанный с высотой тела над поверхностью Земли	the store linked to the height of an object above the ground
+Elastik potensial energiya	Упругая потенциальная энергия	Elastic potential energy
+çözilgan yoki siqilgan jismda töplangan energiya	энергия, накопленная в растянутом или сжатом теле	energy stored in a stretched or squashed object
+Kimyoviy energiya	Химическая энергия	Chemical energy
+yoqilği, oziq-ovqat va batareyalarda saqlanuvçi energiya	энергия, запасённая в топливе, пище и батарейках	energy stored in fuels, food and batteries
+Içki (issiqlik) energiya	Внутренняя (тепловая) энергия	Internal (thermal) energy
+jism zarralarining harakati bilan boğliq energiya; qaynoq jismda köp	энергия, связанная с движением частиц тела; у горячего тела её много	energy linked to the motion of the particles of an object; a hot object has a lot of it
+Manba: darslik 126-bet; maşq kitobi — 6.1	Источник: учебник, с. 126; рабочая тетрадь — 6.1	Source: textbook p. 126; workbook 6.1
+1–2 (71–72-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	1–2 (с. 71–72). Объяснения написаны нашими словами.	1–2 (pp. 71–72). The explanations are written in our own words.
+Energiya — özgarişlar «puli»	Энергия — «деньги» для изменений	Energy is the “money” for changes
+Biror narsa yuz berişi uçun energiya kerak: çiroq yonişi, maşina yurişi, suv qaynaşi. Energiya joul (J) bilan ölçanadi. 1 J — taxminan 100 g olmani 1 m kötarişga ketadigan energiya.	Чтобы что-то произошло, нужна энергия: чтобы лампа горела, машина ехала, вода кипела. Энергию измеряют в джоулях (Дж). 1 Дж — примерно столько энергии нужно, чтобы поднять яблоко массой 100 г на 1 м.	Energy is needed for anything to happen: for a lamp to shine, a car to move or water to boil. Energy is measured in joules (J). It takes about 1 J to raise a 100 g apple by 1 m.
+Zaxiralar	Запасы	Stores
+Energiya saqlanadigan «hamyonlar»: harakatdagi jismda — kinetik, baland joydagi jismda — gravitatsiya potensial, çözilgan rezinada — elastik, yoqilği va oziq-ovqatda — kimyoviy, atom yadrosida — yadro, qaynoq çoyda — içki (issiqlik) energiya.	«Кошельки», в которых хранится энергия: у движущегося тела — кинетическая, у поднятого — гравитационная потенциальная, у растянутой резины — упругая, в топливе и пище — химическая, в ядре атома — ядерная, в горячем чае — внутренняя (тепловая).	These are the “wallets” where energy is kept: kinetic in a moving object, gravitational potential in a raised one, elastic in stretched rubber, chemical in fuel and food, nuclear in the nucleus of an atom, and internal (thermal) in hot tea.
+Uzatişlar	Передача энергии	Transfers
+Energiya bir zaxiradan boşqasiga tört yöl bilan ötadi: kuç ta’sirida (mexanik iş), elektr toki orqali, nurlaniş (yoruğlik, tovuş tölqinlari) orqali va issiqlik orqali (qaynoqdan sovuqqa). Uzatiş — bu energiyaning oqimi, zaxira emas.	Энергия переходит из одного запаса в другой четырьмя способами: под действием силы (механическая работа), электрическим током, излучением (свет, звуковые волны) и теплотой (от горячего к холодному). Передача — это поток энергии, а не запас.	Energy passes from one store to another in four ways: by a force (mechanical work), by an electric current, by radiation (light, sound waves) and by heating (from hot to cold). A transfer is a flow of energy, not a store.
+Balandlik — zaxira	Высота — это запас	Height is a store
+Şarçani qiyalik tepasiga qöydik. U hali harakatlanmayapti. Unda energiya bormi?	Мы поставили шарик на вершину склона. Он ещё не движется. Есть ли у него энергия?	We put a ball at the top of a slope. It is not moving yet. Does it have energy?
+Tepada tinç turgan şarçada qaysi energiya bor?	Какая энергия есть у шарика, который покоится наверху?	What energy does the ball have while it rests at the top?
+gravitatsiya potensial	гравитационная потенциальная	gravitational potential
+energiya yöq	энергии нет	no energy
+Balandlik va massani özgartiring. Boşlanişdagi potensial energiya ustunini kuzating.	Меняйте высоту и массу. Следите за столбиком начальной потенциальной энергии.	Change the height and the mass. Watch the bar of initial potential energy.
+Massa 2 marta ortganda boşlanğiç energiya qanday özgardi? Balandlik 2 marta ortganda-çi?	Как изменилась начальная энергия, когда массу увеличили вдвое? А высоту вдвое?	How did the initial energy change when the mass doubled? And when the height doubled?
+Jism qançalik oğir va baland bölsa, unda şunçalik köp gravitatsiya potensial energiya töplangan. Pastga tuşganda bu zaxira kinetik energiyaga ötadi.	Чем тяжелее тело и чем выше оно находится, тем больше в нём гравитационной потенциальной энергии. При спуске этот запас переходит в кинетическую энергию.	The heavier an object is and the higher it is, the more gravitational potential energy it stores. On the way down this store becomes kinetic energy.
+Harakatlanmayotgan jismda energiya bölmaydi.	У неподвижного тела не бывает энергии.	An object that is not moving has no energy.
+1 kg şarça 2 m balandlikda. Uning g.p.e.si (g = 9,8 N/kg)?	Шарик массой 1 кг находится на высоте 2 м. Какова его потенциальная энергия (g = 9,8 Н/кг)?	A 1 kg ball is at a height of 2 m. What is its g.p.e. (g = 9.8 N/kg)?
+Harakat — zaxira	Движение — это запас	Movement is a store
+Şarça pastga tuşib kelyapti. Uning qaysi energiyasi ortib boryapti?	Шарик катится вниз. Какая его энергия растёт?	The ball is rolling down. Which of its energies is growing?
+Şarça qiyalikdan tuşganda:	Когда шарик скатывается по склону:	As the ball rolls down the slope:
+k.e. ortadi, g.p.e. kamayadi	к. э. растёт, п. э. уменьшается	k.e. increases and g.p.e. decreases
+ikkalasi ham ortadi	обе растут	both increase
+ikkalasi ham kamayadi	обе уменьшаются	both decrease
+heç biri özgarmaydi	ни одна не меняется	neither changes
+Animatsiyani işga tuşiring. Grafikda Ep va Ek çiziqlari qanday özgarişini kuzating.	Запустите анимацию. Следите, как на графике меняются линии Ep и Ek.	Start the animation. Watch how the Ep and Ek lines change on the graph.
+Qaysi nuqtada Ek eng katta? Ep va Ek yiğindisi özgardimi?	В какой точке Ek наибольшая? Изменилась ли сумма Ep и Ek?	At which point is Ek greatest? Did the sum of Ep and Ek change?
+Pastga tuşişda g.p.e. kamayadi, k.e. ortadi. Işqalaniş bölmasa, ularning yiğindisi özgarmaydi — bu energiyaning saqlaniş qonuni.	При спуске потенциальная энергия уменьшается, а кинетическая растёт. Если трения нет, их сумма не меняется — это закон сохранения энергии.	On the way down g.p.e. decreases and k.e. increases. Without friction their sum stays the same: this is the conservation of energy.
+Tezroq jism har doim köproq kinetik energiyaga ega.	У более быстрого тела кинетическая энергия всегда больше.	A faster object always has more kinetic energy.
+1,5 m dan işqalanişsiz tuşgan 2 kg şarçaning pastdagi k.e.si (g = 9,8)?	Шарик массой 2 кг скатился без трения с высоты 1,5 м. Какова его кинетическая энергия внизу (g = 9,8)?	A 2 kg ball rolls down 1.5 m without friction. What is its k.e. at the bottom (g = 9.8)?
+Issiqlik — isrof zaxirasi	Тепло — запас потерь	Heat is the store of waste
+Haqiqiy qiyalikda şarça pastda nega sekinroq böladi? Energiya qayerga ketadi?	Почему на настоящем склоне шарик внизу медленнее? Куда уходит энергия?	Why is the ball slower at the bottom of a real slope? Where does the energy go?
+Işqalaniş bölganda g.p.e.ning bir qismi:	При трении часть потенциальной энергии:	With friction, part of the g.p.e.:
+içki (issiqlik) energiyaga ötadi	переходит во внутреннюю (тепловую) энергию	becomes internal (thermal) energy
+yöq bölib ketadi	исчезает	disappears
+massaga aylanadi	превращается в массу	turns into mass
+Isrofni 0 dan 50 % gaça özgartiring. Pastki nuqtadagi tezlik va issiqlik ustunini soliştiring.	Меняйте потери от 0 до 50 %. Сравните скорость внизу и столбик тепла.	Change the loss from 0 to 50 %. Compare the speed at the bottom with the heat bar.
+Isrof ortganda «Jami» qatori özgardimi?	Изменилась ли строка «Всего», когда потери выросли?	Did the “Total” row change as the loss grew?
+Işqalaniş energiyani yöq qilmaydi: u kinetik energiyaning bir qismini sirt va havoning içki energiyasiga ötkazadi. Jami energiya baribir özgarmaydi.	Трение не уничтожает энергию: оно переводит часть кинетической энергии во внутреннюю энергию поверхностей и воздуха. Общая энергия всё равно не меняется.	Friction does not destroy energy: it transfers part of the kinetic energy to the internal energy of the surfaces and the air. The total energy still stays the same.
+2 m dan tuşgan 1 kg şarçaning 30 % energiyasi issiqlikka ötdi. Issiqlikka ötgan energiya (g = 9,8)?	Шарик массой 1 кг скатился с 2 м, 30 % энергии перешло в тепло. Сколько энергии перешло в тепло (g = 9,8)?	A 1 kg ball rolls down 2 m and 30 % of its energy becomes heat. How much energy becomes heat (g = 9.8)?
+Tavsif böyiça energiya turini aniqlang. Namuna: çözilgan prujina yoki rezina — elastik energiya.	Определите вид энергии по описанию. Образец: растянутая пружина или резина — упругая энергия.	Name the energy store from its description. Example: a stretched spring or rubber band — elastic energy.
+Uran atomi yadrosidagi energiya.	Энергия в ядре атома урана.	The energy in the nucleus of a uranium atom.
+Yadro energiyasi.	Ядерная энергия.	Nuclear energy.
+Dizel yoqilğisidagi energiya.	Энергия дизельного топлива.	The energy in diesel fuel.
+Boş ustida uşlab turilgan töpning energiyasi.	Энергия мяча, который держат над головой.	The energy of a ball held above your head.
+Gravitatsiya potensial energiya: töp balandda, lekin harakatlanmayapti.	Гравитационная потенциальная энергия: мяч высоко, но ещё не движется.	Gravitational potential energy: the ball is high up but is not moving yet.
+Bir finjon issiq qahvaning energiyasi.	Энергия чашки горячего кофе.	The energy of a cup of hot coffee.
+Içki energiya: zarralari tez harakatlanadi.	Внутренняя энергия: частицы движутся быстро.	Internal energy: the particles move fast.
+Raketa fazoga uçmoqda, yoqilğidagi kimyoviy energiya boşqa turlarga ötmoqda. Har bir ötişni qanday seziş mumkin? Namuna: tovuş — uçiş paytida kuçli şovqin eşitiladi.	Ракета летит в космос, химическая энергия топлива переходит в другие виды. Как заметить каждый переход? Образец: звук — при старте слышен сильный грохот.	A rocket is flying into space and the chemical energy of its fuel is becoming other kinds of energy. How can you tell that each transfer is happening? Example: sound — a loud roar is heard at launch.
+Yoruğlik.	Свет.	Light.
+Dvigateldan çiqayotgan alanga yorqin körinadi.	Пламя из двигателя ярко светится.	The flame from the engine is bright.
+Issiqlik energiyasi.	Тепловая энергия.	Thermal energy.
+Çiqayotgan gazlar va atrofdagi havo juda qizib ketadi.	Выходящие газы и воздух вокруг сильно нагреваются.	The exhaust gases and the air around them become very hot.
+Gravitatsiya potensial energiya.	Гравитационная потенциальная энергия.	Gravitational potential energy.
+Raketa yerdan tobora balandlaşadi.	Ракета поднимается всё выше над землёй.	The rocket gets higher and higher above the ground.
+Kinetik energiya.	Кинетическая энергия.	Kinetic energy.
+Raketaning tezligi ortib boradi.	Скорость ракеты растёт.	The rocket’s speed increases.
+Harakatlanayotgan jism energiyasi nima deb ataladi?	Как называется энергия движущегося тела?	What is the energy of a moving object called?
+G.p.e. nimani anglatadi va jismga qanday beriladi?	Что такое гравитационная потенциальная энергия и как её сообщить телу?	What does g.p.e. stand for and how can you give it to an object?
+Gravitatsiya potensial energiya; jismni yuqoriga kötariş orqali.	Это энергия поднятого тела; её сообщают, поднимая тело вверх.	Gravitational potential energy; you give it to an object by lifting it.
+Çözilgan prujinada qanday energiya töplanadi?	Какая энергия накапливается в растянутой пружине?	What energy is stored in a stretched spring?
+Nega buğ qaynoq suvga nisbatan qattiqroq kuydiradi?	Почему пар обжигает сильнее, чем кипяток?	Why does steam burn more severely than boiling water?
+Buğ teriga tegib suvga aylanganda qöşimça içki energiya ajratadi, şundan keyin ham qaynoq suv sifatida issiqlik beradi.	Коснувшись кожи, пар превращается в воду и отдаёт дополнительную внутреннюю энергию, а затем ещё отдаёт тепло как горячая вода.	When steam touches the skin and turns to water it gives out extra internal energy, and then it still gives out heat as very hot water.
+Maşq kitobi 6.1	Рабочая тетрадь 6.1	Workbook 6.1
+1: jadvalni töldiring. Uyingizdagi 5 ta qurilma uçun «qaysi zaxira → qaysi zaxira» yozing.	1: заполните таблицу. Для пяти домашних приборов запишите «какой запас → какой запас».	1: complete the table. For 5 devices at home write “which store → which store”.
+Energiyani uzatiş	Передача энергии	Energy transfers
+Balandlik bilan bog‘liq zaxira.	Запас, связанный с высотой.	A store linked to height.
+Tinch turgan jismda g.p.e., kimyoviy, ichki energiya bo‘lishi mumkin; faqat kinetik energiyasi nolga teng.	У покоящегося тела может быть потенциальная, химическая и внутренняя энергия; нулю равна только кинетическая.	An object at rest may have g.p.e., chemical and internal energy; only its kinetic energy is zero.
+Zaxira bir turdan boshqasiga o‘tadi.	Запас переходит из одного вида в другой.	One store turns into another.
+K.e. massaga ham bog‘liq: sekin yuk mashinasining k.e.si tez velosipedchinikidan katta bo‘lishi mumkin.	К. э. зависит и от массы: у медленного грузовика она может быть больше, чем у быстрого велосипедиста.	K.e. also depends on mass: a slow lorry may have more k.e. than a fast cyclist.
+Sirtlar va havo biroz qiziydi.	Поверхности и воздух немного нагреваются.	The surfaces and the air warm up slightly.
+Energiya yo‘q bo‘lmaydi — issiqlik ko‘rinishida atrofga tarqaladi.	Энергия не исчезает — она рассеивается вокруг в виде тепла.	Energy does not disappear; it spreads into the surroundings as heat.
+energiya turlari va zaxiralarini aniqlaysiz;	определяете виды и запасы энергии;	you will identify energy stores;
+energiya saqlanadigan va uzatiladigan hayotiy vaziyatlarni ajratasiz.	различаете жизненные ситуации, где энергия хранится и где передаётся.	you will tell apart everyday situations where energy is stored and where it is transferred.
+Energiya zaxiralari: kimyoviy, gravitatsion potensial, elastik potensial, yadroviy, içki (issiqlik), kinetik.	Запасы энергии: химическая, гравитационная потенциальная, упругая потенциальная, ядерная, внутренняя (тепловая), кинетическая.	Energy stores: chemical, gravitational potential, elastic potential, nuclear, internal (thermal), kinetic.
+Energiya yaratilmaydi va yöqolmaydi — faqat bir turdan boşqasiga ötadi yoki uzatiladi.	Энергия не создаётся и не исчезает — она только переходит из одного вида в другой или передаётся.	Energy is not created or destroyed; it only changes form or is transferred.
+Ğavvos qölidagi fonar tunda suv ostini yoritadi. Batareyadagi energiya qanday yöl bilan yoruğlikka aylanadi?	Фонарь в руке водолаза ночью освещает подводный мир. Как энергия батарейки превращается в свет?	A torch in a diver’s hand lights up the sea at night. How does the energy in the battery become light?
+energiya ötişlarini blok-sxema (zaxira → uzatiş → zaxira) bilan tasvirlayman;	изображаю переходы энергии блок-схемой (запас → передача → запас);	I can show energy transfers in a block diagram (store → transfer → store);
+Sankey diagrammasini öqiyman va çizaman: strelka eni energiya miqdoriga proporsional;	читаю и рисую диаграмму Санки: ширина стрелки пропорциональна энергии;	I can read and draw a Sankey diagram: the width of an arrow is proportional to the energy;
+foydali va isrof bölgan energiyani ajrataman.	различаю полезную энергию и потери.	I can tell useful energy from wasted energy.
+energiyaning bir zaxiradan boşqasiga uzatilişi	переход энергии из одного запаса в другой	the passing of energy from one store to another
+Blok-sxema	Блок-схема	Block diagram
+zaxiralar va ular orasidagi uzatişlar ketma-ketligi çizmasi	схема последовательности запасов и передач между ними	a drawing of the sequence of stores and the transfers between them
+eni energiya miqdoriga mos strelkalar bilan çizilgan energiya oqimi diagrammasi	диаграмма потока энергии со стрелками, ширина которых соответствует количеству энергии	an energy flow diagram with arrows whose width shows the amount of energy
+qurilmadan biz kutgan maqsadga ketgan energiya	энергия, которая пошла на то, что нам нужно от устройства	the energy that goes to the purpose we want from a device
+Isrof (tarqalgan) energiya	Потерянная (рассеянная) энергия	Wasted (dissipated) energy
+keraksiz körinişga, odatda issiqlikka ötib atrofga tarqalgan energiya	энергия, перешедшая в ненужный вид, обычно в тепло, и рассеянная вокруг	energy that becomes an unwanted form, usually heat, and spreads into the surroundings
+\(E_{\text{berilgan}} = E_{\text{foydali}} + E_{\text{isrof}}\)	\(E_{\text{подв}} = E_{\text{полезн}} + E_{\text{потерь}}\)	\(E_{\text{input}} = E_{\text{useful}} + E_{\text{wasted}}\)
+Manba: darslik 130-bet; maşq kitobi — 6.1	Источник: учебник, с. 130; рабочая тетрадь — 6.1	Source: textbook p. 130; workbook 6.1
+3–7 (72–73-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	3–7 (с. 72–73). Объяснения написаны нашими словами.	3–7 (pp. 72–73). The explanations are written in our own words.
+Fonar: batareyadagi <b>kimyoviy</b> energiya → (elektr toki) → lampa → (yoruğlik + issiqlik). Raketa: yoqilği va kisloroddagi kimyoviy energiya → k.e. + g.p.e. + issiqlik + tovuş + yoruğlik.	Фонарь: <b>химическая</b> энергия батарейки → (электрический ток) → лампа → (свет + тепло). Ракета: химическая энергия топлива и кислорода → к. э. + п. э. + тепло + звук + свет.	Torch: <b>chemical</b> energy in the battery → (electric current) → lamp → (light + heat). Rocket: chemical energy of the fuel and oxygen → k.e. + g.p.e. + heat + sound + light.
+Çapdan berilgan energiya kiradi; strelka tarmoqlanadi: töğri davom etgani — foydali, pastga burilgani — isrof. Har bir strelkaning eni energiya miqdoriga proporsional, şuning uçun kirgan strelka eni çiqqanlar enlari yiğindisiga teng.	Слева входит подведённая энергия, затем стрелка разделяется: продолжение прямо — полезная энергия, поворот вниз — потери. Ширина каждой стрелки пропорциональна энергии, поэтому ширина входящей стрелки равна сумме ширин выходящих.	The input energy enters from the left and the arrow splits: the part that goes straight on is useful and the part that bends down is wasted. The width of each arrow is proportional to the energy, so the incoming width equals the sum of the outgoing widths.
+Isrofning sabablari	Причины потерь	Causes of waste
+Asosiy isrof — issiqlik: yoqilği yonişida, işqalanişda, simlardan tok ötganda. Tovuş ham isrof, lekin uning energiyasi juda kiçik. Moylaş, aerodinamik şakl va yaxşi izolyatsiya isrofni kamaytiradi.	Главная потеря — тепло: при сгорании топлива, трении, прохождении тока по проводам. Звук — тоже потеря, но его энергия очень мала. Смазка, обтекаемая форма и хорошая изоляция уменьшают потери.	The main waste is heat: from burning fuel, from friction and from current in wires. Sound is also wasted, but its energy is very small. Lubrication, a streamlined shape and good insulation reduce waste.
+Sankey: kiriş = çiqiş	Санки: вход = выход	Sankey: in = out
+Qiyalikdan tuşgan şarça uçun Sankey diagrammasini çizsak, strelkalar qanday böladi?	Если нарисовать диаграмму Санки для скатывающегося шарика, какими будут стрелки?	If we draw a Sankey diagram for a ball rolling down a slope, what will the arrows look like?
+Sankey diagrammasida strelka eni nimani bildiradi?	Что показывает ширина стрелки в диаграмме Санки?	What does the width of an arrow show in a Sankey diagram?
+energiya miqdorini	количество энергии	the amount of energy
+masofani	расстояние	the distance
+Isrofni özgartiring va «Sankey» oynasida issiqlik strelkasi qanday kengayişini kuzating.	Меняйте потери и смотрите в окне «Sankey», как расширяется стрелка тепла.	Change the loss and watch the heat arrow widen in the “Sankey” window.
+Kirgan strelka eni çiqqan strelkalar enlari yiğindisiga tengmi?	Равна ли ширина входящей стрелки сумме ширин выходящих?	Is the width of the incoming arrow equal to the sum of the outgoing widths?
+Sankey diagrammasi saqlaniş qonunini körsatadi: kirgan energiya = foydali + isrof. Isrof ortsa, foydali strelka torayadi.	Диаграмма Санки показывает закон сохранения: подведённая энергия = полезная + потери. Если потери растут, полезная стрелка сужается.	A Sankey diagram shows the conservation of energy: input = useful + wasted. If the waste grows, the useful arrow becomes narrower.
+Sankey diagrammasida isrof strelkasi çizilmasa ham böladi.	Стрелку потерь в диаграмме Санки можно не рисовать.	The waste arrow can be left out of a Sankey diagram.
+Kir yuviş maşinasi har sekundda 1500 J oladi, barabanga 1200 J ketadi. Har sekunddagi isrof (issiqlik)?	Стиральная машина каждую секунду получает 1500 Дж, на барабан идёт 1200 Дж. Каковы потери (тепло) за секунду?	A washing machine takes in 1500 J each second and 1200 J goes to the drum. How much is wasted as heat each second?
+Çiroqdagi ötiş	Превращение энергии в лампе	The transfer in a lamp
+Elektr stansiyasidan kelgan energiyaning qança qismi çiroqda yoruğlikka aylanadi?	Какая часть энергии с электростанции превращается в лампе в свет?	What part of the energy from the power station becomes light in a lamp?
+Çiroqqa har sekundda 12,0 J beriladi, 8,4 J issiqlikka ketadi. Yoruğlik:	Лампа каждую секунду получает 12,0 Дж, в тепло уходит 8,4 Дж. Свет:	A lamp takes in 12.0 J each second and 8.4 J becomes heat. Light:
+Isrofni 50 % qilib qöying: energiyaning yarmi issiqlikka ketadi. Sankey oynasini çizib oling.	Поставьте потери 50 %: половина энергии уходит в тепло. Перерисуйте окно «Sankey».	Set the loss to 50 %: half the energy becomes heat. Copy the “Sankey” window.
+Foydali qism (k.e.) va isrof qism (issiqlik) uluşlari qanday?	Каковы доли полезной части (к. э.) и потерь (тепла)?	What fractions are useful (k.e.) and wasted (heat)?
+Har qanday qurilmada: berilgan energiya = foydali energiya + isrof energiya. Bu maşq kitobidagi çiroq misoliga töliq mos: 12,0 J = 3,6 J (yoruğlik) + 8,4 J (issiqlik).	В любом устройстве: подведённая энергия = полезная энергия + потери. Так же и в задаче о лампе из рабочей тетради: 12,0 Дж = 3,6 Дж (свет) + 8,4 Дж (тепло).	In any device: input energy = useful energy + wasted energy. The lamp in the workbook is the same: 12.0 J = 3.6 J (light) + 8.4 J (heat).
+Elektr çiroq faqat yoruğlik çiqaradi.	Электрическая лампа излучает только свет.	An electric lamp gives out only light.
+Çiroqqa har sekundda 12,0 J beriladi, 8,4 J issiqlikka ketadi. Har sekundda qança yoruğlik?	Лампа каждую секунду получает 12,0 Дж, в тепло уходит 8,4 Дж. Сколько света каждую секунду?	A lamp takes in 12.0 J each second and 8.4 J becomes heat. How much light energy is given out each second?
+Moylaşning foydasi	Польза смазки	Why lubrication helps
+Qadimgi misrliklar oğir toşlarni sudraşda yölni moylaşgan. Bu energiyani qanday tejaydi?	Древние египтяне смазывали дорогу, по которой тащили тяжёлые камни. Как это экономит энергию?	The ancient Egyptians greased the track when they dragged heavy stones. How does this save energy?
+Moylaş işqalanişni kamaytirsa:	Если смазка уменьшает трение:	If lubrication reduces friction:
+issiqlikka isrof kamayadi	потери в тепло уменьшаются	less energy is wasted as heat
+isrof ortadi	потери растут	the waste increases
+energiya yöqoladi	энергия исчезает	energy disappears
+Isrofni 40 % dan 10 % gaça kamaytiring. Pastdagi tezlik qanday özgardi?	Уменьшите потери с 40 % до 10 %. Как изменилась скорость внизу?	Reduce the loss from 40 % to 10 %. How did the speed at the bottom change?
+Isrof kamayganda foydali (kinetik) energiya qança ortdi?	На сколько выросла полезная (кинетическая) энергия, когда потери уменьшились?	How much did the useful (kinetic) energy grow when the loss fell?
+Moylaş, podşipniklar va silliq şakl işqalanişni kamaytiradi: şu tufayli köproq energiya foydali işga ketadi. Ammo işqalanişni butunlay yöq qilib bölmaydi.	Смазка, подшипники и гладкая форма уменьшают трение, и больше энергии идёт на полезную работу. Но полностью убрать трение нельзя.	Lubrication, bearings and smooth shapes reduce friction, so more energy does useful work. But friction can never be removed completely.
+Şovqinni kamaytirsak, juda köp energiya tejaymiz.	Если уменьшить шум, мы сэкономим очень много энергии.	Reducing noise saves a great deal of energy.
+3 kg şarça 2 m dan tuşdi; isrof 40 % dan 10 % ga kamaydi. Pastdagi k.e. qançaga ortdi (g = 9,8)?	Шарик массой 3 кг скатился с 2 м; потери уменьшились с 40 % до 10 %. На сколько выросла к. э. внизу (g = 9,8)?	A 3 kg ball rolls down 2 m; the loss falls from 40 % to 10 %. By how much does the k.e. at the bottom increase (g = 9.8)?
+Uçayotgan raketa uçun Sankey diagrammasi: kimyoviy energiyadan tovuş, yoruğlik, issiqlik, g.p.e. va k.e. strelkalari çiqadi.	Диаграмма Санки для взлетающей ракеты: из химической энергии выходят стрелки звука, света, тепла, п. э. и к. э.	A Sankey diagram for a rocket in flight: from the chemical energy come arrows for sound, light, heat, g.p.e. and k.e.
+Energiyaning saqlaniş qonuni bu diagrammada qanday körinadi?	Как на этой диаграмме виден закон сохранения энергии?	How does this diagram show the conservation of energy?
+Kirgan strelkaning eni çiqqan barça strelkalar enlari yiğindisiga teng: umumiy energiya özgarmaydi.	Ширина входящей стрелки равна сумме ширин всех выходящих: общая энергия не меняется.	The width of the incoming arrow equals the sum of the widths of all the outgoing arrows: the total energy does not change.
+4: kir yuviş maşinasi har sekundda 1500 J iste’mol qiladi, kir yuvişga 1200 J ketadi. 5: çiroqqa har sekundda 12,0 J kimyoviy energiyadan elektr keladi, 8,4 J issiqlikka ketadi.	4: стиральная машина потребляет 1500 Дж каждую секунду, на стирку идёт 1200 Дж. 5: фонарик каждую секунду получает от батарейки 12,0 Дж, в тепло уходит 8,4 Дж.	4: a washing machine uses 1500 J each second and 1200 J goes into washing. 5: a lamp receives 12.0 J each second from chemical energy in a battery and 8.4 J becomes heat.
+6.2-rasm (maşq kitobi)	рис. 6.2 (рабочая тетрадь)	Figure 6.2 (workbook)
+Har sekundda issiqlikka ketgan energiya.	Энергия, уходящая в тепло каждую секунду.	The energy that becomes heat each second.
+E_isrof	E_потерь	E_wasted
+E = E_f + E_isrof	E = E_f + E_потерь	E = E_f + E_wasted
+Har sekunddagi yoruğlik energiyasi.	Световая энергия за каждую секунду.	The light energy given out each second.
+E_yoruğlik	E_света	E_light
+E = 12,0 J; issiqlik 8,4 J	E = 12,0 Дж; тепло 8,4 Дж	E = 12.0 J; heat 8.4 J
+6 va 7 a	6 и 7 a	6 and 7 a
+7: elektr stansiyasining FIKi 60 %, tarmoqniki 92 %, tejamkor çiroqniki 85 %. Stansiyaga 100 J energiya kirdi, deb oling va Sankey diagrammasini çizing. Barça isrof issiqlikka ötadi.	7: КПД электростанции 60 %, сети 92 %, экономной лампы 85 %. Считайте, что на станцию поступило 100 Дж энергии, и постройте диаграмму Санки. Все потери уходят в тепло.	7: a power station is 60 % efficient, the grid 92 % and a low-energy lamp 85 %. Take 100 J of energy going into the station and draw a Sankey diagram. All the waste becomes heat.
+Öquvçi: «Benzinli maşina qişda samaraliroq», dedi. Nega bunday deyiş mumkin?	Ученик сказал: «Бензиновая машина зимой эффективнее». Почему так можно сказать?	A student said, “A petrol car is more efficient in winter.” Why can this be true?
+Qişda dvigatel issiqligining bir qismi salonni isitadi, ya’ni foydali böladi. Yozda bu issiqlik isrof.	Зимой часть тепла двигателя обогревает салон, то есть становится полезной. Летом это тепло — потеря.	In winter some of the engine’s heat warms the inside of the car, so it is useful. In summer this heat is wasted.
+Stansiyadagi isrof.	Потери на станции.	Waste at the station.
+E_isrof = E − ηE	E_потерь = E − ηE	E_wasted = E − ηE
+Tarmoqdagi isrof.	Потери в сети.	Waste in the grid.
+Çiroqdan çiqqan yoruğlik energiyasi.	Световая энергия лампы.	The light energy from the lamp.
+E_f = ηE	E_f = ηE	E_f = ηE
+3–7: raketa va kir yuviş maşinasi uçun energiya oqimi diagrammalarini çizing.	3–7: постройте диаграммы потока энергии для ракеты и стиральной машины.	3–7: draw energy flow diagrams for a rocket and a washing machine.
+Energiyaning saqlaniş qonuni	Закон сохранения энергии	Conservation of energy
+Eni ∝ energiya.	Ширина ∝ энергии.	Width ∝ energy.
+Unda kirgan va chiqqan energiyalar teng bo‘lmay qoladi — diagramma noto‘g‘ri.	Тогда подведённая и отданная энергии не равны — диаграмма неверна.	Then the energy in and the energy out are not equal, so the diagram is wrong.
+Har qanday chiroq qiziydi; cho‘g‘lanma lampada energiyaning ko‘p qismi issiqlikka ketadi.	Любая лампа нагревается; в лампе накаливания большая часть энергии уходит в тепло.	Every lamp gets warm; in a filament lamp most of the energy becomes heat.
+Kamroq energiya issiqlikka ketadi.	Меньше энергии уходит в тепло.	Less energy becomes heat.
+Tovush energiyasi juda kichik; asosiy isrof — issiqlik.	Энергия звука очень мала; главная потеря — тепло.	Sound energy is very small; the main waste is heat.
+energiya uzatilişini energiya oqimi (Sankey) diagrammasida tasvirlaysiz;	изображаете передачу энергии диаграммой потока (Санки);	you will show energy transfers in an energy flow (Sankey) diagram;
+energiyaning saqlaniş qonunini diagrammada qöllaysiz.	применяете к диаграмме закон сохранения энергии.	you will apply the conservation of energy to the diagram.
+Sankey diagrammasida strelka kengligi energiya miqdoriga mos: çiqqan strelkalar kengliklari yiğindisi kirgan strelka kengligiga teng.	В диаграмме Санки ширина стрелки соответствует количеству энергии: сумма ширин выходящих стрелок равна ширине входящей.	In a Sankey diagram the width of an arrow shows the amount of energy: the widths of the outgoing arrows add up to the width of the incoming arrow.
+Kirgan energiya = foydali energiya + isrof bölgan energiya (odatda issiqlik).	Подведённая энергия = полезная энергия + потери (обычно тепло).	Input energy = useful energy + wasted energy (usually heat).
+Maşina yoqilğining hammasini harakatga sarflaydimi? Qolgan energiya qayerga yöqoladi?	Всё ли топливо машина тратит на движение? Куда девается остальная энергия?	Does a car use all its fuel for movement? Where does the rest of the energy go?
+energiyaning saqlaniş qonunini ifodalayman va hisoblarda qöllayman;	формулирую закон сохранения энергии и применяю его в расчётах;	I can state the law of conservation of energy and use it in calculations;
+FIKni energiya yoki quvvat orqali uluş va foizda hisoblayman;	вычисляю КПД в долях и процентах через энергию или мощность;	I can calculate efficiency as a fraction and a percentage from energy or power;
+ketma-ket qurilmalar tizimining umumiy FIKini topaman.	нахожу общий КПД цепочки устройств.	I can find the overall efficiency of devices in a chain.
+energiya bir turdan boşqasiga ötganda uning umumiy miqdori özgarmaydi	при переходе энергии из одного вида в другой её общее количество не меняется	when energy changes from one form to another, the total amount stays the same
+Foydali iş koeffitsiyenti (FIK)	Коэффициент полезного действия (КПД)	Efficiency
+berilgan energiyaning foydali uzatilgan uluşi	доля подведённой энергии, переданная с пользой	the fraction of the input energy that is transferred usefully
+Moylaş	Смазка	Lubrication
+sirtlar bir-biriga nisbatan oson siljişi uçun modda (odatda suyuqlik) qöllaş	применение вещества (обычно жидкости), чтобы поверхности легче скользили друг по другу	using a substance (usually a liquid) so that surfaces slide over each other more easily
+Tarqalgan energiya	Рассеянная энергия	Dissipated energy
+foydasi tegmagan, atrofga issiqlik bölib tarqalgan energiya	энергия, которая не принесла пользы и разошлась вокруг в виде тепла	energy that did nothing useful and spread into the surroundings as heat
+\(\eta = \dfrac{E_{\text{foydali}}}{E_{\text{berilgan}}}\times 100\%\)	\(\eta = \dfrac{E_{\text{полезн}}}{E_{\text{подв}}}\times 100\%\)	\(\eta = \dfrac{E_{\text{useful}}}{E_{\text{input}}}\times 100\%\)
+\(\eta = \dfrac{P_{\text{foydali}}}{P_{\text{berilgan}}}\times 100\%\)	\(\eta = \dfrac{P_{\text{полезн}}}{P_{\text{подв}}}\times 100\%\)	\(\eta = \dfrac{P_{\text{useful}}}{P_{\text{input}}}\times 100\%\)
+Energiya yöqdan bor bölmaydi va bordan yöq bölmaydi. Ötişdan oldin va keyin umumiy energiya bir xil. Agar hisobda farq çiqsa, e’tiborga olinmagan zaxira yoki isrofni qidiramiz.	Энергия не возникает из ничего и не исчезает. До и после перехода общая энергия одинакова. Если в расчёте получилась разница, ищем неучтённый запас или потери.	Energy does not come from nothing and does not disappear. The total is the same before and after a transfer. If your calculation shows a difference, look for a store or a loss that you have missed.
+FIK — foydali energiyaning berilgan energiyaga nisbati. Masalan, çöğlanma lampa 100 J dan 15 J yoruğlik beradi: FIK = 15 %. Tejamkor lampa 25 J dan 15 J yoruğlik beradi: FIK = 60 %. FIK heç qaçon 100 % dan oşmaydi.	КПД — отношение полезной энергии к подведённой. Например, лампа накаливания из 100 Дж даёт 15 Дж света: КПД = 15 %. Экономная лампа из 25 Дж даёт 15 Дж света: КПД = 60 %. КПД никогда не превышает 100 %.	Efficiency is the useful energy divided by the input energy. For example, a filament lamp gives 15 J of light from 100 J, so its efficiency is 15 %. A low-energy lamp gives 15 J of light from 25 J: 60 %. Efficiency is never more than 100 %.
+Ketma-ket qurilmalar	Цепочка устройств	Devices in a chain
+Energiya bir neça qurilmadan ötsa, umumiy FIK ular FIKlarining köpaytmasiga teng: \(\eta = \eta_1\eta_2\eta_3\ldots\). Masalan, 60 % li stansiya, 92 % li tarmoq va 85 % li lampa: 0,60 × 0,92 × 0,85 ≈ 0,47.	Если энергия проходит через несколько устройств, общий КПД равен произведению их КПД: \(\eta = \eta_1\eta_2\eta_3\ldots\). Например, станция 60 %, сеть 92 % и лампа 85 %: 0,60 × 0,92 × 0,85 ≈ 0,47.	If energy passes through several devices, the overall efficiency is the product of their efficiencies: \(\eta = \eta_1\eta_2\eta_3\ldots\). For example, a 60 % station, a 92 % grid and an 85 % lamp: 0.60 × 0.92 × 0.85 ≈ 0.47.
+FIKni ölçaş	Измеряем КПД	Measuring efficiency
+Qiyalik — «qurilma»: u g.p.e.ni kinetik energiyaga aylantiradi. Uning FIKi qança?	Склон — это «устройство»: он превращает потенциальную энергию в кинетическую. Каков его КПД?	The slope is a “device” that turns g.p.e. into kinetic energy. What is its efficiency?
+Isrof 25 % bölsa, qiyalikning FIKi:	Если потери 25 %, КПД склона:	If the loss is 25 %, the efficiency of the slope is:
+Pastda Ek ni va boşlanğiç Ep ni öqing. FIK = Ek/Ep × 100 % ni hisoblang.	Прочитайте Ek внизу и начальную Ep. Вычислите КПД = Ek/Ep × 100 %.	Read Ek at the bottom and the initial Ep. Calculate efficiency = Ek/Ep × 100 %.
+Hisoblagan FIK isrof slayderi bilan mos keldimi?	Совпал ли вычисленный КПД с ползунком потерь?	Does your efficiency agree with the loss slider?
+FIK = foydali/berilgan. Bu yerda foydali — pastdagi kinetik energiya, berilgan — tepadagi g.p.e.	КПД = полезная/подведённая. Здесь полезная — кинетическая энергия внизу, подведённая — потенциальная энергия наверху.	Efficiency = useful/input. Here the useful energy is the k.e. at the bottom and the input is the g.p.e. at the top.
+Gaz elektr stansiyasi har sekundda 1000 MJ oladi va 450 MJ elektr beradi. FIK?	Газовая электростанция каждую секунду получает 1000 МДж и отдаёт 450 МДж электроэнергии. КПД?	A gas-fired power station takes in 1000 MJ each second and supplies 450 MJ of electrical energy. What is its efficiency?
+Ikki lampa	Две лампы	Two lamps
+Ikki lampa bir xil yoruğlik beradi, lekin biri 100 J, ikkinçisi 25 J iste’mol qiladi. Qaysi biri samaraliroq?	Две лампы светят одинаково, но одна потребляет 100 Дж, а другая 25 Дж. Какая эффективнее?	Two lamps give the same light, but one uses 100 J and the other 25 J. Which is more efficient?
+15 J yoruğlik 25 J iste’moldan. FIK:	15 Дж света из 25 Дж. КПД:	15 J of light from 25 J. Efficiency:
+Isrofni 50 % va 20 % ga qöyib, pastdagi foydali (kinetik) energiyani soliştiring.	Поставьте потери 50 % и 20 % и сравните полезную (кинетическую) энергию внизу.	Set the loss to 50 % and then 20 % and compare the useful (kinetic) energy at the bottom.
+Bir xil foydali energiya uçun FIK past qurilma köproq energiya talab qiladimi?	Нужно ли устройству с низким КПД больше энергии ради той же полезной энергии?	For the same useful energy, does a device with low efficiency need more energy?
+Bir xil foydali natija uçun kerakli energiya: \(E_{\text{berilgan}} = E_{\text{foydali}}/\eta\). FIK past bölsa, köp energiya kerak va köp isrof böladi.	Энергия, нужная для той же пользы: \(E_{\text{подв}} = E_{\text{полезн}}/\eta\). Чем ниже КПД, тем больше нужно энергии и тем больше потери.	The energy needed for the same result is \(E_{\text{input}} = E_{\text{useful}}/\eta\). The lower the efficiency, the more energy is needed and the more is wasted.
+Elektr isitkiç FIKi 100 %, çunki unda isrof yöq.	КПД электрического обогревателя 100 %, потому что у него нет потерь.	An electric heater is 100 % efficient because nothing is wasted.
+Volfram tolali lampa FIKi 4 %. 6 J yoruğlik uçun qança elektr energiya kerak?	КПД лампы с вольфрамовой нитью 4 %. Сколько электроэнергии нужно для 6 Дж света?	A tungsten filament lamp is 4 % efficient. How much electrical energy is needed for 6 J of light?
+Zanjir böylab FIK	КПД цепочки	Efficiency along a chain
+Quyoş panelidan uyimizdagi rozetkagaça energiya bir neça qurilmadan ötadi. Oxirida qança qoladi?	От солнечной панели до розетки в доме энергия проходит несколько устройств. Сколько останется в конце?	Energy passes through several devices between a solar panel and the socket at home. How much is left at the end?
+FIKlari 20 % va 95 % bölgan ikki qurilma ketma-ket. Umumiy FIK:	Два устройства с КПД 20 % и 95 % стоят одно за другим. Общий КПД:	Two devices with efficiencies of 20 % and 95 % are joined in a chain. Overall efficiency:
+Isrofni 50 % qiling — bu ikkita 70 % li qurilma ketma-ket ulanganiga deyarli teng (0,7 × 0,7 = 0,49).	Поставьте потери 50 % — это почти то же, что два устройства по 70 % подряд (0,7 × 0,7 = 0,49).	Set the loss to 50 %: this is almost the same as two 70 % devices in a chain (0.7 × 0.7 = 0.49).
+Har bir bosqiç FIKi yuqori bölsa ham, umumiy FIK nega past çiqadi?	Почему общий КПД низкий, даже если КПД каждого этапа высокий?	Why is the overall efficiency low even if each stage is efficient?
+Har bir bosqiç öz uluşini «oladi». Köpaytma har doim eng kiçik FIKdan ham kiçik böladi.	Каждый этап забирает свою долю. Произведение всегда меньше самого маленького КПД.	Every stage takes its share. The product is always less than the smallest efficiency.
+Umumiy FIK — bosqiçlar FIKlarining örtaçasi.	Общий КПД — среднее КПД этапов.	The overall efficiency is the average of the stages.
+Quyoş paneli 20 %, invertor, ikkala transformator va kabel 95 % dan. 1000 J dan qança yetib boradi?	Солнечная панель 20 %, инвертор, оба трансформатора и кабель по 95 %. Сколько дойдёт из 1000 Дж?	A solar panel is 20 % efficient; the inverter, both transformers and the cable are 95 % each. How much of 1000 J arrives?
+Kir yuviş maşinasi motori har sekundda 1200 J oladi; 900 J barabanni aylantiradi.	Двигатель стиральной машины каждую секунду получает 1200 Дж; 900 Дж вращают барабан.	The motor of a washing machine takes in 1200 J each second; 900 J turns the drum.
+Har sekunddagi issiqlik.	Тепло за каждую секунду.	Heat produced each second.
+E_isrof = E − E_f	E_потерь = E − E_f	E_wasted = E − E_f
+FIK (%).	КПД (%).	Efficiency (%).
+Nega issiqlik «isrof» deyiladi?	Почему тепло называют «потерями»?	Why is the heat called “wasted”?
+Maşinaning vazifasi — barabanni aylantiriş; issiqlik bu maqsadga xizmat qilmaydi va atrofga tarqalib, qayta foydalanib bölmaydi.	Задача машины — вращать барабан; тепло этому не помогает, рассеивается вокруг, и использовать его снова нельзя.	The machine’s job is to turn the drum; the heat does not help with this, spreads into the surroundings and cannot be used again.
+Gaz stansiyasi har sekundda 1000 MJ oladi, 450 MJ elektr beradi; kömir stansiyasi 600 MJ oladi, 150 MJ beradi. Çiroq: 12,0 J kiradi, 8,4 J issiqlik.	Газовая станция каждую секунду получает 1000 МДж и отдаёт 450 МДж электроэнергии; угольная получает 600 МДж и отдаёт 150 МДж. Лампа: подведено 12,0 Дж, тепло 8,4 Дж.	Each second a gas-fired station takes in 1000 MJ and supplies 450 MJ of electrical energy; a coal-fired station takes in 600 MJ and supplies 150 MJ. Lamp: 12.0 J in, 8.4 J heat.
+Gaz stansiyasi FIKi.	КПД газовой станции.	Efficiency of the gas-fired station.
+Kömir stansiyasi FIKi.	КПД угольной станции.	Efficiency of the coal-fired station.
+25 % — gaz stansiyasi samaraliroq	25 % — газовая станция эффективнее	25 % — the gas-fired station is more efficient
+Çiroq FIKi.	КПД лампы.	Efficiency of the lamp.
+Quyoş paneli 20 %; invertor, kuçaytiruvçi transformator, kabel, pasaytiruvçi transformator — har biri 95 %. Panelga 1000 J tuşadi.	Солнечная панель 20 %; инвертор, повышающий трансформатор, кабель, понижающий трансформатор — по 95 %. На панель падает 1000 Дж.	A solar panel is 20 % efficient; the inverter, step-up transformer, cable and step-down transformer are 95 % each. 1000 J falls on the panel.
+Iste’molçiga yetib borgan energiya.	Энергия, дошедшая до потребителя.	The energy that reaches the user.
+Tizimning umumiy FIKi.	Общий КПД системы.	The overall efficiency of the system.
+η₁ = 0,20; törtta 0,95	η₁ = 0,20; четыре по 0,95	η₁ = 0.20; four of 0.95
+Elektr stansiyasining FIKi 60 %, tarmoqniki 92 %. Tejamkor çiroqning FIKi 85 %, çöğlanma çiroqniki 10 %.	КПД электростанции 60 %, сети 92 %. КПД экономной лампы 85 %, лампы накаливания 10 %.	A power station is 60 % efficient and the grid 92 %. A low-energy lamp is 85 % efficient and a filament lamp 10 %.
+Tejamkor çiroq bilan butun tizim FIKi.	КПД всей системы с экономной лампой.	Efficiency of the whole system with the low-energy lamp.
+Çöğlanma çiroq bilan butun tizim FIKi.	КПД всей системы с лампой накаливания.	Efficiency of the whole system with the filament lamp.
+6.1-masala namunasi va 8	Образец решения 6.1 и вопрос 8	Worked example 6.1 and question 8
+Avtomobil har sekundda 3 × 10⁵ J yoqilği energiyasi sarflaydi; 1,3 × 10⁵ J k.e. va 0,7 × 10⁵ J g.p.e. oladi. 8: lampa har sekundda 60 J oladi, 4 J yoruğlik beradi.	Автомобиль каждую секунду тратит 3 × 10⁵ Дж энергии топлива; он получает 1,3 × 10⁵ Дж к. э. и 0,7 × 10⁵ Дж п. э. 8: лампа каждую секунду получает 60 Дж и даёт 4 Дж света.	A car uses 3 × 10⁵ J of fuel energy each second; it gains 1.3 × 10⁵ J of k.e. and 0.7 × 10⁵ J of g.p.e. 8: a lamp takes in 60 J each second and gives out 4 J of light.
+Avtomobil har sekundda qança issiqlik çiqaradi?	Сколько тепла выделяет автомобиль каждую секунду?	How much heat does the car give out each second?
+kimyoviy = k.e. + g.p.e. + issiqlik	химическая = к. э. + п. э. + тепло	chemical = k.e. + g.p.e. + heat
+Lampadan har sekundda qança energiya çiqadi?	Сколько энергии выходит из лампы каждую секунду?	How much energy leaves the lamp each second?
+çiqqan	отдано	output
+saqlaniş qonuni	закон сохранения	conservation of energy
+60 J — qança kirsa, şunça çiqadi	60 Дж — сколько вошло, столько и вышло	60 J — what goes in must come out
+kirgan 60 J	подведено 60 Дж	60 J in
+Har sekundda qança issiqlik?	Сколько тепла каждую секунду?	How much heat each second?
+E = 60 J; yoruğlik 4 J	E = 60 Дж; свет 4 Дж	E = 60 J; light 4 J
+12: tejamkor lampa 25 J dan 15 J yoruğlik. 13: tölqin stansiyasi 100 TJ oladi, 32 TJ beradi. 14: volfram lampa FIKi 4 %, har sekundda 6 J yoruğlik.	12: экономная лампа даёт 15 Дж света из 25 Дж. 13: волновая станция получает 100 ТДж и отдаёт 32 ТДж. 14: КПД вольфрамовой лампы 4 %, каждую секунду 6 Дж света.	12: a low-energy lamp gives 15 J of light from 25 J. 13: a wave power station takes in 100 TJ and supplies 32 TJ. 14: a tungsten lamp is 4 % efficient and gives 6 J of light each second.
+Tejamkor lampa FIKi.	КПД экономной лампы.	Efficiency of the low-energy lamp.
+Tölqin stansiyasi FIKi.	КПД волновой станции.	Efficiency of the wave power station.
+Har sekundda beriladigan elektr energiya.	Электроэнергия, подводимая каждую секунду.	The electrical energy supplied each second.
+Saqlaniş qonuni va FIK ta’riflari.	Закон сохранения и определение КПД.	Conservation of energy and the definition of efficiency.
+Qaysi mulohaza saqlaniş qonuniga yaqin: A) faqat töplaş yoki uzatiş mumkin; B) zaxiralar energiya yaratadi; D) uzatiş bilan yöq qiliş mumkin; E) faqat uzatiş mumkin.	Какое утверждение ближе к закону сохранения: A) энергию можно только запасать или передавать; B) запасы создают энергию; D) при передаче её можно уничтожить; E) её можно только передавать.	Which statement is closest to the conservation of energy: A) energy can only be stored or transferred; B) stores create energy; D) it can be destroyed by a transfer; E) it can only be transferred.
+A — energiya yaratilmaydi va yöq qilinmaydi, faqat töplanadi yoki uzatiladi.	A — энергия не создаётся и не уничтожается, она только запасается или передаётся.	A — energy is not created or destroyed; it is only stored or transferred.
+isrof energiya = ?; FIK = ?	потери энергии = ?; КПД = ?	wasted energy = ?; efficiency = ?
+isrof = berilgan − foydali; FIK = foydali/berilgan (× 100 %).	потери = подведённая − полезная; КПД = полезная/подведённая (× 100 %).	wasted = input − useful; efficiency = useful/input (× 100 %).
+100 W lampa uçun Sankey diagrammasi (har sekundga): stansiya isrofi 208 J, uzatiş liniyasi isrofi 4 J, lampaga 100 J yetadi, undan 7 J yoruğlik, 93 J issiqlik.	Диаграмма Санки для лампы 100 Вт (за каждую секунду): потери на станции 208 Дж, в линии 4 Дж, до лампы доходит 100 Дж, из них 7 Дж свет и 93 Дж тепло.	Sankey diagram for a 100 W lamp (each second): 208 J is wasted at the station and 4 J in the cables; 100 J reaches the lamp, giving 7 J of light and 93 J of heat.
+Sankey diagrammasi (148-bet)	Диаграмма Санки (с. 148)	Sankey diagram (p. 148)
+Stansiyaga kirgan energiya.	Энергия, поступившая на станцию.	The energy that goes into the station.
+kiriş = çiqişlar yiğindisi	вход = сумма выходов	input = sum of outputs
+Stansiya FIKi.	КПД станции.	Efficiency of the station.
+çiqiş 104 J; kiriş 312 J	выход 104 Дж; вход 312 Дж	output 104 J; input 312 J
+Lampa FIKi.	КПД лампы накаливания (100 Вт).	Efficiency of the 100 W lamp.
+Lampadagi isrof.	Потери в лампе.	Waste in the lamp.
+Maşq kitobi 6.2	Рабочая тетрадь 6.2	Workbook 6.2
+Uyingizdagi lampalarning qadoğidan iste’mol quvvati va yoruğlik oqimini topib, ularni soliştiring.	Найдите на упаковках домашних ламп потребляемую мощность и световой поток и сравните их.	Find the power and the light output on the packaging of the lamps at home and compare them.
+Energiyani hisoblaş	Расчёт энергии	Energy calculations
+Unda qurilma energiyani yo‘qdan yaratgan bo‘lardi — saqlanish qonuniga zid.	Тогда устройство создавало бы энергию из ничего — это противоречит закону сохранения.	The device would then be creating energy from nothing, which breaks the law of conservation.
+Isitkichning vazifasi — issiqlik; barcha elektr energiya issiqlikka o‘tadi.	Задача обогревателя — давать тепло, и вся электроэнергия переходит в тепло.	A heater’s job is to give heat, and all the electrical energy becomes heat.
+Ko‘paytmasi: 0,9 × 0,9 = 0,81, o‘rtacha 0,9 emas.	Это произведение: 0,9 × 0,9 = 0,81, а не среднее 0,9.	It is the product: 0.9 × 0.9 = 0.81, not the average 0.9.
+«foydali iş koeffitsiyenti» (FIK) tuşunçasini özlaştirasiz;	усваиваете понятие коэффициента полезного действия (КПД);	you will understand the idea of efficiency;
+qurilmalar va elektr stansiyalarining FIK ini hisoblaysiz va taqqoslaysiz.	вычисляете и сравниваете КПД приборов и электростанций.	you will calculate and compare the efficiency of devices and power stations.
+Nima foydali ekanini aniqlaş uçun özingizga savol bering: «Bu qurilma nima uçun işlatiladi?» Lampoçka yoruğlik uçun, demak, uning issiqligi foydali emas.	Чтобы понять, что полезно, спросите себя: «Для чего нужен этот прибор?» Лампа нужна для света, значит, её тепло бесполезно.	To decide what is useful, ask yourself, “What is this device for?” A lamp is for light, so its heat is not useful.
+FIK doim 100 % dan kiçik; ketma-ket ulangan qurilmalarning umumiy FIK i ularning FIK lari köpaytmasiga teng.	КПД не бывает больше 100 %; общий КПД цепочки устройств равен произведению их КПД.	Efficiency is never more than 100 %; the overall efficiency of devices in a chain is the product of their efficiencies.
+FIK ni energiya orqali ham, quvvat orqali ham hisoblaş mumkin.	КПД можно вычислить и через энергию, и через мощность.	Efficiency can be calculated from energy or from power.
+Balandlikka sakrovçi sportçi tösiqdan qanday ötadi? U qança energiya «sotib oladi»?	Как прыгун в высоту преодолевает планку? Сколько энергии он «покупает»?	How does a high jumper clear the bar? How much energy does the jumper “buy”?
+g.p.e. özgarişini \(\Delta E_p = mg\Delta h\) bilan hisoblayman;	вычисляю изменение п. э. по формуле \(\Delta E_p = mg\Delta h\);	I can calculate the change in g.p.e. with \(\Delta E_p = mg\Delta h\);
+kinetik energiyani \(E_k = \tfrac12 mv^2\) bilan hisoblayman va tezlik kvadratining ta’sirini tuşuntiraman;	вычисляю кинетическую энергию по формуле \(E_k = \tfrac12 mv^2\) и объясняю роль квадрата скорости;	I can calculate kinetic energy with \(E_k = \tfrac12 mv^2\) and explain the effect of squaring the speed;
+energiyaning saqlaniş qonuni yordamida balandlik yoki tezlikni topaman.	нахожу высоту или скорость с помощью закона сохранения энергии.	I can find a height or a speed using the conservation of energy.
+G.p.e. özgarişi	Изменение п. э.	Change in g.p.e.
+oğirlik × vertikal balandlik özgarişi	вес × изменение высоты по вертикали	weight × change in vertical height
+\(E_k = \tfrac12 mv^2\); v — skalyar tezlik	\(E_k = \tfrac12 mv^2\); v — модуль скорости	\(E_k = \tfrac12 mv^2\); v is the speed
+jism oğirligi qöyilgan nuqta; g.p.e. aynan uning balandligi bilan hisoblanadi	точка, в которой приложена сила тяжести тела; п. э. считают именно по её высоте	the point where the weight of an object acts; g.p.e. is calculated from its height
+Vertikal balandlik	Высота по вертикали	Vertical height
+qiyalik uzunligi emas, faqat yuqoriga kötariliş	не длина склона, а только подъём вверх	not the length of the slope, only the rise
+\(mgh = \tfrac12 m v^2 \Rightarrow v = \sqrt{2gh}\)	\(mgh = \tfrac12 m v^2 \Rightarrow v = \sqrt{2gh}\)	\(mgh = \tfrac12 m v^2 \Rightarrow v = \sqrt{2gh}\)
+Jismni Δh ga kötarganda uning g.p.e.si \(mg\Delta h\) ga ortadi. Faqat vertikal balandlik hisobga olinadi: poyezd 1 km qiyalik böylab yursa ham, atigi 10 m kötarilişi mumkin. Orbitadagi yöldoşning g.p.e.si özgarmaydi.	Если поднять тело на Δh, его потенциальная энергия вырастет на \(mg\Delta h\). Учитывается только высота по вертикали: поезд может проехать 1 км по склону и подняться всего на 10 м. Потенциальная энергия спутника на орбите не меняется.	Raising an object by Δh increases its g.p.e. by \(mg\Delta h\). Only vertical height counts: a train may travel 1 km along a slope and rise only 10 m. The g.p.e. of a satellite in orbit does not change.
+\(E_k = \tfrac12 mv^2\). Tezlik 2 marta ortsa, k.e. 4 marta ortadi; 3 marta ortsa — 9 marta. Şuning uçun 2000 kg maşina 10 m/s dan 20 m/s gaça tezlaşganda k.e. 100 kJ dan 400 kJ ga ortadi. Hisobda avval tezlikni kvadratga kötaring!	\(E_k = \tfrac12 mv^2\). Скорость вдвое больше — к. э. в 4 раза больше, втрое больше — в 9 раз. Поэтому при разгоне автомобиля массой 2000 кг с 10 до 20 м/с к. э. растёт со 100 до 400 кДж. В расчёте сначала возведите скорость в квадрат!	\(E_k = \tfrac12 mv^2\). Doubling the speed makes k.e. 4 times larger; tripling it makes k.e. 9 times larger. So when a 2000 kg car speeds up from 10 m/s to 20 m/s its k.e. rises from 100 kJ to 400 kJ. Always square the speed first!
+Saqlaniş qonuni bilan hisob	Расчёт по закону сохранения	Calculating with conservation of energy
+Havo qarşiligi bölmasa, yuqoriga otilgan töpning pastdagi k.e.si tepadagi g.p.e.ga teng: \(\tfrac12 mv^2 = mgh\), demak \(h = v^2/(2g)\) — massaga boğliq emas! Xuddi şunday, h balandlikdan tuşgan jism tezligi \(v = \sqrt{2gh}\).	Если сопротивления воздуха нет, к. э. брошенного вверх мяча внизу равна его п. э. наверху: \(\tfrac12 mv^2 = mgh\), значит, \(h = v^2/(2g)\) — от массы не зависит! Так же скорость тела, упавшего с высоты h: \(v = \sqrt{2gh}\).	Without air resistance, the k.e. of a ball thrown upwards equals its g.p.e. at the top: \(\tfrac12 mv^2 = mgh\), so \(h = v^2/(2g)\), which does not depend on mass! In the same way, an object that falls from height h has speed \(v = \sqrt{2gh}\).
+Tezlik balandlikka qanday boğliq?	Как скорость зависит от высоты?	How does speed depend on height?
+2 m balandlikdan tuşgan öyinçoq maşina pastda qanday tezlikka ega böladi?	Игрушечная машинка скатилась с высоты 2 м. Какой будет её скорость внизу?	A toy car rolls down from a height of 2 m. How fast is it at the bottom?
+h = 2,0 m, g = 9,8. Pastdagi tezlik:	h = 2,0 м, g = 9,8. Скорость внизу:	h = 2.0 m, g = 9.8. Speed at the bottom:
+h ni özgartirib, pastdagi tezlikni öqing. Keyin massani özgartiring.	Меняйте h и записывайте скорость внизу. Затем меняйте массу.	Change h and read the speed at the bottom. Then change the mass.
+Massa özgarganda pastdagi tezlik özgardimi? h 4 marta ortganda-çi?	Изменилась ли скорость внизу, когда изменили массу? А когда h увеличили в 4 раза?	Did the speed at the bottom change when the mass changed? And when h became 4 times larger?
+\(v = \sqrt{2gh}\) — massaga boğliq emas. Balandlik 4 marta ortsa, tezlik 2 marta ortadi.	\(v = \sqrt{2gh}\) — от массы не зависит. Высота в 4 раза больше — скорость в 2 раза больше.	\(v = \sqrt{2gh}\) does not depend on mass. If the height is 4 times larger, the speed doubles.
+Oğirroq şarça qiyalikdan tezroq tuşib keladi.	Более тяжёлый шарик скатывается быстрее.	A heavier ball comes down the slope faster.
+Öyinçoq maşina 2,0 m balandlikdan işqalanişsiz tuşdi. Pastdagi tezlik (g = 9,8)?	Игрушечная машинка скатилась без трения с высоты 2,0 м. Скорость внизу (g = 9,8)?	A toy car rolls down 2.0 m without friction. What is its speed at the bottom (g = 9.8)?
+Tezlik kvadrati	Квадрат скорости	Speed squared
+Avtomagistralda tezlikni oşirsak, nega yoqilği sarfi keskin ortadi?	Почему на автомагистрали при большей скорости резко растёт расход топлива?	Why does fuel use rise sharply when we drive faster on a motorway?
+Tezlik 2 marta ortsa, k.e.:	Скорость выросла в 2 раза, к. э.:	The speed doubles; the k.e.:
+h = 0,75 m va h = 3 m da pastdagi tezlik va Ek ni yozing.	Запишите скорость внизу и Ek при h = 0,75 м и h = 3 м.	Write down the speed at the bottom and Ek for h = 0.75 m and h = 3 m.
+Tezliklar nisbati 2 bölsa, Ek nisbati qança?	Если скорости отличаются в 2 раза, во сколько раз отличаются Ek?	If the speeds are in the ratio 2, what is the ratio of the Ek values?
+K.e. tezlik kvadratiga proporsional: tezlik 2 marta — energiya 4 marta. Şu sababli katta tezlikda töxtaş yöli ham keskin uzayadi.	К. э. пропорциональна квадрату скорости: скорость вдвое — энергия вчетверо. Поэтому при большой скорости резко удлиняется и тормозной путь.	K.e. is proportional to speed squared: twice the speed, four times the energy. That is why the braking distance also grows sharply at high speed.
+k.e. ni hisoblaşda ½·m·v ni hisoblab, keyin kvadratga kötaramiz.	Чтобы найти к. э., считаем ½·m·v, а потом возводим в квадрат.	To find k.e. we work out ½·m·v and then square it.
+600 kg maşina 25 m/s dan 12 m/s gaça sekinladi. K.e. qançaga kamaydi?	Автомобиль массой 600 кг замедлился с 25 до 12 м/с. На сколько уменьшилась к. э.?	A 600 kg car slows from 25 m/s to 12 m/s. By how much does its k.e. decrease?
+Yuqoriga otilgan töp	Мяч, брошенный вверх	A ball thrown upwards
+Qizça 0,20 kg töpni 8,0 m/s tezlik bilan yuqoriga otdi. Töp qança balandlikka kötariladi?	Девочка бросила вверх мяч массой 0,20 кг со скоростью 8,0 м/с. На какую высоту он поднимется?	A girl throws a 0.20 kg ball upwards at 8.0 m/s. How high does it rise?
+Töp eng yuqori nuqtada:	В верхней точке у мяча:	At its highest point the ball has:
+k.e. = 0, g.p.e. eng katta	к. э. = 0, п. э. наибольшая	k.e. = 0 and the greatest g.p.e.
+k.e. eng katta	к. э. наибольшая	the greatest k.e.
+ikkalasi nol	обе равны нулю	both equal to zero
+Modeldagi harakatni teskari tasavvur qiling: 3,2 m dan tuşgan şarça pastda ≈ 8 m/s tezlik oladi.	Представьте движение в модели наоборот: шарик, упавший с 3,2 м, внизу имеет скорость ≈ 8 м/с.	Imagine the motion in the model in reverse: a ball that falls 3.2 m reaches ≈ 8 m/s at the bottom.
+Pastdagi tezlik 8 m/s ga yaqinmi? Demak, 8 m/s bilan otilgan töp qança kötariladi?	Близка ли скорость внизу к 8 м/с? Значит, на сколько поднимется мяч, брошенный со скоростью 8 м/с?	Is the speed at the bottom close to 8 m/s? So how high does a ball thrown at 8 m/s rise?
+Pastdagi k.e. = tepadagi g.p.e.: \(h = v^2/(2g) = 64/20 = 3{,}2\) m (g = 10). Havo qarşiligi bölsa, töp pastroq kötariladi.	К. э. внизу = п. э. наверху: \(h = v^2/(2g) = 64/20 = 3{,}2\) м (g = 10). С сопротивлением воздуха мяч поднимется ниже.	K.e. at the bottom = g.p.e. at the top: \(h = v^2/(2g) = 64/20 = 3.2\) m (g = 10). With air resistance the ball does not rise as high.
+Oğirroq töp bir xil tezlikda pastroq kötariladi (havo qarşiligisiz).	Более тяжёлый мяч при той же скорости поднимется ниже (без сопротивления воздуха).	A heavier ball thrown at the same speed does not rise as high (no air resistance).
+0,20 kg töp 8,0 m/s bilan yuqoriga otildi. Kötariliş balandligi (g = 10)?	Мяч 0,20 кг бросили вверх со скоростью 8,0 м/с. Высота подъёма (g = 10)?	A 0.20 kg ball is thrown upwards at 8.0 m/s. How high does it rise (g = 10)?
+½mv²	½mv²	½mv²
+½m · 4v² = 2mv²; ½ · 2m · v² = mv².	½m · 4v² = 2mv²; ½ · 2m · v² = mv².	½m · 4v² = 2mv²; ½ · 2m · v² = mv².
+Formulalardan massani ifodalang.	Выразите массу из формул.	Rearrange the formulas to give the mass.
+Kinetik energiya formulasidan massa.	Масса из формулы кинетической энергии.	Mass from the kinetic energy formula.
+Eₖ = ½mv² ⇒ m = 2Eₖ/v².	Eₖ = ½mv² ⇒ m = 2Eₖ/v².	Eₖ = ½mv² ⇒ m = 2Eₖ/v².
+G.p.e. özgarişi formulasidan massa.	Масса из формулы изменения п. э.	Mass from the formula for the change in g.p.e.
+ΔEₚ = mgΔh ⇒ m = ΔEₚ/(gΔh).	ΔEₚ = mgΔh ⇒ m = ΔEₚ/(gΔh).	ΔEₚ = mgΔh ⇒ m = ΔEₚ/(gΔh).
+100 J kinetik energiyaga ega jism 10 m/s tezlikda harakatlanmoqda. Massasi qança?	Тело с кинетической энергией 100 Дж движется со скоростью 10 м/с. Какова его масса?	An object with 100 J of kinetic energy moves at 10 m/s. What is its mass?
+600 kg maşina 25 m/s tezlikda; ryukzak 20 kg, 2500 m çöqqi (g = 10).	Автомобиль массой 600 кг едет со скоростью 25 м/с; рюкзак 20 кг, вершина 2500 м (g = 10).	A 600 kg car moves at 25 m/s; a 20 kg rucksack is carried to a 2500 m summit (g = 10).
+Maşinaning k.e.si.	К. э. автомобиля.	The k.e. of the car.
+E_k = ½mv²	E_k = ½mv²	E_k = ½mv²
+Çöqqida ryukzakning g.p.e.si.	П. э. рюкзака на вершине.	The g.p.e. of the rucksack at the summit.
+Maşina 12 m/s gaça sekinlaşdi. K.e. kamayişi.	Автомобиль замедлился до 12 м/с. Уменьшение к. э.	The car slows to 12 m/s. Decrease in k.e.
+½m(v₁ − v₂)² emas!	Не ½m(v₁ − v₂)²!	Not ½m(v₁ − v₂)²!
+ΔE_k = ½mv₁² − ½mv₂²	ΔE_k = ½mv₁² − ½mv₂²	ΔE_k = ½mv₁² − ½mv₂²
+ΔE_k	ΔE_k	ΔE_k
+5: 0,20 kg töp 8,0 m/s bilan yuqoriga otildi (g = 10). 6: öyinçoq maşina 2,0 m balandlikdagi qiyalikdan tinç holatdan tuşdi.	5: мяч 0,20 кг бросили вверх со скоростью 8,0 м/с (g = 10). 6: игрушечная машинка скатилась из состояния покоя с горки высотой 2,0 м.	5: a 0.20 kg ball is thrown upwards at 8.0 m/s (g = 10). 6: a toy car starts from rest and rolls down a slope 2.0 m high.
+Töpning kötariliş balandligi.	Высота подъёма мяча.	How high the ball rises.
+mgh = ½mv²	mgh = ½mv²	mgh = ½mv²
+Maşinaning pastdagi tezligi (g = 10).	Скорость машинки внизу (g = 10).	The speed of the car at the bottom (g = 10).
+½mv² = mgh	½mv² = mgh	½mv² = mgh
+v = √(2gh)	v = √(2gh)	v = √(2gh)
+6.2-masala namunasi va 16–17	Образец решения 6.2 и вопросы 16–17	Worked example 6.2 and questions 16–17
+Atlet 50 kg, tepalik etagi 400 m, çöqqisi 1200 m (g = 10). 16: 100 kg qahramon 200 m ga sakraydi. 17: tomçi oğirligi 1 × 10⁻³ N, g.p.e. 0,8 J ga kamaydi.	Атлет 50 кг, подножие холма 400 м, вершина 1200 м (g = 10). 16: герой массой 100 кг прыгает на высоту 200 м. 17: вес капли 1 × 10⁻³ Н, п. э. уменьшилась на 0,8 Дж.	A 50 kg athlete; the foot of the hill is at 400 m and the top at 1200 m (g = 10). 16: a 100 kg superhero jumps 200 m high. 17: a raindrop weighs 1 × 10⁻³ N and loses 0.8 J of g.p.e.
+Atletning g.p.e. ortişi.	Увеличение п. э. атлета.	The athlete’s gain in g.p.e.
+ΔE_p	ΔE_p	ΔE_p
+ΔE_p = mgΔh	ΔE_p = mgΔh	ΔE_p = mgΔh
+Qahramon g.p.e.si ortişi (g = 10).	Увеличение п. э. героя (g = 10).	The superhero’s gain in g.p.e. (g = 10).
+Bulut balandligi.	Высота облака.	The height of the cloud.
+ΔE_p = WΔh	ΔE_p = WΔh	ΔE_p = WΔh
+W = 1 × 10⁻³ N; ΔE_p = 0,8 J	W = 1 × 10⁻³ Н; ΔE_p = 0,8 Дж	W = 1 × 10⁻³ N; ΔE_p = 0.8 J
+Δh = ΔE_p/W	Δh = ΔE_p/W	Δh = ΔE_p/W
+G.p.e. ortadimi, kamayadimi yoki özgarmaydimi?	П. э. растёт, уменьшается или не меняется?	Does the g.p.e. increase, decrease or stay the same?
+a) havo şari kötarilmoqda; b) quş özgarmas balandlikda uçmoqda; d) yomğir tomçisi tuşmoqda.	a) воздушный шар поднимается; b) птица летит на постоянной высоте; d) капля дождя падает.	a) a balloon is rising; b) a bird is flying at constant height; d) a raindrop is falling.
+a) ortadi; b) özgarmaydi; d) kamayadi.	a) растёт; b) не меняется; d) уменьшается.	a) increases; b) stays the same; d) decreases.
+6.3-masala namunasi va 19–21	Образец решения 6.3 и вопросы 19–21	Worked example 6.3 and questions 19–21
+2000 kg maşina 10 m/s tezlikda. 19: 10,5 g öq 553 m/s. 20: 86 kg yuguruvçi 12 m/s. 21: 2,0 g asalari 1,0 m/s va 1,0 g ari 2,0 m/s.	Автомобиль 2000 кг едет со скоростью 10 м/с. 19: пуля 10,5 г, 553 м/с. 20: бегун 86 кг, 12 м/с. 21: пчела 2,0 г, 1,0 м/с и оса 1,0 г, 2,0 м/с.	A 2000 kg car moves at 10 m/s. 19: a 10.5 g bullet at 553 m/s. 20: an 86 kg runner at 12 m/s. 21: a 2.0 g bee at 1.0 m/s and a 1.0 g wasp at 2.0 m/s.
+na)	а)	a)
+nb)	б)	b)
+20 m/s gaça tezlaşganda k.e. ortişi.	Рост к. э. при разгоне до 20 м/с.	The gain in k.e. when it speeds up to 20 m/s.
+ΔE_k = E_k₂ − E_k₁	ΔE_k = E_k₂ − E_k₁	ΔE_k = E_k₂ − E_k₁
+Öqning k.e.si.	К. э. пули.	The k.e. of the bullet.
+Yuguruvçining k.e.si.	К. э. бегуна.	The k.e. of the runner.
+Qaysi haşarotning k.e.si katta?	У какого насекомого к. э. больше?	Which insect has more k.e.?
+Asalari: ½ × 0,002 × 1² = 0,001 J; ari: ½ × 0,001 × 2² = 0,002 J — arining k.e.si 2 marta katta (tezlik kvadrati!).	Пчела: ½ × 0,002 × 1² = 0,001 Дж; оса: ½ × 0,001 × 2² = 0,002 Дж — у осы к. э. в 2 раза больше (квадрат скорости!).	Bee: ½ × 0.002 × 1² = 0.001 J; wasp: ½ × 0.001 × 2² = 0.002 J — the wasp has twice as much k.e. (speed squared!).
+Attraksion vagoni 50 m balandlikdagi P nuqtada töxtab, söng pastga harakatlanadi va R nuqtadan 20 m/s tezlik bilan ötadi (g = 10, işqalanişsiz).	Вагончик горок останавливается в точке P на высоте 50 м, затем едет вниз и проходит точку R со скоростью 20 м/с (g = 10, без трения).	A roller-coaster car stops at point P, 50 m high, then runs down and passes point R at 20 m/s (g = 10, no friction).
+R nuqtaning balandligi.	Высота точки R.	The height of point R.
+Massa kerak emas — u qisqaradi.	Масса не нужна — она сокращается.	The mass is not needed; it cancels.
+g h_P = g h_R + ½v_R²	g h_P = g h_R + ½v_R²	g h_P = g h_R + ½v_R²
+Ballistik mayatnik: 4,7 kg blok snaryad urilgaç 1,24 m/s tezlik oladi (g = 9,8).	Баллистический маятник: брусок 4,7 кг после удара снаряда получает скорость 1,24 м/с (g = 9,8).	Ballistic pendulum: a 4.7 kg block moves at 1.24 m/s after a projectile hits it (g = 9.8).
+Blokning k.e.si.	К. э. бруска.	The k.e. of the block.
+Blokning eng katta kötariliş balandligi.	Наибольшая высота подъёма бруска.	The greatest height the block rises.
+Blokka ötmagan k.e. qayerga ketadi?	Куда уходит к. э., не переданная бруску?	Where does the k.e. that is not given to the block go?
+Snaryad va blokning deformatsiyasiga, içki energiyaga (qizişga) va tovuşga.	На деформацию снаряда и бруска, во внутреннюю энергию (нагрев) и в звук.	Into deforming the projectile and the block, into internal energy (heating) and into sound.
+Energiyaning saqlanişi: qiyalikdan tuşgan şarça	Сохранение энергии: шарик, скатившийся по склону	Conservation of energy: a ball rolling down a slope
+Şarçani turli balandliklardan qöyib yuborib, pastdagi tezlikni ölçaş; k.e.ni boşlanğiç g.p.e. bilan soliştiriş.	Отпускать шарик с разных высот и измерять скорость внизу; сравнить к. э. с начальной п. э.	Release a ball from different heights and measure its speed at the bottom; compare its k.e. with the initial g.p.e.
+Maşq kitobi 6.3	Рабочая тетрадь 6.3	Workbook 6.3
+Zinapoyadan yugurib çiqib, g.p.e. özgarişingizni hisoblang (massangiz × 10 × qavat balandligi).	Взбегите по лестнице и вычислите изменение своей п. э. (ваша масса × 10 × высота этажа).	Run up a flight of stairs and calculate the change in your g.p.e. (your mass × 10 × the height of the floor).
+Biz foydalanadigan energiya	Энергия, которую мы используем	The energy we use
+Ishqalanishsiz model uchun tezlik massaga bog‘liq emas: m tenglamaning ikki tomonida qisqaradi.	В модели без трения скорость не зависит от массы: m сокращается в обеих частях уравнения.	In a model without friction the speed does not depend on mass: m cancels on both sides of the equation.
+v² ga proporsional.	Пропорциональна v².	Proportional to v².
+Faqat tezlik kvadratga ko‘tariladi: avval v², keyin × m, keyin : 2.	В квадрат возводят только скорость: сначала v², затем × m, затем : 2.	Only the speed is squared: first v², then × m, then ÷ 2.
+Bir lahza to‘xtaydi.	Он на миг останавливается.	It stops for an instant.
+h = v²/(2g) massaga bog‘liq emas.	h = v²/(2g) не зависит от массы.	h = v²/(2g) does not depend on mass.
+kinetik va gravitatsion potensial energiya özgarişini hisoblaş formulalarini eslaysiz;	вспоминаете формулы кинетической энергии и изменения гравитационной потенциальной энергии;	you will recall the formulas for kinetic energy and the change in gravitational potential energy;
+ularni energiyaning saqlaniş qonuni bilan murakkabroq masalalarda qöllaysiz.	применяете их вместе с законом сохранения энергии в более сложных задачах.	you will use them with the conservation of energy in harder problems.
+Tezlik \(v_1\) dan \(v_2\) ga özgarsa, kinetik energiya özgarişi \(\tfrac12 m v_2^2 - \tfrac12 m v_1^2\); \(\tfrac12 m (v_2 - v_1)^2\) emas!	Если скорость изменилась с \(v_1\) до \(v_2\), изменение кинетической энергии равно \(\tfrac12 m v_2^2 - \tfrac12 m v_1^2\), а не \(\tfrac12 m (v_2 - v_1)^2\)!	If the speed changes from \(v_1\) to \(v_2\), the change in kinetic energy is \(\tfrac12 m v_2^2 - \tfrac12 m v_1^2\), not \(\tfrac12 m (v_2 - v_1)^2\)!
+Yuqoriga otilgan jism: eng yuqori nuqtada kinetik energiya töliq potensial energiyaga ötadi: \(mgh = \tfrac12 mv^2\), bundan \(h = v^2/(2g)\).	Тело, брошенное вверх: в верхней точке вся кинетическая энергия перешла в потенциальную: \(mgh = \tfrac12 mv^2\), отсюда \(h = v^2/(2g)\).	An object thrown upwards: at the highest point all its kinetic energy has become potential energy: \(mgh = \tfrac12 mv^2\), so \(h = v^2/(2g)\).
+Massa kg, tezlik m/s, balandlik m da bölsa, energiya J da çiqadi.	Если масса в кг, скорость в м/с, а высота в м, энергия получится в Дж.	If mass is in kg, speed in m/s and height in m, the energy comes out in J.
+Energiya zaxiralari: kimyoviy, gravitatsiya potensial, elastik potensial, yadroviy, içki (issiqlik), kinetik.	Запасы энергии: химическая, гравитационная потенциальная, упругая потенциальная, ядерная, внутренняя (тепловая), кинетическая.	Energy stores: chemical, gravitational potential, elastic potential, nuclear, internal (thermal), kinetic.
+FIK heç qaçon 100 % dan oşmaydi; ketma-ket ulangan qurilmalarning umumiy FIK i ularning FIK lari köpaytmasiga teng.	КПД не бывает больше 100 %; общий КПД цепочки устройств равен произведению их КПД.	Efficiency is never more than 100 %; the overall efficiency of devices in a chain is the product of their efficiencies.
+kinetik va gravitatsiya potensial energiya özgarişini hisoblaş formulalarini eslaysiz;	вспоминаете формулы кинетической энергии и изменения гравитационной потенциальной энергии;	you will recall the formulas for kinetic energy and the change in gravitational potential energy;
+E = 3 × 10⁵ J; k.e. = 1,3 × 10⁵ J; g.p.e. = 0,7 × 10⁵ J	E = 3 × 10⁵ Дж; к. э. = 1,3 × 10⁵ Дж; п. э. = 0,7 × 10⁵ Дж	E = 3 × 10⁵ J; k.e. = 1.3 × 10⁵ J; g.p.e. = 0.7 × 10⁵ J

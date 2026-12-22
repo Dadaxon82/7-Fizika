@@ -33,6 +33,8 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | model-4-1 … 4-3 (3D) | ✓ 12 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | mavzu-5-1 … 5-5, mashq-5-1 … 5-5 | ✓ 2-1 dagi tuzilma va tartib, grafiklar va kuch–cho‘zilish jadvallari, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | model-5-1 … 5-5 (3D) | ✓ 20 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| mavzu-6-1 … 6-4, mashq-6-1 … 6-4 | ✓ 2-1 dagi tuzilma va tartib, Sankey diagrammalari va blok-sxemalar, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| model-6-1 … 6-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
