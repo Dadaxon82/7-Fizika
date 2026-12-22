@@ -90,4 +90,12 @@ M = {
             L("To‘rt sahna: 50 m balandlikdagi attraksion, yuqoriga otilgan to‘p, tezligi ikki marta farq qiladigan avtomobillarning tormozlanishi va ballistik mayatnik. Avval mgh va ½mv² bilan hisoblang, keyin modelda tekshiring.",
               "Четыре сцены: американские горки высотой 50 м, мяч, брошенный вверх, торможение автомобилей, скорости которых отличаются вдвое, и баллистический маятник. Сначала вычислите по формулам mgh и ½mv², затем проверьте на модели.",
               "Four scenes: a 50 m roller coaster, a ball thrown upwards, two cars braking from speeds that differ by a factor of two, and a ballistic pendulum. First calculate with mgh and ½mv², then check in the model.")),
+    "7.1": (L("energiya manbalari", "источники энергии", "energy resources"),
+            L("To‘rt sahna: yoqilg‘ili elektr stansiyasi (ko‘mir, gaz yoki uran), nasosli gidroelektr stansiya, shamol turbinalari va o‘zingiz elektr bilan ta’minlaydigan orol. Har birida manbaning afzalligi va kamchiligini toping.",
+              "Четыре сцены: электростанция на топливе (уголь, газ или уран), гидроэлектростанция с насосом, ветротурбины и остров, который вы сами обеспечите электричеством. В каждой найдите плюсы и минусы источника.",
+              "Four scenes: a fuel-burning or nuclear power station, a hydroelectric station with a pump, wind turbines, and an island that you supply with electricity yourself. In each one, find the good and bad points of the source.")),
+    "7.2": (L("quyosh energiyasi", "энергия Солнца", "energy from the Sun"),
+            L("To‘rt sahna: quyosh panelini nurga burish, Oy va suv sathi, yadrolarning birlashishi va bo‘linishi, plazmani magnit bilan ushlaydigan tokamak. Har birida energiya qayerdan kelishini aniqlang.",
+              "Четыре сцены: поворот солнечной панели к лучам, Луна и приливы, соединение и деление ядер, токамак, где плазму удерживает магнит. В каждой определите, откуда берётся энергия.",
+              "Four scenes: turning a solar panel towards the rays, the Moon and tides, nuclei joining and splitting, and a tokamak where a magnet holds the plasma. In each one, work out where the energy comes from.")),
 }

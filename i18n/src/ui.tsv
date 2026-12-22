@@ -747,7 +747,7 @@ Kinetik energiya (hozir)	Кинетическая энергия (сейчас)	
 Masshtab {#}:{#}	Масштаб {#}:{#}	Scale {#}:{#}
 Energiyaning aylanishi: qiyalikdagi sharcha	Превращение энергии: шарик на склоне	Energy transfer: a ball on a slope
 Grafik: energiya E(t)	График: энергия E(t)	Graph: energy E(t)
-Energiya oqimi (Sankey) diagrammasi	Диаграмма потоков энергии (Санки)	Energy flow (Sankey) diagram
+Energiya oqimi (Sankey) diagrammasi	Диаграмма потоков энергии (Санкей)	Energy flow (Sankey) diagram
 Boshlang‘ich balandlik h	Начальная высота h	Initial height h
 Potensial energiya mgh	Потенциальная энергия mgh	Gravitational potential energy mgh
 Kinetik energiya mv²/{#}	Кинетическая энергия mv²/{#}	Kinetic energy mv²/{#}
@@ -796,7 +796,7 @@ Atmosfera bosimi	Атмосферное давление	Atmospheric pressure
 Hisobga olinmaydi	Не учитывается	Not included
 Qo‘shiladi ({#} kPa)	Прибавляется ({#} кПа)	Added ({#} kPa)
 Quyosh paneli	Солнечная панель	Solar panel
-Panel uchun energiya oqimi (Sankey) diagrammasi	Диаграмма потоков энергии (Санки) для панели	Energy flow (Sankey) diagram for the panel
+Panel uchun energiya oqimi (Sankey) diagrammasi	Диаграмма потоков энергии (Санкей) для панели	Energy flow (Sankey) diagram for the panel
 Panel yuzasi	Площадь панели	Area of the panel
 Panel FIK	КПД панели	Efficiency of the panel
 Nur va panel normali orasidagi burchak	Угол между лучом и нормалью к панели	Angle between the ray and the panel normal

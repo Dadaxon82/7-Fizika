@@ -299,18 +299,22 @@ F7-B06-M03-T07,topshiriq (tushuntirish),6,6.3,Nazorat 3–4,Darslik,146,bajarild
 F7-B06-M04-T08,topshiriq (hisoblash),6,6.4,Nazorat 5,Darslik,147,bajarildi,masalalar.html#F7-B06-M04-T08
 F7-B06-M03-T08,topshiriq (hisoblash),6,6.3,Nazorat 6,Darslik,148,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B06-M03-T08
 F7-B07-M01-T01,topshiriq (tushuntirish),7,7.1,"7.1-mashq, 1",Mashq kitobi,79,bajarildi,masalalar.html#F7-B07-M01-T01
-F7-B07-M01-T02,topshiriq (tushuntirish),7,7.1,"7.1-mashq, 2–3",Mashq kitobi,80,bajarildi,masalalar.html#F7-B07-M01-T02
-F7-B07-M01-T03,topshiriq (hisoblash),7,7.1,"7.2-mashq, 1",Mashq kitobi,81,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B07-M01-T03
-F7-B07-M01-T04,topshiriq (tushuntirish),7,7.1,"7.2-mashq, 2–3",Mashq kitobi,83,bajarildi,masalalar.html#F7-B07-M01-T04
-F7-B07-M02-T01,topshiriq (tushuntirish),7,7.2,"7.3-mashq, 1–4",Mashq kitobi,84,bajarildi,masalalar.html#F7-B07-M02-T01
-F7-B07-M02-T02,topshiriq (tushuntirish),7,7.2,"7.3-mashq, 5",Mashq kitobi,85,bajarildi,masalalar.html#F7-B07-M02-T02
-F7-B07-M01-T05,topshiriq (tushuntirish),7,7.1,1–3-savollar,Darslik,154,bajarildi,masalalar.html#F7-B07-M01-T05
-F7-B07-M01-T06,topshiriq (tushuntirish),7,7.1,4–9-savollar,Darslik,156,bajarildi,masalalar.html#F7-B07-M01-T06
-F7-B07-M01-T07,topshiriq (tushuntirish),7,7.1,10–11-savollar,Darslik,159,bajarildi,masalalar.html#F7-B07-M01-T07
-F7-B07-M02-T03,topshiriq (hisoblash),7,7.2,Matn bo‘yicha hisob,Darslik,151,bajarildi,masalalar.html#F7-B07-M02-T03
-F7-B07-M01-T08,topshiriq (tushuntirish),7,7.1,Nazorat 1–4,Darslik,166,bajarildi,masalalar.html#F7-B07-M01-T08
-F7-B07-M01-T09,topshiriq (hisoblash),7,7.1,Nazorat 6–7,Darslik,167,bajarildi,masalalar.html#F7-B07-M01-T09
-F7-B07-M02-T04,topshiriq (tushuntirish),7,7.2,Nazorat 8–9,Darslik,167,bajarildi,masalalar.html#F7-B07-M02-T04
+F7-B07-M01-T02,topshiriq (hisoblash),7,7.1,"7.1-mashq, 2",Mashq kitobi,80,bajarildi,masalalar.html#F7-B07-M01-T02
+F7-B07-M01-T03,topshiriq (tushuntirish),7,7.1,"7.1-mashq, 3",Mashq kitobi,81,bajarildi,masalalar.html#F7-B07-M01-T03
+F7-B07-M01-T04,topshiriq (hisoblash),7,7.1,"7.2-mashq, 1",Mashq kitobi,81,bajarildi (rasm matnga o‘tkazilgan),masalalar.html#F7-B07-M01-T04
+F7-B07-M01-T05,topshiriq (tushuntirish),7,7.1,"7.2-mashq, 2",Mashq kitobi,82,bajarildi,masalalar.html#F7-B07-M01-T05
+F7-B07-M01-T06,topshiriq (hisoblash),7,7.1,"7.2-mashq, 3",Mashq kitobi,83,bajarildi,masalalar.html#F7-B07-M01-T06
+F7-B07-M02-T01,topshiriq (tushuntirish),7,7.2,"7.3-mashq, 1–2",Mashq kitobi,83,bajarildi,masalalar.html#F7-B07-M02-T01
+F7-B07-M02-T02,topshiriq (tushuntirish),7,7.2,"7.3-mashq, 3–4",Mashq kitobi,84,bajarildi,masalalar.html#F7-B07-M02-T02
+F7-B07-M02-T03,topshiriq (hisoblash),7,7.2,"7.3-mashq, 5",Mashq kitobi,85,bajarildi,masalalar.html#F7-B07-M02-T03
+F7-B07-M02-T04,topshiriq (hisoblash),7,7.2,"7.3-mashq, 6",Mashq kitobi,85,bajarildi,masalalar.html#F7-B07-M02-T04
+F7-B07-M01-T07,topshiriq (tushuntirish),7,7.1,1–3-savollar,Darslik,154,bajarildi,masalalar.html#F7-B07-M01-T07
+F7-B07-M01-T08,topshiriq (tushuntirish),7,7.1,4–9-savollar,Darslik,156,bajarildi,masalalar.html#F7-B07-M01-T08
+F7-B07-M01-T09,topshiriq (tushuntirish),7,7.1,10–11-savollar,Darslik,159,bajarildi,masalalar.html#F7-B07-M01-T09
+F7-B07-M02-T05,topshiriq (hisoblash),7,7.2,Matn bo‘yicha hisob,Darslik,151,bajarildi,masalalar.html#F7-B07-M02-T05
+F7-B07-M01-T10,topshiriq (tushuntirish),7,7.1,Nazorat 1–4,Darslik,166,bajarildi,masalalar.html#F7-B07-M01-T10
+F7-B07-M01-T11,topshiriq (hisoblash),7,7.1,Nazorat 6–7,Darslik,167,bajarildi,masalalar.html#F7-B07-M01-T11
+F7-B07-M02-T06,topshiriq (tushuntirish),7,7.2,Nazorat 8–9,Darslik,167,bajarildi,masalalar.html#F7-B07-M02-T06
 F7-B08-M01-T01,topshiriq (hisoblash),8,8.1,"8.1-mashq, 1–2",Mashq kitobi,87,bajarildi,masalalar.html#F7-B08-M01-T01
 F7-B08-M01-T02,topshiriq (tushuntirish),8,8.1,"8.1-mashq, 3–5",Mashq kitobi,88,bajarildi,masalalar.html#F7-B08-M01-T02
 F7-B08-M02-T01,topshiriq (hisoblash),8,8.2,"8.2-mashq, 2–4",Mashq kitobi,90,bajarildi,masalalar.html#F7-B08-M02-T01
