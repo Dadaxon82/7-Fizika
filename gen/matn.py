@@ -8,7 +8,7 @@ import re
 from alifbo import html_to_new
 from i18n import fnv, norm, Page
 
-TAYYOR = ["2.1", "2.2", "2.3", "2.4"]  # to‘liq uch tilli mavzular (1-bobdan tashqari)
+TAYYOR = ["2.1", "2.2", "2.3", "2.4", "3.1", "3.2", "3.3", "3.4", "3.5", "3.6"]  # to‘liq uch tilli mavzular (1-bobdan tashqari)
 
 REG, YOQ, TMX = {}, {}, None
 

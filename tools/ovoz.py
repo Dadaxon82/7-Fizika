@@ -13,7 +13,7 @@ Buyruqlar:
 
 Kalit FAQAT muhit o‘zgaruvchisida (yoki .env faylida — u .gitignore da). Kalit saytga ham, repoga ham yozilmaydi.
 """
-import hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
+import glob, hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -194,6 +194,26 @@ UNITS = [
     ("%", "%", "foiz", ("процент", "процента", "процентов", "процента", "процентах", "проценте"), ("percent", "percent")),
     ("°", "°", "gradus", ("градус", "градуса", "градусов", "градуса", "градусах", "градусе"), ("degree", "degrees")),
 ]
+def _qosh(b, r, uz, ru_suf, en_suf):
+    """Mavjud yoki yangi birlikdan qo‘shma birlik: «m/s» = metr + sekundiga."""
+    u = next(x for x in UNITS if x[0] == b[0])
+    UNITS.append((b[1], r, uz.format(u[2]), tuple(f + ru_suf for f in u[3]), (u[4][0] + en_suf, u[4][1] + en_suf)))
+
+
+for _b, _r, _uz, _ruf, _en in (
+        ("N", "Н", "nyuton", _ru("ньютон"), "newton"), ("Pa", "Па", "paskal", ("паскаль", "паскаля", "паскалей", "паскаля", "паскалях", "паскале"), "pascal"),
+        ("J", "Дж", "joul", ("джоуль", "джоуля", "джоулей", "джоуля", "джоулях", "джоуле"), "joule"), ("W", "Вт", "vatt", ("ватт", "ватта", "ватт", "ватта", "ваттах", "ватте"), "watt")):
+    UNITS.append((_b, _r, _uz, _ruf, (_en, _en + "s")))
+    for _k, _kr, _ku, _krw, _ke in (("k", "к", "kilo", "кило", "kilo"), ("M", "М", "mega", "мега", "mega")):
+        UNITS.append((_k + _b, _kr + _r, _ku + _uz, tuple(_krw + f for f in _ruf), (_ke + _en, _ke + _en + "s")))
+UNITS += [("h", "ч", "soat", ("час", "часа", "часов", "часа", "часах", "часе"), ("hour", "hours")), ("t", "т", "tonna", ("тонна", "тонны", "тонн", "тонны", "тоннах", "тонне"), ("tonne", "tonnes")),
+          ("N·m", "Н·м", "nyuton-metr", _ru("ньютон-метр"), ("newton metre", "newton metres")), ("N·s", "Н·с", "nyuton-sekund", ("ньютон-секунда", "ньютон-секунды", "ньютон-секунд", "ньютон-секунды", "ньютон-секундах", "ньютон-секунде"), ("newton second", "newton seconds")),
+          ("kg·m", "кг·м", "kilogramm-metr", _ru("килограмм-метр"), ("kilogram metre", "kilogram metres"))]
+for _q in ((("m", "m/s"), "м/с", "{} taqsim sekund", " в секунду", " per second"), (("m", "m/s²"), "м/с²", "{} taqsim sekund kvadrat", " на секунду в квадрате", " per second squared"),
+           (("km", "km/h"), "км/ч", "{} taqsim soat", " в час", " per hour"), (("km", "km/s"), "км/с", "{} taqsim sekund", " в секунду", " per second"), (("cm", "cm/s"), "см/с", "{} taqsim sekund", " в секунду", " per second"),
+           (("kg·m", "kg·m/s"), "кг·м/с", "{} taqsim sekund", " в секунду", " per second"), (("N", "N/kg"), "Н/кг", "{} taqsim kilogramm", " на килограмм", " per kilogram"), (("N", "N/m"), "Н/м", "{} taqsim metr", " на метр", " per metre"),
+           (("N", "N/cm"), "Н/см", "{} taqsim santimetr", " на сантиметр", " per centimetre"), (("N", "N/m²"), "Н/м²", "{} taqsim metr kvadrat", " на квадратный метр", " per square metre"), (("N", "N/cm²"), "Н/см²", "{} taqsim santimetr kvadrat", " на квадратный сантиметр", " per square centimetre"), (("J", "J/s"), "Дж/с", "{} taqsim sekund", " в секунду", " per second")):
+    _qosh(*_q)
 UNIT_BY = {lang: {(u[1] if lang == "ru" else u[0]): u for u in UNITS} for lang in LANGS}
 SUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻", "0123456789-")
 SUB = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789")
@@ -233,6 +253,8 @@ def parse_num(s, lang):
 
 
 def num_words(s, lang, g="m", case="nom"):
+    if lang != "en" and "." in s:  # jadval va bo‘lim raqami: «3.1» → «uch bir»
+        return " ".join(num_words(x, lang) for x in s.split("."))
     i, f, neg = parse_num(s, lang)
     if lang == "uz":
         w = uz_int(i) + (f" butun {UZ_DEN.get(len(f), 'o‘n')}dan {uz_int(int(f))}" if f else "")
@@ -286,9 +308,11 @@ def new_to_old(s):
 
 
 def tex_to_plain(t):
-    t = t.replace("\\qquad", ", ").replace("\\quad", ", ").replace("\\,", " ").replace("\\ ", " ").replace("\\cdot", "·").replace("\\times", "×")
+    t = t.replace("\\qquad", ", ").replace("\\quad", ", ").replace("\\,", " ").replace("\\ ", " ").replace("\\cdot", "·").replace("\\times", "×").replace("\\approx", "≈").replace("\\theta", "θ").replace("\\tan", "tan ").replace("\\propto", "∝").replace("\\pm", "±")
+    t = re.sub(r"\\bar\s+(\w)", r"\\bar{\1}", t)
     t = re.sub(r"\\bar\{([^}]*)\}", r"⟨bar⟩\1", t)
-    t = t.replace("{,}", ",").replace("{.}", ".")  # 4{,}2875
+    t = t.replace("{,}", ",").replace("{.}", ".").replace("\\%", "%")  # 4{,}2875
+    t = re.sub(r"_\{(\d+)\}", lambda m: m.group(1).translate(str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")), t)  # t_{10}
     t = re.sub(r"\\(lt|gt|le|ge)(?![a-zA-Z])", r"⟨\1⟩", t)
     t = t.replace("\\rho", "ρ").replace("\\pi", "π").replace("\\Delta", "Δ")
     t = re.sub(r"_\\text\{([^}]*)\}", r" \1", t)  # kasr ichidagi \text{} kasrdan oldin ochiladi
@@ -296,10 +320,11 @@ def tex_to_plain(t):
     t = re.sub(r"\\[dt]?frac(\d)(\d)", r"\1/\2 ", t)  # \tfrac43 → 4/3
     t = re.sub(r"\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}", lambda m: (m.group(1) if re.fullmatch(r"\S+", m.group(1).strip()) else "(" + m.group(1) + ")") + " ÷ " + m.group(2), t)
     t = t.replace("\\ldots", "⋯").replace("\\dots", "⋯")
-    t = re.sub(r"_([a-z])\b", r" \1", t)
+    t = re.sub(r"_\{?([^\W\d][\w‘’ʻ]*)\}?", r" \1", t)
     t = re.sub(r"_\\text\{([^}]*)\}", r" \1", t)
     t = re.sub(r"\\text\{([^}]*)\}", r"\1", t)
     t = re.sub(r"_\{?(\d)\}?", lambda m: m.group(1).translate(str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")), t)
+    t = re.sub(r"\\sqrt\{([^{}]*)\}", r"√(\1)", t)
     t = re.sub(r"\^\{?2\}?", "²", t)
     t = re.sub(r"\^\{?3\}?", "³", t)
     t = re.sub(r"(?<=\s)-(?=\s)", "−", t)
@@ -343,16 +368,18 @@ def letter(ch, lang, mark):
 
 def speak_text(h, lang):
     """Ekrandagi HTML → ovoz uchun matn (harf belgisi ⟦x⟧ faqat EN SSML uchun)."""
-    s = html_to_text(h)
+    s = html_to_text(h.replace("{,}", ".") if lang == "en" else h)  # EN: formulalarda ham o‘nli nuqta
     if lang == "uz":
         s = new_to_old(s)
     s = apply_lex(s, lang)
+    s = re.sub(r"(?<=\w)\s+(?=[²³])", "", s)  # F<sub>x</sub>²
     W = WORDS[lang]
     s = re.sub(r"(?<=[\wρπ])\s*/\s*(?=[ρπΔ])|(?<=[ρπ])\s*/\s*(?=\w)", " ÷ ", s)  # m/ρ
     s = re.sub(r"(?<![\w])([A-Za-z])\s*/\s*(\d+)(?![\w,.]\d)", r"\1 ÷ \2", s)  # d/2
     s = re.sub(r"(?<=[^\W\d_]{2})\s*·\s*(?=[^\W\d_]{2})", ", ", s)  # ro‘yxat: «vodorod · geliy» (ko‘paytirish emas)
     s = re.sub(r"\s?°C\b", " " + {"uz": "gradus Selsiy", "ru": "градусов Цельсия", "en": "degrees Celsius"}[lang], s)
-    for g, w in (("ρ", {"uz": "ro", "ru": "ро", "en": "rho"}), ("π", {"uz": "pi", "ru": "пи", "en": "pi"}), ("Δ", {"uz": "delta", "ru": "дельта", "en": "delta"})):
+    for g, w in (("ρ", {"uz": "ro", "ru": "ро", "en": "rho"}), ("π", {"uz": "pi", "ru": "пи", "en": "pi"}), ("Δ", {"uz": "delta", "ru": "дельта", "en": "delta"}), ("θ", {"uz": "teta", "ru": "тета", "en": "theta"}), ("∝", {"uz": "proporsional", "ru": "пропорционально", "en": "is proportional to"}),
+                 ("Σ", {"uz": "jami", "ru": "сумма", "en": "the sum of"}), ("½", {"uz": "yarim", "ru": "одна вторая", "en": "one half"})):
         s = re.sub(g + r"([₀-₉]+)?", lambda m: " " + w[lang] + (" " + num_words(m.group(1).translate(SUB), lang) if m.group(1) else "") + " ", s)
     s = re.sub(r"(\S[²³])\s*/\s*(\d+)", r"\1 ÷ \2", s)  # 4πr³/3
     U = sorted(UNIT_BY[lang], key=len, reverse=True)
@@ -408,7 +435,9 @@ def speak_text(h, lang):
                 return "одном"
             return num_words(x, lang, g, case)
         w = one(a) + ((" to " if lang == "en" else "–") + one(b) if b else "")
-        if u:
+        if u and lang != "en" and "." in last:  # «из таблицы 3.1 с …» — «с» predlog, soniya emas
+            w += " " + u
+        elif u:
             if lang == "ru" and pre and pre[-1].lower() == "в" and last == "1" and not b:
                 w += " " + UNIT_BY["ru"][u][3][5]
             else:
@@ -803,6 +832,12 @@ def cmd_test():
         ("1 с : 60", "ru", "одна секунда разделить на шестьдесят"),
         ("60 kadr/s", "uz", "oltmish kadr sekundiga"),
         ("24 кадра/с", "ru", "двадцать четыре кадра в секунду"),
+        ("\\(g \\approx 9{,}8\\ \\text{N/kg}\\)", "en", "g approximately nine point eight newtons per kilogram"),
+        ("v = 90 км/ч, p = 9 кг·м/с", "ru", "вэ равно девяносто километров в час, пэ равно девять килограмм-метров в секунду"),
+        ("a = 5 m/s²", "uz", "a teng besh metr taqsim sekund kvadrat"),
+        ("s = ½ · t · v<sub>max</sub>", "en", "s equals one half times t times v max"),
+        ("F<sub>x</sub>² + F<sub>y</sub>²", "en", "F x squared plus F y squared"),
+        ("из таблицы 3.1 с силой", "ru", "из таблицы три точка один с силой"),
         ("T ≈ 2 · √L", "en", "T approximately two times the square root of L"),
         ("14.2 s", "en", "fourteen point two seconds"),
         ("в г/см³", "ru", "в граммах на кубический сантиметр"),
@@ -831,7 +866,7 @@ if __name__ == "__main__":
         if j not in ("f", "m"):
             sys.exit("--jins f (ayol) yoki --jins m (erkak) ni tanlang")
         # MP3 bir sahifaga ~30–80 MB: hamma sahifa GitHub Pages ning 1 GB chegarasiga sig‘maydi, shuning uchun yangi sahifa faqat --sahifa= bilan
-        pages = pg or [p for p in pages if os.path.isdir(os.path.join(ROOT, "audio", p))]
+        pages = pg or [p for p in pages if glob.glob(os.path.join(ROOT, "audio", p, "*", "*.mp3"))]
         cmd_audio(pages, j)
     elif cmd == "namuna":
         check_voices("f"); check_voices("m")

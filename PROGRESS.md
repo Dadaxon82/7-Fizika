@@ -27,6 +27,8 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | mashq-1-3 | ✓ mashq kitobi 12–14-betlar, jadvallar, xavfsizlik eslatmasi | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | mavzu-2-1 … 2-4, mashq-2-1 … 2-4 | ✓ 2-1 dagi tuzilma va tartib, grafiklar, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | model-2-1 … 2-4 (3D) | ✓ 7 + 4 + 5 + 5 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| mavzu-3-1 … 3-6, mashq-3-1 … 3-5 | ✓ 2-1 dagi tuzilma va tartib, grafiklar, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| model-3-1 … 3-6 (3D) | ✓ 24 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 

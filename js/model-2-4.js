@@ -55,31 +55,8 @@
     q: () => ({ q: ['Tasmada 0,04 s ga 13 mm to‘g‘ri keladi. Tezlikni m/s da toping.', 'На ленте за 0,04 с пройдено 13 мм. Найдите скорость в м/с.', 'On a tape 13 mm corresponds to 0.04 s. Find the speed in m/s.'], a: .325, u: U['m/s'], why: () => eq('0,013 : 0,04 = 0,325 m/s'.replace(/,/g, X(',', ',', '.'))) })
   };
 
-  /* 4. Parashyutchi: RK4, havo qarshiligi, urinma */
-  const G0 = 9.8, M = 80, chute = {
-    key: 'parashyut', name: ['Parashyutchi', 'Парашютист', 'Parachutist'], kick: ['o‘zgaruvchan tezlanish', 'переменное ускорение', 'changing acceleration'], title: ['Parashyutchi va urinma', 'Парашютист и касательная', 'A parachutist and the tangent'],
-    text: ['Tezlik ortgan sari havo qarshiligi ham ortadi, tezlanish esa kamayadi. Pushti urinmaning qiyaligi shu paytdagi tezlanishni beradi. Parashyut ochilganda tezlik keskin kamayadi.', 'С ростом скорости растёт сопротивление воздуха, а ускорение уменьшается. Наклон розовой касательной даёт ускорение в данный момент. При раскрытии парашюта скорость резко падает.', 'As the speed grows, so does air resistance, and the acceleration falls. The gradient of the pink tangent gives the acceleration at that moment. When the parachute opens the speed drops sharply.'],
-    fml: ['a = urinma qiyaligi', 'a = наклон касательной', 'a = gradient of the tangent'], env: 'day', ground: false, cam: [0, 1.6, 0, 15, .5, 1.42], sh: 14, fog: 900, ts: 2, fast: [4], h: .01, P: { to: 40, m: 80 },
-    ctl: [{ k: 'to', lab: ['Parashyut ochilish payti', 'Момент раскрытия', 'Parachute opens at'], min: 15, max: 60, st: 5, u: U.s }, { k: 'm', lab: ['Massa', 'Масса', 'Mass'], min: 60, max: 110, st: 5, u: U.kg }],
-    follow: s => V3(0, s.y, 0),
-    build(s, g) {
-      s.b = grp(); g.add(s.b); s.p = K.person({ top: 0xf97316, bot: 0x1e3a8a, sleeve: 'long', helmet: 0xf8fafc }); s.p.userData.still(); s.b.add(s.p); s.bag = box(.2, .42, .34, K.std(0x111827)); at(s.bag, -.2, 1.3, 0); s.p.add(s.bag);
-      s.ch = grp(); const N = 12; for (let i = 0; i < N; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(3.6, 6, 14, i * 2 * PI / N, 2 * PI / N, 0, PI * .42), K.std(i % 2 ? 0xffffff : 0xdc2626, { side: THREE.DoubleSide, roughness: .8 })); K.cast(m); s.ch.add(m); const a = i * 2 * PI / N, r = 3.6 * Math.sin(PI * .42), y = 3.6 * Math.cos(PI * .42); s.ch.add(K.rod([r * Math.cos(a), y, r * Math.sin(a)], [0, -3.6, (i % 2 ? .2 : -.2)], .012, K.std(0xe5e7eb), 6)); } at(s.ch, 0, 5.1, 0); s.b.add(s.ch);
-      s.cl = []; for (let i = 0; i < 12; i++) { const c = K.cloud(2.4); at(c, rnd(-60, 60), 0, -40 - rnd(0, 60)); c.userData.y = i * 32; g.add(c); s.cl.push(c); }
-      const T = new THREE.Mesh(new THREE.CircleGeometry(2400, 48), K.std(0xffffff, { map: K.canvasTex(1024, 1024, (x, w, h) => { x.fillStyle = '#6f9a4a'; x.fillRect(0, 0, w, h); for (let i = 0; i < 260; i++) { x.fillStyle = ['#8bae55', '#5e8a3f', '#b7a65a', '#7d9f4f', '#4d7a38'][i % 5]; x.fillRect(rnd(0, w), rnd(0, h), rnd(20, 90), rnd(20, 90)); } x.strokeStyle = '#d6d3c8'; x.lineWidth = 3; for (let i = 0; i < 9; i++) { x.beginPath(); x.moveTo(rnd(0, w), 0); x.lineTo(rnd(0, w), h); x.stroke(); } }), roughness: 1 })); T.rotation.x = -PI / 2; g.add(T);
-      s.w = K.arrow(0xf472b6, .06); s.d = K.arrow(0x5fe8ff, .06); g.add(s.w, s.d);
-    },
-    kd(s, t) { const o = Math.min(1, Math.max(0, (t - s.P.to) / 2.5)); return .235 + o * o * 27; },
-    D(s) { return (y, t) => [-y[1], G0 - s.kd(s, t) * y[1] * Math.abs(y[1]) / s.P.m]; },
-    reset(s) { s.S = [2500, 0]; s.y = 2500; s.v = 0; s.log = [[0, 0]]; s.ac = G0; },
-    step(h, s) { s.S = rk4(s.S, s.t, h, s.D(s)); s.y = s.S[0]; s.v = s.S[1]; s.ac = s.D(s)(s.S, s.t)[1]; if (s.t - s.log[s.log.length - 1][0] > .25) s.log.push([s.t, s.v]); if (s.y <= 0) { s.y = 0; return false; } },
-    view(s) { const o = Math.min(1, Math.max(0, (s.t - s.P.to) / 2.5)); s.b.position.y = s.y; s.ch.visible = o > .02; s.ch.scale.set(.15 + .85 * o, 1, .15 + .85 * o); const u = s.p.userData; if (o < .3 && s.y > 0) { s.p.rotation.z = -PI / 2 * (1 - o); s.p.position.set(-.9 * (1 - o), 1, 0); u.arm('l', [-.1, .35, -.9], [.6, .3, -.3]); u.arm('r', [-.1, .35, .9], [.6, .3, .3]); u.leg('l', [-.15, -.95, -.25], [-.6, -.7, -.1]); u.leg('r', [-.15, -.95, .25], [-.6, -.7, .1]); } else { s.p.rotation.z = 0; s.p.position.set(0, 0, 0); u.still(); if (s.y > 0) { u.arm('l', [.1, .9, -.35]); u.arm('r', [.1, .9, .35]); } }
-      const w = s.P.m * G0, F = s.P.m * (G0 - s.ac); s.w.userData.set(V3(1.5, s.y + 1.1, .4), V3(0, -1, 0), 1.6); s.d.userData.set(V3(1.5, s.y + 1.2, .4), V3(0, 1, 0), Math.min(4, 1.6 * F / w)); s.F = F; const base = s.y; s.cl.forEach(c => { c.position.y = base + ((c.userData.y - base) % 384 + 384) % 384 - 192; c.visible = c.position.y > 180; }); },
-    labels(s, L) { L('w', ['og‘irlik', 'сила тяжести', 'weight'], V3(1.5, s.y - .5, .4), '#f9a8d4'); if (s.F > 60) L('d', ['havo qarshiligi', 'сопротивление воздуха', 'air resistance'], V3(1.5, s.y + 1.2 + Math.min(4, 1.6 * s.F / s.P.m / G0), .4), '#5fe8ff'); },
-    hud: s => k(X('Balandlik', 'Высота', 'Height')) + eq(`h = <b>${f(s.y, 0)} m</b> · v = <b>${f(s.v, 1)} m/s</b> · a = <b>${f(s.ac, 1)} m/s²</b> · t = <b>${f(s.t, 1)} s</b>`),
-    plotT: vt, plot(s) { const a = s.ac, t = s.t, T = Math.max(60, Math.ceil(t / 20) * 20); return { x: [0, T], y: [0, 70], ...ax, lines: [{ pts: [...s.log, [t, s.v]], col: '#5fe8ff' }, { pts: [[t - 7, s.v - 7 * a], [t + 7, s.v + 7 * a]], col: '#f472b6', w: 1.8 }], dots: [{ x: t, y: s.v }] }; },
-    q: () => ({ q: ['Tezlik o‘zgarmay qolganda parashyutchining tezlanishi nechaga teng?', 'Чему равно ускорение парашютиста, когда скорость перестала меняться?', 'What is the parachutist’s acceleration when the speed has stopped changing?'], a: 0, tol: 0, u: U['m/s²'], why: ['Havo qarshiligi og‘irlikka teng, urinma gorizontal: a = 0.', 'Сопротивление воздуха равно силе тяжести, касательная горизонтальна: a = 0.', 'Air resistance equals the weight and the tangent is horizontal, so a = 0.'], hint: ['Gorizontal urinmaning qiyaligi qancha?', 'Каков наклон горизонтальной касательной?', 'What is the gradient of a horizontal tangent?'] })
-  };
+  /* 4. Parashyutchi: umumiy sahna js/m3d.js da (3.3-mavzu ham ishlatadi) */
+  const chute = K.chute();
 
   /* 5. Erkin tushish: Yer, Oy, Pluton */
   const PL = [[9.8, ['Yer', 'Земля', 'Earth'], 0x54803a], [1.6, ['Oy', 'Луна', 'Moon'], 0x8d8f94], [.62, ['Pluton', 'Плутон', 'Pluto'], 0xb99b7f]];

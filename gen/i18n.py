@@ -82,6 +82,12 @@ def inner(el):
     return norm("".join(str(c) for c in el.contents))
 
 
+def past(html):
+    """Oddiy matndagi «F_y» → F<sub>y</sub> (teg, skript va \\(…\\) formulalariga tegilmaydi)."""
+    return re.sub(r"<script.*?</script>|<style.*?</style>|<title.*?</title>|<[^>]*>|\\\(.*?\\\)|\\\[.*?\\\]|(?<![A-Za-zА-я_\\])([A-Za-z])_([^\W_](?:(?![²³])[\w‘’])*)",
+                  lambda m: f"{m[1]}<sub>{m[2]}</sub>" if m[1] else m[0], html, flags=re.S)
+
+
 class Page:
     def __init__(self, name, html):
         self.name = name
@@ -180,7 +186,7 @@ class Page:
             self.voice.append({"id": vid, "k": keys, "f": f, "h": blk.name in ("h1", "h2", "h3", "h4")})
 
     def html(self):
-        return str(self.soup)
+        return past(str(self.soup))
 
 
 # ---------------- Tarjima xotirasi ----------------
@@ -222,7 +228,7 @@ def emit(root, pages, tm, full_pages=(), avto=None):
             out = {}
             for k, uz in p.units.items():
                 if lang == "uz":
-                    out[k] = uz; continue
+                    out[k] = past(uz); continue
                 v = tm.get(k, uz, lang)
                 if v is None and avto and p.name in full_pages:  # matn.py: L() ro‘yxati va qoliplar
                     v = avto(uz, lang, p.name)
@@ -233,7 +239,7 @@ def emit(root, pages, tm, full_pages=(), avto=None):
                     if p.name in full_pages:
                         todo.setdefault(p.name, {})[k] = {"uz": uz}
                     continue
-                out[k] = v
+                out[k] = past(v)
             with open(os.path.join(root, "i18n", f"{base}.{lang}.json"), "w", encoding="utf-8", newline="\n") as fh:
                 json.dump(out, fh, ensure_ascii=False, indent=0, sort_keys=False)
                 fh.write("\n")

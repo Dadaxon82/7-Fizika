@@ -520,3 +520,664 @@ Mayatnikni köproq oğdirsak, u tezroq harakatlanadi va davri kamayadi.	Если
 Kiçik burçaklarda tezlik ortadi, lekin yöl ham uzayadi — davr deyarli özgarmaydi.	При малых углах скорость растёт, но и путь длиннее, поэтому период почти не меняется.	At small angles the speed increases but so does the path, so the period hardly changes.
 Raqamli sekundomer 0,01 s ni körsatgani uçun qölda ölçangan natija ham 0,01 s aniqlikda böladi.	Цифровой секундомер показывает 0,01 с, поэтому и измерение вручную имеет точность 0,01 с.	A digital stopwatch shows 0.01 s, so a hand-timed result is also accurate to 0.01 s.
 Qölda yoqiş-öçirişdagi reaksiya xatosi (≈0,2 s) asbob aniqligidan ança katta.	Ошибка реакции при ручном включении и выключении (≈0,2 с) намного больше погрешности прибора.	The reaction error in starting and stopping by hand (≈0.2 s) is much larger than the instrument’s precision.
+Nega muz ustida sirpanayotgan şayba uzoq yuradi, asfaltda esa tez töxtaydi?	Почему шайба долго скользит по льду, а на асфальте быстро останавливается?	Why does a puck slide a long way on ice but stop quickly on asphalt?
+Kuçlar va harakat	Силы и движение	Forces and motion
+kuçni strelka (vektor) bilan tasvirlayman: uzunligi — kattaligi, yönalişi — kuç yönalişi;	изображаю силу стрелкой (вектором): длина показывает величину, а направление стрелки — направление силы;	draw a force as an arrow (a vector): its length shows the size and its direction shows the direction of the force;
+bir töğri çiziqda ta’sir qiluvçi kuçlarning natijaviy kuçini hisoblayman;	вычисляю равнодействующую сил, направленных вдоль одной прямой;	calculate the resultant of forces that act along one straight line;
+muvozanatlaşgan va muvozanatlaşmagan kuçlar jism harakatiga qanday ta’sir qilişini tuşuntiraman; işqalanişning foyda va zararini aytaman.	объясняю, как уравновешенные и неуравновешенные силы влияют на движение тела; называю пользу и вред трения.	explain how balanced and unbalanced forces affect motion; describe where friction is useful and where it is a problem.
+Kuç	Сила	Force
+bir jismning boşqasiga ta’siri; tezlikni, yönalişni yoki şaklni özgartiradi; birligi nyuton (N)	действие одного тела на другое; изменяет скорость, направление или форму; единица — ньютон (Н)	the action of one object on another; it changes speed, direction or shape; the unit is the newton (N)
+Natijaviy kuç	Равнодействующая сила	Resultant force
+bir neçta kuçning birgalikdagi ta’siri bilan bir xil ta’sir qiluvçi yagona kuç	одна сила, которая действует так же, как несколько сил вместе	the single force that has the same effect as several forces acting together
+Işqalaniş	Трение	Friction
+ikki sirt orasida harakatga qarşi ta’sir qiluvçi kuç; issiqlik ajratadi	сила между двумя поверхностями, направленная против движения; при трении выделяется тепло	the force between two surfaces that opposes motion; it produces heating
+Havo qarşiligi	Сопротивление воздуха	Air resistance
+havoda harakatlanayotgan jismga ta’sir qiluvçi qarşilik kuçi	сила сопротивления, действующая на тело, которое движется в воздухе	the drag force on an object moving through air
+\(F_\text{nat} = F_1 - F_2\) (qarama-qarşi kuçlar)	\(F_\text{равн} = F_1 - F_2\) (противоположные силы)	\(F_\text{net} = F_1 - F_2\) (opposite forces)
+\(F_\text{nat} = F_1 + F_2\) (bir tomonga)	\(F_\text{равн} = F_1 + F_2\) (в одну сторону)	\(F_\text{net} = F_1 + F_2\) (same direction)
+Kuç nima qila oladi?	Что может сделать сила?	What can a force do?
+Kuç jismni tezlaştiradi, sekinlaştiradi, harakat yönalişini özgartiradi yoki şaklini özgartiradi. Kuçni strelka bilan çizamiz: strelka jismdan çiqadi, uzunligi kuçga proporsional, uçi yönalişni körsatadi. Kuç nyutonda (N) ölçanadi, asbobi — dinamometr.	Сила ускоряет или замедляет тело, меняет направление его движения или форму. Силу рисуем стрелкой: стрелка выходит из тела, её длина пропорциональна силе, а остриё показывает направление. Силу измеряют в ньютонах (Н), прибор — динамометр.	A force can speed an object up, slow it down, change its direction or change its shape. We draw a force as an arrow: it starts at the object, its length is proportional to the force and its tip shows the direction. Force is measured in newtons (N) with a newton meter.
+Bir çiziqdagi kuçlar: bir tomonga yönalganlari qöşiladi, qarama-qarşilari ayiriladi. Avtomobilga 600 N tortiş va 400 N havo qarşiligi ta’sir qilsa, natijaviy kuç 200 N, oldinga. Kuçlar teng bölsa, natijaviy kuç nol — kuçlar <b>muvozanatlaşgan</b>.	Силы вдоль одной прямой: направленные в одну сторону складываются, в противоположные — вычитаются. Если на автомобиль действуют тяга 600 Н и сопротивление воздуха 400 Н, равнодействующая равна 200 Н и направлена вперёд. Если силы равны, равнодействующая равна нулю: силы <b>уравновешены</b>.	For forces along one line, add those in the same direction and subtract opposite ones. If a car has a driving force of 600 N and air resistance of 400 N, the resultant force is 200 N forwards. If the forces are equal the resultant is zero: the forces are <b>balanced</b>.
+Muvozanatlaşgan kuçlar	Уравновешенные силы	Balanced forces
+Natijaviy kuç nol bölsa, jism tinç turaveradi yoki özgarmas tezlikda töğri çiziq böylab harakatini davom ettiradi. Harakat uçun kuç şart emas — <b>tezlikni özgartiriş</b> uçun kuç kerak.	Если равнодействующая равна нулю, тело остаётся в покое или продолжает двигаться прямолинейно с постоянной скоростью. Для движения сила не обязательна: сила нужна, чтобы <b>изменить скорость</b>.	If the resultant force is zero, an object stays at rest or keeps moving in a straight line at constant speed. A force is not needed to keep moving: it is needed to <b>change the velocity</b>.
+Işqalaniş sirtlar ğadir-budirligidan kelib çiqadi va har doim harakatga qarşi yönaladi. U foydali (yuriş, tormoz, şinalar) va zararli (dvigatel detallari yeyilişi, isrof). Moylaş, ğildirak, silliq sirt işqalanişni kamaytiradi; «Hyperloop» loyihasida magnit bilan kötariş va quvurdagi siyrak havo şu maqsadga xizmat qiladi.	Трение возникает из-за шероховатости поверхностей и всегда направлено против движения. Оно бывает полезным (ходьба, тормоза, шины) и вредным (износ деталей двигателя, потери). Смазка, колёса и гладкая поверхность уменьшают трение; в проекте «Hyperloop» этому служат магнитный подвес и разреженный воздух в трубе.	Friction comes from the roughness of surfaces and always opposes motion. It is useful in walking, brakes and tyres, and a problem in engine wear and energy losses. Lubrication, wheels and smooth surfaces reduce friction; in the Hyperloop project magnetic levitation and thin air in the tube do this job.
+Arqon tortiş musobaqasida ikki jamoa tortyapti, lekin arqon joyidan qimirlamayapti. Kuç yöqmi?	В соревновании по перетягиванию каната тянут две команды, но канат не двигается с места. Значит, сил нет?	Two teams pull in a tug of war, but the rope does not move. Is there no force?
+Öngga 6 N, çapga 4 N. Natijaviy kuç:	Вправо 6 Н, влево 4 Н. Равнодействующая сила:	6 N to the right, 4 N to the left. The resultant force is:
+2 N, öngga	2 Н, вправо	2 N to the right
+10 N, öngga	10 Н, вправо	10 N to the right
+2 N, çapga	2 Н, влево	2 N to the left
+Işqalanişni 0 qiling. F₁ va F₂ ni özgartirib, oq «natijaviy» strelkani kuzating. Keyin F₁ = F₂ qiling.	Установите трение 0. Меняйте F₁ и F₂ и следите за белой стрелкой «равнодействующая». Затем сделайте F₁ = F₂.	Set friction to 0. Change F₁ and F₂ and watch the white “resultant” arrow. Then make F₁ = F₂.
+Kuçlar teng bölganda brusok nima qildi? Natijaviy kuç qaysi tomonga yönaldi?	Что сделал брусок, когда силы стали равны? Куда направлена равнодействующая?	What did the block do when the forces were equal? Which way did the resultant force point?
+Natijaviy kuç — bir çiziqdagi kuçlarning ayirmasi (yoki yiğindisi). U nolga teng bölsa, tezlik özgarmaydi.	Равнодействующая — это разность (или сумма) сил вдоль одной прямой. Если она равна нулю, скорость не меняется.	The resultant force is the difference (or the sum) of forces along one line. If it is zero, the velocity does not change.
+Arqon qimirlamasa, demak unga heç qanday kuç ta’sir qilmayapti.	Если канат не движется, значит, на него не действуют никакие силы.	If the rope does not move, no forces act on it.
+Avtomobilga 600 N tortiş va 400 N havo qarşiligi ta’sir qilmoqda. Natijaviy kuç?	На автомобиль действуют тяга 600 Н и сопротивление воздуха 400 Н. Какова равнодействующая?	A car has a driving force of 600 N and air resistance of 400 N. What is the resultant force?
+600 − 400 = 200 N, oldinga.	600 − 400 = 200 Н, вперёд.	600 − 400 = 200 N, forwards.
+Harakat uçun kuç kerakmi?	Нужна ли сила для движения?	Is a force needed for motion?
+Kosmosda dvigatelni öçirgan kema töxtab qoladimi?	Остановится ли в космосе корабль, если выключить двигатель?	Does a spacecraft stop when its engine is switched off in space?
+Işqalanişsiz sirtda turtib yuborilgan brusok:	Брусок, который толкнули по поверхности без трения:	A block pushed on a frictionless surface:
+özgarmas tezlikda harakatini davom ettiradi	продолжает двигаться с постоянной скоростью	keeps moving at constant speed
+asta-sekin töxtaydi	постепенно останавливается	gradually stops
+tezlaşib boradi	ускоряется	keeps speeding up
+Brusokni F₁ bilan tezlaştiring, söng harakat davomida F₁ ni 0 ga tuşiring. v(t) grafigini kuzating.	Разгоните брусок силой F₁, затем во время движения уменьшите F₁ до 0. Следите за графиком v(t).	Speed the block up with F₁, then reduce F₁ to 0 while it is moving. Watch the v(t) graph.
+Kuç olib taşlangandan keyin tezlik qanday böldi?	Какой стала скорость, когда силу убрали?	What happened to the speed after the force was removed?
+Kuç tezlikni özgartiradi, harakatni «uşlab turmaydi». Işqalaniş bölmasa, jism özgarmas tezlikda yuraveradi (inersiya).	Сила меняет скорость, а не «поддерживает» движение. Без трения тело так и движется с постоянной скоростью (инерция).	A force changes velocity; it does not “keep motion going”. Without friction an object keeps moving at constant speed (inertia).
+Jism harakatlanişi uçun unga doim harakat yönalişida kuç ta’sir qilişi kerak.	Чтобы тело двигалось, на него всегда должна действовать сила в направлении движения.	For an object to move, a force must always act on it in the direction of motion.
+Velosipedçi 250 N bilan pedal bosmoqda, qarşilik kuçlari jami 250 N. Natijaviy kuç qança?	Велосипедист создаёт тягу 250 Н, а силы сопротивления вместе равны 250 Н. Какова равнодействующая?	A cyclist produces a driving force of 250 N and the resistive forces total 250 N. What is the resultant force?
+250 − 250 = 0 — tezlik özgarmaydi.	250 − 250 = 0, скорость не меняется.	250 − 250 = 0, so the speed does not change.
+Oğir şkafni suriş nega boşlanişida qiyin?	Почему тяжёлый шкаф труднее всего сдвинуть с места?	Why is a heavy cupboard hardest to push at the very start?
+Işqalaniş kuçi qaysi tomonga yönalgan?	Куда направлена сила трения?	In which direction does friction act?
+harakatga qarşi	против движения	against the motion
+harakat tomonga	в сторону движения	in the direction of motion
+yuqoriga	вверх	upwards
+pastga	вниз	downwards
+μ ni özgartiring. Brusok qaçon joyidan qözğaladi? Qizil işqalaniş strelkasini kuzating.	Меняйте μ. Когда брусок сдвинется с места? Следите за красной стрелкой трения.	Change μ. When does the block start to move? Watch the red friction arrow.
+Tortiş kuçi kiçik bölganda işqalaniş qança edi? Qözğaliş uçun F₁ qançadan katta bölişi kerak?	Каким было трение при малой силе тяги? Больше какого значения должна быть F₁, чтобы сдвинуть брусок?	How large was friction when the pull was small? What value must F₁ exceed to start the motion?
+Tinç turgan jismda işqalaniş tortiş kuçiga teng bölib, uni muvozanatlaydi — lekin ma’lum çegaragaça (≈ μmg). Kuç şu çegaradan oşsa, jism siljiydi.	Когда тело покоится, трение равно силе тяги и уравновешивает её, но только до определённого предела (≈ μmg). Если сила больше этого предела, тело сдвигается.	While the object is at rest, friction equals the pull and balances it, but only up to a limit (≈ μmg). If the force is greater than this limit, the object slides.
+Işqalaniş har doim zararli, uni butunlay yöqotiş kerak.	Трение всегда вредно, его надо полностью устранить.	Friction is always harmful and should be removed completely.
+Brusokni 12 N bilan tortyapmiz, işqalaniş 9 N. Natijaviy kuç?	Брусок тянут с силой 12 Н, трение 9 Н. Какова равнодействующая?	A block is pulled with 12 N and friction is 9 N. What is the resultant force?
+12 − 9 = 3 N, tortiş tomonga.	12 − 9 = 3 Н, в сторону тяги.	12 − 9 = 3 N, in the direction of the pull.
+Kuç birligi:	Единица силы:	The unit of force is:
+joul (J)	джоуль (Дж)	joule (J)
+nyuton (N)	ньютон (Н)	newton (N)
+vatt (W)	ватт (Вт)	watt (W)
+Isaak Nyuton şarafiga.	В честь Исаака Ньютона.	Named after Isaac Newton.
+8 N öngga va 5 N çapga. Natijaviy kuç:	8 Н вправо и 5 Н влево. Равнодействующая сила:	8 N to the right and 5 N to the left. The resultant force is:
+3 N çapga	3 Н влево	3 N to the left
+3 N öngga	3 Н вправо	3 N to the right
+13 N öngga	13 Н вправо	13 N to the right
+Natijaviy kuç nol bölsa, harakatdagi jism:	Если равнодействующая равна нулю, движущееся тело:	If the resultant force is zero, a moving object:
+töxtaydi	останавливается	stops
+özgarmas tezlikda harakatlanadi	движется с постоянной скоростью	moves at constant speed
+tezlaşadi	ускоряется	speeds up
+orqaga qaytadi	возвращается назад	turns back
+Tezlik özgarmaydi.	Скорость не меняется.	The speed does not change.
+Işqalanişni kamaytiriş usuli:	Способ уменьшить трение:	A way to reduce friction is:
+sirtni ğadir-budur qiliş	сделать поверхность шероховатой	making the surface rough
+qum sepiş	посыпать песком	spreading sand
+oğirlikni oşiriş	увеличить вес	increasing the weight
+moylaş	смазать	lubrication
+Moy sirtlarni ajratadi.	Масло разделяет поверхности.	Oil separates the surfaces.
+Kuç strelkasining uzunligi nimani bildiradi?	Что показывает длина стрелки силы?	What does the length of a force arrow show?
+kuç kattaligini	величину силы	the size of the force
+massani	массу	the mass
+Masştab böyiça.	В масштабе.	It is drawn to scale.
+Böş joyni töldiring.	Заполните пропуск.	Fill in the gap.
+Kuç jismning … ni özgartira oladi.	Сила может изменить … тела.	A force can change the … of an object.
+Tezligini (kattaligi va yönalişini) va şaklini.	Скорость (величину и направление) и форму.	Its velocity (size and direction) and its shape.
+3.1-rasmda harakatlanayotgan oltita jism (masalan, daraxtdan tuşayotgan olma).	На рис. 3.1 показаны шесть движущихся тел (например, яблоко, падающее с дерева).	Figure 3.1 shows six moving objects (for example, an apple falling from a tree).
+3.1- va 3.2-rasmlar	рис. 3.1 и 3.2	figures 3.1 and 3.2
+Har bir jismga ta’sir qiluvçi kamida bitta kuçni strelka bilan çizing: turi, uni hosil qiluvçi va u ta’sir qiluvçi jismni yozing.	Для каждого тела нарисуйте стрелкой хотя бы одну силу: укажите её вид, какое тело её создаёт и на какое она действует.	For each object draw at least one force as an arrow: name its type, the object that produces it and the object it acts on.
+Masalan: «Yer tomonidan olmaga ta’sir qiluvçi gravitatsiya (oğirlik) kuçi — pastga»; «yöl tomonidan ğildirakka işqalaniş kuçi — harakatga qarşi»; «havo tomonidan velosipedçiga qarşilik kuçi — orqaga».	Например: «сила тяжести со стороны Земли на яблоко — вниз»; «сила трения со стороны дороги на колесо — против движения»; «сила сопротивления со стороны воздуха на велосипедиста — назад».	For example: “the gravitational force (weight) of the Earth on the apple acts downwards”; “the friction force of the road on the wheel acts against the motion”; “the drag force of the air on the cyclist acts backwards”.
+Kuçlar haqidagi bilimga tayanib, nima uçun ba’zi vaziyatlar imkonsiz ekanini tuşuntiring (3.2-rasm).	Опираясь на знания о силах, объясните, почему некоторые ситуации невозможны (рис. 3.2).	Use what you know about forces to explain why some of the situations are impossible (figure 3.2).
+Jism muvozanatda turişi yoki özgarmas tezlikda harakatlanişi uçun natijaviy kuç nol bölişi kerak; rasmda kuçlarni muvozanatlaydigan kuç (masalan, tayanç reaksiyasi) yöq.	Чтобы тело было в равновесии или двигалось с постоянной скоростью, равнодействующая должна быть равна нулю; на рисунке нет силы, которая уравновешивает другие (например, реакции опоры).	For an object to be in equilibrium or move at constant speed the resultant force must be zero; the picture lacks a force that balances the others (for example, a contact force from a support).
+Bola qiya tekislik (tepalik) böylab pastga sirpanmoqda.	Ребёнок съезжает вниз по склону (горке).	A child slides down a slope (a hill).
+Bolaga ta’sir qiluvçi işqalaniş kuçi qayerga yönalgan?	Куда направлена сила трения, действующая на ребёнка?	In which direction does friction act on the child?
+Qiyalik böylab yuqoriga — harakatga qarşi.	Вверх вдоль склона, против движения.	Up the slope, against the motion.
+Bu kuçning bola harakatiga ta’sirini baholang.	Оцените, как эта сила влияет на движение ребёнка.	Describe how this force affects the child’s motion.
+Işqalaniş natijaviy kuçni kamaytiradi: bola sekinroq tezlaşadi; işqalaniş katta bölsa, u özgarmas tezlikda yoki sekinlaşib tuşadi.	Трение уменьшает равнодействующую: ребёнок ускоряется медленнее; если трение велико, он съезжает с постоянной скоростью или замедляется.	Friction reduces the resultant force, so the child accelerates more slowly; if friction is large, the child moves at constant speed or slows down.
+Telefon past joydan tuşsa sinmaydi, birinçi qavat derazasidan tuşsa sinadi. Oğirlik bir xil — nega?	Телефон, упавший с малой высоты, не разбивается, а упавший из окна первого этажа разбивается. Вес одинаков, почему же так?	A phone dropped from a small height does not break, but one dropped from a first-floor window does. The weight is the same, so why?
+Balanddan tuşgan telefon yerga kattaroq tezlik (impuls) bilan yetadi; yerga urilganda şu impulsni juda qisqa vaqtda yöqotadi, şuning uçun unga ta’sir qiluvçi kuç katta böladi.	Телефон, упавший с большей высоты, достигает земли с большей скоростью (импульсом); при ударе он теряет этот импульс за очень короткое время, поэтому действующая на него сила велика.	A phone falling from higher up reaches the ground with a greater speed (momentum); on impact it loses this momentum in a very short time, so the force on it is large.
+3.1-jadval: jismlarga bir çiziqda ta’sir qiluvçi kuçlar. Masalan: 80 N öngga va 40 N çapga; 50 N öngga va 20 N + 20 N çapga.	Таблица 3.1: силы, действующие на тела вдоль одной прямой. Например: 80 Н вправо и 40 Н влево; 50 Н вправо и 20 Н + 20 Н влево.	Table 3.1: forces acting on objects along one line. For example: 80 N right and 40 N left; 50 N right and 20 N + 20 N left.
+3.1-jadval	таблица 3.1	table 3.1
+80 N öngga va 40 N çapga — natijaviy kuç.	80 Н вправо и 40 Н влево: равнодействующая сила.	80 N right and 40 N left: the resultant force.
+F_nat	F_равн	F_net
+80 N öngga, 40 N çapga	80 Н вправо, 40 Н влево	80 N right, 40 N left
+80 − 40 = 40 N, öngga	80 − 40 = 40 Н, вправо	80 − 40 = 40 N, right
+50 N öngga, 20 N va 20 N çapga — natijaviy kuç.	50 Н вправо, 20 Н и 20 Н влево: равнодействующая сила.	50 N right, 20 N and 20 N left: the resultant force.
+50 N öngga; 20 + 20 = 40 N çapga	50 Н вправо; 20 + 20 = 40 Н влево	50 N right; 20 + 20 = 40 N left
+50 − 40 = 10 N, öngga	50 − 40 = 10 Н, вправо	50 − 40 = 10 N, right
+Natijaviy kuç ta’siri.	Действие равнодействующей силы.	The effect of a resultant force.
+Natijaviy kuç avtomobil harakatiga qanday ta’sir qiladi?	Как равнодействующая сила влияет на движение автомобиля?	How does a resultant force affect the motion of a car?
+Harakat yönalişida bölsa — tezlaştiradi, qarşi bölsa — sekinlaştiradi, yon tomonga bölsa — burib yuboradi; nol bölsa — tezlik özgarmaydi.	Если она направлена по движению, автомобиль ускоряется, если против — замедляется, если вбок — поворачивает; если она равна нулю, скорость не меняется.	If it acts along the motion the car speeds up, if against it the car slows down, if sideways the car turns; if it is zero the velocity does not change.
+Natijaviy kuçi 4 N, vertikal pastga bölgan törtta kuç diagrammasini çizing.	Нарисуйте четыре схемы сил, в которых равнодействующая равна 4 Н и направлена вертикально вниз.	Draw four force diagrams in which the resultant force is 4 N vertically downwards.
+Masalan: pastga 10 N, yuqoriga 6 N, öngga 5 N, çapga 5 N. Gorizontal kuçlar muvozanatlaşadi, vertikal: 10 − 6 = 4 N pastga.	Например: 10 Н вниз, 6 Н вверх, 5 Н вправо, 5 Н влево. Горизонтальные силы уравновешены, по вертикали: 10 − 6 = 4 Н вниз.	For example: 10 N down, 6 N up, 5 N right, 5 N left. The horizontal forces balance and vertically 10 − 6 = 4 N down.
+Maşq kitobi 3.1–3.3-maşqlar. Uyda: velosiped ğildiragi va tormozida işqalaniş qayerda foydali, qayerda zararli?	Рабочая тетрадь, упражнения 3.1–3.3. Дома: где в колесе и тормозе велосипеда трение полезно, а где вредно?	Workbook exercises 3.1–3.3. At home: where is friction useful and where is it a problem in a bicycle wheel and brake?
+Massa, oğirlik kuçi va gravitatsiya	Масса, сила тяжести и гравитация	Mass, weight and gravity
+6 − 4 = 2 N, katta kuch tomonga.	6 − 4 = 2 Н, в сторону большей силы.	6 − 4 = 2 N, towards the larger force.
+Kuchlar bor, lekin ular teng va qarama-qarshi — natijaviy kuch nol.	Силы есть, но они равны и противоположны: равнодействующая равна нулю.	There are forces, but they are equal and opposite, so the resultant is zero.
+Natijaviy kuch nol — tezlik o‘zgarmaydi.	Равнодействующая равна нулю: скорость не меняется.	The resultant force is zero, so the velocity does not change.
+Faqat tezlikni o‘zgartirish uchun kuch kerak; o‘zgarmas tezlikda natijaviy kuch nol.	Сила нужна только для изменения скорости; при постоянной скорости равнодействующая равна нулю.	A force is needed only to change velocity; at constant velocity the resultant force is zero.
+Ishqalanish harakatni sekinlashtiradi.	Трение замедляет движение.	Friction slows the motion.
+Ishqalanishsiz yurolmaymiz, mashina tormozlanmaydi, mix ushlanmaydi.	Без трения мы не можем ходить, машина не тормозит, гвоздь не держится.	Without friction we could not walk, cars could not brake and nails would not hold.
+kuçlarni aniqlab, ularni yönalişi va kattaligini körsatuvçi strelkalar bilan çizasiz;	определите силы и нарисуете их стрелками, показывающими направление и величину;	identify forces and draw them as arrows showing direction and size;
+kuçning jism harakatiga ta’sirini baholaysiz;	оцените влияние силы на движение тела;	describe the effect of a force on the motion of an object;
+bir neçta kuçning teng ta’sir etuvçisini (natijaviy kuçni) topasiz.	найдёте равнодействующую нескольких сил.	find the resultant of several forces.
+Kuç strelkasi uçta narsani körsatsin: kuç turi (oğirlik, işqalaniş, tayanç reaksiyasi, havo qarşiligi…), kuçni hosil qilgan jism va kuç ta’sir etayotgan jism.	Стрелка силы должна показывать три вещи: вид силы (сила тяжести, трение, реакция опоры, сопротивление воздуха…), какое тело её создаёт и на какое тело она действует.	A force arrow should tell three things: the type of force (weight, friction, contact force, air resistance…), the object that produces it and the object it acts on.
+Bir töğri çiziq böylab bir tomonga yönalgan kuçlar qöşiladi, qarama-qarşi yönalganlari ayiriladi; natijaviy kuç kattasi tomonga yönaladi.	Силы, направленные вдоль одной прямой в одну сторону, складываются, в противоположные стороны — вычитаются; равнодействующая направлена в сторону большей.	Forces along one line in the same direction add; opposite forces subtract; the resultant points the same way as the larger one.
+Natijaviy kuç nolga teng bölsa, jism tinç turadi yoki özgarmas tezlik bilan harakatlanadi.	Если равнодействующая равна нулю, тело покоится или движется с постоянной скоростью.	If the resultant force is zero, an object is at rest or moves at constant speed.
+Oyda astronavt baland sakraydi. Uning massasi kamaydimi yoki oğirligi?	На Луне астронавт прыгает высоко. Уменьшается его масса или вес?	An astronaut jumps high on the Moon. Is it the mass or the weight that is smaller?
+massa (kg) va oğirlik kuçi (N) farqini tuşuntiraman;	объясняю разницу между массой (кг) и силой тяжести (Н);	explain the difference between mass (kg) and weight (N);
+oğirlik kuçini \(W = mg\) formulasi bilan hisoblayman (Yerda g = 9,8 N/kg);	вычисляю силу тяжести по формуле \(W = mg\) (на Земле g = 9,8 Н/кг);	calculate weight using \(W = mg\) (on Earth g = 9.8 N/kg);
+turli sayyoralarda oğirlik nima uçun har xil bölişini tuşuntiraman.	объясняю, почему на разных планетах вес разный.	explain why weight is different on different planets.
+Massa	Масса	Mass
+jismdagi modda miqdori; hamma joyda bir xil; kg	количество вещества в теле; везде одинакова; кг	the amount of matter in an object; the same everywhere; kg
+Oğirlik kuçi	Сила тяжести	Weight
+jismga ta’sir qiluvçi gravitatsiya kuçi; pastga yönalgan; N	сила гравитации, действующая на тело; направлена вниз; Н	the gravitational force on an object; it acts downwards; N
+Gravitatsiya	Гравитация	Gravity
+massaga ega har qanday ikki jism orasidagi tortişiş	притяжение между любыми двумя телами, имеющими массу	the attraction between any two objects that have mass
+Gravitatsiya maydon kuçlanganligi g	Напряжённость гравитационного поля g	Gravitational field strength g
+1 kg massaga ta’sir qiluvçi gravitatsiya kuçi; Yerda ≈ 9,8 N/kg	сила гравитации, действующая на 1 кг массы; на Земле ≈ 9,8 Н/кг	the gravitational force on a mass of 1 kg; on Earth ≈ 9.8 N/kg
+\(g_\text{Yer} \approx 9{,}8\ \text{N/kg},\quad g_\text{Oy} \approx 1{,}6\ \text{N/kg}\)	\(g_\text{Земля} \approx 9{,}8\ \text{Н/кг},\quad g_\text{Луна} \approx 1{,}6\ \text{Н/кг}\)	\(g_\text{Earth} \approx 9{,}8\ \text{N/kg},\quad g_\text{Moon} \approx 1{,}6\ \text{N/kg}\)
+Massa va oğirlik	Масса и вес	Mass and weight
+Massa jismdagi modda miqdori — Yerda ham, Oyda ham bir xil. Oğirlik kuçi esa sayyora uni qançalik kuçli tortişiga boğliq: Oyda u Yerdagidan taxminan 6 marta kiçik. Kundalik «oğirligim 50 kg» degan gap aslida massa haqida.	Масса — это количество вещества в теле: она одинакова и на Земле, и на Луне. А сила тяжести зависит от того, насколько сильно притягивает планета: на Луне она примерно в 6 раз меньше, чем на Земле. Когда в быту говорят «мой вес 50 кг», на самом деле речь о массе.	Mass is the amount of matter in an object: it is the same on Earth and on the Moon. Weight depends on how strongly the planet pulls: on the Moon it is about 6 times smaller than on Earth. When people say “I weigh 50 kg” they are really talking about mass.
+Yerda har 1 kg massaga 9,8 N gravitatsiya kuçi ta’sir qiladi: \(g = 9{,}8\ \text{N/kg}\). Şuning uçun \(W = mg\). Bu g erkin tuşiş tezlanişi bilan bir xil son: 9,8 N/kg = 9,8 m/s².	На Земле на каждый 1 кг массы действует сила тяжести 9,8 Н: \(g = 9{,}8\ \text{Н/кг}\). Поэтому \(W = mg\). Это g равно по величине ускорению свободного падения: 9,8 Н/кг = 9,8 м/с².	On Earth a gravitational force of 9.8 N acts on every 1 kg of mass: \(g = 9{,}8\ \text{N/kg}\). So \(W = mg\). This g has the same value as the acceleration of free fall: 9.8 N/kg = 9.8 m/s².
+Massa qanday ölçanadi?	Как измеряют массу?	How is mass measured?
+Pallali tarozi ikki jism oğirligini soliştiradi: oğirliklar teng bölsa, massalar ham teng. Bu tarozi Oyda ham töğri massa körsatadi. Dinamometr (prujinali tarozi) esa kuçni ölçaydi — Oyda kamroq körsatadi.	Рычажные весы сравнивают вес двух тел: если веса равны, то и массы равны. На Луне такие весы тоже покажут правильную массу. Динамометр (пружинные весы) измеряет силу, поэтому на Луне он покажет меньше.	A beam balance compares the weights of two objects: if the weights are equal, so are the masses. It shows the correct mass on the Moon too. A newton meter (spring balance) measures force, so it reads less on the Moon.
+Turli muhitda oğirlik	Вес в разных условиях	Weight in different places
+1 kg şakarni Oyga olib borsak, u «yengilroq» böladimi?	Если взять 1 кг сахара на Луну, он станет «легче»?	If you take 1 kg of sugar to the Moon, does it become “lighter”?
+Oyda 1 kg jism oğirligi taxminan:	Вес тела массой 1 кг на Луне примерно:	The weight of a 1 kg object on the Moon is about:
+«Muhit» röyxatidan turli sayyoralarni tanlang. Massani özgartirmay, oğirlik kuçi va tuşiş tezlanişini soliştiring.	Выберите разные планеты в списке «Среда». Не меняя массу, сравните силу тяжести и ускорение падения.	Choose different planets in the “Environment” list. Keep the mass the same and compare the weight and the acceleration of fall.
+Massa özgardimi? Oğirlik kuçi nimaga boğliq böldi?	Изменилась ли масса? От чего зависела сила тяжести?	Did the mass change? What did the weight depend on?
+Massa jismning öz xossasi; oğirlik — jism va sayyora özaro ta’siri. Massani 2 marta oşirsak, oğirlik ham 2 marta ortadi.	Масса — собственное свойство тела, а вес — результат взаимодействия тела и планеты. Если масса вдвое больше, вес тоже вдвое больше.	Mass is a property of the object itself; weight is the interaction between the object and the planet. Doubling the mass doubles the weight.
+Kosmik stansiyadagi astronavtning massasi nolga teng.	Масса астронавта на космической станции равна нулю.	An astronaut on a space station has zero mass.
+Massasi 2,4 kg bölgan ğiştga Yerda ta’sir qiluvçi oğirlik kuçi?	Какая сила тяжести действует на Земле на кирпич массой 2,4 кг?	What is the weight of a 2.4 kg brick on Earth?
+W = mg ni tekşiramiz	Проверяем W = mg	Testing W = mg
+Oğirroq toş tezroq tuşadimi?	Падает ли более тяжёлый камень быстрее?	Does a heavier stone fall faster?
+Havo qarşiligi bölmasa, 1 kg va 5 kg şarlar:	Если нет сопротивления воздуха, шары массой 1 кг и 5 кг:	Without air resistance, balls of mass 1 kg and 5 kg:
+bir xil tezlaniş bilan tuşadi	падают с одинаковым ускорением	fall with the same acceleration
+5 kg li 5 marta tezroq tuşadi	шар 5 кг падает в 5 раз быстрее	the 5 kg ball falls 5 times faster
+1 kg li tezroq tuşadi	шар 1 кг падает быстрее	the 1 kg ball falls faster
+Köndalang yuzani eng kiçik qiling. Massani 0,1 kg va 5 kg qilib, tuşiş vaqtlarini soliştiring.	Сделайте площадь сечения наименьшей. Установите массу 0,1 кг и 5 кг и сравните время падения.	Make the cross-sectional area as small as possible. Set the mass to 0.1 kg and then 5 kg and compare the times of fall.
+Tuşiş vaqti massaga boğliq böldimi?	Зависело ли время падения от массы?	Did the time of fall depend on the mass?
+Havo qarşiligi kiçik bölsa, barça jismlar bir xil tezlaniş (g) bilan tuşadi. Galiley Piza minorasidan toş taşlab buni körsatgan.	Если сопротивление воздуха мало, все тела падают с одинаковым ускорением (g). Галилей показал это, бросая камни с Пизанской башни.	If air resistance is small, all objects fall with the same acceleration (g). Galileo is said to have shown this by dropping stones from the Tower of Pisa.
+Oğir jism har doim yengilidan tezroq yerga tuşadi.	Тяжёлое тело всегда падает быстрее лёгкого.	A heavy object always falls faster than a light one.
+Jismning Yerdagi oğirligi 490 N. Uning massasi qança?	Вес тела на Земле 490 Н. Какова его масса?	An object weighs 490 N on Earth. What is its mass?
+Sayyoralarda sakraş	Прыжки на планетах	Jumping on other planets
+Yupiterlik jonzot Yerga kelib, balandlikka sakraşda ğolib böladimi?	Если житель Юпитера прилетит на Землю, победит ли он в прыжках в высоту?	Would a creature from Jupiter win the high jump on Earth?
+Qayerda bir xil sakraş bilan eng baland kötarilasiz?	Где при одинаковом прыжке вы подниметесь выше всего?	Where would the same jump take you highest?
+g eng kiçik joyda	там, где g наименьшее	where g is smallest
+g eng katta joyda	там, где g наибольшее	where g is largest
+hamma joyda bir xil	везде одинаково	the same everywhere
+Turli muhitlarda jism bir xil balandlikdan tuşganda tezlanişni soliştiring.	Сравните ускорение в разных условиях при падении с одной и той же высоты.	Compare the acceleration in different places when an object falls from the same height.
+Qaysi muhitda tezlaniş eng katta, qaysida eng kiçik?	Где ускорение наибольшее, а где наименьшее?	Where is the acceleration greatest and where is it smallest?
+Gravitatsiya maydon kuçlanganligi sayyora massasi va radiusiga boğliq. Yupiterda g ≈ 25 N/kg — u yerda ösgan jonzotning muşaklari kuçli, Yerda u juda baland sakrar edi.	Напряжённость гравитационного поля зависит от массы и радиуса планеты. На Юпитере g ≈ 25 Н/кг: у существа, выросшего там, были бы сильные мышцы, и на Земле оно прыгало бы очень высоко.	Gravitational field strength depends on the mass and radius of the planet. On Jupiter g ≈ 25 N/kg: a creature that grew up there would have strong muscles and could jump very high on Earth.
+Pallali tarozi Oyda massani notöğri körsatadi.	Рычажные весы на Луне показывают массу неправильно.	A beam balance shows the wrong mass on the Moon.
+Astronavt massasi 80 kg. Oyda (g = 1,6 N/kg) oğirligi qança?	Масса астронавта 80 кг. Каков его вес на Луне (g = 1,6 Н/кг)?	An astronaut has a mass of 80 kg. What is the astronaut’s weight on the Moon (g = 1.6 N/kg)?
+Oğirlik kuçi birligi:	Единица силы тяжести:	The unit of weight is:
+Oğirlik — kuç.	Сила тяжести — это сила.	Weight is a force.
+5 kg jismning Yerdagi oğirligi (g = 9,8 N/kg):	Вес тела массой 5 кг на Земле (g = 9,8 Н/кг):	The weight of a 5 kg object on Earth (g = 9.8 N/kg) is:
+Oyga olib borilgan jismning massasi:	Масса тела, перенесённого на Луну:	The mass of an object taken to the Moon:
+6 marta kamayadi	уменьшается в 6 раз	becomes 6 times smaller
+ortadi	увеличивается	increases
+nolga teng böladi	становится равной нулю	becomes zero
+Modda miqdori öşa-öşa.	Количество вещества то же самое.	The amount of matter is the same.
+Oğirlik kuçi qayerga yönalgan?	Куда направлена сила тяжести?	In which direction does weight act?
+sayyora markazi tomon (pastga)	к центру планеты (вниз)	towards the centre of the planet (down)
+şarqqa	на восток	to the east
+Gravitatsiya tortadi.	Притягивает гравитация.	Gravity pulls it.
+g = 9,8 N/kg nimani bildiradi?	Что означает g = 9,8 Н/кг?	What does g = 9.8 N/kg mean?
+tezlik 9,8 m/s	скорость 9,8 м/с	a speed of 9.8 m/s
+har 1 kg ga 9,8 N kuç ta’sir qiladi	на каждый 1 кг действует сила 9,8 Н	a force of 9.8 N acts on every 1 kg
+jism 9,8 kg	масса тела 9,8 кг	the object has a mass of 9.8 kg
+Maydon kuçlanganligi.	Напряжённость поля.	It is the field strength.
+Massa, oğirlik va gravitatsiya.	Масса, вес и гравитация.	Mass, weight and gravity.
+Oğirlik kuçiga ta’rif bering.	Дайте определение силы тяжести.	Define weight.
+Jismga massasi tufayli ta’sir qiluvçi, pastga (sayyora markaziga) yönalgan gravitatsiya kuçi.	Сила гравитации, действующая на тело из-за его массы и направленная вниз (к центру планеты).	The gravitational force on an object because of its mass, acting downwards (towards the centre of the planet).
+Massa va oğirlik kuçini boğlovçi formula.	Формула, связывающая массу и силу тяжести.	The equation linking mass and weight.
+Yerda g ning qabul qilingan qiymati.	Принятое значение g на Земле.	The accepted value of g on Earth.
+Yer sirti	Поверхность Земли	Earth’s surface
+Xalqaro kosmik stansiyadagi astronavt «vaznsiz»mi?	Находится ли астронавт на Международной космической станции в «невесомости»?	Is an astronaut on the International Space Station “weightless”?
+Gravitatsiya u yerda ham bor (Yerdagining ≈ 90 %); astronavt va stansiya birga Yer atrofida erkin tuşyapti, şuning uçun u tayançga bosim bermaydi — vaznsizlik «his qilinadi».	Гравитация есть и там (≈ 90 % от земной); астронавт и станция вместе свободно падают вокруг Земли, поэтому он не давит на опору, и «ощущается» невесомость.	There is gravity there too (≈ 90% of its value on Earth); the astronaut and the station are in free fall around the Earth together, so the astronaut does not press on a support and “feels” weightless.
+Bino içida skaydayving: odam havo oqimida muallaq turibdi. Yupiterlik jonzotlar Yerda sakraş musobaqasida.	Скайдайвинг в помещении: человек висит в потоке воздуха. Жители Юпитера участвуют в прыжках на Земле.	Indoor skydiving: a person floats in a stream of air. Creatures from Jupiter take part in a jumping contest on Earth.
+Yerdagi binoda va oçiq kosmosda muallaq odamni gorizontal siljitiş uçun kerakli kuçlarni soliştiring.	Сравните силы, нужные, чтобы сдвинуть по горизонтали человека, висящего в воздухе в здании на Земле и в открытом космосе.	Compare the forces needed to push a floating person sideways in a building on Earth and in open space.
+Ikkalasida ham massa bir xil, şuning uçun bir xil tezlaniş uçun bir xil kuç kerak; binoda esa havo qarşiligini ham yengiş kerak, şuning uçun biroz kattaroq kuç kerak.	Масса в обоих случаях одна и та же, поэтому для одинакового ускорения нужна одинаковая сила; но в здании надо преодолеть ещё и сопротивление воздуха, поэтому сила немного больше.	The mass is the same in both cases, so the same acceleration needs the same force; in the building air resistance must also be overcome, so a slightly larger force is needed.
+Musobaqada kim ğolib böladi?	Кто победит в соревновании?	Who wins the contest?
+Yupiterda g ≈ 25 N/kg — Yerdagidan 2,5 marta katta. U yerda yaşagan jonzotlarning muşaklari kuçliroq, Yerda ular ança baland sakraydi.	На Юпитере g ≈ 25 Н/кг, в 2,5 раза больше, чем на Земле. У живущих там существ мышцы сильнее, и на Земле они прыгают намного выше.	On Jupiter g ≈ 25 N/kg, 2.5 times larger than on Earth. Creatures living there have stronger muscles, so they jump much higher on Earth.
+1 kg jismning Yerdagi oğirligi ≈ 10 N.	Вес тела массой 1 кг на Земле ≈ 10 Н.	A 1 kg object weighs ≈ 10 N on Earth.
+Oyga olib borilsa, massasi va oğirligi haqida nima deysiz?	Что вы скажете о его массе и весе на Луне?	What can you say about its mass and weight on the Moon?
+Massa 1 kg bölib qoladi; oğirlik kamayadi (≈ 1,6 N).	Масса остаётся 1 кг; вес уменьшается (≈ 1,6 Н).	The mass stays 1 kg; the weight decreases (≈ 1.6 N).
+Yupiterga olib borilsa-çi?	А на Юпитере?	And on Jupiter?
+Massa özgarmaydi; oğirlik ortadi (≈ 25 N).	Масса не меняется; вес увеличивается (≈ 25 Н).	The mass does not change; the weight increases (≈ 25 N).
+Maşq kitobi 3.4	Рабочая тетрадь, упражнение 3.4	Workbook exercise 3.4
+5-savol: 3.1-jadvaldagi böş kataklarni W = mg bilan töldiring.	Вопрос 5: заполните пустые клетки таблицы 3.1 с помощью W = mg.	Question 5: fill in the empty cells of table 3.1 using W = mg.
+Tuşiş va buriliş	Падение и поворот	Falling and turning
+Massa o‘zgarmaydi; astronavt stansiya bilan birga erkin tushyapti, shuning uchun «vaznsiz» his qiladi.	Масса не меняется; астронавт свободно падает вместе со станцией, поэтому чувствует себя «невесомым».	The mass does not change; the astronaut is in free fall together with the station and so feels “weightless”.
+Og‘irlik 5 marta katta, massa ham 5 marta katta — a = W/m bir xil.	Вес в 5 раз больше, и масса в 5 раз больше: a = W/m одинаково.	The weight is 5 times larger and so is the mass: a = W/m is the same.
+Faqat havo qarshiligi sezilarli bo‘lsa (pat, qog‘oz) farq paydo bo‘ladi; vakuumda bir xil.	Разница появляется, только если сопротивление воздуха заметно (перо, бумага); в вакууме одинаково.	A difference appears only when air resistance matters (a feather, paper); in a vacuum they fall together.
+Og‘irlik kichik — tezlik sekinroq kamayadi.	Вес мал, поэтому скорость уменьшается медленнее.	The weight is small, so the speed falls more slowly.
+Pallali tarozi og‘irliklarni solishtiradi; ikki palladagi g bir xil bo‘lgani uchun massani to‘g‘ri ko‘rsatadi.	Рычажные весы сравнивают веса; g на обеих чашах одинаково, поэтому масса показывается верно.	A beam balance compares weights; g is the same at both pans, so the mass is shown correctly.
+massa, oğirlik kuçi va gravitatsiya haqidagi tuşunçalaringizni tekşirasiz;	проверите свои представления о массе, силе тяжести и гравитации;	check your ideas about mass, weight and gravity;
+\(W = mg\) formulasi bilan oğirlik kuçini hisoblaysiz;	вычислите силу тяжести по формуле \(W = mg\);	calculate weight using \(W = mg\);
+turli osmon jismlaridagi oğirlikni taqqoslaysiz.	сравните вес на разных небесных телах.	compare weight on different bodies in space.
+Massa (kg) jismning özida, qayerda bölmasin özgarmaydi; oğirlik kuçi (N) esa gravitatsiya maydoniga boğliq.	Масса (кг) принадлежит самому телу и нигде не меняется; сила тяжести (Н) зависит от гравитационного поля.	Mass (kg) belongs to the object and is the same everywhere; weight (N) depends on the gravitational field.
+Yerda \(g \approx 10\ \text{N/kg}\) (aniqroği 9,8 N/kg); Oyda taxminan 1,6 N/kg.	На Земле \(g \approx 10\ \text{Н/кг}\) (точнее 9,8 Н/кг); на Луне примерно 1,6 Н/кг.	On Earth \(g \approx 10\ \text{N/kg}\) (more precisely 9.8 N/kg); on the Moon about 1.6 N/kg.
+Oğirlik kuçi dinamometr bilan ölçanadi, massa — tarozi bilan.	Силу тяжести измеряют динамометром, массу — весами.	Weight is measured with a newton meter and mass with a balance.
+Paraşyutçi samolyotdan sakraydi: avval tezlaşadi, keyin tezligi özgarmay qoladi. Nega?	Парашютист прыгает с самолёта: сначала он ускоряется, затем его скорость перестаёт меняться. Почему?	A parachutist jumps from an aircraft: first they accelerate, then their speed stays constant. Why?
+aylana) (40–45	окружность) (40–45	circle) (40–45
+havoda tuşayotgan jismga ta’sir qiluvçi oğirlik va havo qarşiligini soliştirib, terminal tezlikni tuşuntiraman;	сравниваю силу тяжести и сопротивление воздуха, действующие на падающее тело, и объясняю установившуюся скорость;	compare weight and air resistance on a falling object and explain terminal velocity;
+aylana böylab harakat uçun markazga yönalgan kuç kerakligini tuşuntiraman;	объясняю, что для движения по окружности нужна сила, направленная к центру;	explain that circular motion needs a force towards the centre;
+bu kuç massa, tezlik va radiusga qanday boğliqligini aytaman.	говорю, как эта сила зависит от массы, скорости и радиуса.	describe how this force depends on mass, speed and radius.
+Terminal (çegaraviy) tezlik	Установившаяся (предельная) скорость	Terminal velocity
+oğirlik va qarşilik tenglaşganda erişiladigan özgarmas tezlik	постоянная скорость, которая достигается, когда сила тяжести и сопротивление равны	the constant speed reached when weight and drag are equal
+Markazga intilma kuç	Центростремительная сила	Centripetal force
+jismni aylana böylab uşlab turuvçi, markazga yönalgan kuç	сила, направленная к центру и удерживающая тело на окружности	the force towards the centre that keeps an object moving in a circle
+aylanaga bitta nuqtada tegib ötuvçi töğri çiziq	прямая, касающаяся окружности в одной точке	a straight line that touches a circle at one point
+\(F = \dfrac{m v^2}{r}\) (kattaroq massa, tezlik — kattaroq kuç; kattaroq radius — kiçikroq kuç)	\(F = \dfrac{m v^2}{r}\) (больше масса или скорость — больше сила; больше радиус — меньше сила)	\(F = \dfrac{m v^2}{r}\) (larger mass or speed: larger force; larger radius: smaller force)
+Manba: darslik 67-bet; maşq kitobi — 3.5	Источник: учебник, с. 67; рабочая тетрадь, 3.5	Source: textbook p. 67; workbook 3.5
+3.6-maşq (aylana) (40–45-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	упражнение 3.6 (окружность) (с. 40–45). Объяснения написаны нашими словами.	exercise 3.6 (circle) (pp. 40–45). The explanations are in our own words.
+Havoda tuşiş	Падение в воздухе	Falling through air
+Sakraş paytida faqat oğirlik ta’sir qiladi — tezlaniş ≈ 9,8 m/s². Tezlik ortgan sari havo qarşiligi ortadi, natijaviy kuç va tezlaniş kamayadi. Qarşilik oğirlikka tenglaşganda kuçlar muvozanatlaşadi — <b>terminal tezlik</b>. Paraşyut oçilganda qarşilik keskin ortadi: tezlaniş yuqoriga yönaladi (sekinlaniş), keyin yangi, kiçik terminal tezlik örnatiladi.	В момент прыжка действует только сила тяжести: ускорение ≈ 9,8 м/с². С ростом скорости растёт сопротивление воздуха, а равнодействующая и ускорение уменьшаются. Когда сопротивление сравняется с силой тяжести, силы уравновешены: это <b>установившаяся скорость</b>. При раскрытии парашюта сопротивление резко растёт: ускорение направлено вверх (замедление), затем устанавливается новая, меньшая скорость.	At the moment of the jump only the weight acts: the acceleration is ≈ 9.8 m/s². As the speed grows air resistance grows, and the resultant force and acceleration fall. When air resistance equals the weight the forces are balanced: this is <b>terminal velocity</b>. When the parachute opens the drag rises sharply: the acceleration is upwards (slowing down), and then a new, lower terminal velocity is reached.
+Aylana böylab harakat	Движение по окружности	Circular motion
+Aylana böylab harakatda tezlik kattaligi özgarmasa ham, yönalişi doim özgaradi — demak, kuç kerak. Bu kuç aylana <b>markaziga</b> yönalgan: ipdagi şarça uçun — ip taranglik kuçi, burilayotgan avtomobil uçun — şinalar işqalanişi, sayyora uçun — Quyoş gravitatsiyasi.	При движении по окружности, даже если величина скорости не меняется, её направление меняется постоянно, значит, нужна сила. Эта сила направлена <b>к центру</b> окружности: для шарика на нити это натяжение нити, для поворачивающего автомобиля — трение шин, для планеты — притяжение Солнца.	In circular motion the direction of the velocity changes all the time even if the speed does not, so a force is needed. This force points <b>to the centre</b> of the circle: for a ball on a string it is the tension, for a turning car it is tyre friction, and for a planet it is the Sun’s gravity.
+Kuç yöqolsa-çi?	А если сила исчезнет?	What if the force disappears?
+Ip uzilsa, şarça aylanaga <b>urinma</b> böylab töğri çiziqda uçib ketadi — markazdan taşqariga emas. Bosqon uloqtiruvçi şu sababli bosqonni kerakli paytda qöyib yuboradi.	Если нить оборвётся, шарик полетит по прямой <b>по касательной</b> к окружности, а не от центра. Поэтому метатель молота отпускает молот в нужный момент.	If the string breaks, the ball flies off in a straight line along the <b>tangent</b> to the circle, not outwards from the centre. That is why a hammer thrower lets go at exactly the right moment.
+Yomğir tomçisi bulutdan 1–2 km tuşadi. Havo bölmaganda u öq tezligida yerga urilar edi. Unday bölmaydi — nega?	Дождевая капля падает из облака с высоты 1–2 км. Без воздуха она ударила бы о землю со скоростью пули. Этого не происходит. Почему?	A raindrop falls 1–2 km from a cloud. Without air it would hit the ground as fast as a bullet. This does not happen. Why?
+Terminal tezlikda qaysi kuçlar teng?	Какие силы равны при установившейся скорости?	Which forces are equal at terminal velocity?
+oğirlik va havo qarşiligi	сила тяжести и сопротивление воздуха	weight and air resistance
+oğirlik va massa	вес и масса	weight and mass
+tezlik va tezlaniş	скорость и ускорение	speed and acceleration
+«Boşlaş»ni bosing. v(t) grafigida tezlik qaysi qiymatga intilayotganini toping. Köndalang yuzani 2 marta oşirib qaytaring.	Нажмите «Старт». Найдите на графике v(t), к какому значению стремится скорость. Увеличьте площадь сечения в 2 раза и повторите.	Press “Start”. On the v(t) graph find the value the speed approaches. Double the cross-sectional area and repeat.
+Yuza ortganda terminal tezlik qanday özgardi? Massa ortganda-çi?	Как изменилась установившаяся скорость при увеличении площади? А при увеличении массы?	How did the terminal velocity change when the area increased? And when the mass increased?
+Katta yuza — katta qarşilik — kiçik terminal tezlik. Oğirroq jism (bir xil yuzada) katta terminal tezlikka ega.	Больше площадь — больше сопротивление — меньше установившаяся скорость. У более тяжёлого тела (при той же площади) она больше.	A larger area gives more drag and a lower terminal velocity. A heavier object with the same area has a higher terminal velocity.
+Terminal tezlikda jismga heç qanday kuç ta’sir qilmaydi.	При установившейся скорости на тело не действуют никакие силы.	At terminal velocity no forces act on the object.
+Tomçiga oğirlik 2,6 N, havo qarşiligi 3,1 N ta’sir qilmoqda. Natijaviy kuç qança va tomçi nima qiladi?	На каплю действуют сила тяжести 2,6 Н и сопротивление воздуха 3,1 Н. Какова равнодействующая и что делает капля?	A drop has a weight of 2.6 N and air resistance of 3.1 N. What is the resultant force and what does the drop do?
+3,1 − 2,6 = 0,5 N yuqoriga — tomçi sekinlaşadi.	3,1 − 2,6 = 0,5 Н вверх: капля замедляется.	3.1 − 2.6 = 0.5 N upwards: the drop slows down.
+Paraşyut oçilganda	Когда раскрывается парашют	When the parachute opens
+Videoda paraşyut oçilgan payt odam «yuqoriga uçib ketgandek» körinadi. Rostdan ham şundaymi?	На видео в момент раскрытия парашюта кажется, что человек «улетает вверх». Так ли это на самом деле?	In videos a person seems to “shoot upwards” when the parachute opens. Is that really so?
+Paraşyut oçilgan zahoti tezlaniş qayerga yönalgan?	Куда направлено ускорение сразу после раскрытия парашюта?	In which direction is the acceleration just after the parachute opens?
+yuqoriga (sekinlaniş)	вверх (замедление)	upwards (slowing down)
+nolga teng	равно нулю	it is zero
+Tuşiş boşlangaç, yuzani 0,02 dan 1,0 m² ga oşiring (paraşyut). v(t) grafigini kuzating.	После начала падения увеличьте площадь с 0,02 до 1,0 м² (парашют). Следите за графиком v(t).	Once the fall has started, increase the area from 0.02 to 1.0 m² (the parachute). Watch the v(t) graph.
+Tezlik qayerga yönalgan holda qoldi? U nolga tuşdimi?	Куда осталась направлена скорость? Упала ли она до нуля?	In which direction did the velocity stay? Did it fall to zero?
+Paraşyutçi doim pastga harakatlanadi; faqat sekinlaşadi. Videoni olgan ikkinçi paraşyutçi sekinlaşmagani uçun birinçisi yuqoriga ketayotgandek körinadi.	Парашютист всё время движется вниз, он только замедляется. Второй парашютист, снимающий видео, не замедляется, поэтому кажется, что первый уходит вверх.	The parachutist always moves downwards and only slows down. The second parachutist who films the video does not slow down, so the first one seems to go up.
+Paraşyut oçilganda paraşyutçi töxtab qoladi.	Когда раскрывается парашют, парашютист останавливается.	The parachutist stops when the parachute opens.
+Paraşyutçiga oğirlik 800 N, terminal tezlikda havo qarşiligi qança?	Вес парашютиста 800 Н. Каково сопротивление воздуха при установившейся скорости?	A parachutist weighs 800 N. What is the air resistance at terminal velocity?
+Terminal tezlikda qarşilik oğirlikka teng: 800 N.	При установившейся скорости сопротивление равно силе тяжести: 800 Н.	At terminal velocity the drag equals the weight: 800 N.
+Şarça ipda aylanmoqda. Ip uzilsa, u qayerga uçadi: markazdan taşqarigami yoki boşqa tomonga?	Шарик вращается на нити. Если нить оборвётся, куда он полетит: от центра или в другую сторону?	A ball is whirled on a string. If the string breaks, does it fly away from the centre or in another direction?
+Ip uzilganda şarça:	Когда нить обрывается, шарик:	When the string breaks the ball:
+aylanaga urinma böylab töğri uçadi	летит прямо по касательной к окружности	flies straight along the tangent to the circle
+radius böylab taşqariga uçadi	летит наружу вдоль радиуса	flies outwards along the radius
+aylanişda davom etadi	продолжает вращаться	keeps going round
+m, r va v ni özgartirib, ip taranglik kuçini kuzating. Keyin «✋ Ipni qöyib yuboriş» tugmasini bosing.	Меняйте m, r и v и следите за силой натяжения нити. Затем нажмите кнопку «✋ Отпустить нить».	Change m, r and v and watch the tension. Then press “✋ Release the string”.
+Qaysi özgartiriş kuçni eng köp oşirdi? Şarça qaysi yönalişda uçdi?	Какое изменение увеличило силу больше всего? В каком направлении полетел шарик?	Which change increased the force most? In which direction did the ball fly?
+Markazga intilma kuç massa ortsa ortadi, tezlik ortsa kuçli ortadi (2 marta tezlik — 4 marta kuç), radius ortsa kamayadi.	Центростремительная сила растёт с массой, сильно растёт со скоростью (скорость в 2 раза больше — сила в 4 раза больше) и уменьшается с ростом радиуса.	The centripetal force grows with mass, grows strongly with speed (double the speed, four times the force) and falls as the radius grows.
+Aylana böylab tekis harakatlanayotgan jismga natijaviy kuç ta’sir qilmaydi, çunki tezligi özgarmaydi.	На тело, равномерно движущееся по окружности, не действует равнодействующая сила, ведь его скорость не меняется.	No resultant force acts on an object moving steadily in a circle, because its speed does not change.
+m = 0,5 kg şarça r = 1,0 m radiusli aylanada 2 m/s tezlikda. Ip kuçi \(F = mv^2/r\)?	Шарик m = 0,5 кг движется по окружности радиусом r = 1,0 м со скоростью 2 м/с. Какова сила натяжения нити \(F = mv^2/r\)?	A ball with m = 0.5 kg moves at 2 m/s in a circle of radius r = 1.0 m. What is the tension \(F = mv^2/r\)?
+Terminal tezlikda natijaviy kuç:	Равнодействующая при установившейся скорости:	The resultant force at terminal velocity is:
+oğirlikka teng	равна силе тяжести	equal to the weight
+maksimal	максимальна	at its maximum
+nol	ноль	zero
+manfiy	отрицательна	negative
+Kuçlar muvozanatlaşgan.	Силы уравновешены.	The forces are balanced.
+Paraşyut oçilganda:	Когда раскрывается парашют:	When the parachute opens:
+oğirlik kamayadi	вес уменьшается	the weight decreases
+qarşilik ortadi, jism sekinlaşadi	сопротивление растёт, тело замедляется	drag increases and the object slows down
+massa kamayadi	масса уменьшается	the mass decreases
+jism yuqoriga uçadi	тело летит вверх	the object flies upwards
+Katta yuza — katta qarşilik.	Большая площадь — большое сопротивление.	A large area means large drag.
+Aylana böylab harakat uçun kuç qayerga yönalgan?	Куда направлена сила при движении по окружности?	In which direction does the force act in circular motion?
+markazga	к центру	towards the centre
+markazdan taşqariga	от центра	away from the centre
+urinma böylab	по касательной	along the tangent
+Sayyorani orbitada nima uşlab turadi?	Что удерживает планету на орбите?	What keeps a planet in its orbit?
+magnit	магнит	magnetism
+işqalaniş	трение	friction
+havo qarşiligi	сопротивление воздуха	air resistance
+Quyoş gravitatsiyasi	притяжение Солнца	the Sun’s gravity
+Gravitatsiya markazga yönalgan.	Гравитация направлена к центру.	Gravity acts towards the centre.
+Tezlik 2 marta ortsa, aylanada uşlab turuvçi kuç:	Если скорость увеличится в 2 раза, сила, удерживающая тело на окружности:	If the speed doubles, the force that keeps an object in a circle:
+Galiley Piza minorasidan jismlar taşlagan (3.6-rasm: teng vaqt oraliqlaridagi holatlar).	Галилей бросал тела с Пизанской башни (рис. 3.6: положения через равные промежутки времени).	Galileo dropped objects from the Tower of Pisa (figure 3.6: positions at equal time intervals).
+3.6- va 3.7-rasmlar	рис. 3.6 и 3.7	figures 3.6 and 3.7
+Nuqtalar orasidagi masofa ortib boradi. Bu nima haqida xabar beradi?	Расстояния между точками растут. О чём это говорит?	The distances between the dots increase. What does this tell you?
+Toş tezlaşmoqda: teng vaqtlarda tobora köproq yöl ötmoqda.	Камень ускоряется: за равные промежутки времени он проходит всё больший путь.	The stone is accelerating: it covers more and more distance in equal times.
+Xuddi şunday yuzali, lekin oğirroq jism uçun nuqtalar qanday böladi?	Какими будут точки для более тяжёлого тела с такой же площадью?	What would the dots look like for a heavier object of the same area?
+Havo qarşiligi kiçik bölsa, deyarli bir xil — ikkala jism bir xil tezlaniş bilan tuşadi.	Если сопротивление воздуха мало, почти такими же: оба тела падают с одинаковым ускорением.	If air resistance is small, almost the same: both objects fall with the same acceleration.
+Toşni paraşyutga boğlab taşlansa-çi?	А если камень привязать к парашюту?	What if the stone is tied to a parachute?
+Avval nuqtalar oraliği ortadi, keyin teng bölib qoladi — toş terminal tezlikka yetdi.	Сначала промежутки между точками растут, затем становятся одинаковыми: камень достиг установившейся скорости.	At first the gaps between the dots grow, then they become equal: the stone has reached terminal velocity.
+Ösimlik moyida tuşayotgan toş uçun v(t) grafigi qanday böladi?	Каким будет график v(t) для камня, падающего в растительном масле?	What would the v(t) graph look like for a stone falling in vegetable oil?
+Tezlik tezroq barqarorlaşadi va terminal tezlik ança kiçik böladi, çunki moy qarşiligi havodagidan katta.	Скорость устанавливается быстрее, и она намного меньше, потому что сопротивление масла больше, чем воздуха.	The speed levels off sooner and the terminal velocity is much lower, because oil gives more drag than air.
+3.6-maşq (aylana), 1–3	упражнение 3.6 (окружность), 1–3	exercise 3.6 (circle), 1–3
+Bosqon uloqtiruvçi bosqonni simda aylantiradi va maksimal tezlikda qöyib yuboradi.	Метатель вращает молот на тросе и отпускает его при максимальной скорости.	A hammer thrower whirls the hammer on a wire and lets go at maximum speed.
+Bosqon tezligi ortgan sari simdagi taranglik kuçi qanday özgaradi?	Как меняется сила натяжения троса с ростом скорости молота?	How does the tension in the wire change as the hammer speeds up?
+Ortadi (F ~ v²).	Растёт (F ~ v²).	It increases (F ~ v²).
+Bosqon tezligi yönalişi va aylanişni ta’minlovçi kuçni tavsiflang.	Опишите направление скорости молота и силу, обеспечивающую вращение.	Describe the direction of the hammer’s velocity and the force that keeps it moving in a circle.
+Tezlik aylanaga urinma böylab, doim yönalişini özgartiradi; sim taranglik kuçi aylana markaziga (sportçi tomon) yönalgan.	Скорость направлена по касательной и всё время меняет направление; сила натяжения троса направлена к центру окружности (к спортсмену).	The velocity is along the tangent and keeps changing direction; the tension in the wire acts towards the centre of the circle (towards the athlete).
+Sim kaltaroq bölsa (tezlik öşa-öşa), kuç qanday özgaradi?	Как изменится сила, если трос короче (скорость та же)?	How does the force change if the wire is shorter (same speed)?
+Radius kiçik — kuç kattaroq böladi.	Радиус меньше — сила больше.	A smaller radius needs a larger force.
+Massa oşirilsa-çi?	А если увеличить массу?	What if the mass is increased?
+Kuç massaga proporsional ravişda ortadi.	Сила растёт пропорционально массе.	The force increases in proportion to the mass.
+Maşq kitobi 3.5 va aylana böyiça maşq. 6-savol: paraşyutçining v(t) grafigi.	Рабочая тетрадь, упражнения 3.5 и о движении по окружности. Вопрос 6: график v(t) парашютиста.	Workbook exercise 3.5 and the exercise on circular motion. Question 6: the v(t) graph of a parachutist.
+Kuç, massa va tezlaniş	Сила, масса и ускорение	Force, mass and acceleration
+Ikki kuch bor, ular teng va qarama-qarshi — natijaviy kuch nol.	Сил две, они равны и противоположны: равнодействующая равна нулю.	There are two forces, equal and opposite, so the resultant is zero.
+Qarshilik og‘irlikdan katta bo‘lib qoladi.	Сопротивление становится больше силы тяжести.	Drag becomes greater than the weight.
+U yangi, kichikroq terminal tezlikka (≈ 5 m/s) o‘tadi.	Он переходит к новой, меньшей установившейся скорости (≈ 5 м/с).	They reach a new, lower terminal velocity (≈ 5 m/s).
+Kuch yo‘q — to‘g‘ri chiziqli harakat.	Силы нет, движение прямолинейное.	There is no force, so the motion is in a straight line.
+Tezlik yo‘nalishi o‘zgaryapti — markazga yo‘nalgan natijaviy kuch bor.	Направление скорости меняется: есть равнодействующая, направленная к центру.	The direction of the velocity changes: there is a resultant force towards the centre.
+gravitatsiya va havo qarşiligi kuçlarining tuşayotgan jismga ta’sirini tavsiflaysiz;	опишете действие гравитации и сопротивления воздуха на падающее тело;	describe the effect of gravity and air resistance on a falling object;
+terminal tezlik qanday yuzaga kelişini tuşuntirasiz;	объясните, как возникает установившаяся скорость;	explain how terminal velocity comes about;
+aylana böylab harakatda markazga yönalgan kuç rolini bilib olasiz.	узнаете роль силы, направленной к центру, при движении по окружности.	learn the role of the force towards the centre in circular motion.
+Paraşyut oçilganda paraşyutçi yuqoriga kötarilmaydi — u faqat sekinlaşadi. Videoda «yuqoriga ketgandek» körinişi kamerali ikkinçi paraşyutçining sekinlaşmagani uçun.	Когда раскрывается парашют, парашютист не поднимается вверх, а только замедляется. На видео кажется, что он «улетает вверх», потому что второй парашютист с камерой не замедляется.	When the parachute opens the parachutist does not go up, only slows down. Videos make it look like “shooting upwards” because the second parachutist with the camera has not slowed down.
+Havo bölmasa, turli massali jismlar bir xil tezlaniş bilan tuşadi.	Без воздуха тела разной массы падают с одинаковым ускорением.	Without air, objects of different mass fall with the same acceleration.
+Aylana böylab harakatda tezlik yönalişi doim özgaradi; buni markazga yönalgan kuç (masalan, ip taranglik kuçi) ta’minlaydi.	При движении по окружности направление скорости постоянно меняется; это обеспечивает сила, направленная к центру (например, натяжение нити).	In circular motion the direction of the velocity keeps changing; a force towards the centre (for example, the tension in a string) causes this.
+Böş va yuklangan aravani bir xil kuç bilan itarsak, qaysi biri tezroq tezlaşadi?	Если толкать пустую и гружёную тележки с одинаковой силой, какая разгонится быстрее?	If you push an empty trolley and a loaded one with the same force, which accelerates more?
+Laboratoriya	Лаборатория	Laboratory
+natijaviy kuç, massa va tezlanişni \(F = ma\) formulasi bilan boğlayman;	связываю равнодействующую силу, массу и ускорение формулой \(F = ma\);	relate resultant force, mass and acceleration using \(F = ma\);
+formuladan massa va tezlanişni ifodalab, masalalar yeçaman;	выражаю из формулы массу и ускорение и решаю задачи;	rearrange the equation for mass and acceleration and solve problems;
+1 N kuç 1 kg massaga 1 m/s² tezlaniş berişini tuşuntiraman.	объясняю, что сила 1 Н сообщает телу массой 1 кг ускорение 1 м/с².	explain that a force of 1 N gives a mass of 1 kg an acceleration of 1 m/s².
+Nyuton (N)	Ньютон (Н)	Newton (N)
+1 kg massaga 1 m/s² tezlaniş beruvçi kuç	сила, сообщающая телу массой 1 кг ускорение 1 м/с²	the force that gives a mass of 1 kg an acceleration of 1 m/s²
+jismga ta’sir qiluvçi barça kuçlarning birgalikdagi ta’siri	совместное действие всех сил, приложенных к телу	the combined effect of all the forces acting on an object
+Akselerometr	Акселерометр	Accelerometer
+tezlanişni ölçovçi qurilma (telefonlarda bor)	прибор для измерения ускорения (есть в телефонах)	a device that measures acceleration (phones have one)
+Kuç, massa, tezlaniş	Сила, масса, ускорение	Force, mass, acceleration
+Natijaviy kuç qança katta bölsa, tezlaniş şunça katta; massa qança katta bölsa, tezlaniş şunça kiçik. Bu boğlaniş bitta formulada: \(F = ma\). Bu yerda F — <b>natijaviy</b> kuç, m — kg da, a — m/s² da.	Чем больше равнодействующая сила, тем больше ускорение; чем больше масса, тем меньше ускорение. Эта связь записана одной формулой: \(F = ma\). Здесь F — <b>равнодействующая</b> сила, m — в кг, a — в м/с².	The larger the resultant force, the larger the acceleration; the larger the mass, the smaller the acceleration. One equation gives this relationship: \(F = ma\). Here F is the <b>resultant</b> force, m is in kg and a is in m/s².
+Hisoblaşga misol	Пример расчёта	Example calculation
+0,10 kg töpga 500 m/s² tezlaniş beriş uçun \(F = 0{,}10 \times 500 = 50\ \text{N}\) kerak. «Airbus A380» ning tört dvigateli jami 1 280 000 N beradi, massasi 560 000 kg: \(a = F/m \approx 2{,}3\ \text{m/s}^2\). Massani grammda emas, kilogrammda oliş şart.	Чтобы сообщить мячу массой 0,10 кг ускорение 500 м/с², нужна сила \(F = 0{,}10 \times 500 = 50\ \text{N}\). Четыре двигателя «Airbus A380» дают вместе 1 280 000 Н, его масса 560 000 кг: \(a = F/m \approx 2{,}3\ \text{m/s}^2\). Массу обязательно брать в килограммах, а не в граммах.	To give a 0.10 kg ball an acceleration of 500 m/s² you need \(F = 0{,}10 \times 500 = 50\ \text{N}\). The four engines of an Airbus A380 provide 1 280 000 N in total and its mass is 560 000 kg: \(a = F/m \approx 2{,}3\ \text{m/s}^2\). The mass must be in kilograms, not grams.
+Kuç yönalişi	Направление силы	Direction of the force
+Tezlaniş natijaviy kuç yönalişida böladi. Kuç harakatga qarşi bölsa, jism sekinlaşadi. Tuşayotgan toşga 8,0 N oğirlik va 2,4 N havo qarşiligi ta’sir qilsa, natijaviy kuç 5,6 N pastga.	Ускорение направлено так же, как равнодействующая сила. Если сила направлена против движения, тело замедляется. Если на падающий камень действуют сила тяжести 8,0 Н и сопротивление воздуха 2,4 Н, равнодействующая равна 5,6 Н и направлена вниз.	The acceleration is in the direction of the resultant force. If the force acts against the motion the object slows down. If a weight of 8.0 N and an air resistance of 2.4 N act on a falling stone, the resultant force is 5.6 N downwards.
+Tezlaniş kuçga boğliq	Ускорение зависит от силы	Acceleration depends on force
+Velosipedni kuçliroq pedal bossangiz, nima özgaradi?	Что изменится, если сильнее давить на педали велосипеда?	What changes if you push harder on the pedals of a bicycle?
+Massa özgarmasa, kuç 2 marta ortsa, tezlaniş:	Если масса не меняется, а сила увеличится в 2 раза, то ускорение:	If the mass stays the same and the force doubles, the acceleration:
+Işqalanişsiz holatda F₁ ni 2, 4, 8 N qilib, har birida «Tezlaniş» körsatişini yozing.	Без трения задайте F₁ равной 2, 4, 8 Н и каждый раз записывайте показание «Ускорение».	Without friction set F₁ to 2, 4 and 8 N and record the “Acceleration” reading each time.
+Kuç 2 marta ortganda tezlaniş neça marta ortdi?	Во сколько раз выросло ускорение, когда сила увеличилась в 2 раза?	By what factor did the acceleration grow when the force doubled?
+Massa özgarmas bölsa, tezlaniş natijaviy kuçga töğri proporsional: \(a \propto F\).	При постоянной массе ускорение прямо пропорционально равнодействующей силе: \(a \propto F\).	For a constant mass the acceleration is directly proportional to the resultant force: \(a \propto F\).
+Kuç qança katta bölsa, jism şunça katta tezlikda harakatlanadi.	Чем больше сила, тем с большей скоростью движется тело.	The larger the force, the faster the object moves.
+20 kg massaga 0,72 m/s² tezlaniş beriş uçun qanday natijaviy kuç kerak?	Какая равнодействующая сила нужна, чтобы сообщить массе 20 кг ускорение 0,72 м/с²?	What resultant force gives a mass of 20 kg an acceleration of 0.72 m/s²?
+Tezlaniş massaga boğliq	Ускорение зависит от массы	Acceleration depends on mass
+Yuk maşinasi yengil avtomobil bilan bir xil dvigatelga ega bölsa, qaysi biri tezroq tezlaşadi?	Если у грузовика такой же двигатель, как у легкового автомобиля, что разгонится быстрее?	If a lorry has the same engine as a car, which accelerates more?
+Kuç özgarmasa, massa 2 marta ortsa, tezlaniş:	Если сила не меняется, а масса увеличится в 2 раза, то ускорение:	If the force stays the same and the mass doubles, the acceleration:
+4 marta kamayadi	уменьшится в 4 раза	becomes 4 times smaller
+F₁ = 6 N da massani 1, 2, 3 kg qilib, tezlanişni yozing.	При F₁ = 6 Н задайте массу 1, 2, 3 кг и запишите ускорение.	With F₁ = 6 N set the mass to 1, 2 and 3 kg and record the acceleration.
+m · a köpaytmasi har safar nimaga teng çiqdi?	Чему каждый раз равно произведение m · a?	What is the product m · a each time?
+Bir xil kuçda tezlaniş massaga teskari proporsional. m · a doim natijaviy kuçga teng.	При одинаковой силе ускорение обратно пропорционально массе. Произведение m · a всегда равно равнодействующей силе.	For the same force the acceleration is inversely proportional to the mass. The product m · a always equals the resultant force.
+Massa ikki marta katta bölsa, unga bir xil tezlaniş beriş uçun ham xuddi şunça kuç yetadi.	Если масса вдвое больше, для того же ускорения хватит той же силы.	If the mass is twice as large, the same force is enough to give the same acceleration.
+Fazogir kosmik kemani 200 N bilan itardi; kema 0,12 m/s² tezlaniş oldi. Kema massasi?	Астронавт толкнул космический корабль с силой 200 Н, и корабль получил ускорение 0,12 м/с². Масса корабля?	An astronaut pushed a spacecraft with 200 N and it accelerated at 0.12 m/s². What is its mass?
+Işqalaniş bilan F = ma	F = ma с трением	F = ma with friction
+Brusokni 10 N bilan tortyapmiz, lekin tezlaniş 10 : 2 = 5 m/s² çiqmayapti. Nega?	Тянем брусок с силой 10 Н, но ускорение не равно 10 : 2 = 5 м/с². Почему?	We pull a block with 10 N, but the acceleration is not 10 : 2 = 5 m/s². Why?
+F = ma dagi F — bu:	F в формуле F = ma — это:	The F in F = ma is:
+natijaviy kuç	равнодействующая сила	the resultant force
+faqat tortiş kuçi	только сила тяги	only the pulling force
+oğirlik kuçi	сила тяжести	the weight
+işqalaniş kuçi	сила трения	friction
+μ = 0,2 da natijaviy kuç va tezlanişni yozing. \(a = F_\text{nat}/m\) ekanini tekşiring.	При μ = 0,2 запишите равнодействующую силу и ускорение. Проверьте, что \(a = F_\text{nat}/m\).	With μ = 0.2 record the resultant force and the acceleration. Check that \(a = F_\text{nat}/m\).
+Natijaviy kuç tortiş kuçidan qançaga kiçik? Bu farq işqalanişga tengmi?	На сколько равнодействующая меньше силы тяги? Равна ли эта разница силе трения?	By how much is the resultant smaller than the pull? Does this difference equal the friction?
+Formulaga doim natijaviy kuç qöyiladi: tortiş − işqalaniş (− havo qarşiligi…).	В формулу всегда подставляют равнодействующую: тяга − трение (− сопротивление воздуха…).	Always put the resultant force into the equation: pull − friction (− air resistance…).
+Formula F = ma ga tortiş kuçini qöyiş yetarli, işqalaniş ahamiyatsiz.	В формулу F = ma достаточно подставить силу тяги, трение не важно.	It is enough to put the pull into F = ma; friction does not matter.
+Toş: oğirlik 8,0 N, havo qarşiligi 2,4 N, massa 0,80 kg. Tezlaniş?	Камень: сила тяжести 8,0 Н, сопротивление воздуха 2,4 Н, масса 0,80 кг. Ускорение?	A stone: weight 8.0 N, air resistance 2.4 N, mass 0.80 kg. What is its acceleration?
+F = ma da massa birligi:	Единица массы в формуле F = ma:	The unit of mass in F = ma:
+SI birligi.	Единица СИ.	The SI unit.
+0,15 kg jismga 10 N kuç. Tezlaniş:	Тело массой 0,15 кг, сила 10 Н. Ускорение:	A force of 10 N acts on a 0.15 kg object. The acceleration is:
+F = ma birligidan.	Из единиц формулы F = ma.	From the units in F = ma.
+Tezlaniş qaysi yönalişda?	Куда направлено ускорение?	In which direction is the acceleration?
+natijaviy kuç yönalişida	туда же, куда равнодействующая сила	in the direction of the resultant force
+har doim pastga	всегда вниз	always downwards
+har doim harakat yönalişida	всегда по направлению движения	always in the direction of motion
+kuçga qarama-qarşi	противоположно силе	opposite to the force
+a va F bir xil yönalişda.	a и F направлены одинаково.	a and F are in the same direction.
+Massa 2 marta, kuç 2 marta ortsa, tezlaniş:	Если и масса, и сила увеличатся в 2 раза, то ускорение:	If both the mass and the force double, the acceleration:
+F/m özgarmaydi.	F/m не меняется.	F/m does not change.
+3.6-maşq (F = ma), 1–2	Упражнение 3.6 (F = ma), 1–2	Exercise 3.6 (F = ma), 1–2
+F = ma dan m va a ni ifodalang.	Выразите m и a из F = ma.	Rearrange F = ma for m and for a.
+m = F/a; a = F/m. Birliklar: F — N, m — kg, a — m/s².	m = F/a; a = F/m. Единицы: F — Н, m — кг, a — м/с².	m = F/a; a = F/m. Units: F in N, m in kg, a in m/s².
+20 kg massaga 0,72 m/s² tezlaniş beriş uçun natijaviy kuç.	Равнодействующая сила, сообщающая массе 20 кг ускорение 0,72 м/с².	The resultant force that gives a mass of 20 kg an acceleration of 0.72 m/s².
+3.6-maşq (F = ma), 4	Упражнение 3.6 (F = ma), 4	Exercise 3.6 (F = ma), 4
+Fazogir kosmik kemani 200 N kuç bilan itaradi, kema 0,12 m/s² tezlaniş oladi.	Астронавт толкает космический корабль с силой 200 Н, корабль получает ускорение 0,12 м/с².	An astronaut pushes a spacecraft with a force of 200 N and it accelerates at 0.12 m/s².
+Kosmik kema massasini hisoblang.	Вычислите массу космического корабля.	Calculate the mass of the spacecraft.
+3.6-maşq (F = ma), 5	Упражнение 3.6 (F = ma), 5	Exercise 3.6 (F = ma), 5
+Tuşayotgan toşga oğirlik kuçi 8,0 N va havo qarşiligi 2,4 N ta’sir qilmoqda; massasi 0,80 kg.	На падающий камень массой 0,80 кг действуют сила тяжести 8,0 Н и сопротивление воздуха 2,4 Н.	A weight of 8.0 N and an air resistance of 2.4 N act on a falling stone of mass 0.80 kg.
+8,0 N pastga, 2,4 N yuqoriga	8,0 Н вниз, 2,4 Н вверх	8.0 N down, 2.4 N up
+8,0 − 2,4 = 5,6 N pastga	8,0 − 2,4 = 5,6 Н вниз	8.0 − 2.4 = 5.6 N down
+Toşning tezlanişi.	Ускорение камня.	The acceleration of the stone.
+3.1–3.2-masala yeçiş namunalari	Примеры решения 3.1–3.2	Worked examples 3.1–3.2
+F = ma ni qöllaş.	Применение F = ma.	Using F = ma.
+0,10 kg töpga 500 m/s² tezlaniş beriş uçun kuç.	Сила, сообщающая мячу массой 0,10 кг ускорение 500 м/с².	The force that gives a 0.10 kg ball an acceleration of 500 m/s².
+«Airbus A380»: 4 × 320 000 N, massa 560 000 kg. Eng katta tezlaniş?	«Airbus A380»: 4 × 320 000 Н, масса 560 000 кг. Наибольшее ускорение?	Airbus A380: 4 × 320 000 N, mass 560 000 kg. What is its greatest acceleration?
+Oğirlik va F = ma.	Сила тяжести и F = ma.	Weight and F = ma.
+2,4 kg ğiştga ta’sir qiluvçi oğirlik kuçi.	Сила тяжести, действующая на кирпич массой 2,4 кг.	The weight of a 2.4 kg brick.
+Şu ğişt 9,8 m/s² bilan erkin tuşmoqda. Unga ta’sir qiluvçi kuç?	Этот кирпич свободно падает с ускорением 9,8 м/с². Какая сила на него действует?	The same brick falls freely at 9.8 m/s². What force acts on it?
+a va b javoblari bir xil — erkin tuşişda yagona kuç oğirlik.	Ответы a и b совпадают: при свободном падении действует только сила тяжести.	Answers a and b are the same: in free fall the only force is the weight.
+0,15 kg jismga 10 N kuç qöyilsa, tezlaniş?	Ускорение тела массой 0,15 кг под действием силы 10 Н?	A force of 10 N acts on a 0.15 kg object. What is its acceleration?
+35 kg jism öngga 0,7 m/s² bilan tezlaşmoqda. Rasmda vertikal böylab 320 N va X, gorizontal böylab 70 N (çapga) va Y (öngga) kuçlar körsatilgan.	Тело массой 35 кг ускоряется вправо на 0,7 м/с². На рисунке показаны силы: по вертикали 320 Н и X, по горизонтали 70 Н (влево) и Y (вправо).	A 35 kg object accelerates to the right at 0.7 m/s². The diagram shows vertical forces of 320 N and X, and horizontal forces of 70 N (left) and Y (right).
+nazorat 2-savol rasmi	рисунок к контрольному вопросу 2	diagram for exam-style question 2
+Natijaviy kuçni toping.	Найдите равнодействующую силу.	Find the resultant force.
+35 × 0,7 = 24,5 N öngga	35 × 0,7 = 24,5 Н вправо	35 × 0.7 = 24.5 N to the right
+X va Y qança?	Чему равны X и Y?	What are X and Y?
+Vertikal yönalişda tezlaniş yöq — X = 320 N. Gorizontal: Y − 70 = 24,5 ⇒ Y = 94,5 N. Javob: D.	По вертикали ускорения нет — X = 320 Н. По горизонтали: Y − 70 = 24,5 ⇒ Y = 94,5 Н. Ответ: D.	There is no vertical acceleration, so X = 320 N. Horizontally: Y − 70 = 24.5 ⇒ Y = 94.5 N. Answer: D.
+Arqon tortiş: A jamoa (800 kg) 1000 N çapga, B jamoa (700 kg) 700 N öngga tortmoqda (arqon bilan boğlangan, birga harakatlanadi).	Перетягивание каната: команда A (800 кг) тянет влево с силой 1000 Н, команда B (700 кг) — вправо с силой 700 Н (они связаны канатом и движутся вместе).	Tug of war: team A (800 kg) pulls left with 1000 N and team B (700 kg) pulls right with 700 N (joined by the rope, they move together).
+A jamoaning tezlanişi.	Ускорение команды A.	The acceleration of team A.
+F = 1000 − 700 = 300 N çapga; m = 800 + 700 = 1500 kg	F = 1000 − 700 = 300 Н влево; m = 800 + 700 = 1500 кг	F = 1000 − 700 = 300 N left; m = 800 + 700 = 1500 kg
+300 : 1500 = 0,20 m/s² çapga (A javob)	300 : 1500 = 0,20 м/с² влево (ответ A)	300 : 1500 = 0.20 m/s² to the left (answer A)
+4000 kg samolyot 10 kN tortiş kuçiga ega; kötariliş uçun 35 m/s tezlik kerak.	Самолёт массой 4000 кг имеет силу тяги 10 кН; для взлёта нужна скорость 35 м/с.	An aircraft of mass 4000 kg has a thrust of 10 kN; it needs a speed of 35 m/s to take off.
+Tinç holatdan kötarilişgaça vaqt.	Время от состояния покоя до взлёта.	The time from rest to take-off.
+Uçiş yölagining eng kiçik uzunligi.	Наименьшая длина взлётной полосы.	The minimum length of the runway.
+s = v_ört · t	s = v_ср · t	s = v_av · t
+örtaça tezlik 17,5 m/s; t = 14 s	средняя скорость 17,5 м/с; t = 14 с	average speed 17.5 m/s; t = 14 s
+Qöngandan keyin özgarmas tezlikda yursa ham, tezlaniş qanday bölişi mumkin?	После посадки самолёт движется с постоянной по величине скоростью. Как у него может быть ускорение?	After landing the aircraft moves at constant speed. How can it still be accelerating?
+Burilganda tezlik yönalişi özgaradi — bu ham tezlaniş.	При повороте меняется направление скорости — это тоже ускорение.	When it turns, the direction of its velocity changes, and that is also acceleration.
+Kuç, massa va tezlaniş orasidagi boğlaniş	Связь между силой, массой и ускорением	The relationship between force, mass and acceleration
+Işqalanişsiz yönaltiruvçida aravaçaga turli kuçlar bilan ta’sir qilib, tezlanişni ölçaş va F = ma ni tekşiriş.	Действуя на тележку разными силами на направляющей без трения, измерить ускорение и проверить F = ma.	Apply different forces to a trolley on a friction-free track, measure the acceleration and test F = ma.
+Maşq kitobi 3.6	Рабочая тетрадь 3.6	Workbook 3.6
+Faollaştiruvçi maşğulot: çivinlar yomğirda uça oladimi?	Задание для обсуждения: могут ли комары летать под дождём?	Discussion activity: can mosquitoes fly in the rain?
+Impuls	Импульс	Momentum
+a = F/m — kuchga proporsional.	a = F/m — пропорционально силе.	a = F/m, so it is proportional to the force.
+Kuch tezlanishni belgilaydi; tezlik vaqt o‘tishi bilan ortib boradi.	Сила определяет ускорение; скорость растёт с течением времени.	The force sets the acceleration; the speed grows as time passes.
+Ikki marta katta kuch kerak: F = ma.	Нужна вдвое большая сила: F = ma.	Twice the force is needed: F = ma.
+Barcha kuchlar hisobga olinadi.	Учитываются все силы.	All the forces are taken into account.
+Ishqalanish natijaviy kuchni kamaytiradi va tezlanish kichrayadi.	Трение уменьшает равнодействующую силу, и ускорение становится меньше.	Friction reduces the resultant force, so the acceleration is smaller.
+natijaviy kuç, massa va tezlanişni boğlovçi \(F = ma\) munosabatidan foydalanasiz;	используете соотношение \(F = ma\), связывающее равнодействующую силу, массу и ускорение;	use \(F = ma\), which relates resultant force, mass and acceleration;
+formulani noma’lum kattalikka nisbatan almaştirasiz;	выражаете из формулы неизвестную величину;	rearrange the equation for the unknown quantity;
+jismga bir neçta kuç ta’sir etganda avval natijaviy kuçni topasiz.	если на тело действует несколько сил, сначала находите равнодействующую.	if several forces act on an object, find the resultant force first.
+\(F = ma\) dagi \(F\) — natijaviy kuç. Masalan, tuşayotgan toşda: natijaviy kuç = oğirlik kuçi − havo qarşiligi.	\(F\) в формуле \(F = ma\) — равнодействующая сила. Например, для падающего камня: равнодействующая = сила тяжести − сопротивление воздуха.	The \(F\) in \(F = ma\) is the resultant force. For a falling stone, for example: resultant force = weight − air resistance.
+Birliklar: 1 N = 1 kg · m/s². Massani kg da, tezlanişni m/s² da yozing.	Единицы: 1 Н = 1 кг · м/с². Массу записывайте в кг, ускорение — в м/с².	Units: 1 N = 1 kg · m/s². Write the mass in kg and the acceleration in m/s².
+Kuçni oşirsangiz tezlaniş ortadi, massani oşirsangiz kamayadi.	Если увеличить силу, ускорение растёт, если увеличить массу — уменьшается.	Increase the force and the acceleration grows; increase the mass and it falls.
+Nega xavfsizlik yostiqçasi va kamar hayot saqlab qoladi, axir töqnaşuv baribir böladi-ku?	Почему подушка и ремень безопасности спасают жизнь, ведь столкновение всё равно происходит?	Why do airbags and seat belts save lives, when the collision still happens?
+jism impulsini \(p = mv\), kuç impulsini \(F\Delta t\) formulalari bilan hisoblayman;	вычисляю импульс тела \(p = mv\) и импульс силы \(F\Delta t\) по формулам;	calculate momentum \(p = mv\) and impulse \(F\Delta t\);
+natijaviy kuç impulsning özgariş tezligi ekanini (\(F = \Delta p/\Delta t\)) tuşuntiraman va xavfsizlik vositalariga qöllayman;	объясняю, что равнодействующая сила — это скорость изменения импульса (\(F = \Delta p/\Delta t\)), и применяю это к средствам безопасности;	explain that the resultant force is the rate of change of momentum (\(F = \Delta p/\Delta t\)) and apply this to safety features;
+töqnaşuvlarda impulsning saqlaniş qonunini qöllayman.	применяю закон сохранения импульса к столкновениям.	apply conservation of momentum to collisions.
+Jism impulsi	Импульс тела	Momentum of an object
+massa va tezlik köpaytmasi; kg·m/s; vektor	произведение массы и скорости; кг·м/с; вектор	mass multiplied by velocity; kg·m/s; a vector
+Kuç impulsi	Импульс силы	Impulse
+kuç va ta’sir vaqti köpaytmasi; N·s	произведение силы и времени её действия; Н·с	force multiplied by the time for which it acts; N·s
+Impulsning saqlaniş qonuni	Закон сохранения импульса	Conservation of momentum
+taşqi kuç bölmasa, özaro ta’sirlaşgan jismlar umumiy impulsi özgarmaydi	если нет внешних сил, общий импульс взаимодействующих тел не меняется	if there are no external forces, the total momentum of interacting objects does not change
+Töqnaşuv	Столкновение	Collision
+jismlarning qisqa vaqt kuç bilan özaro ta’siri	кратковременное взаимодействие тел с силой	objects exerting forces on each other for a short time
+Impuls — «harakat miqdori»: massa × tezlik. 600 kg avtomobil 15 m/s da: \(p = 9000\ \text{kg·m/s}\). Impuls vektor: qarama-qarşi harakatlanayotgan jismlar impulsini turli işora bilan yozamiz.	Импульс — «количество движения»: масса × скорость. Автомобиль массой 600 кг при скорости 15 м/с: \(p = 9000\ \text{kg·m/s}\). Импульс — вектор: импульсы тел, движущихся навстречу, записывают с разными знаками.	Momentum is the “quantity of motion”: mass × velocity. A 600 kg car at 15 m/s has \(p = 9000\ \text{kg·m/s}\). Momentum is a vector: objects moving in opposite directions have momenta of opposite sign.
+Jismga F kuç Δt vaqt ta’sir qilsa, uning impulsi \(F\Delta t\) ga özgaradi. Avtomobilga 30 N kuç 10 s ta’sir qilsa, impulsi 300 N·s ga ortadi: 9000 + 300 = 9300 kg·m/s. kg·m/s va N·s — bir xil birlik.	Если на тело действует сила F в течение времени Δt, его импульс меняется на \(F\Delta t\). Если на автомобиль 10 с действует сила 30 Н, его импульс возрастает на 300 Н·с: 9000 + 300 = 9300 кг·м/с. кг·м/с и Н·с — одна и та же единица.	If a force F acts on an object for a time Δt, its momentum changes by \(F\Delta t\). A force of 30 N acting on the car for 10 s increases its momentum by 300 N·s: 9000 + 300 = 9300 kg·m/s. kg·m/s and N·s are the same unit.
+Xavfsizlik	Безопасность	Safety
+\(F = \Delta p/\Delta t\): impuls özgarişi bir xil bölsa, töxtaş vaqti qança uzun bölsa, kuç şunça kiçik. Yostiqça, kamar, avtomobilning siqiladigan qismlari töxtaş vaqtini uzaytiradi. Sinovda 70 kg maneken 15 m/s dan 0,03 s da töxtasa — 35 000 N, yostiqça bilan 0,15 s da — 7000 N, ya’ni 5 marta kam.	\(F = \Delta p/\Delta t\): при одинаковом изменении импульса сила тем меньше, чем дольше время остановки. Подушка, ремень и сминаемые части автомобиля увеличивают время остановки. В испытании манекен массой 70 кг останавливается с 15 м/с за 0,03 с — сила 35 000 Н, а с подушкой за 0,15 с — 7000 Н, то есть в 5 раз меньше.	\(F = \Delta p/\Delta t\): for the same change of momentum, the longer the stopping time, the smaller the force. An airbag, a seat belt and crumple zones increase the stopping time. In a test, a 70 kg dummy stopping from 15 m/s in 0.03 s feels 35 000 N, but with an airbag, in 0.15 s, it feels 7000 N, which is 5 times less.
+Saqlaniş qonuni	Закон сохранения	Conservation law
+Ikki jism töqnaşganda biri qança impuls yöqotsa, ikkinçisi şunça oladi: umumiy impuls özgarmaydi. Raketka (3,0 kg, 20 → 18 m/s) 6 kg·m/s yöqotdi — 0,25 kg töp şuni olib, 24 m/s tezlikda uçdi.	При столкновении двух тел одно теряет столько импульса, сколько получает другое: общий импульс не меняется. Ракетка (3,0 кг, 20 → 18 м/с) потеряла 6 кг·м/с — мяч массой 0,25 кг получил их и полетел со скоростью 24 м/с.	When two objects collide, one loses exactly as much momentum as the other gains: the total does not change. A racket (3.0 kg, 20 → 18 m/s) lost 6 kg·m/s; the 0.25 kg ball gained it and flew off at 24 m/s.
+Yopişib qoluvçi töqnaşuv	Столкновение со сцеплением	Objects that stick together
+Harakatlanayotgan vagon turgan vagonga urilib, ulanib qoladi. Ular qanday tezlikda yuradi?	Движущийся вагон ударяет стоящий и сцепляется с ним. С какой скоростью они поедут?	A moving wagon hits a stationary one and couples to it. How fast do they move?
+1 kg aravaça 2 m/s da 2 kg turgan aravaçaga urilib, yopişdi. Keyingi tezlik:	Тележка массой 1 кг со скоростью 2 м/с ударила неподвижную тележку массой 2 кг и сцепилась с ней. Скорость после:	A 1 kg trolley at 2 m/s hit a stationary 2 kg trolley and stuck to it. Their speed afterwards:
+«Boşlaş»ni bosing. Grafikda p₁, p₂ va umumiy impulsni kuzating. Massalarni özgartirib qaytaring.	Нажмите «Начать». Следите на графике за p₁, p₂ и общим импульсом. Измените массы и повторите.	Press “Start”. Watch p₁, p₂ and the total momentum on the graph. Change the masses and repeat.
+Töqnaşuvdan oldin va keyin umumiy impuls özgardimi? Kinetik energiya-çi?	Изменился ли общий импульс после столкновения? А кинетическая энергия?	Did the total momentum change in the collision? What about the kinetic energy?
+Umumiy impuls saqlanadi: \(m_1v_1 = (m_1 + m_2)u\). Yopişqoq töqnaşuvda kinetik energiyaning bir qismi issiqlik va deformatsiyaga aylanadi — lekin impuls baribir saqlanadi.	Общий импульс сохраняется: \(m_1v_1 = (m_1 + m_2)u\). При столкновении со сцеплением часть кинетической энергии переходит в тепло и деформацию, но импульс всё равно сохраняется.	Total momentum is conserved: \(m_1v_1 = (m_1 + m_2)u\). When the objects stick together some kinetic energy becomes thermal energy and deformation, but momentum is still conserved.
+Yopişib qolgan töqnaşuvda impuls saqlanmaydi, çunki energiya yöqoladi.	Если тела сцепились, импульс не сохраняется, потому что энергия теряется.	When objects stick together momentum is not conserved, because energy is lost.
+1000 kg vagon 9,0 m/s da 2000 kg turgan vagonga urilib, ulandi. Birgalikdagi tezlik?	Вагон массой 1000 кг при 9,0 м/с ударил стоящий вагон массой 2000 кг и сцепился с ним. Общая скорость?	A 1000 kg wagon at 9.0 m/s hit a stationary 2000 kg wagon and coupled to it. What is their speed?
+Elastik töqnaşuv	Упругое столкновение	Elastic collision
+Bilyardda bir şar ikkinçisiga töğri ursa, birinçisi töxtab qoladi. Bu qanday böladi?	В бильярде при прямом ударе первый шар останавливается. Как это происходит?	In billiards, when one ball hits another head-on, the first one stops. How does this happen?
+Teng massali şarlar elastik töqnaşsa (biri turgan bölsa):	При упругом столкновении шаров равной массы (один покоится):	When balls of equal mass collide elastically (one at rest):
+tezliklarini almaşadi	они обмениваются скоростями	they swap velocities
+ikkalasi birga yuradi	оба движутся вместе	both move together
+ikkalasi töxtaydi	оба останавливаются	both stop
+«Urilib qaytadi» turini tanlang. Teng massalar bilan, söng m₁ > m₂ va m₁ < m₂ bilan sinab köring.	Выберите тип «Отскакивают». Проверьте при равных массах, затем при m₁ > m₂ и m₁ < m₂.	Choose “Bounce apart”. Try equal masses, then m₁ > m₂ and m₁ < m₂.
+Qaysi holda 1-aravaça orqaga qaytdi? Umumiy impuls har safar saqlandimi?	В каком случае первая тележка отскочила назад? Сохранялся ли каждый раз общий импульс?	In which case did trolley 1 bounce back? Was the total momentum conserved every time?
+Har qanday töqnaşuvda (taşqi kuç bölmasa) umumiy impuls saqlanadi. Yengil jism oğirga urilsa, orqaga qaytadi — uning impulsi manfiy böladi.	При любом столкновении (без внешних сил) общий импульс сохраняется. Лёгкое тело, ударившись о тяжёлое, отскакивает назад — его импульс становится отрицательным.	In any collision (without external forces) the total momentum is conserved. A light object that hits a heavy one bounces back, so its momentum becomes negative.
+Orqaga qaytgan aravaçaning impulsi musbat, çunki tezlik kattaligi musbat.	Импульс отскочившей назад тележки положителен, потому что величина скорости положительна.	A trolley that bounces back has positive momentum because its speed is positive.
+Raketka 3,0 kg, tezligi 20 m/s dan 18 m/s ga tuşdi; turgan 0,25 kg töp qanday tezlik oldi?	Ракетка массой 3,0 кг замедлилась с 20 до 18 м/с; какую скорость получил неподвижный мяч массой 0,25 кг?	A 3.0 kg racket slowed from 20 m/s to 18 m/s. What speed did the stationary 0.25 kg ball gain?
+Kuç impulsi va xavfsizlik	Импульс силы и безопасность	Impulse and safety
+Bir xil tezlikda devorga uriliş va qumga tuşiş — natija nega har xil?	Удар о стену и падение на песок при одинаковой скорости — почему результат разный?	Hitting a wall and landing on sand at the same speed: why are the results different?
+Impuls özgarişi bir xil, lekin töxtaş vaqti 5 marta uzun. Kuç:	Изменение импульса одинаково, но время остановки в 5 раз больше. Сила:	The change of momentum is the same but the stopping time is 5 times longer. The force is:
+5 marta kiçik	в 5 раз меньше	5 times smaller
+5 marta katta	в 5 раз больше	5 times larger
+25 marta kiçik	в 25 раз меньше	25 times smaller
+Ikki aravaçani qarama-qarşi bir xil impuls bilan yuboring. Töqnaşuvdan keyin ular nima qiladi?	Пустите две тележки навстречу с одинаковыми по величине импульсами. Что они делают после столкновения?	Send two trolleys towards each other with equal momenta. What do they do after the collision?
+Boşlanğiç umumiy impuls neçaga teng edi? Keyin-çi?	Чему был равен общий импульс вначале? А после?	What was the total momentum at the start? And afterwards?
+Qarama-qarşi impulslar qöşilsa, umumiy impuls nol bölişi mumkin: yopişgan aravaçalar töxtaydi. Avariyada odamning impulsi bir xil özgaradi; xavfsizlik vositalari faqat bu özgariş vaqtini uzaytiradi.	При сложении противоположных импульсов общий импульс может быть равен нулю: сцепившиеся тележки останавливаются. При аварии импульс человека меняется одинаково; средства безопасности лишь увеличивают время этого изменения.	Opposite momenta can add up to zero: the trolleys stick together and stop. In a crash a person’s momentum changes by the same amount; safety features only make this change take longer.
+Xavfsizlik yostiqçasi odamning impulsi özgarişini kamaytiradi.	Подушка безопасности уменьшает изменение импульса человека.	An airbag reduces the change in a person’s momentum.
+Maneken impulsi 0,17 s da 1250 kg·m/s ga özgardi. Örtaça kuç?	Импульс манекена изменился на 1250 кг·м/с за 0,17 с. Средняя сила?	A dummy’s momentum changed by 1250 kg·m/s in 0.17 s. What was the average force?
+Impuls formulasi:	Формула импульса:	The equation for momentum:
+Massa × tezlik.	Масса × скорость.	Mass × velocity.
+Impuls birligi:	Единица импульса:	The unit of momentum:
+500 N kuç 600 s ta’sir qilsa, kuç impulsi:	Сила 500 Н действует 600 с. Импульс силы:	A force of 500 N acts for 600 s. The impulse is:
+Xavfsizlik kamari kuçni qanday kamaytiradi?	Как ремень безопасности уменьшает силу?	How does a seat belt reduce the force?
+tezlikni oşiradi	увеличивает скорость	it increases the speed
+impulsni yöqotadi	уничтожает импульс	it destroys momentum
+töxtaş vaqtini uzaytiradi	увеличивает время остановки	it increases the stopping time
+massani kamaytiradi	уменьшает массу	it reduces the mass
+Taşqi kuç bölmasa, töqnaşuvda:	Если нет внешних сил, при столкновении:	With no external forces, in a collision:
+tezliklar yiğindisi saqlanadi	сохраняется сумма скоростей	the sum of the velocities is conserved
+impuls ikki marta ortadi	импульс удваивается	the momentum doubles
+har bir jism impulsi saqlanadi	сохраняется импульс каждого тела	the momentum of each object is conserved
+umumiy impuls saqlanadi	сохраняется общий импульс	the total momentum is conserved
+80 kg paraşyutçi 15 m/s tezlikda tuşmoqda; paraşyut oçilgaç, tezlik 5 m/s ga tuşdi.	Парашютист массой 80 кг падает со скоростью 15 м/с; после раскрытия парашюта скорость уменьшилась до 5 м/с.	An 80 kg parachutist falls at 15 m/s; after the parachute opens the speed drops to 5 m/s.
+Paraşyutçi impulsi.	Импульс парашютиста.	The parachutist’s momentum.
+Paraşyut oçilganda paydo bölgan kuç impulsi (impuls özgarişi).	Импульс силы при раскрытии парашюта (изменение импульса).	The impulse when the parachute opens (the change of momentum).
+FΔt	FΔt	FΔt
+FΔt = Δp	FΔt = Δp	FΔt = Δp
+1200 − 400 = 800 N·s (yuqoriga)	1200 − 400 = 800 Н·с (вверх)	1200 − 400 = 800 N·s (upwards)
+1000 kg vagon 9,0 m/s da turgan 2000 kg vagonga urilib, ulanib qoldi.	Вагон массой 1000 кг при скорости 9,0 м/с ударил стоящий вагон массой 2000 кг и сцепился с ним.	A 1000 kg wagon at 9.0 m/s hit a stationary 2000 kg wagon and coupled to it.
+Harakatdagi vagon impulsi.	Импульс движущегося вагона.	The momentum of the moving wagon.
+Nega ikkinçi vagon impulsi nol edi?	Почему импульс второго вагона был равен нулю?	Why was the momentum of the second wagon zero?
+U tinç turgan edi: v = 0, demak p = 0.	Он стоял: v = 0, значит p = 0.	It was at rest: v = 0, so p = 0.
+Töqnaşuvdan keyingi umumiy massa.	Общая масса после столкновения.	The total mass after the collision.
+Birgalikdagi tezlik.	Общая скорость.	Their common speed.
+p = mu	p = mu	p = mu
+Avval turgan vagonning keyingi impulsi.	Импульс вагона, который раньше стоял.	The final momentum of the wagon that was at rest.
+500 kg avtomobil 10 m/s da; unga 200 N kuç 12 s ta’sir qiladi. Keyin avtomobil devorga urilib, 0,5 s da töxtaydi.	Автомобиль массой 500 кг движется со скоростью 10 м/с; на него 12 с действует сила 200 Н. Затем автомобиль врезается в стену и останавливается за 0,5 с.	A 500 kg car moves at 10 m/s; a force of 200 N acts on it for 12 s. The car then hits a wall and stops in 0.5 s.
+Tezlatuvçi kuç impulsi.	Импульс ускоряющей силы.	The impulse of the accelerating force.
+kuç impulsi = FΔt	импульс силы = FΔt	impulse = FΔt
+Tezlanişdan keyingi tezlik.	Скорость после разгона.	The speed after accelerating.
+p = p₀ + FΔt; v = p/m	p = p₀ + FΔt; v = p/m	p = p₀ + FΔt; v = p/m
+Devorga urilişdagi örtaça kuç.	Средняя сила при ударе о стену.	The average force when it hits the wall.
+600 kg avtomobil 15 m/s da; 30 N natijaviy kuç 10 s ta’sir qiladi.	Автомобиль массой 600 кг движется со скоростью 15 м/с; равнодействующая сила 30 Н действует 10 с.	A 600 kg car moves at 15 m/s; a resultant force of 30 N acts for 10 s.
+Avtomobil impulsi.	Импульс автомобиля.	The momentum of the car.
+Keyingi impuls.	Конечный импульс.	The final momentum.
+p = p₀ + FΔt	p = p₀ + FΔt	p = p₀ + FΔt
+p₀ = 9000; FΔt = 300	p₀ = 9000; FΔt = 300	p₀ = 9000; FΔt = 300
+Impuls hisoblari.	Расчёты импульса.	Momentum calculations.
+Tezligi 553 m/s, massasi 10,5 g bölgan öq impulsi.	Импульс пули массой 10,5 г при скорости 553 м/с.	The momentum of a 10.5 g bullet moving at 553 m/s.
+Raketaga 500 N kuç 600 s ta’sir qildi. Impulsi qançaga ortadi?	На ракету 600 с действует сила 500 Н. На сколько возрастёт её импульс?	A force of 500 N acts on a rocket for 600 s. By how much does its momentum increase?
+Δp = FΔt	Δp = FΔt	Δp = FΔt
+70 kg maneken 15 m/s dan töxtaydi: yostiqçasiz 0,03 s da, yostiqça bilan 0,15 s da.	Манекен массой 70 кг останавливается с 15 м/с: без подушки за 0,03 с, с подушкой за 0,15 с.	A 70 kg dummy stops from 15 m/s: in 0.03 s without an airbag and in 0.15 s with one.
+Yostiqçasiz kuç.	Сила без подушки.	The force without an airbag.
+Yostiqça bilan kuç.	Сила с подушкой.	The force with an airbag.
+7,0 × 10³ N — 5 marta kam	7,0 × 10³ Н — в 5 раз меньше	7.0 × 10³ N, which is 5 times smaller
+Supermen: massasi 100 kg, 0,25 s da sakrab 60 m/s tezlikda yuqoriga uçadi.	Супермен массой 100 кг отталкивается за 0,25 с и летит вверх со скоростью 60 м/с.	Superman (100 kg) pushes off in 0.25 s and flies upwards at 60 m/s.
+Sakraş uçun kerakli kuç.	Сила, нужная для прыжка.	The force needed for the jump.
+Unga ta’sir qiluvçi oğirlik kuçi.	Действующая на него сила тяжести.	His weight.
+Sakraş kuçi oğirlikdan neça marta katta?	Во сколько раз сила прыжка больше силы тяжести?	How many times larger than his weight is the jumping force?
+≈ 24,5 marta	≈ в 24,5 раза	≈ 24.5 times
+24 000 N va 980 N	24 000 Н и 980 Н	24 000 N and 980 N
+Raketka 3,0 kg: urişdan oldin 20 m/s, keyin 18 m/s; tinç turgan töp 0,25 kg.	Ракетка 3,0 кг: до удара 20 м/с, после 18 м/с; неподвижный мяч 0,25 кг.	A 3.0 kg racket: 20 m/s before the hit, 18 m/s after; a stationary ball of 0.25 kg.
+Raketka yöqotgan impuls.	Импульс, потерянный ракеткой.	The momentum lost by the racket.
+Töp tezligi.	Скорость мяча.	The speed of the ball.
+83 kg maneken avtomobilda 13 m/s tezlikda betonga urildi.	Манекен массой 83 кг в автомобиле врезался в бетон со скоростью 13 м/с.	An 83 kg dummy in a car hit concrete at 13 m/s.
+Maneken impulsi.	Импульс манекена.	The dummy’s momentum.
+Boşqa sinovda impuls 0,17 s da 1250 kg·m/s ga özgardi. Örtaça kuç?	В другом испытании импульс изменился на 1250 кг·м/с за 0,17 с. Средняя сила?	In another test the momentum changed by 1250 kg·m/s in 0.17 s. What was the average force?
+Kamar va siqiladigan zonalar jarohatni qanday kamaytiradi?	Как ремень и сминаемые зоны уменьшают травмы?	How do a seat belt and crumple zones reduce injuries?
+Impuls özgarişi bir xil; ular töxtaş vaqtini uzaytiradi, F = Δp/Δt böyiça kuç kamayadi.	Изменение импульса одинаково; они увеличивают время остановки, и по формуле F = Δp/Δt сила уменьшается.	The change of momentum is the same; they increase the stopping time, so by F = Δp/Δt the force is smaller.
+Töqnaşuvda impulsning saqlanişi	Сохранение импульса при столкновении	Conservation of momentum in a collision
+Harakatlanayotgan aravaçani turgan aravaçaga urib yopiştiriş, keyingi tezlikni ölçaş va umumiy impuls saqlanişini tekşiriş.	Столкнуть движущуюся тележку с неподвижной так, чтобы они сцепились, измерить скорость после и проверить сохранение общего импульса.	Make a moving trolley hit and stick to a stationary one, measure the speed afterwards and check that the total momentum is conserved.
+Maşq kitobi 3.8	Рабочая тетрадь 3.8	Workbook 3.8
+Loyiha: tuxumni 2 m balandlikdan sindirmay tuşiradigan «xavfsizlik qutisi» yasang.	Проект: сделайте «коробку безопасности», в которой яйцо не разобьётся при падении с высоты 2 м.	Project: make a “safety box” that lets an egg fall from 2 m without breaking.
+Skalyar va vektor kattaliklar haqida ma’lumot	О скалярных и векторных величинах	Scalar and vector quantities
+Impuls saqlanadi; yo‘qolgan narsa — kinetik energiyaning bir qismi.	Импульс сохраняется; теряется часть кинетической энергии.	Momentum is conserved; what is lost is part of the kinetic energy.
+Birinchisi to‘xtaydi, ikkinchisi uning tezligini oladi.	Первый останавливается, второй получает его скорость.	The first stops and the second takes its velocity.
+Impuls vektor: orqaga harakatlansa, impulsi manfiy ishora bilan yoziladi.	Импульс — вектор: при движении назад его записывают со знаком минус.	Momentum is a vector: when an object moves backwards its momentum is written with a minus sign.
+Impuls o‘zgarishi bir xil (tezlikdan nolgacha); yostiqcha vaqtni uzaytirib, kuchni kamaytiradi.	Изменение импульса одинаково (от скорости до нуля); подушка увеличивает время и уменьшает силу.	The change of momentum is the same (from that speed to zero); the airbag increases the time and so reduces the force.
+jism impulsini hisoblaysiz;	вычисляете импульс тела;	calculate the momentum of an object;
+kuç impulsini aniqlaysiz;	находите импульс силы;	find the impulse of a force;
+impulsning saqlaniş qonunini töqnaşuvlarga qöllaysiz.	применяете закон сохранения импульса к столкновениям.	apply conservation of momentum to collisions.
+Impuls — vektor kattalik: hisoblaşda tezliklar yönalişini hisobga oling (qarama-qarşi yönalişni manfiy deb oling).	Импульс — векторная величина: учитывайте направление скоростей (противоположное направление берите со знаком минус).	Momentum is a vector: take the direction of each velocity into account (make the opposite direction negative).
+Kuç qança katta bölsa yoki qança uzoq ta’sir etsa, tezlik şunça köp özgaradi: \(F\Delta t = \Delta(mv)\).	Чем больше сила и чем дольше она действует, тем сильнее меняется скорость: \(F\Delta t = \Delta(mv)\).	The larger the force and the longer it acts, the more the velocity changes: \(F\Delta t = \Delta(mv)\).
+Impuls faqat taşqi kuçlar ta’sir etmaganda saqlanadi; masalalarda işqalaniş e’tiborga olinmaydi.	Импульс сохраняется, только если не действуют внешние силы; в задачах трением пренебрегают.	Momentum is conserved only when no external forces act; friction is ignored in these problems.
+Töqnaşuv vaqti uzaytirilsa (prujina, havo yostiği), xuddi şu impuls özgarişi kiçikroq kuç bilan yuz beradi.	Если увеличить время столкновения (пружина, воздушная подушка), то же изменение импульса происходит при меньшей силе.	If the collision lasts longer (a spring, an airbag), the same change of momentum needs a smaller force.
+Daryoni töğri kesib ötmoqçisiz, lekin oqim sizni çetga suradi. Aslida qaysi tomonga, qanday tezlikda suzasiz?	Вы хотите переплыть реку прямо, но течение сносит вас в сторону. Куда и с какой скоростью вы плывёте на самом деле?	You want to swim straight across a river, but the current carries you sideways. In which direction and how fast do you really move?
+skalyar va vektor kattaliklarni ajrataman;	различаю скалярные и векторные величины;	tell scalar and vector quantities apart;
+bir çiziqda va töğri burçak ostida yönalgan vektorlarni qöşaman: masştabli çizma va Pifagor teoremasi bilan;	складываю векторы вдоль одной прямой и под прямым углом: чертежом в масштабе и по теореме Пифагора;	add vectors along a line and at right angles, using a scale drawing and Pythagoras’ theorem;
+natijaviy vektor yönalişini burçak bilan körsataman.	указываю направление результирующего вектора с помощью угла.	give the direction of the resultant vector as an angle.
+Skalyar kattalik	Скалярная величина	Scalar quantity
+faqat son qiymatiga ega: massa, vaqt, energiya, harorat, yöl	имеет только числовое значение: масса, время, энергия, температура, путь	has magnitude only: mass, time, energy, temperature, distance
+Vektor kattalik	Векторная величина	Vector quantity
+son qiymati va yönalişiga ega: kuç, tezlik, tezlaniş, impuls, oğirlik	имеет числовое значение и направление: сила, скорость, ускорение, импульс, вес	has magnitude and direction: force, velocity, acceleration, momentum, weight
+Uçburçak usuli	Правило треугольника	Triangle method
+vektorlarni ketma-ket (biri uçidan ikkinçisi boşi) çizib qöşiş	сложение векторов, начерченных друг за другом (начало второго в конце первого)	adding vectors by drawing them one after another (the second starts at the end of the first)
+\(R = \sqrt{F_1^2 + F_2^2}\) (töğri burçak)	\(R = \sqrt{F_1^2 + F_2^2}\) (прямой угол)	\(R = \sqrt{F_1^2 + F_2^2}\) (right angle)
+Skalyar va vektor	Скаляр и вектор	Scalar and vector
+«5 kg» deyiş yetarli — massa skalyar. «5 N» esa töliq emas: qaysi tomonga? Kuç, tezlik, tezlaniş, impuls, oğirlik kuçi — vektorlar. Vektor strelka bilan çiziladi.	Сказать «5 кг» достаточно: масса — скаляр. А «5 Н» — неполный ответ: в какую сторону? Сила, скорость, ускорение, импульс, сила тяжести — векторы. Вектор изображают стрелкой.	Saying “5 kg” is enough, because mass is a scalar. But “5 N” is incomplete: in which direction? Force, velocity, acceleration, momentum and weight are vectors. A vector is drawn as an arrow.
+Bir çiziqdagi vektorlar	Векторы вдоль одной прямой	Vectors along a line
+Bir tomonga yönalgan vektorlar qöşiladi, qarama-qarşilari ayiriladi. 1,5 m/s da 0,2 m/s oqimga qarşi suzsangiz, natijaviy tezlik 1,3 m/s.	Векторы одного направления складывают, противоположные вычитают. Если плыть со скоростью 1,5 м/с против течения 0,2 м/с, результирующая скорость равна 1,3 м/с.	Vectors in the same direction are added and opposite ones are subtracted. If you swim at 1.5 m/s against a current of 0.2 m/s, your resultant velocity is 1.3 m/s.
+Masştab tanlaymiz (masalan, 1 N = 1 cm). Birinçi vektorni çizamiz, uning uçidan ikkinçisini boşlaymiz. Birinçisi boşidan ikkinçisi uçiga çizilgan strelka — natijaviy vektor. Uzunligini ölçab, masştab böyiça qiymatini, transportir bilan burçagini topamiz.	Выбираем масштаб (например, 1 Н = 1 см). Чертим первый вектор, из его конца начинаем второй. Стрелка от начала первого к концу второго — результирующий вектор. Измеряем его длину и по масштабу находим величину, а транспортиром — угол.	Choose a scale (for example, 1 N = 1 cm). Draw the first vector and start the second one at its end. The arrow from the start of the first to the end of the second is the resultant. Measure its length and use the scale to find its size, then measure the angle with a protractor.
+Pifagor teoremasi	Теорема Пифагора	Pythagoras’ theorem
+Vektorlar töğri burçak ostida bölsa: \(R = \sqrt{F_1^2 + F_2^2}\), burçak \(\tan\theta = F_2/F_1\). 4,0 N va 3,0 N uçun: R = 5,0 N, θ = 37°. Çizma va hisob bir xil natija beradi.	Если векторы перпендикулярны: \(R = \sqrt{F_1^2 + F_2^2}\), угол \(\tan\theta = F_2/F_1\). Для 4,0 Н и 3,0 Н: R = 5,0 Н, θ = 37°. Чертёж и расчёт дают одинаковый результат.	If the vectors are at right angles: \(R = \sqrt{F_1^2 + F_2^2}\) and the angle is \(\tan\theta = F_2/F_1\). For 4.0 N and 3.0 N: R = 5.0 N, θ = 37°. The drawing and the calculation agree.
+Ikki kuçni qöşiş	Сложение двух сил	Adding two forces
+Ikki kişi qayiqni turli tomonga tortmoqda. Qayiq qaysi tomonga ketadi?	Двое тянут лодку в разные стороны. Куда поплывёт лодка?	Two people pull a boat in different directions. Which way does it go?
+4 N va 3 N töğri burçak ostida. Natijaviy kuç:	4 Н и 3 Н под прямым углом. Равнодействующая:	4 N and 3 N at right angles. The resultant is:
+Burçakni 0°, 90° va 180° qilib, natijaviy kuçni kuzating.	Установите угол 0°, 90° и 180° и следите за равнодействующей.	Set the angle to 0°, 90° and 180° and watch the resultant force.
+Qaysi burçakda natijaviy kuç eng katta, qaysida eng kiçik?	При каком угле равнодействующая наибольшая, при каком наименьшая?	At which angle is the resultant largest, and at which is it smallest?
+Bir tomonga (0°) — yiğindi; qarama-qarşi (180°) — ayirma; töğri burçakda — Pifagor teoremasi böyiça.	В одну сторону (0°) — сумма; навстречу (180°) — разность; под прямым углом — по теореме Пифагора.	Same direction (0°): the sum; opposite (180°): the difference; at right angles: Pythagoras’ theorem.
+3 N va 4 N kuçlarning natijaviy kuçi har doim 7 N.	Равнодействующая сил 3 Н и 4 Н всегда равна 7 Н.	The resultant of 3 N and 4 N is always 7 N.
+Qayiq janubga 4 m/s, oqim şarqqa 3 m/s. Natijaviy tezlik?	Лодка плывёт на юг со скоростью 4 м/с, течение — на восток, 3 м/с. Результирующая скорость?	A boat heads south at 4 m/s and the current flows east at 3 m/s. What is the resultant velocity?
+√(16 + 9) = 5 m/s; janubdan şarqqa ≈ 37°.	√(16 + 9) = 5 м/с; ≈ 37° от юга к востоку.	√(16 + 9) = 5 m/s; ≈ 37° east of south.
+Natijaviy vektor yönalişi	Направление результирующего вектора	Direction of the resultant vector
+Samolyot uçuvçisi şamolni hisobga olmasa, manzilga yetmaydi. Nega?	Если пилот не учтёт ветер, самолёт не прилетит куда нужно. Почему?	If a pilot ignores the wind the aircraft misses its destination. Why?
+Natijaviy vektor yönalişi qaysi vektorga yaqinroq?	К какому вектору ближе направление результирующего?	Which vector is the resultant closer to?
+kattaroğiga	к большему	the larger one
+kiçigiga	к меньшему	the smaller one
+doim örtada	всегда посередине	always in the middle
+doim 45°	всегда 45°	always 45°
+F₂ ni özgartirib, natijaviy kuç burçagini kuzating. \(\tan\theta = F_2/F_1\) bilan tekşiring.	Меняйте F₂ и следите за углом равнодействующей. Проверьте по формуле \(\tan\theta = F_2/F_1\).	Change F₂ and watch the angle of the resultant. Check it with \(\tan\theta = F_2/F_1\).
+F₁ = F₂ bölganda burçak qança böldi?	Каким был угол при F₁ = F₂?	What was the angle when F₁ = F₂?
+Teng kuçlar töğri burçakda — natijaviy kuç 45° da. Kiçik kuç natijaviy vektorni öz tomoniga ozroq oğdiradi.	При равных перпендикулярных силах равнодействующая направлена под углом 45°. Меньшая сила отклоняет её в свою сторону слабее.	For equal forces at right angles the resultant is at 45°. A smaller force turns the resultant less towards itself.
+Vektorlarni qöşişda faqat sonlarini qöşiş kifoya.	При сложении векторов достаточно сложить их числовые значения.	To add vectors it is enough to add their magnitudes.
+Kuçlar: 4,0 N gorizontal, 3,0 N vertikal. Natijaviy kuçning gorizontal bilan burçagi?	Силы: 4,0 Н по горизонтали и 3,0 Н по вертикали. Угол равнодействующей с горизонталью?	Forces: 4.0 N horizontal and 3.0 N vertical. What angle does the resultant make with the horizontal?
+tan θ = 3/4; θ ≈ 37°.	tan θ = 3/4; θ ≈ 37°.	tan θ = 3/4; θ ≈ 37°.
+Skalyarmi yoki vektormi?	Скаляр или вектор?	Scalar or vector?
+Termometr «−5 °C» körsatsa, minus yönalişmi?	Термометр показывает «−5 °C». Минус — это направление?	A thermometer reads “−5 °C”. Is the minus sign a direction?
+Qaysi biri vektor?	Что из этого вектор?	Which of these is a vector?
+harorat	температура	temperature
+energiya	энергия	energy
+7 N va 10 N qarama-qarşi (180°). Natijaviy kuç va yönalişini toping.	7 Н и 10 Н противоположны (180°). Найдите равнодействующую и её направление.	7 N and 10 N are opposite (180°). Find the resultant and its direction.
+Natijaviy kuç qaysi kuç tomonga yönaldi?	В сторону какой силы направлена равнодействующая?	Towards which force does the resultant point?
+Haroratdagi minus — şkaladagi qiymat, yönaliş emas; harorat skalyar. Vektorlarda işora yönalişni bildiradi.	Минус у температуры — это значение на шкале, а не направление; температура — скаляр. У векторов знак указывает направление.	The minus in a temperature is a value on a scale, not a direction; temperature is a scalar. For vectors the sign shows direction.
+Yöl va köçiş bir xil kattalik.	Путь и перемещение — одна и та же величина.	Distance and displacement are the same quantity.
+Jismga 10 N çapga va 7 N öngga kuç ta’sir qilmoqda. Natijaviy kuç kattaligi?	На тело действуют силы 10 Н влево и 7 Н вправо. Величина равнодействующей?	Forces of 10 N to the left and 7 N to the right act on an object. What is the size of the resultant?
+10 − 7 = 3 N, çapga.	10 − 7 = 3 Н, влево.	10 − 7 = 3 N, to the left.
+Skalyar kattalik:	Скалярная величина:	A scalar quantity:
+kuç	сила	force
+tezlik (vektor tezlik)	скорость (вектор)	velocity
+impuls	импульс	momentum
+Yönalişi yöq.	Нет направления.	It has no direction.
+6 N va 8 N töğri burçakda. Natijaviy:	6 Н и 8 Н под прямым углом. Равнодействующая:	6 N and 8 N at right angles. The resultant is:
+Uçburçak usulida vektorlar qanday joylaştiriladi?	Как располагают векторы в правиле треугольника?	How are the vectors placed in the triangle method?
+tasodifiy	случайно	at random
+birining uçidan ikkinçisi boşlanadi	из конца одного начинается другой	one starts at the end of the other
+parallel	параллельно	parallel
+boşlari bir nuqtada	начала в одной точке	with both starting at one point
+Ketma-ket.	Друг за другом.	One after the other.
+Vektor kattalik:	Векторная величина:	A vector quantity:
+Yönalişi bor.	Есть направление.	It has a direction.
+1,5 m/s suzuvçi 0,2 m/s oqimga qarşi suzsa:	Пловец плывёт со скоростью 1,5 м/с против течения 0,2 м/с:	A swimmer moving at 1.5 m/s swims against a current of 0.2 m/s:
+Kattaliklar: kuç, yöl, harorat, massa, gravitatsion maydon kuçlanganligi, tezlik (vektor tezlik), oğirlik, energiya, elektr maydon kuçlanganligi, vaqt.	Величины: сила, путь, температура, масса, напряжённость гравитационного поля, скорость (вектор), сила тяжести, энергия, напряжённость электрического поля, время.	Quantities: force, distance, temperature, mass, gravitational field strength, velocity, weight, energy, electric field strength, time.
+Qaysilari vektor, qaysilari skalyar?	Какие из них векторы, а какие скаляры?	Which are vectors and which are scalars?
+Vektor: kuç, gravitatsion maydon kuçlanganligi, tezlik, oğirlik, elektr maydon kuçlanganligi. Skalyar: yöl, harorat, massa, energiya, vaqt.	Векторы: сила, напряжённость гравитационного поля, скорость, сила тяжести, напряжённость электрического поля. Скаляры: путь, температура, масса, энергия, время.	Vectors: force, gravitational field strength, velocity, weight, electric field strength. Scalars: distance, temperature, mass, energy, time.
+3.10-rasm: brusokka 10 N çapga va 7 N öngga kuç ta’sir qilmoqda.	Рис. 3.10: на брусок действуют силы 10 Н влево и 7 Н вправо.	Figure 3.10: forces of 10 N to the left and 7 N to the right act on a block.
+10 N çapga; 7 N öngga	10 Н влево; 7 Н вправо	10 N left; 7 N right
+3.11-rasm: jismga 300 N yuqoriga, 200 N pastga va 400 N öngga kuç ta’sir qilmoqda.	Рис. 3.11: на тело действуют силы 300 Н вверх, 200 Н вниз и 400 Н вправо.	Figure 3.11: forces of 300 N up, 200 N down and 400 N to the right act on an object.
+Vertikal natijaviy kuç.	Вертикальная равнодействующая сила.	The resultant vertical force.
+100 N yuqoriga	100 Н вверх	100 N upwards
+300 N yuqoriga; 200 N pastga	300 Н вверх; 200 Н вниз	300 N up; 200 N down
+Umumiy natijaviy kuç kattaligi.	Величина общей равнодействующей силы.	The size of the overall resultant force.
+Natijaviy kuçning gorizontal bilan burçagi.	Угол равнодействующей силы с горизонталью.	The angle of the resultant force to the horizontal.
+tan θ = F_y/F_x	tan θ = F_y/F_x	tan θ = F_y/F_x
+θ ≈ 14° (gorizontaldan yuqoriga)	θ ≈ 14° (вверх от горизонтали)	θ ≈ 14° (above the horizontal)
+3.6-masala namunasi va 17	Пример решения 3.6 и вопрос 17	Worked example 3.6 and question 17
+Vektorlarni qöşiş.	Сложение векторов.	Adding vectors.
+Raketaga 4,0 N gorizontal va 3,0 N vertikal kuç ta’sir qiladi. Natijaviy kuç?	На ракету действуют силы 4,0 Н по горизонтали и 3,0 Н по вертикали. Равнодействующая?	Forces of 4.0 N horizontally and 3.0 N vertically act on a rocket. What is the resultant?
+F₁ = 4,0 N; F₂ = 3,0 N; töğri burçak	F₁ = 4,0 Н; F₂ = 3,0 Н; прямой угол	F₁ = 4.0 N; F₂ = 3.0 N; right angle
+1,5 m/s da 0,2 m/s oqimga qarşi suzsangiz, natijaviy tezlik?	Вы плывёте со скоростью 1,5 м/с против течения 0,2 м/с. Результирующая скорость?	You swim at 1.5 m/s against a current of 0.2 m/s. What is your resultant velocity?
+1,5 va 0,2 m/s qarama-qarşi	1,5 и 0,2 м/с противоположны	1.5 and 0.2 m/s are opposite
+5 m/s, janubdan şarqqa ≈ 37°	5 м/с, ≈ 37° от юга к востоку	5 m/s, ≈ 37° east of south
+töğri burçak	прямой угол	right angle
+Maşq kitobi 3.9-maşq: vektorlarni masştabli çizma bilan qöşing (1 N = 1 cm).	Рабочая тетрадь, упражнение 3.9: складывайте векторы чертежом в масштабе (1 Н = 1 см).	Workbook exercise 3.9: add vectors with a scale drawing (1 N = 1 cm).
+Kuç momenti	Момент силы	Moment of a force
+7 N faqat bir yo‘nalishda bo‘lsa; to‘g‘ri burchakda 5 N, qarama-qarshi bo‘lsa 1 N.	7 Н получится, только если силы направлены одинаково; под прямым углом 5 Н, навстречу — 1 Н.	It is 7 N only when both act in the same direction; at right angles it is 5 N and in opposite directions 1 N.
+tan θ = F₂/F₁.	tan θ = F₂/F₁.	tan θ = F₂/F₁.
+Yo‘nalishlar hisobga olinishi kerak: chizma yoki Pifagor teoremasi.	Нужно учитывать направления: чертёж или теорема Пифагора.	Directions must be taken into account: use a drawing or Pythagoras’ theorem.
+Og‘irlik — kuch, pastga yo‘nalgan.	Вес — это сила, он направлен вниз.	Weight is a force and acts downwards.
+Yo‘l — skalyar (bosib o‘tilgan masofa); ko‘chish — vektor (boshlang‘ich nuqtadan oxirgisigacha yo‘nalgan kesma).	Путь — скаляр (пройденное расстояние); перемещение — вектор (отрезок от начальной точки к конечной).	Distance is a scalar (how far you travelled); displacement is a vector (the straight line from the start to the finish).
+p = Fv	p = Fv	p = Fv
+tan θ = 1	tan θ = 1	tan θ = 1

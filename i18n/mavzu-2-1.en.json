@@ -56,7 +56,7 @@
 "330fff2f": "Average speed",
 "c2f9958a": "In real motion the speed keeps changing: a bus stops and then speeds up. Divide the whole distance by the whole time and you get the <b>average speed</b>. At particular moments the speed may be higher or lower than this.",
 "6426a49e": "A cyclist covers 1500 m in 37.5 s. The average speed is 1500 ÷ 37.5 = 40 m/s.",
-"053f7fb3": "Worked example",
+"053f7fb3": "Example",
 "10883bec": "The first half of a course (50 m) is covered at 5 m/s and the second half (50 m) at 10 m/s. The time is 10 s + 5 s = 15 s, so the average speed is 100 ÷ 15 ≈ 6.7 m/s. It is not 7.5 m/s because more time is spent on the slow part.",
 "54d2e65d": "Units",
 "1a38709a": "The SI unit is m/s. For transport km/h is handier. 1 km/h = 1000 m ÷ 3600 s, so divide by 3.6 to go from km/h to m/s and multiply by 3.6 to go back. For example, 72 km/h = 20 m/s.",

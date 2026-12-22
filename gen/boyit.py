@@ -8,7 +8,7 @@ P = lambda uz, ru, en: f"<p>{L(uz, ru, en)}</p>"
 bil = lambda uz, ru, en: f'<div class="callout ok"><b>Bilasizmi?</b>{_s(uz, ru, en)}</div>'
 sina = lambda uz, ru, en: f'<div class="callout warn"><b>Sinab ko‘ring</b>{_s(uz, ru, en)}</div>'
 misol = lambda uz, ru, en: f'<div class="callout info"><b>Misol</b>{_s(uz, ru, en)}</div>'
-L("Misol", "Пример", "Worked example")
+L("Misol", "Пример", "Example")
 _s = lambda uz, ru, en: f"<span>{L(uz, ru, en)}</span>"
 F = lambda f: f'<div class="formula">{f}</div>'
 
@@ -117,3 +117,17 @@ L(ADAB[0], "«Физика. 7 класс. Учебник» (Д. Санг, М. Ф
 L(ADAB[1], "«Физика. 7 класс. Рабочая тетрадь» (Д. Санг, Д. Гамильтон), 2023, на узбекском языке.", "Physics. Grade 7. Workbook (D. Sang, D. Hamilton), 2023, in Uzbek.")
 for a in ADAB[2:]:
     L(a, a, a)
+
+
+def kuchlar(jism, S, cap):
+    """Kuchlar sxemasi (SVG): jism — markazdagi quti matni; S: [(yo‘nalish "o|ch|t|p", uzunlik px, yorliq, rang)]; cap: (uz, ru, en). Yorliq strelka uchida turadi."""
+    W, H, cx, cy, a = 460, 230, 230, 112, 34
+    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{cap[0]}"><rect width="{W}" height="{H}" rx="12" fill="#0b1226"/><rect x="{cx - a * 1.5}" y="{cy - a * .7}" width="{a * 3}" height="{a * 1.4}" rx="8" fill="#334155" stroke="#94a3b8"/>'
+         f'<text x="{cx}" y="{cy + 5}" text-anchor="middle" font-size="13" font-weight="700" fill="#e8ecf4">{jism}</text>']
+    for y, n, m, c in S:
+        dx, dy = {"o": (1, 0), "ch": (-1, 0), "t": (0, -1), "p": (0, 1)}[y]
+        x0, y0 = cx + dx * a * 1.5, cy + dy * a * .7; x1, y1 = x0 + dx * n, y0 + dy * n
+        o.append(f'<path d="M{x0} {y0}L{x1 - dx * 9} {y1 - dy * 9}" stroke="{c}" stroke-width="4"/><path d="M{x1} {y1}L{x1 - dx * 12 - dy * 7} {y1 - dy * 12 - dx * 7}L{x1 - dx * 12 + dy * 7} {y1 - dy * 12 + dx * 7}Z" fill="{c}"/>')
+        tx, ty, an = (x1 - dx * n / 2, y1 - 14, "middle") if dx else (x1 + 14, y1 - dy * 8 + 4, "start")
+        o.append(f'<text x="{tx:.0f}" y="{ty:.0f}" text-anchor="{an}" font-size="12.5" font-weight="700" fill="{c}">{m}</text>')
+    return f'<figure class="foto">{"".join(o)}</svg><figcaption>{L(*cap)}</figcaption></figure>'
