@@ -1181,3 +1181,287 @@ Og‘irlik — kuch, pastga yo‘nalgan.	Вес — это сила, он нап
 Yo‘l — skalyar (bosib o‘tilgan masofa); ko‘chish — vektor (boshlang‘ich nuqtadan oxirgisigacha yo‘nalgan kesma).	Путь — скаляр (пройденное расстояние); перемещение — вектор (отрезок от начальной точки к конечной).	Distance is a scalar (how far you travelled); displacement is a vector (the straight line from the start to the finish).
 p = Fv	p = Fv	p = Fv
 tan θ = 1	tan θ = 1	tan θ = 1
+Nega eşik tutqiçi oşiq-moşiqdan eng uzoq çetga örnatiladi?	Почему дверную ручку ставят на краю, как можно дальше от петель?	Why is a door handle placed at the edge farthest from the hinges?
+Aylaniş effektlari	Вращающее действие силы	Turning effects
+kuçning aylantiruvçi ta’siri (kuç momenti) kuç kattaligi va aylaniş öqigaça masofaga boğliqligini tuşuntiraman;	объясняю, что вращающее действие силы (момент силы) зависит от величины силы и расстояния до оси вращения;	explain that the turning effect (moment) of a force depends on the size of the force and its distance from the pivot;
+soat mili böyiça va unga teskari momentlarni ajrataman;	различаю моменты по часовой стрелке и против часовой стрелки;	tell clockwise moments from anticlockwise moments;
+kundalik asboblarda (kalit, qayçi, arğimçoq) kuç momentidan qanday foydalanilişini tuşuntiraman.	объясняю, как используется момент силы в обычных предметах (ключ, ножницы, качели).	explain how moments are used in everyday objects (a spanner, scissors, a seesaw).
+kuçning jismni öq atrofida aylantiriş ta’siri	действие силы, поворачивающее тело вокруг оси	the effect of a force that turns an object about a pivot
+Aylaniş öqi (tayanç)	Ось вращения (опора)	Pivot
+jism atrofida aylanadigan qözğalmas nuqta	неподвижная точка, вокруг которой поворачивается тело	the fixed point about which an object turns
+Riçag	Рычаг	Lever
+qözğalmas öq atrofida aylana oladigan qattiq jism	твёрдое тело, которое может поворачиваться вокруг неподвижной оси	a rigid object that can turn about a fixed pivot
+Muvozanat	Равновесие	Equilibrium
+jism tinç turgan, natijaviy kuç va natijaviy moment nol bölgan holat	состояние покоя, при котором равнодействующая сила и результирующий момент равны нулю	the state of an object at rest with zero resultant force and zero resultant moment
+Aylantiruvçi ta’sir	Вращающее действие	Turning effect
+Eşikni tutqiçdan itarsak oson oçiladi, oşiq-moşiq yonidan itarsak — qiyin. Kuçning aylantiriş ta’siri ikki narsaga boğliq: <b>kuç kattaligi</b> va kuç çiziğidan <b>öqqaça bölgan masofa</b>. Kuç öqqa tik (90°) ta’sir qilganda ta’sir eng katta böladi.	Если толкать дверь у ручки, она открывается легко, а если у петель, то трудно. Вращающее действие зависит от двух величин: <b>от силы</b> и <b>от расстояния</b> между осью и линией силы. Оно наибольшее, когда сила перпендикулярна (90°).	Push a door near its handle and it opens easily; push near the hinges and it is hard. The turning effect depends on two things: <b>the size of the force</b> and <b>the distance</b> from the pivot to its line. It is largest when the force acts at right angles (90°).
+Yönaliş	Направление	Direction
+Moment jismni soat mili böyiça yoki unga teskari burişi mumkin. Arğimçoqda qizça çap tomonda soat miliga teskari, otasi öng tomonda soat mili böyiça moment hosil qiladi. Ular teng bölsa, arğimçoq muvozanatda turadi.	Момент может поворачивать тело по часовой стрелке или против неё. На качелях девочка слева создаёт момент против часовой стрелки, а отец справа — по часовой. Если моменты равны, качели в равновесии.	A moment can turn an object clockwise or anticlockwise. On a seesaw the girl on the left has an anticlockwise moment and her father on the right has a clockwise moment. If they are equal, the seesaw balances.
+Hayotda	В жизни	In real life
+Uzun dastakli kalit qotib qolgan boltni oson böşatadi; palaxmon, qayçi, omborqisqiç, kötarma kran — hammasi riçag. Baland daraxt şamolda oson qulaydi: şamol kuçi yerdan uzoqda ta’sir qilib, katta moment hosil qiladi.	Ключ с длинной рукояткой легко отворачивает прикипевший болт. Требушет, ножницы, клещи, подъёмный кран — всё это рычаги. Высокое дерево легче падает на ветру: сила ветра действует далеко от земли и создаёт большой момент.	A spanner with a long handle easily loosens a stuck bolt. A trebuchet, scissors, pincers and a crane are all levers. A tall tree falls more easily in the wind because the force acts far from the ground and has a large moment.
+Arğimçoq muvozanati	Равновесие качелей	Balancing a seesaw
+Kiçkina qizça va katta otasi arğimçoqda qanday muvozanatda ötira oladi?	Как маленькая девочка и её большой отец могут уравновесить качели?	How can a small girl and her large father balance on a seesaw?
+Otasi oğirroq. Muvozanat uçun u qayerda ötirişi kerak?	Отец тяжелее. Где он должен сесть для равновесия?	The father is heavier. Where should he sit to balance?
+öqqa yaqinroq	ближе к оси	closer to the pivot
+öqdan uzoqroq	дальше от оси	farther from the pivot
+qizça bilan bir xil masofada	на том же расстоянии, что и девочка	at the same distance as the girl
+F₁ va d₁ ni özgartiring, söng F₂ yoki d₂ ni balka gorizontal bölgunça sozlang.	Измените F₁ и d₁, затем подберите F₂ или d₂, чтобы балка стала горизонтальной.	Change F₁ and d₁, then adjust F₂ or d₂ until the beam is level.
+Muvozanatda F₁·d₁ va F₂·d₂ köpaytmalari teng çiqdimi?	Равны ли произведения F₁·d₁ и F₂·d₂ при равновесии?	Are the products F₁·d₁ and F₂·d₂ equal when the beam balances?
+Muvozanat uçun soat miliga teskari moment soat mili böyiça momentga teng bölişi kerak: \(F_1 d_1 = F_2 d_2\).	Для равновесия момент против часовой стрелки должен быть равен моменту по часовой: \(F_1 d_1 = F_2 d_2\).	For balance the anticlockwise moment must equal the clockwise moment: \(F_1 d_1 = F_2 d_2\).
+Arğimçoq muvozanatda bölişi uçun ikki tomondagi bolalar oğirligi teng bölişi şart.	Чтобы качели были в равновесии, дети с двух сторон должны весить одинаково.	For a seesaw to balance, the children on both sides must have the same weight.
+Qizça (500 N) öqdan 2,0 m da. Otasi (800 N) qança masofada ötirsin?	Девочка (500 Н) сидит в 2,0 м от оси. На каком расстоянии должен сесть отец (800 Н)?	A girl (500 N) sits 2.0 m from the pivot. How far away should her father (800 N) sit?
+Masofa ta’siri	Влияние расстояния	The effect of distance
+Kalit dastagini uzaytirsak, nega bolt osonroq buraladi?	Почему болт легче повернуть, если удлинить рукоятку ключа?	Why is a bolt easier to turn with a longer spanner?
+Bir xil kuç öqdan 2 marta uzoqroq qöyilsa, moment:	Та же сила приложена в 2 раза дальше от оси. Момент:	The same force acts twice as far from the pivot. The moment:
+F₁ ni özgartirmasdan d₁ ni 0,1 m dan 0,5 m gaça oşiring. Momentni va balka holatini kuzating.	Не меняя F₁, увеличьте d₁ с 0,1 м до 0,5 м. Следите за моментом и балкой.	Keep F₁ the same and increase d₁ from 0.1 m to 0.5 m. Watch the moment and the beam.
+d₁ ning qaysi qiymatida balka muvozanatga keldi?	При каком d₁ балка пришла в равновесие?	At what value of d₁ did the beam balance?
+Moment masofaga proporsional. Şuning uçun kiçik kuç katta yelkada katta kuçni muvozanatlay oladi — riçagning «kuçdan yutiş» siri şu.	Момент пропорционален расстоянию. Поэтому малая сила на большом плече уравновешивает большую силу. В этом секрет «выигрыша в силе».	The moment is proportional to the distance. So a small force on a long arm can balance a large force. This is how a lever multiplies force.
+Kuç momenti faqat kuç kattaligiga boğliq.	Момент силы зависит только от величины силы.	The moment of a force depends only on the size of the force.
+Kalitga 30 N kuç öqdan 0,40 m (tik) masofada qöyildi. Moment?	К ключу приложена сила 30 Н на расстоянии 0,40 м (перпендикулярно). Каков момент?	A 30 N force acts on a spanner at a perpendicular distance of 0.40 m. What is the moment?
+Soat mili böyiça va teskari	По часовой и против часовой стрелки	Clockwise and anticlockwise
+Balkaning bir tomonida bitta, ikkinçi tomonida ikkita yuk. Qanday hisoblaymiz?	С одной стороны балки один груз, с другой два. Как считать?	A beam has one weight on one side and two on the other. How do we calculate?
+Öng tomondagi ikki yuk momentlari bilan nima qilinadi?	Что делают с моментами двух грузов справа?	What do we do with the moments of the two weights on the right?
+qöşiladi	складывают	add them
+ayiriladi	вычитают	subtract them
+köpaytiriladi	перемножают	multiply them
+hisobga olinmaydi	не учитывают	ignore them
+Uçinçi yuk F₃ ni qöşing. Öng tomondagi momentlar yiğindisi çapdagiga teng bölgunça sozlang.	Добавьте третий груз F₃. Подберите его так, чтобы сумма моментов справа стала равна моменту слева.	Add a third weight F₃. Adjust it until the total moment on the right equals the moment on the left.
+Muvozanatda F₂d₂ + F₃d₃ = F₁d₁ bajarildimi?	Выполнилось ли при равновесии F₂d₂ + F₃d₃ = F₁d₁?	Was F₂d₂ + F₃d₃ = F₁d₁ true at balance?
+Soat mili böyiça barça momentlar yiğiladi, teskarilari ham alohida yiğiladi. Muvozanatda yiğindilar teng.	Все моменты по часовой стрелке складывают, моменты против часовой тоже складывают отдельно. В равновесии суммы равны.	Add all the clockwise moments, then add all the anticlockwise moments. In equilibrium the totals are equal.
+Tayançning çap tomonidagi barça kuçlar har doim soat miliga teskari moment beradi.	Все силы слева от опоры всегда создают момент против часовой стрелки.	All forces to the left of the pivot always have an anticlockwise moment.
+Çapda 6 N × 0,3 m. Öngda 2 N × 0,3 m va F₃ × 0,4 m. Muvozanat uçun F₃?	Слева 6 Н × 0,3 м. Справа 2 Н × 0,3 м и F₃ × 0,4 м. Какой должна быть F₃ для равновесия?	Left: 6 N × 0.3 m. Right: 2 N × 0.3 m and F₃ × 0.4 m. What F₃ gives balance?
+Arğimçoq qanday holatda muvozanatda böladi?	Когда качели находятся в равновесии?	When is a seesaw in equilibrium?
+Soat mili böyiça va unga teskari momentlar teng bölganda (va natijaviy kuç nol bölganda).	Когда моменты по часовой и против часовой стрелки равны (и равнодействующая сила равна нулю).	When the clockwise and anticlockwise moments are equal (and the resultant force is zero).
+Muvozanatdagi jismga ta’sir qiluvçi natijaviy kuç qança?	Какова равнодействующая сил, действующих на тело в равновесии?	What is the resultant force on an object in equilibrium?
+ΣF = 0	ΣF = 0	ΣF = 0
+muvozanat holati	состояние равновесия	equilibrium
+Tuproqli oğir arava (4.2-rasm); markazidan tayançga qöyilgan bir jinsli balka (4.3-rasm).	Тяжёлая тачка с землёй (рис. 4.2); однородная балка, опирающаяся на середину (рис. 4.3).	A heavy barrow of soil (Fig. 4.2); a uniform beam supported at its centre (Fig. 4.3).
+4.2- va 4.3-rasmlar	рис. 4.2 и 4.3	Figs. 4.2 and 4.3
+Aravani qanday harakatga keltirasiz? Kuçni qayerga, qaysi tomonga qöyasiz?	Как вы сдвинете тачку? Где и в какую сторону приложите силу?	How do you get the barrow moving? Where and in which direction do you apply the force?
+Dastaklarni ğildirak öqidan imkon qadar uzoqdan yuqoriga kötaramiz — katta yelka kiçik kuç bilan katta moment beradi.	Поднимаем ручки вверх как можно дальше от оси колеса: на большом плече малая сила создаёт большой момент.	Lift the handles as far from the wheel axle as possible: at a large distance a small force has a large moment.
+100 N kuç soat mili böyiça moment beradi. 200 N kuç xuddi şunday teskari moment berişi uçun öqdan qanday masofada bölişi kerak (100 N 0,4 m da bölsa)?	Сила 100 Н создаёт момент по часовой стрелке. На каком расстоянии от оси должна действовать сила 200 Н, чтобы создать такой же момент против часовой (100 Н действует в 0,4 м)?	A 100 N force has a clockwise moment. How far from the pivot must a 200 N force act to give the same anticlockwise moment (the 100 N acts at 0.4 m)?
+Nega tayanç reaksiyasi va balka oğirligi momentlarini hisobga olmaymiz?	Почему мы не учитываем моменты реакции опоры и веса балки?	Why do we ignore the moments of the reaction force and the weight of the beam?
+Ikkalasi ham tayanç (öq) orqali ötadi — yelkasi nol, momenti nol.	Обе силы проходят через опору (ось): плечо равно нулю, значит, и момент равен нулю.	Both forces pass through the pivot, so their distance is zero and their moment is zero.
+Kuç momenti haqida.	О моменте силы.	About the moment of a force.
+Töğri sözni tanlang: kuç (kiçikroq/kattaroq) bölsa, moment kattaroq; kuç öqdan (yaqinroq/uzoqroq) ta’sir qilsa, moment kattaroq; kuç {0°; 45°; 90°} da ta’sir qilsa moment eng katta.	Выберите слово: если сила (меньше/больше), момент больше; если сила действует (ближе к оси/дальше от оси), момент больше; момент наибольший, если сила действует под углом {0°; 45°; 90°}.	Choose the correct word: a (smaller/larger) force has a larger moment; a force acting (closer to/farther from) the pivot has a larger moment; the moment is largest when the force acts at {0°; 45°; 90°}.
+kattaroq; uzoqroq; 90°.	больше; дальше от оси; 90°.	larger; farther from; 90°.
+Lyuk qopqoğiga 300 N (oşiq-moşiq yonida), 200 N (çetida, tik) va 200 N (çetida, qiya) kuçlar. Qaysi biri eng katta aylantiriş ta’siriga ega?	На крышку люка действуют 300 Н (у петель), 200 Н (на краю, перпендикулярно) и 200 Н (на краю, наклонно). Какая сила вращает сильнее всего?	Forces of 300 N (near the hinge), 200 N (at the edge, at right angles) and 200 N (at the edge, slanted) act on a hatch. Which has the largest turning effect?
+Çetidagi tik 200 N — tik masofasi eng katta.	Перпендикулярная сила 200 Н на краю: у неё наибольшее плечо.	The 200 N force at the edge at right angles: its perpendicular distance is largest.
+Nega uzun dastakli kalit qulay?	Почему удобен ключ с длинной рукояткой?	Why is a spanner with a long handle useful?
+Yelka katta — bir xil kuç katta moment beradi.	Плечо больше, и та же сила создаёт больший момент.	The distance is larger, so the same force has a larger moment.
+Nega baland daraxtlar şamolda tezroq ağdariladi?	Почему высокие деревья ветер валит легче?	Why are tall trees blown over more easily?
+Şamol kuçi yerdan balandda ta’sir qiladi — yelka va moment katta.	Сила ветра действует высоко над землёй, поэтому плечо и момент больше.	The wind acts high above the ground, so the distance and the moment are larger.
+Aylantiruvçi ta’sir va muvozanat.	Вращающее действие и равновесие.	Turning effect and equilibrium.
+Momentni oşirişning ikki usuli.	Два способа увеличить момент.	Two ways to increase a moment.
+Kuçni oşiriş; kuçni öqdan uzoqroqqa (va tik) qöyiş.	Увеличить силу; приложить её дальше от оси (и перпендикулярно).	Use a larger force; apply it farther from the pivot (and at right angles).
+Jism muvozanatda emasligini körsatuvçi ikki belgi.	Два признака того, что тело не в равновесии.	Two signs that an object is not in equilibrium.
+U tezlaşyapti (natijaviy kuç bor) yoki aylana boşlaydi (natijaviy moment bor).	Оно ускоряется (есть равнодействующая сила) или начинает вращаться (есть результирующий момент).	It accelerates (there is a resultant force) or it starts to turn (there is a resultant moment).
+Maşq kitobi 4.1	Рабочая тетрадь, 4.1	Workbook 4.1
+Uyda: eşikni tutqiçdan va oşiq-moşiq yonidan itarib, farqni sezing.	Дома: толкните дверь у ручки и у петель и почувствуйте разницу.	At home: push a door near the handle and near the hinges and feel the difference.
+Momentlarni hisoblaş	Расчёт моментов	Calculating moments
+Kattaroq kuch — kichikroq yelka.	Больше сила — меньше плечо.	A larger force needs a shorter distance.
+Momentlar teng bo‘lishi kerak: og‘irroq bola o‘qqa yaqinroq o‘tirsa bo‘ladi.	Должны быть равны моменты: более тяжёлый ребёнок может сесть ближе к оси.	The moments must be equal: a heavier child can sit closer to the pivot.
+Masofa ham teng ahamiyatli: M = F·d.	Расстояние так же важно: M = F·d.	The distance is just as important: M = F·d.
+Bir yo‘nalishdagi momentlar yig‘iladi.	Моменты одного направления складывают.	Moments in the same direction are added.
+Bu kuch yo‘nalishiga bog‘liq: chapda yuqoriga yo‘nalgan kuch soat mili bo‘yicha moment beradi.	Это зависит от направления силы: сила вверх слева от опоры создаёт момент по часовой стрелке.	It depends on the direction of the force: an upward force on the left has a clockwise moment.
+aylaniş effekti (kuç momenti) va muvozanat haqidagi tuşunçangizni tekşirasiz;	проверите, как вы понимаете вращающее действие (момент силы) и равновесие;	check your understanding of turning effect (moment) and equilibrium;
+kuç momentining kuçga va masofaga boğliqligini tuşuntirasiz.	объясните, как момент зависит от силы и расстояния.	explain how a moment depends on force and distance.
+Muvozanatda natijaviy kuç ham, natijaviy kuç momenti ham nolga teng.	В равновесии равны нулю и равнодействующая сила, и результирующий момент.	In equilibrium both the resultant force and the resultant moment are zero.
+Kuç tayanç nuqtadan qança uzoqqa qöyilsa, aylantiriş effekti şunça katta: eşik dastasi şuning uçun ilgakdan uzoqda.	Чем дальше от опоры приложена сила, тем больше вращающее действие: поэтому дверная ручка далеко от петель.	The farther from the pivot a force acts, the larger its turning effect: that is why a door handle is far from the hinges.
+Tayanç nuqtasidan ötuvçi kuç moment hosil qilmaydi.	Сила, проходящая через опору, не создаёт момента.	A force that passes through the pivot has no moment.
+Muhandis köprik qulamasligini qanday hisoblaydi?	Как инженер рассчитывает, что мост не рухнет?	How does an engineer make sure that a bridge will not collapse?
+kuç momentini \(M = Fd\) formulasi bilan hisoblayman (d — öqdan kuç çiziğigaça tik masofa);	вычисляю момент силы по формуле \(M = Fd\) (d — перпендикулярное расстояние от оси до линии силы);	calculate the moment of a force with \(M = Fd\) (d is the perpendicular distance from the pivot to the line of the force);
+momentlar qoidasi böyiça noma’lum kuç yoki masofani topaman;	нахожу неизвестную силу или расстояние по правилу моментов;	find an unknown force or distance with the principle of moments;
+muvozanatning ikki şartini qöllab, tayanç reaksiya kuçini topaman.	применяю два условия равновесия и нахожу реакцию опоры.	use the two conditions for equilibrium to find the reaction force at the pivot.
+Momentlar qoidasi	Правило моментов	Principle of moments
+muvozanatda soat mili böyiça momentlar yiğindisi teskari momentlar yiğindisiga teng	в равновесии сумма моментов по часовой стрелке равна сумме моментов против часовой	in equilibrium the total clockwise moment equals the total anticlockwise moment
+Reaksiya kuçi	Сила реакции	Reaction force
+tayanç tomonidan jismga yuqoriga ta’sir qiluvçi kuç	сила, с которой опора действует на тело вверх	the upward force of the support on an object
+Tik masofa	Перпендикулярное расстояние	Perpendicular distance
+öqdan kuç çiziğiga ötkazilgan perpendikulyar uzunligi	длина перпендикуляра от оси до линии действия силы	the length of the perpendicular from the pivot to the line of the force
+\(\sum M_\text{soat mili} = \sum M_\text{teskari}\)	\(\sum M_\text{по часовой} = \sum M_\text{против}\)	\(\sum M_\text{clockwise} = \sum M_\text{anticlockwise}\)
+\(\sum F_\text{yuqoriga} = \sum F_\text{pastga}\)	\(\sum F_\text{вверх} = \sum F_\text{вниз}\)	\(\sum F_\text{up} = \sum F_\text{down}\)
+Moment = kuç × öqdan kuç çiziğigaça bölgan <b>eng qisqa (tik)</b> masofa. Birligi N·m. Masofa cm da bölsa, javob N·cm da çiqadi — ularni aralaştirmang: 1 N·m = 100 N·cm.	Момент = сила × <b>кратчайшее (перпендикулярное)</b> расстояние от оси до линии силы. Единица — Н·м. Если расстояние в см, ответ получится в Н·см. Не путайте их: 1 Н·м = 100 Н·см.	Moment = force × <b>shortest (perpendicular)</b> distance from the pivot to the line of the force. The unit is N·m. If the distance is in cm, the answer is in N·cm. Do not mix them: 1 N·m = 100 N·cm.
+Muvozanatda: soat mili böyiça momentlar yiğindisi = teskari momentlar yiğindisi. Bu tenglamadan bitta noma’lumni topamiz. Misol: 2,0 m li riçag (oğirligi 20 N, örtasi tayançdan 0,5 m da), 10 N kuç 1,5 m da. Teskari tomonda 0,5 m da kerakli kuç: \(20 \times 0{,}5 + 10 \times 1{,}5 = F \times 0{,}5\) ⇒ F = 50 N.	В равновесии сумма моментов по часовой стрелке равна сумме моментов против часовой. Из этого уравнения находят одно неизвестное. Пример: рычаг длиной 2,0 м (вес 20 Н, его середина в 0,5 м от опоры), сила 10 Н в 1,5 м. С другой стороны в 0,5 м нужна сила: \(20 \times 0{,}5 + 10 \times 1{,}5 = F \times 0{,}5\) ⇒ F = 50 Н.	In equilibrium the total clockwise moment equals the total anticlockwise moment. The equation gives one unknown. Example: a 2.0 m lever (weight 20 N, its middle is 0.5 m from the pivot) with a 10 N force at 1.5 m. The force needed at 0.5 m on the other side: \(20 \times 0{,}5 + 10 \times 1{,}5 = F \times 0{,}5\) ⇒ F = 50 N.
+Ikki şart	Два условия	Two conditions
+Jism muvozanatda bölişi uçun: 1) natijaviy kuç nol; 2) natijaviy moment nol. Arğimçoqqa pastga 500 + 200 + 400 + 300 N ta’sir qilsa, tayanç yuqoriga 1400 N reaksiya beradi. Reaksiya kuçi öq orqali ötgani uçun momenti nol.	Тело в равновесии, если: 1) равнодействующая сила равна нулю; 2) результирующий момент равен нулю. Если на качели вниз действуют 500 + 200 + 400 + 300 Н, опора действует вверх с силой 1400 Н. Реакция проходит через ось, поэтому её момент равен нулю.	An object is in equilibrium if: 1) the resultant force is zero; 2) the resultant moment is zero. If 500 + 200 + 400 + 300 N act down on a seesaw, the pivot pushes up with 1400 N. The reaction passes through the pivot, so its moment is zero.
+Noma’lum kuçni topiş	Поиск неизвестной силы	Finding an unknown force
+Bir tomondagi yuk va masofa ma’lum. Ikkinçi tomonga qança yuk osamiz?	Груз и расстояние с одной стороны известны. Какой груз повесить с другой?	The weight and distance on one side are known. What weight goes on the other side?
+Çapda 6 N × 0,2 m. Öngda 0,4 m da qança yuk kerak?	Слева 6 Н × 0,2 м. Какой груз нужен справа в 0,4 м?	Left: 6 N × 0.2 m. What weight is needed at 0.4 m on the right?
+Avval F₂ ni qoğozda hisoblang, söng slayder bilan qöyib, balka muvozanatini tekşiring.	Сначала вычислите F₂ на бумаге, затем установите её ползунком и проверьте равновесие.	First calculate F₂ on paper, then set it with the slider and check the balance.
+Hisob töğri çiqdimi? Momentlar paneli nimani körsatdi?	Верен ли расчёт? Что показала панель моментов?	Was your calculation right? What did the moments panel show?
+\(F_2 = F_1 d_1 / d_2\). Hisoblaş, söng tajriba bilan tekşiriş — muhandislik usuli.	\(F_2 = F_1 d_1 / d_2\). Рассчитать, а потом проверить опытом — так работают инженеры.	\(F_2 = F_1 d_1 / d_2\). Calculate first and then test by experiment: this is how engineers work.
+Masofa cm da berilsa ham, javob N·m da çiqadi.	Даже если расстояние дано в см, ответ получится в Н·м.	Even if the distance is in cm, the answer comes out in N·m.
+Metr tayoqda 90 N kuç öqdan 0,18 m da. 0,07 m da qança F kuç muvozanatlaydi?	На метровой линейке сила 90 Н действует в 0,18 м от оси. Какая сила F в 0,07 м её уравновесит?	On a metre rule 90 N acts 0.18 m from the pivot. What force F at 0.07 m balances it?
+Noma’lum masofani topiş	Поиск неизвестного расстояния	Finding an unknown distance
+Aka (60 kg) va singlisi (49 kg) arğimçoqda. Singlisi qayerga ötirsin?	Брат (60 кг) и сестра (49 кг) на качелях. Где должна сесть сестра?	A brother (60 kg) and sister (49 kg) are on a seesaw. Where should the sister sit?
+Yengilroq bola oğirroq boladan:	Более лёгкий ребёнок по сравнению с тяжёлым должен сесть:	Compared with the heavier child, the lighter child should sit:
+uzoqroqda ötirişi kerak	дальше от оси	farther from the pivot
+yaqinroqda ötirişi kerak	ближе к оси	closer to the pivot
+bir xil masofada	на том же расстоянии	at the same distance
+F₂ ni özgartirib, muvozanat uçun d₂ ni toping. Avval \(d_2 = F_1 d_1/F_2\) bilan hisoblang.	Меняйте F₂ и находите d₂ для равновесия. Сначала вычислите \(d_2 = F_1 d_1/F_2\).	Change F₂ and find d₂ for balance. First calculate \(d_2 = F_1 d_1/F_2\).
+Hisob va model mos keldimi?	Совпали ли расчёт и модель?	Do the calculation and the model agree?
+Bir xil g da massalar nisbati oğirliklar nisbatiga teng, şuning uçun hisobni töğridan-töğri kg bilan ham qilsa böladi.	При одинаковом g отношение масс равно отношению весов, поэтому можно считать прямо в килограммах.	With the same g the ratio of masses equals the ratio of weights, so you can work directly in kilograms.
+Moment hisoblaşda massani kg da qöyiş mumkin emas.	При расчёте моментов нельзя подставлять массу в кг.	Mass in kg can never be used when working with moments.
+Aka 60 kg, öqdan 2,7 m. Singlisi 49 kg. U qança masofada ötirsin?	Брат 60 кг сидит в 2,7 м от оси. Масса сестры 49 кг. На каком расстоянии она должна сесть?	The brother (60 kg) sits 2.7 m from the pivot. The sister’s mass is 49 kg. How far away should she sit?
+Tayanç reaksiyasi	Реакция опоры	Reaction at the pivot
+Balka tayançga qança kuç bilan bosadi?	С какой силой балка давит на опору?	How hard does the beam press on the pivot?
+Muvozanatdagi balkaga 5, 3 va 2 N yuklar osilgan (balka oğirligini hisobga olmaymiz). Tayanç reaksiyasi:	На балке в равновесии висят грузы 5, 3 и 2 Н (вес балки не учитываем). Реакция опоры:	Weights of 5, 3 and 2 N hang from a balanced beam (ignore its own weight). The reaction at the pivot is:
+10 N, yuqoriga	10 Н, вверх	10 N upwards
+10 N, pastga	10 Н, вниз	10 N downwards
+Momentlar muvozanatda ekanini tekşiring. Söng barça yuklarni qöşib, tayanç reaksiyasini hisoblang.	Убедитесь, что моменты уравновешены. Затем сложите все грузы и вычислите реакцию опоры.	Check that the moments balance. Then add all the weights to find the reaction.
+Momentlar teng bölsa ham, tayançga ta’sir qiluvçi kuç nolmi?	Если моменты равны, равна ли нулю сила, действующая на опору?	If the moments are equal, is the force on the pivot zero?
+Ikkinçi şart: yuqoriga kuçlar = pastga kuçlar. Reaksiya kuçi öq orqali ötadi, şuning uçun momentlar qoidasiga kirmaydi.	Второе условие: силы вверх = силы вниз. Реакция проходит через ось, поэтому в правило моментов не входит.	Second condition: upward forces = downward forces. The reaction passes through the pivot, so it does not enter the principle of moments.
+Tayanç reaksiya kuçi ham moment hosil qiladi, uni momentlar qoidasiga qöşiş kerak.	Реакция опоры тоже создаёт момент, и её надо включить в правило моментов.	The reaction at the pivot also has a moment and must be included.
+Arğimçoq oğirligi 200 N; unga 500, 400 va 300 N li bolalar ötirgan (muvozanatda). Reaksiya kuçi?	Качели весят 200 Н, на них сидят дети весом 500, 400 и 300 Н (равновесие). Какова реакция опоры?	A seesaw weighs 200 N and children of 500, 400 and 300 N sit on it in balance. What is the reaction?
+500 + 200 + 400 + 300 = 1400 N, yuqoriga.	500 + 200 + 400 + 300 = 1400 Н, вверх.	500 + 200 + 400 + 300 = 1400 N upwards.
+4.4-rasm: muvozanatdagi balkalar. A: 200 N tayançdan 0,2 m çapda, 60 N öngda x masofada. D: 50 N tayançdan 2,5 m çapda, z kuç 2 m öngda.	Рис. 4.4: балки в равновесии. A: 200 Н в 0,2 м слева от опоры, 60 Н справа на расстоянии x. D: 50 Н в 2,5 м слева, сила z в 2 м справа.	Fig. 4.4: balanced beams. A: 200 N is 0.2 m to the left of the pivot and 60 N is a distance x to the right. D: 50 N is 2.5 m to the left and force z is 2 m to the right.
+Böş joyni töldiring: kuç … — kuçning aylantiruvçi ta’siri; u kuçni tayançdan kuç çiziğiga ötkazilgan … masofaga köpaytirib topiladi.	Заполните пропуски: … силы — это её вращающее действие; его находят, умножая силу на … расстояние от опоры до линии силы.	Fill in the gaps: the … of a force is its turning effect; it is found by multiplying the force by the … distance from the pivot to the line of the force.
+Kuç momenti; tik (perpendikulyar) masofaga.	Момент; перпендикулярное.	Moment; perpendicular.
+x masofani toping.	Найдите расстояние x.	Find the distance x.
+z kuçni toping.	Найдите силу z.	Find the force z.
+Nega balka oğirligini hisobga olmadik?	Почему мы не учли вес балки?	Why did we ignore the weight of the beam?
+Balka bir jinsli va tayanç uning örtasida — oğirligi tayanç orqali ötadi, momenti nol.	Балка однородна и опирается на середину: её вес проходит через опору, момент равен нулю.	The beam is uniform and supported at its middle, so its weight passes through the pivot and has no moment.
+4.5-rasm: beşta teng kuç balkaga turli joylarda ta’sir qiladi: 1 — A uçida pastga; 2 va 3 — örtada va B ga yaqin pastga; 4 — B uçida balka böylab; 5 — qiya.	Рис. 4.5: пять равных сил действуют на балку в разных местах: 1 — вниз на конце A; 2 и 3 — вниз посередине и ближе к B; 4 — вдоль балки на конце B; 5 — наклонно.	Fig. 4.5: five equal forces act on a beam: 1 is down at end A; 2 and 3 are down at the middle and near B; 4 is along the beam at end B; 5 is slanted.
+A nuqtaga nisbatan qaysi kuç eng katta momentga ega?	Какая сила имеет наибольший момент относительно точки A?	Which force has the largest moment about point A?
+3-kuç — u A dan eng uzoqda va balkaga tik ta’sir qiladi.	Сила 3: она дальше всех от A и перпендикулярна балке.	Force 3: it is farthest from A and at right angles to the beam.
+B nuqtaga nisbatan qaysi kuç moment hosil qilmaydi?	Какая сила не создаёт момента относительно точки B?	Which force has no moment about point B?
+4-kuç — u B nuqta orqali, balka böylab ta’sir qiladi (yelkasi nol).	Сила 4: она проходит через точку B вдоль балки (плечо равно нулю).	Force 4: it passes through B along the beam (its distance is zero).
+4.6-rasm: tayanç balkaning çap uçidan 0,20 m da. A = 30 N çap uçda (tayançdan 0,20 m çapda), B = 20 N tayançdan 0,30 m öngda, D = 10 N tayançdan 0,80 m öngda (balka oğirligini hisobga olmang).	Рис. 4.6: опора в 0,20 м от левого конца балки. A = 30 Н на левом конце (0,20 м слева от опоры), B = 20 Н в 0,30 м справа, D = 10 Н в 0,80 м справа (вес балки не учитывайте).	Fig. 4.6: the pivot is 0.20 m from the left end. A = 30 N at the left end (0.20 m to the left), B = 20 N at 0.30 m to the right, D = 10 N at 0.80 m to the right (ignore the weight of the beam).
+A kuç momenti (soat miliga teskari).	Момент силы A (против часовой стрелки).	The moment of force A (anticlockwise).
+6,0 N·m, teskari	6,0 Н·м, против часовой	6.0 N·m anticlockwise
+B kuç momenti (soat mili böyiça).	Момент силы B (по часовой стрелке).	The moment of force B (clockwise).
+D kuç momenti (soat mili böyiça).	Момент силы D (по часовой стрелке).	The moment of force D (clockwise).
+Muvozanat uçun qaysi kuçni olib taşlaş kerak?	Какую силу нужно убрать, чтобы наступило равновесие?	Which force should be removed to balance the beam?
+D ni: şunda 6,0 N·m (teskari) = 6,0 N·m (soat mili böyiça).	Силу D: тогда 6,0 Н·м (против) = 6,0 Н·м (по часовой).	Force D: then 6.0 N·m (anticlockwise) = 6.0 N·m (clockwise).
+4.7-rasm: tayanç öng uçdan 2,0 m da. Çapda 80 N tayançdan 6,0 m da va 100 N tayançdan 2,0 m da; öng uçda F (tayançdan 2,0 m).	Рис. 4.7: опора в 2,0 м от правого конца. Слева 80 Н в 6,0 м и 100 Н в 2,0 м от опоры; на правом конце сила F (2,0 м от опоры).	Fig. 4.7: the pivot is 2.0 m from the right end. On the left are 80 N at 6.0 m and 100 N at 2.0 m; force F is at the right end (2.0 m from the pivot).
+F ni toping.	Найдите F.	Find F.
+Σ M_teskari = Σ M_soat	Σ M_против = Σ M_по	Σ M_anti = Σ M_clock
+4.8-rasm: balkaga F kuç ötkir burçak ostida ta’sir qiladi; rasmda w, x, y, z masofalar körsatilgan (x — X nuqtadan kuç çiziğiga tik).	Рис. 4.8: сила F действует на балку под острым углом; показаны расстояния w, x, y, z (x — перпендикуляр из точки X на линию силы).	Fig. 4.8: force F acts on a beam at an acute angle; distances w, x, y and z are shown (x is perpendicular from point X to the line of the force).
+X nuqtaga nisbatan momentni qaysi masofa bilan hisoblaş kerak va nega?	С каким расстоянием надо вычислять момент относительно точки X и почему?	Which distance should be used for the moment about X, and why?
+x bilan — u X nuqtadan kuç çiziğiga ötkazilgan perpendikulyar; moment = F × tik masofa.	С расстоянием x: это перпендикуляр из точки X на линию силы; момент = F × перпендикулярное расстояние.	Use x: it is the perpendicular from X to the line of the force, and moment = F × perpendicular distance.
+4.1–4.2-masala yeçiş namunalari	Примеры решения задач 4.1–4.2	Worked examples 4.1–4.2
+Qizça 500 N, öqdan 2,0 m. Otasi 800 N. Ota qança masofada ötirsin?	Девочка 500 Н сидит в 2,0 м от оси. Отец весит 800 Н. На каком расстоянии он должен сесть?	A 500 N girl sits 2.0 m from the pivot. Her father weighs 800 N. How far away should he sit?
+2,0 m riçag (20 N, oğirligi tayançdan 0,5 m da), 10 N kuç 1,5 m da. Teskari tomonda 0,5 m da qanday kuç kerak?	Рычаг длиной 2,0 м (вес 20 Н приложен в 0,5 м от опоры), сила 10 Н в 1,5 м. Какая сила нужна с другой стороны в 0,5 м?	A 2.0 m lever (its 20 N weight acts 0.5 m from the pivot) has a 10 N force at 1.5 m. What force is needed at 0.5 m on the other side?
+Σ M_soat = Σ M_teskari	Σ M_по = Σ M_против	Σ M_clock = Σ M_anti
+4.8- va 4.9-rasmlar	рис. 4.8 и 4.9	Figs. 4.8 and 4.9
+Kalit uçiga 30 N kuç tik qöyilgan; öqdan kuç çiziğigaça tik masofa 40 cm. Moment?	К концу ключа перпендикулярно приложена сила 30 Н; расстояние от оси до линии силы 40 см. Каков момент?	A 30 N force acts at right angles at the end of a spanner; the perpendicular distance is 40 cm. What is the moment?
+Metr tayoq: 90 N öqdan 0,18 m da; F öqdan 0,07 m da (qarama-qarşi tomonda). F = ?	Метровая линейка: 90 Н в 0,18 м от оси; F в 0,07 м от оси (с другой стороны). F = ?	Metre rule: 90 N at 0.18 m from the pivot; F at 0.07 m on the other side. F = ?
+Bola 60 kg, öqdan 2,7 m; singlisi 49 kg. Singlisi qayerda ötirsin?	Мальчик 60 кг сидит в 2,7 м от оси; его сестра 49 кг. Где она должна сесть?	A 60 kg boy sits 2.7 m from the pivot; his sister is 49 kg. Where should she sit?
+9: metr tayoq örtasidan tayangan; 76 N tayançdan 0,44 m çapda, 56 N 0,34 m öngda, 125 N öngda noma’lum masofada. 10: riçag tayançdan 0,33 m da muvozanatda edi; uçiga 0,47 N yuk osilgaç, 0,13 m da muvozanatga keldi.	9: метровая линейка опирается на середину; 76 Н в 0,44 м слева, 56 Н в 0,34 м справа, 125 Н справа на неизвестном расстоянии. 10: рычаг был в равновесии при опоре в 0,33 м; когда на конец повесили груз 0,47 Н, равновесие наступило при 0,13 м.	9: a metre rule is supported at its middle; 76 N is 0.44 m to the left, 56 N is 0.34 m to the right and 125 N is at an unknown distance to the right. 10: a lever balanced at 0.33 m; with a 0.47 N weight on its end it balances at 0.13 m.
+4.13- va 4.14-rasmlar	рис. 4.13 и 4.14	Figs. 4.13 and 4.14
+125 N yuk tayançdan qança masofada?	На каком расстоянии от опоры находится груз 125 Н?	How far from the pivot is the 125 N weight?
+Tayanç reaksiyasi (tayoq oğirligisiz).	Реакция опоры (без веса линейки).	The reaction at the pivot (without the weight of the rule).
+ΣF_yuqoriga = ΣF_pastga	ΣF_вверх = ΣF_вниз	ΣF_up = ΣF_down
+0,47 N kuçning momenti.	Момент силы 0,47 Н.	The moment of the 0.47 N force.
+Riçag oğirligi 0,79 N. Oğirlik markazi tayançdan qança masofada?	Вес рычага 0,79 Н. На каком расстоянии от опоры его центр тяжести?	The lever weighs 0.79 N. How far from the pivot is its centre of gravity?
+M = Wd	M = Wd	M = Wd
+4.1-amaliy könikma	Практический навык 4.1	Practical skill 4.1
+Metr tayoq uçlari ikki prujinali taroziga osilgan; 9,8 N yuk tayoq böylab suriladi va F_A, F_B ölçanadi.	Концы метровой линейки подвешены на двух динамометрах; груз 9,8 Н двигают вдоль линейки и измеряют F_A и F_B.	The ends of a metre rule hang from two spring balances; a 9.8 N load is moved along the rule and F_A and F_B are measured.
+Nega har ölçaşdan oldin tayoq gorizontal bölişi kerak?	Почему перед каждым измерением линейка должна быть горизонтальной?	Why must the rule be horizontal before each reading?
+Şunda masofalar tik masofaga teng böladi va tarozilar vertikal kuçni töğri körsatadi.	Тогда расстояния вдоль линейки равны перпендикулярным, а динамометры правильно показывают вертикальную силу.	Then distances along the rule are perpendicular distances and the balances read the vertical force correctly.
+Nega F_A + F_B yuk oğirligidan (9,8 N) biroz katta çiqadi?	Почему F_A + F_B немного больше веса груза (9,8 Н)?	Why is F_A + F_B slightly more than the load (9.8 N)?
+Tarozilar tayoqning öz oğirligini ham kötaradi.	Динамометры держат ещё и вес самой линейки.	The balances also support the weight of the rule.
+7: stol lampasi — lampa va tutqiç oğirligi 3,75 N, öqdan 25 cm da. 8: syorfingçi (900 N) va şamol kuçi 300 N; şamol kuçi öqdan 1,5 m da ta’sir qiladi.	7: настольная лампа — вес лампы и держателя 3,75 Н, в 25 см от оси. 8: виндсёрфер (900 Н) и сила ветра 300 Н, действующая в 1,5 м от оси.	7: a desk lamp: the lamp and arm weigh 3.75 N, 25 cm from the pivot. 8: a windsurfer (900 N) and a 300 N wind force acting 1.5 m from the pivot.
+Tutqiç gorizontal bölganda moment.	Момент, когда держатель горизонтален.	The moment when the arm is horizontal.
+Tutqiç egilganda 3,75 N kuç momenti qanday özgaradi?	Как изменится момент силы 3,75 Н, если держатель наклонить?	How does the moment of the 3.75 N force change when the arm is tilted?
+Kamayadi: öqdan oğirlik çiziğigaça tik masofa qisqaradi.	Уменьшится: перпендикулярное расстояние от оси до линии веса станет меньше.	It decreases: the perpendicular distance from the pivot to the line of the weight is shorter.
+Syorfingçi oğirlik markazini öqdan qança masofaga surgan?	На какое расстояние от оси виндсёрфер сместил свой центр тяжести?	How far from the pivot has the windsurfer moved their centre of gravity?
+Şamol susaysa, syorfingçi nima qilişi kerak?	Что должен сделать виндсёрфер, если ветер ослабнет?	What should the windsurfer do if the wind drops?
+Oğirlik markazini öqqa yaqinlaştirişi (tikroq turişi) kerak, aks holda uning oğirlik momenti katta bölib, yiqiladi.	Приблизить центр тяжести к оси (встать прямее), иначе момент его веса станет больше и он упадёт.	Move the centre of gravity closer to the pivot (stand more upright), otherwise the moment of the weight is too large and the windsurfer falls.
+Momentlar qoidasini tekşiriş	Проверка правила моментов	Testing the principle of moments
+Muvozanatdagi balkada yuklar va ularning tayançgaça masofalarini ölçab, soat mili böyiça va teskari momentlar tengligini tekşiriş.	Измерить грузы и их расстояния до опоры на балке в равновесии и проверить равенство моментов по часовой и против часовой стрелки.	Measure the weights and their distances from the pivot on a balanced beam and check that the clockwise and anticlockwise moments are equal.
+Maşq kitobi 4.2–4.3-maşqlar. Amaliy könikma: ikki prujinali tarozida osilgan metr tayoq.	Рабочая тетрадь, упражнения 4.2–4.3. Практический навык: метровая линейка на двух динамометрах.	Workbook exercises 4.2–4.3. Practical skill: a metre rule hung from two spring balances.
+Barqaror muvozanat va oğirlik markazi	Устойчивое равновесие и центр тяжести	Stable equilibrium and centre of gravity
+cm da hisoblansa, moment N·cm da chiqadi; N·m ga o‘tkazish uchun 100 ga bo‘lamiz.	Если считать в см, момент получится в Н·см; чтобы перейти к Н·м, делим на 100.	Working in cm gives the moment in N·cm; divide by 100 to get N·m.
+Kichik kuchga katta yelka kerak.	Малой силе нужно большое плечо.	A small force needs a large distance.
+Ikki tomonda ham kg ishlatilsa, g qisqarib ketadi — nisbat to‘g‘ri chiqadi (lekin «moment» birligi kg·m bo‘ladi).	Если с обеих сторон взять кг, g сократится и отношение будет верным (но «момент» получится в кг·м).	If kg is used on both sides, g cancels and the ratio is correct (but the “moment” is then in kg·m).
+Natijaviy kuch nol bo‘lishi kerak.	Равнодействующая сила должна быть равна нулю.	The resultant force must be zero.
+U o‘q orqali o‘tadi: yelkasi nol, momenti nol.	Она проходит через ось: плечо равно нулю, момент равен нулю.	It passes through the pivot: zero distance, zero moment.
+kuç momentini hisoblaşni tuşunganingizni tekşirasiz;	проверите, как вы умеете вычислять момент силы;	check that you can calculate the moment of a force;
+momentlar qoidasini muvozanatdagi balkalarga qöllaysiz.	примените правило моментов к балкам в равновесии.	apply the principle of moments to balanced beams.
+Masofa tayanç nuqtadan kuç yönalişigaça bölgan perpendikulyar böyiça olinadi.	Расстояние берут по перпендикуляру от опоры до линии действия силы.	The distance is measured at right angles from the pivot to the line of the force.
+Soat strelkasi böyiça va unga teskari momentlarni alohida qöşing. Kuç tayançning çap yoki öng tomonida ekani muhim emas: çapda yuqoriga va öngda pastga ta’sir etuvçi kuçlar ikkalasi ham soat strelkasi böyiça aylantiradi.	Моменты по часовой и против часовой стрелки складывайте отдельно. Важно не только, слева или справа от опоры действует сила: сила вверх слева и сила вниз справа обе вращают по часовой стрелке.	Add clockwise and anticlockwise moments separately. The side of the pivot alone does not matter: an upward force on the left and a downward force on the right both turn the beam clockwise.
+Muvozanat şarti: soat strelkasi böyiça momentlar yiğindisi = teskari momentlar yiğindisi.	Условие равновесия: сумма моментов по часовой стрелке = сумма моментов против часовой.	Condition for equilibrium: total clockwise moment = total anticlockwise moment.
+Bir jinsli balkaning oğirlik kuçi uning örtasiga qöyilgan; tayanç örtada bölsa, bu kuç moment bermaydi.	Вес однородной балки приложен к её середине; если опора посередине, эта сила не создаёт момента.	The weight of a uniform beam acts at its middle; if the pivot is there, this force has no moment.
+Nega ikki qavatli avtobus 28° qiyalikda ham ağdarilmasligi tekşiriladi?	Почему двухэтажный автобус проверяют на устойчивость при наклоне 28°?	Why is a double-decker bus tested to stay upright on a 28° slope?
+oğirlik markazini ta’riflayman va yassi jismning oğirlik markazini şoqul usulida topaman;	даю определение центра тяжести и нахожу его у плоского тела методом отвеса;	define the centre of gravity and find it for a flat object with a plumb line;
+oğirlik markazi past va asosi keng jism nega turğunroq ekanini tuşuntiraman;	объясняю, почему тело с низким центром тяжести и широкой опорой устойчивее;	explain why an object with a low centre of gravity and a wide base is more stable;
+jism qaçon ağdarilişini oğirlik çiziği va tayanç yuzasi orqali başorat qilaman.	предсказываю, когда тело опрокинется, по линии веса и площади опоры.	predict when an object will topple from the line of its weight and its base.
+Oğirlik markazi	Центр тяжести	Centre of gravity
+jismning butun oğirligi qöyilgan deb hisoblanadigan nuqta	точка, в которой как бы приложен весь вес тела	the point where all the weight of an object can be taken to act
+Turğun muvozanat	Устойчивое равновесие	Stable equilibrium
+biroz oğdirilganda jism dastlabki holatiga qaytadi	после небольшого наклона тело возвращается в исходное положение	after a small tilt the object returns to its original position
+Tayanç yuzasi	Площадь опоры	Base
+jism tayangan nuqtalar orasidagi soha	область между точками, на которые опирается тело	the area between the points on which an object rests
+Şoqul	Отвес	Plumb line
+ipga osilgan yuk — vertikal çiziqni körsatadi	груз на нити, показывающий вертикаль	a weight on a thread that shows the vertical
+\(\tan\theta_\text{kr} = \dfrac{b/2}{h}\) (b — asos eni, h — oğirlik markazi balandligi)	\(\tan\theta_\text{пр} = \dfrac{b/2}{h}\) (b — ширина опоры, h — высота центра тяжести)	\(\tan\theta_\text{lim} = \dfrac{b/2}{h}\) (b is the width of the base, h is the height of the centre of gravity)
+Jismning har bir bölagiga oğirlik ta’sir qiladi, lekin hisob uçun butun oğirlik bitta nuqtaga — <b>oğirlik markazi</b>ga qöyilgan deymiz. Bir jinsli simmetrik jismda u geometrik markazda. Halqa kabi jismlarda u jismdan taşqarida ham bölişi mumkin.	Сила тяжести действует на каждую часть тела, но для расчёта весь вес прикладывают к одной точке — <b>центру тяжести</b>. У однородного симметричного тела он в геометрическом центре. У кольца он может находиться и вне тела.	Gravity acts on every part of an object, but for calculations all the weight acts at one point, the <b>centre of gravity</b>. In a uniform symmetrical object it is at the geometric centre. For a ring it can even be outside the material.
+Şoqul usuli	Метод отвеса	Plumb-line method
+Yassi plastinkani bir teşigidan erkin osib, şoqul böylab vertikal çiziq çizamiz. Boşqa teşikdan osib takrorlaymiz. Çiziqlar kesişgan nuqta — oğirlik markazi. Uçinçi çiziq tekşiruv uçun: u ham şu nuqtadan ötişi kerak.	Свободно подвешиваем плоскую пластину за отверстие и проводим вертикальную линию вдоль отвеса. Повторяем для другого отверстия. Точка пересечения линий — центр тяжести. Третья линия нужна для проверки: она тоже должна пройти через эту точку.	Hang a flat plate freely from a hole and draw a vertical line along the plumb line. Repeat from another hole. The lines cross at the centre of gravity. A third line is a check: it should pass through the same point.
+Turğunlik	Устойчивость	Stability
+Oğdirilgan jismda oğirlik çiziği tayanç yuzasi içida qolsa, oğirlik momenti jismni joyiga qaytaradi. Çiziq tayanç yuzasidan taşqariga çiqsa, moment jismni ağdaradi. Şuning uçun oğirlik markazi past va asosi keng jism (sport avtomobili, poyga maşinasi) turğunroq; yöltanlamas baland — burilişda tezroq ağdariladi.	Если у наклонённого тела линия веса остаётся внутри площади опоры, момент веса возвращает тело на место. Если линия выходит за опору, момент опрокидывает тело. Поэтому тело с низким центром тяжести и широкой опорой (спортивный автомобиль, гоночная машина) устойчивее, а высокий внедорожник в повороте опрокидывается легче.	If the line of the weight of a tilted object stays inside its base, the moment of the weight brings it back. If the line falls outside the base, the moment topples it. So an object with a low centre of gravity and a wide base (a sports car or racing car) is more stable, while a tall off-road vehicle rolls over more easily in a bend.
+tan θ = 1,15 : h	tan θ = 1,15 : h	tan θ = 1.15 ÷ h
+Ağdariliş burçagi	Угол опрокидывания	Toppling angle
+Qiyalik asta oşirilsa, quti qaçon ağdariladi?	Наклон медленно увеличивают. Когда опрокинется ящик?	The slope is slowly increased. When does the box topple?
+Quti ağdariladi, qaçonki oğirlik çiziği:	Ящик опрокидывается, когда линия веса:	The box topples when the line of its weight:
+tayanç yuzasidan taşqariga çiqsa	выходит за площадь опоры	falls outside the base
+qutining markazidan ötsa	проходит через центр ящика	passes through the centre of the box
+vertikal bölsa	вертикальна	is vertical
+θ ni asta oşiring. Qizil oğirlik çiziğini kuzating va quti ağdarilgan burçakni yozing.	Медленно увеличивайте θ. Следите за красной линией веса и запишите угол, при котором ящик опрокинулся.	Increase θ slowly. Watch the red line of the weight and write down the angle at which the box topples.
+Ağdariliş paytida oğirlik çiziği qayerdan ötdi?	Где проходила линия веса в момент опрокидывания?	Where was the line of the weight when the box toppled?
+Çegaraviy burçakda oğirlik çiziği tayanç yuzasining çetidan ötadi: \(\tan\theta_\text{kr} = (b/2)/h\).	При предельном угле линия веса проходит через край опоры: \(\tan\theta_\text{пр} = (b/2)/h\).	At the limiting angle the line of the weight passes through the edge of the base: \(\tan\theta_\text{lim} = (b/2)/h\).
+Oğir jism har doim yengil jismdan turğunroq.	Тяжёлое тело всегда устойчивее лёгкого.	A heavy object is always more stable than a light one.
+Quti eni 0,40 m, oğirlik markazi balandligi 0,20 m. Çegaraviy burçak tangensi?	Ширина ящика 0,40 м, высота центра тяжести 0,20 м. Чему равен тангенс предельного угла?	A box is 0.40 m wide and its centre of gravity is 0.20 m high. What is the tangent of the limiting angle?
+tan θ = 0,20 : 0,20 = 1 ⇒ θ = 45°.	tan θ = 0,20 : 0,20 = 1 ⇒ θ = 45°.	tan θ = 0.20 ÷ 0.20 = 1 ⇒ θ = 45°.
+Past oğirlik markazi	Низкий центр тяжести	A low centre of gravity
+Avtobus yuqori qavatiga qum qoplari qöyib sinaş nimani tekşiradi?	Что проверяют, когда кладут мешки с песком на верхний этаж автобуса?	What does putting sandbags on the upper deck of a bus test?
+Oğirlik markazi kötarilsa, ağdariliş burçagi:	Если центр тяжести поднимется, угол опрокидывания:	If the centre of gravity rises, the toppling angle:
+θ = 25° da oğirlik markazi balandligini özgartiring. Qaysi balandlikdan boşlab quti ağdariladi?	При θ = 25° меняйте высоту центра тяжести. С какой высоты ящик опрокидывается?	At θ = 25° change the height of the centre of gravity. From what height does the box topple?
+Oğirlik markazi pastroq bölganda nima böldi?	Что произошло, когда центр тяжести стал ниже?	What happened when the centre of gravity was lower?
+Yölovçilar yuqori qavatda bölsa, oğirlik markazi kötariladi — avtobus kamroq turğun. Sinov eng yomon holatni (töla yuqori qavat) tekşiradi.	Когда пассажиры наверху, центр тяжести поднимается и автобус менее устойчив. Испытание проверяет худший случай: полный верхний этаж.	With passengers upstairs the centre of gravity rises and the bus is less stable. The test checks the worst case: a full upper deck.
+Avtobusning pastki qavatini yuklasak, u kamroq turğun böladi.	Если загрузить нижний этаж автобуса, он станет менее устойчивым.	Loading the lower deck of a bus makes it less stable.
+Avtobus 28° qiyalikda turğun. Oğirlik markazi 1,2 m balandlikda. Asos eni kamida qança bölişi kerak (tan 28° ≈ 0,53)?	Автобус устойчив при наклоне 28°. Центр тяжести на высоте 1,2 м. Какой должна быть ширина опоры не менее (tan 28° ≈ 0,53)?	A bus is stable at 28°. Its centre of gravity is 1.2 m high. What is the least width of its base (tan 28° ≈ 0.53)?
+Keng asos	Широкая опора	A wide base
+Nega stol lampasi, kötarma kran va şamol turbinasining asosi keng va oğir qilinadi?	Почему основание настольной лампы, крана и ветряной турбины делают широким и тяжёлым?	Why do a desk lamp, a crane and a wind turbine have a wide, heavy base?
+Asos kengaytirilsa, ağdariliş burçagi:	Если опору расширить, угол опрокидывания:	If the base is made wider, the toppling angle:
+θ = 30° da asos enini özgartiring. Qaysi enidan boşlab quti turğun böladi?	При θ = 30° меняйте ширину опоры. С какой ширины ящик становится устойчивым?	At θ = 30° change the width of the base. From what width is the box stable?
+Keng asosda oğirlik çiziği tayanç yuzasining qayerida qoldi?	Где проходила линия веса при широкой опоре?	Where was the line of the weight with a wide base?
+Keng asos oğirlik çiziğini tayanç yuzasi içida uşlab qoladi. Quriliş kranlari asosga oğir posangi qöyadi; sportçilar oyoqlarini keng qöyib turğunlikni oşiradi.	Широкая опора удерживает линию веса внутри площади опоры. На основание строительных кранов кладут тяжёлый балласт, а спортсмены широко расставляют ноги, чтобы стоять устойчивее.	A wide base keeps the line of the weight inside it. Building cranes have heavy blocks on their base, and athletes stand with their feet apart to be more stable.
+Asos eni turğunlikka ta’sir qilmaydi, faqat oğirlik markazi balandligi muhim.	Ширина опоры не влияет на устойчивость, важна только высота центра тяжести.	The width of the base does not affect stability; only the height of the centre of gravity matters.
+Quti eni 0,60 m, oğirlik markazi 0,30 m balandlikda. Çegaraviy burçak?	Ширина ящика 0,60 м, центр тяжести на высоте 0,30 м. Каков предельный угол?	A box is 0.60 m wide with its centre of gravity 0.30 m high. What is the limiting angle?
+tan θ = 0,30/0,30 = 1 ⇒ 45°.	tan θ = 0,30/0,30 = 1 ⇒ 45°.	tan θ = 0.30/0.30 = 1 ⇒ 45°.
+tan θ = 0,30 : 0,30 = 1.	tan θ = 0,30 : 0,30 = 1.	tan θ = 0.30 ÷ 0.30 = 1.
+tan θ = (b/2) : h	tan θ = (b/2) : h	tan θ = (b/2) ÷ h
+Turğunlik va ağdariliş.	Устойчивость и опрокидывание.	Stability and toppling.
+4.9–4.11-rasmlar	рис. 4.9–4.11	Figs. 4.9–4.11
+Jism qaçon ağdariladi?	Когда тело опрокидывается?	When does an object topple?
+Oğirlik markazidan ötgan vertikal çiziq tayanç yuzasidan taşqariga çiqqanda; şunda oğirlik momenti jismni joyiga qaytarmay, ağdaradi.	Когда вертикаль, проведённая через центр тяжести, выходит за площадь опоры: тогда момент веса не возвращает тело, а опрокидывает его.	When the vertical line through the centre of gravity falls outside the base: the moment of the weight then topples the object instead of bringing it back.
+Qiyşaygan gultuvak va suvli stakandan qaysi biri qulaydi?	Что упадёт: наклонённый цветочный горшок или стакан с водой?	Which will fall: the tilted flower pot or the glass of water?
+Oğirlik çiziği asosdan taşqariga çiqqani qulaydi; asos içida qolgani joyiga qaytadi.	Упадёт то, у чего линия веса вышла за опору; то, у чего она осталась внутри, вернётся на место.	The one whose line of weight falls outside its base will fall; the one whose line stays inside will return.
+Sport avtomobili va yöltanlamasdan qaysi biri burilişdan katta tezlikda öta oladi?	Кто пройдёт поворот на большей скорости: спортивный автомобиль или внедорожник?	Which can take a bend at a higher speed: a sports car or an off-road vehicle?
+Sport avtomobili: oğirlik markazi past, ğildiraklar orasi keng — oğirlik çiziği tayanç yuzasi içida qoladi.	Спортивный автомобиль: центр тяжести низко, колёса широко расставлены, и линия веса остаётся внутри опоры.	The sports car: its centre of gravity is low and its wheels are far apart, so the line of the weight stays inside the base.
+Ikki qavatli avtobuslar 28° qiyalikda sinaladi.	Двухэтажные автобусы испытывают при наклоне 28°.	Double-decker buses are tested on a 28° slope.
+Qiyalik yanada oşirilsa, nega avtobuslar ağdariladi?	Почему автобусы опрокинутся, если наклон ещё увеличить?	Why do the buses topple if the slope is made steeper?
+Oğirlik çiziği ğildiraklar orasidagi tayanç yuzasidan taşqariga çiqadi va oğirlik momenti avtobusni ağdaradi.	Линия веса выйдет за площадь опоры между колёсами, и момент веса опрокинет автобус.	The line of the weight falls outside the base between the wheels, and the moment of the weight topples the bus.
+Yuqori qavatdagi yölovçilar soni muvozanatga qanday ta’sir qiladi?	Как влияет на равновесие число пассажиров наверху?	How does the number of passengers upstairs affect stability?
+Köp yölovçi oğirlik markazini kötaradi — turğunlik kamayadi.	Чем больше пассажиров наверху, тем выше центр тяжести и тем меньше устойчивость.	More passengers upstairs raise the centre of gravity, so the bus is less stable.
+Nega qum qoplari yuqori qavatga qöyiladi?	Почему мешки с песком кладут на верхний этаж?	Why are the sandbags put on the upper deck?
+Eng noqulay holatni — töla yuqori qavatni — sinaş uçun.	Чтобы проверить самый неблагоприятный случай: полный верхний этаж.	To test the worst case: a full upper deck.
+Maşq kitobi 4.4	Рабочая тетрадь, 4.4	Workbook 4.4
+Amaliy könikma: karton plastinkaning oğirlik markazini şoqul usulida toping.	Практический навык: найдите центр тяжести картонной пластины методом отвеса.	Practical skill: find the centre of gravity of a card shape with a plumb line.
+Qattiq jismlarga ta’sir qiluvçi kuçlar	Силы, действующие на твёрдые тела	Forces on solids
+Yassi shakllarning og‘irlik markazi	Центр тяжести плоских фигур	Centres of gravity of flat shapes
+Og‘dirilgan jismning uch holati	Три положения наклонённого тела	Three positions of a tilted object
+Moment jismni ag‘daradi.	Момент опрокидывает тело.	The moment topples the object.
+Turg‘unlik og‘irlik markazi balandligi va asos eniga bog‘liq, massaga emas.	Устойчивость зависит от высоты центра тяжести и ширины опоры, а не от массы.	Stability depends on the height of the centre of gravity and the width of the base, not on the mass.
+son va birlik: …	число и единица: …	number and unit: …
+h ortsa, tan θ kamayadi.	Если h растёт, tan θ уменьшается.	When h increases, tan θ decreases.
+Pastki yuk og‘irlik markazini pasaytiradi — turg‘unlik ortadi.	Груз внизу опускает центр тяжести, и устойчивость растёт.	A load low down lowers the centre of gravity and increases stability.
+b ortsa, tan θ ortadi.	Если b растёт, tan θ увеличивается.	When b increases, tan θ increases.
+Ikkalasi ham muhim: tan θ_kr = (b/2)/h.	Важны обе величины: tan θ_пр = (b/2)/h.	Both matter: tan θ_lim = (b/2)/h.
+muvozanat va unga ta’sir qiluvçi omillar haqidagi tuşunçangizni tekşirasiz;	проверите, как вы понимаете равновесие и то, что на него влияет;	check your understanding of stability and what affects it;
+jism qaçon ağdarilişini oğirlik markazi orqali tuşuntirasiz.	объясните через центр тяжести, когда тело опрокидывается.	use the centre of gravity to explain when an object topples.
+Oğirlik markazidan ötgan vertikal çiziq tayanç yuzasi içiga tuşsa, oğirlik kuçining momenti jismni joyiga qaytaradi; taşqariga çiqsa — jism ağdariladi.	Если вертикаль через центр тяжести проходит внутри площади опоры, момент веса возвращает тело; если вне её — тело опрокидывается.	If the vertical line through the centre of gravity falls inside the base, the moment of the weight brings the object back; if it falls outside, the object topples.
+Turğunlikni oşiriş: oğirlik markazini pasaytiriş va tayanç yuzasini kengaytiriş.	Как повысить устойчивость: опустить центр тяжести и расширить опору.	To increase stability, lower the centre of gravity and widen the base.

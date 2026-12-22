@@ -131,3 +131,22 @@ def kuchlar(jism, S, cap):
         tx, ty, an = (x1 - dx * n / 2, y1 - 14, "middle") if dx else (x1 + 14, y1 - dy * 8 + 4, "start")
         o.append(f'<text x="{tx:.0f}" y="{ty:.0f}" text-anchor="{an}" font-size="12.5" font-weight="700" fill="{c}">{m}</text>')
     return f'<figure class="foto">{"".join(o)}</svg><figcaption>{L(*cap)}</figcaption></figure>'
+
+
+def richag(x0, x1, tay, S, dims, cap):
+    """Richag sxemasi (SVG), masshtabda. x0..x1 — balka uchlari (m), tay — tayanchlar ro‘yxati; S: [(x, "p|t", yorliq, rang)]; dims: [(xa, xb, matn)] — ustma-ust qatorlar."""
+    W, l, r = 460, 46, 46
+    X = lambda v: l + (v - x0) / (x1 - x0) * (W - l - r)
+    yb = 34 + 22 * len(dims) + (44 if any(s[1] == "t" for s in S) else 0); H = yb + 104
+    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{cap[0]}"><rect width="{W}" height="{H}" rx="12" fill="#0b1226"/>']
+    for i, (a, b, m) in enumerate(dims):
+        y = 26 + 22 * i; A, B = X(min(a, b)), X(max(a, b))
+        o.append(f'<path d="M{A:.0f} {y - 5}V{yb}M{B:.0f} {y - 5}V{yb}" stroke="#475569" stroke-dasharray="3 3"/><path d="M{A:.0f} {y}H{B:.0f}M{A + 6:.0f} {y - 4}L{A:.0f} {y}L{A + 6:.0f} {y + 4}M{B - 6:.0f} {y - 4}L{B:.0f} {y}L{B - 6:.0f} {y + 4}" stroke="#f5c45e" stroke-width="1.6" fill="none"/>'
+                 f'<text x="{(A + B) / 2:.0f}" y="{y - 5}" text-anchor="middle" font-size="12" font-weight="700" fill="#f5c45e">{m}</text>')
+    for x in tay:
+        o.append(f'<path d="M{X(x):.0f} {yb + 10}l-13 24h26z" fill="#64748b" stroke="#cbd5e1"/>')
+    o.append(f'<rect x="{X(x0) - 4:.0f}" y="{yb}" width="{X(x1) - X(x0) + 8:.0f}" height="10" rx="3" fill="#c08a4e" stroke="#7c5a33"/>')
+    for x, y, m, c in S:
+        d = 1 if y == "p" else -1; a = yb + (10 if d > 0 else 0); b = a + d * 52
+        o.append(f'<path d="M{X(x):.0f} {a}V{b - d * 9}" stroke="{c}" stroke-width="4"/><path d="M{X(x):.0f} {b}l-7 {-d * 12}h14z" fill="{c}"/><text x="{X(x):.0f}" y="{b + (17 if d > 0 else -7)}" text-anchor="middle" font-size="12.5" font-weight="700" fill="{c}">{m}</text>')
+    return f'<figure class="foto">{"".join(o)}</svg><figcaption>{L(*cap)}</figcaption></figure>'

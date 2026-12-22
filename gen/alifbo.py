@@ -33,7 +33,7 @@ def _conv_text_keep_math(t):
     return "".join(out)
 
 
-SKIP_TAGS = {"pre", "code", "script", "style", "svg", "math"}
+SKIP_TAGS = {"pre", "code", "script", "style", "math"}
 VOID = {"br", "img", "input", "meta", "link", "hr", "source", "wbr", "path", "rect", "stop", "circle", "line", "polyline"}
 CONV_ATTRS = ("title", "aria-label", "placeholder", "alt", "content")
 

@@ -207,7 +207,9 @@ for _b, _r, _uz, _ruf, _en in (
     for _k, _kr, _ku, _krw, _ke in (("k", "к", "kilo", "кило", "kilo"), ("M", "М", "mega", "мега", "mega")):
         UNITS.append((_k + _b, _kr + _r, _ku + _uz, tuple(_krw + f for f in _ruf), (_ke + _en, _ke + _en + "s")))
 UNITS += [("h", "ч", "soat", ("час", "часа", "часов", "часа", "часах", "часе"), ("hour", "hours")), ("t", "т", "tonna", ("тонна", "тонны", "тонн", "тонны", "тоннах", "тонне"), ("tonne", "tonnes")),
-          ("N·m", "Н·м", "nyuton-metr", _ru("ньютон-метр"), ("newton metre", "newton metres")), ("N·s", "Н·с", "nyuton-sekund", ("ньютон-секунда", "ньютон-секунды", "ньютон-секунд", "ньютон-секунды", "ньютон-секундах", "ньютон-секунде"), ("newton second", "newton seconds")),
+          ("N·m", "Н·м", "nyuton-metr", _ru("ньютон-метр"), ("newton metre", "newton metres")),
+          ("kN·m", "кН·м", "kilonyuton-metr", _ru("килоньютон-метр"), ("kilonewton metre", "kilonewton metres")), ("N·cm", "Н·см", "nyuton-santimetr", _ru("ньютон-сантиметр"), ("newton centimetre", "newton centimetres")),
+          ("kW·h", "кВт·ч", "kilovatt-soat", ("киловатт-час", "киловатт-часа", "киловатт-часов", "киловатт-часа", "киловатт-часах", "киловатт-часе"), ("kilowatt-hour", "kilowatt-hours")), ("N·s", "Н·с", "nyuton-sekund", ("ньютон-секунда", "ньютон-секунды", "ньютон-секунд", "ньютон-секунды", "ньютон-секундах", "ньютон-секунде"), ("newton second", "newton seconds")),
           ("kg·m", "кг·м", "kilogramm-metr", _ru("килограмм-метр"), ("kilogram metre", "kilogram metres"))]
 for _q in ((("m", "m/s"), "м/с", "{} taqsim sekund", " в секунду", " per second"), (("m", "m/s²"), "м/с²", "{} taqsim sekund kvadrat", " на секунду в квадрате", " per second squared"),
            (("km", "km/h"), "км/ч", "{} taqsim soat", " в час", " per hour"), (("km", "km/s"), "км/с", "{} taqsim sekund", " в секунду", " per second"), (("cm", "cm/s"), "см/с", "{} taqsim sekund", " в секунду", " per second"),

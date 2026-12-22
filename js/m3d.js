@@ -14,7 +14,7 @@
   // son yozuvi: EN — nuqta, UZ/RU — vergul; minglar ajratiladi
   const f = (v, d = 1) => { let s = (+v).toFixed(d); if (/^-0([.]0*)?$/.test(s)) s = s.slice(1); s = s.replace('-', '−'); if (Math.abs(v) >= 10000) s = s.replace(/\B(?=(\d{3})+(?!\d))(?<![.]\d*)/g, ' '); return lang() === 'en' ? s : s.replace('.', ','); };
   // birliklar uch tilda va hisob satri: eq('v = 6 : 3 = 2 m/s') → RU «м/с», EN «÷»
-  const U = Object.fromEntries('m м|s с|km км|cm см|mm мм|min мин|h ч|ms мс|m/s м/с|km/h км/ч|km/s км/с|cm/s см/с|m/s² м/с²|kg кг|g г|t т|N Н|kN кН|J Дж|kJ кДж|MJ МДж|W Вт|kW кВт|MW МВт|Pa Па|kPa кПа|MPa МПа|N/m Н/м|N/cm Н/см|N/kg Н/кг|N·m Н·м|N/m² Н/м²|N·s Н·с|kg·m/s кг·м/с|kg/m³ кг/м³|g/cm³ г/см³|m² м²|m³ м³|cm² см²|cm³ см³|l л'.split('|').map(x => { const [a, b] = x.split(' '); return [a, [a, b, a]]; }));
+  const U = Object.fromEntries('m м|s с|km км|cm см|mm мм|min мин|h ч|ms мс|m/s м/с|km/h км/ч|km/s км/с|cm/s см/с|m/s² м/с²|kg кг|g г|t т|N Н|kN кН|J Дж|kJ кДж|MJ МДж|W Вт|kW кВт|MW МВт|Pa Па|kPa кПа|MPa МПа|N/m Н/м|N/cm Н/см|N/kg Н/кг|N·m Н·м|kN·m кН·м|kW·h кВт·ч|N/m² Н/м²|N·s Н·с|kg·m/s кг·м/с|kg/m³ кг/м³|g/cm³ г/см³|m² м²|m³ м³|cm² см²|cm³ см³|l л'.split('|').map(x => { const [a, b] = x.split(' '); return [a, [a, b, a]]; }));
   const UR = new RegExp('(^|[\\d\\s(>])(' + Object.keys(U).sort((a, b) => b.length - a.length).map(x => x.replace(/[/·]/g, '\\$&')).join('|') + ')(?![\\w²³/·’‘=]|\\s*[=(])', 'g');
   const eq = s => { const l = lang(); return l === 'ru' ? String(s).replace(UR, (m, a, b) => a + U[b][1]) : l === 'en' ? String(s).replace(/(\S) : (?=\S)/g, '$1 ÷ ') : String(s); };
   const num = s => parseFloat(String(s).replace(/\s/g, '').replace(',', '.').replace('−', '-'));
