@@ -178,7 +178,8 @@ def tol_note(s):
 
 
 def problem_card(p, h="h3"):
-    chips = (f'<span class="chip c">{src_txt(p)}</span><span class="chip">{DARAJA[p["daraja"]]}</span><span class="chip v">{TUR[p["tur"]]}</span>'
+    # extra — kitobda yo‘q, shuning uchun kitob manbasi yozilmaydi
+    chips = (("" if p["extra"] else f'<span class="chip c">{src_txt(p)}</span>') + f'<span class="chip">{DARAJA[p["daraja"]]}</span><span class="chip v">{TUR[p["tur"]]}</span>'
              + ('<span class="chip a">Qo‘shimcha mashq</span>' if p["extra"] else ""))
     fig = f'<p class="muted" style="font-size:.82rem">Shart kitobdagi rasmga tayanadi ({p["fig"]}); kerakli ma’lumotlar shartga yozib qo‘yildi.</p>' if p["fig"] else ""
     subs = []

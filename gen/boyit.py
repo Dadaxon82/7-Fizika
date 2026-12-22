@@ -129,6 +129,7 @@ def kuchlar(jism, S, cap):
         x0, y0 = cx + dx * a * 1.5, cy + dy * a * .7; x1, y1 = x0 + dx * n, y0 + dy * n
         o.append(f'<path d="M{x0} {y0}L{x1 - dx * 9} {y1 - dy * 9}" stroke="{c}" stroke-width="4"/><path d="M{x1} {y1}L{x1 - dx * 12 - dy * 7} {y1 - dy * 12 - dx * 7}L{x1 - dx * 12 + dy * 7} {y1 - dy * 12 + dx * 7}Z" fill="{c}"/>')
         tx, ty, an = (x1 - dx * n / 2, y1 - 14, "middle") if dx else (x1 + 14, y1 - dy * 8 + 4, "start")
+        if dx and n < 55: tx, ty, an = x1 + dx * 8, y1 + 4, "start" if dx > 0 else "end"
         o.append(f'<text x="{tx:.0f}" y="{ty:.0f}" text-anchor="{an}" font-size="12.5" font-weight="700" fill="{c}">{m}</text>')
     return f'<figure class="foto">{"".join(o)}</svg><figcaption>{L(*cap)}</figcaption></figure>'
 

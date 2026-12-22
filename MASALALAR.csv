@@ -445,65 +445,86 @@ F7-B07-M01-T11,Darslik,167,Nazorat 6–7,7,7.1,Nazorat,hisob,7,"Ko‘mir IES o�
 F7-B07-M01-T11,Darslik,167,Nazorat 6–7,7,7.1,Nazorat,hisob,7b,Nega shamol turbinalari ko‘mirni hali almashtirmagan?,"namuna: Bitta turbina quvvati kichik, juda ko‘p turbina va katta maydon kerak; shamol beqaror, energiyani saqlash qimmat.",—
 F7-B07-M02-T06,Darslik,167,Nazorat 8–9,7,7.2,Nazorat,sifat,8,Joylashuv va iqlim tanlovga qanday ta’sir qiladi?,"namuna: Quyosh ES — ochiq, bulutsiz, janubiy hududlarda samarali; geotermal — faqat issiq jinslar yer betiga yaqin hududlarda (vulqonli joylar).",—
 F7-B07-M02-T06,Darslik,167,Nazorat 8–9,7,7.2,Nazorat,sifat,9,"Quyosh to‘xtasa, qaysi stansiyalar ishlaydi?","namuna: Atom, geotermal va suv sathining ko‘tarilishi (Oy) stansiyalari. Sovuqda daryolar muzlab, GES va to‘lqin stansiyasi to‘xtaydi.",—
-F7-B08-M01-T01,Mashq kitobi,87,"8.1-mashq, 1–2",8,8.1,Diqqat,hisob,1,Ish va energiya qanday bog‘langan?,namuna: Bajarilgan ish uzatilgan energiyaga teng: W = ΔE.,—
-F7-B08-M01-T01,Mashq kitobi,87,"8.1-mashq, 1–2",8,8.1,Diqqat,hisob,2,"Olmaning k.e.si 2,0 J ga ortdi. Olma ustida bajarilgan ish?",2 J,±0 %
-F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3–5",8,8.1,Murakkab,sifat,3,Yuk energiyasining ortishini qanday tushuntirasiz?,namuna: Odam arqonni tortib ish bajaradi; yuk yuqoriga ko‘chadi va uning g.p.e.si ortadi; odamning kimyoviy energiyasi kamayadi.,—
-F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3–5",8,8.1,Murakkab,sifat,4,Nega 20 N kuch 10 N kuchdan ko‘p ish bajaradi?,namuna: Bir xil masofada W = F·d — kuch 2 marta katta; yoki 20 N kuch jismga ko‘proq energiya beradi (u tezroq tezlanadi).,—
-F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3–5",8,8.1,Murakkab,sifat,5,Muzlagan yo‘lda yurish nega qiyin?,"namuna: Ishqalanish kichik: oyoq orqaga sirpanadi, bizni oldinga itaruvchi kuch kichik va u ish bajara olmaydi; muvozanatni saqlashga ham energiya ketadi.",—
-F7-B08-M02-T01,Mashq kitobi,90,"8.2-mashq, 2–4",8,8.2,Amaliy,hisob,2,Bola bajargan ish.,300 J,±0 %
-F7-B08-M02-T01,Mashq kitobi,90,"8.2-mashq, 2–4",8,8.2,Amaliy,hisob,3,Kran bajargan ish.,15 000 J,±0 %
-F7-B08-M02-T01,Mashq kitobi,90,"8.2-mashq, 2–4",8,8.2,Amaliy,hisob,4a,Qiz bajargan ish.,192 J,±0 %
-F7-B08-M02-T01,Mashq kitobi,90,"8.2-mashq, 2–4",8,8.2,Amaliy,hisob,4d,Nega qiya tekislik qulayroq?,namuna: Kerakli kuch kichikroq; uzunroq masofada kichik kuch bilan bir xil (ishqalanishsiz) ish bajariladi.,—
-F7-B08-M02-T02,Mashq kitobi,91,"8.2-mashq, 5",8,8.2,Murakkab,sifat,,"Energiya saqlanishini hisobga olib, kuch kamayganda nima o‘zgarishi kerak?","namuna: Ish (F·d) o‘zgarmasligi uchun kuch qo‘yilgan masofa ortishi kerak: kuch necha marta kamaysa, masofa shuncha marta ortadi (ishqalanishsiz).",—
-F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1–2",8,8.3,Diqqat,hisob,1a,Lampa 1 s da qancha energiya aylantiradi?,60 J,±0 %
-F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1–2",8,8.3,Diqqat,hisob,1b,1 minutda?,3 600 J,±0 %
-F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1–2",8,8.3,Diqqat,hisob,2,O‘smirning o‘rtacha quvvati.,116 W,±5 %
-F7-B08-M04-T01,Mashq kitobi,92,"8.3-mashq, 3–4",8,8.4,Murakkab,hisob,3b,Har sekundda havo qarshiligiga qarshi ish.,48 000 J,±0 %
-F7-B08-M04-T01,Mashq kitobi,92,"8.3-mashq, 3–4",8,8.4,Murakkab,hisob,3d,Dvigatel quvvati.,48 kW,±0 %
-F7-B08-M04-T01,Mashq kitobi,92,"8.3-mashq, 3–4",8,8.4,Murakkab,hisob,4,Nazariy maksimal tezlik.,"97,7 m/s",±3 %
-F7-B08-M02-T03,Darslik,173,8.1-masala namunasi,8,8.2,Namuna,hisob,a,Ko‘tarish kuchi bajargan ish.,100 kJ,±0 %
-F7-B08-M02-T03,Darslik,173,8.1-masala namunasi,8,8.2,Namuna,hisob,b,Qutiga berilgan energiya.,100 kJ,±0 %
-F7-B08-M02-T04,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,a,Bola bajargan ish.,500 J,±0 %
-F7-B08-M02-T04,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,b,Qutining g.p.e. ortishi.,300 J,±0 %
-F7-B08-M02-T04,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,c,Qiyalikning FIKi.,60 %,±0 %
-F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,1,Nega Quyoshning tortishishi Yerga ish bajarmaydi?,namuna: Yer Quyosh atrofida deyarli aylana bo‘ylab harakatlanadi — tortishish kuchi yo‘nalishida (markazga) ko‘chish yo‘q.,—
-F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,2,Bola bajargan ish.,12 500 J,±0 %
-F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,3b,Og‘irlik kuchining ishi.,6 J,±0 %
-F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4a,Odam bajargan ish.,704 J,±0 %
-F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4b,Supermen bajargan ish (vertikal ko‘tardi).,520 J,±0 %
-F7-B08-M02-T05,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4e,Qiyalikning samaradorligi (FIK).,"73,9 %",±2 %
-F7-B08-M04-T02,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,n,Avtomobil quvvati.,25 kW,±0 %
-F7-B08-M04-T02,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,10,Lampa quvvati.,100 W,±0 %
-F7-B08-M04-T02,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,11,Ikkinchi holdagi quvvat.,"16,7 W",±3 %
-F7-B08-M04-T03,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,b,Suvning og‘irligi.,149 686 N,±2 %
-F7-B08-M04-T03,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,d,1 minutda bajarilgan ish.,45 624 J,±2 %
-F7-B08-M04-T03,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,e,Otning quvvati.,760 W,±3 %
-F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,a,Sprinterning o‘rtacha tezligi.,"10,44 m/s",±2 %
-F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,b,O‘rtacha tezlikdagi k.e.,4 686 J,±3 %
-F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,d,Miya 1 soatda sarflaydigan energiya.,144 kJ,±0 %
-F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,e,2500 kkal joulda.,"10,45 MJ",±2 %
-F7-B08-M04-T04,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,f,O‘rtacha odam quvvati.,121 W,±3 %
-F7-B08-M04-T05,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,1,"26,8 m/s tezlikdagi tormozlanish masofasi.","53,9 m",±3 %
-F7-B08-M04-T05,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,4,"Tormoz kuchi 2 marta kamaysa, 26,8 m/s da masofa.","107,7 m",±3 %
-F7-B08-M04-T05,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,3,Tormozlanish kuchini nima kamaytiradi?,"namuna: Ho‘l, muzlagan yoki qumli yo‘l; yeyilgan shinalar va tormoz kolodkalari; og‘ir yuk.",—
-F7-B08-M04-T06,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,1,Ish birligi: A) nyuton; B) vatt; D) kilogramm; E) joul.,namuna: E) joul.,—
-F7-B08-M04-T06,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,2,Quvvat birligi.,namuna: B) vatt.,—
-F7-B08-M04-T06,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,3,Issiqlikka aylangan energiya.,500 J,±0 %
-F7-B08-M04-T06,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,4,Bo‘sh joylarni to‘ldiring: a) kichikroq kuch … ish; b) uzoqroq ko‘chsa … ish; d) quvvat — … ni uzatish tezligi; e) quvvat — … ning bajarilish tezligi.,namuna: a) kamroq; b) ko‘proq; d) energiya; e) ish.,—
-F7-B08-M04-T07,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,a,Sportchining og‘irligi.,"612,5 N",±0 %
-F7-B08-M04-T07,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,d,Bajarilgan ish (kJ).,196 kJ,±0 %
-F7-B08-M04-T07,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,f,O‘rtacha quvvat.,342 W,±3 %
-F7-B08-M04-T08,Darslik,183,Nazorat 6,8,8.4,Nazorat,hisob,a,Baland platformaning afzalligi?,namuna: Kirishda poyezd yuqoriga chiqib k.e.ni g.p.e.ga aylantiradi — tormoz kamroq ish bajaradi (kamroq issiqlik); chiqishda pastga tushib g.p.e. k.e.ga o‘tadi — motor kamroq ish bajaradi.,—
-F7-B08-M04-T08,Darslik,183,Nazorat 6,8,8.4,Nazorat,hisob,ii,Poyezdning maksimal tezligi.,"24,6 m/s",±2 %
-F7-B08-M04-T09,Darslik,185,Takrorlash 1–2,8,8.4,Takrorlash,sifat,1,Silindr yordamida toshning qaysi xususiyati aniqlanadi?,namuna: D) hajmi (siqib chiqarilgan suv bo‘yicha).,—
-F7-B08-M04-T09,Darslik,185,Takrorlash 1–2,8,8.4,Takrorlash,sifat,2,Toshlar qanday tushadi va nega?,"namuna: Ikkalasi bir vaqtda tushadi, chunki erkin tushish tezlanishi bir xil (o‘zgarmas).",—
-F7-B08-M04-T10,Darslik,186,Takrorlash 5–6,8,8.4,Takrorlash,hisob,5,Jismning Marsdagi og‘irligi.,"7,4 N",±0 %
-F7-B08-M04-T10,Darslik,186,Takrorlash 5–6,8,8.4,Takrorlash,hisob,6,Suyuqlik zichligi.,"0,8 g/cm³",±0 %
-F7-B08-M04-T11,Darslik,188,Takrorlash 9–10,8,8.4,Takrorlash,sifat,9,Qaysi holda ish bajarilmaydi: A) sirpanib to‘xtayotgan avtomobil; B) yuk ko‘tarayotgan kran; D) sterjenga osilgan yuk; E) qutini sudrayotgan o‘quvchi?,namuna: D — ko‘chish yo‘q.,—
-F7-B08-M04-T11,Darslik,188,Takrorlash 9–10,8,8.4,Takrorlash,sifat,10,"Isitish, yorug‘lik tushirish, tok o‘tkazish — qaysilari energiya uzatadi?","namuna: E) uchalasi ham: issiqlik, nurlanish va elektr toki orqali uzatish.",—
-F7-B08-M04-T12,Darslik,189,Takrorlash: bosim va og‘irlik,8,8.4,Takrorlash,hisob,p,Kitobning stolga bosimi.,200 Pa,±0 %
-F7-B08-M04-T12,Darslik,189,Takrorlash: bosim va og‘irlik,8,8.4,Takrorlash,hisob,o,Jismning Oydagi og‘irligi.,"3,2 N",±0 %
-F7-B08-M04-T13,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,f,Ishqalanish kuchi.,45 N,±0 %
-F7-B08-M04-T13,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,P,Dvigatel quvvati.,2 kW,±0 %
-F7-B08-M04-T13,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,i,Devorga ta’sir qilgan kuch impulsi.,8 N·s,±0 %
-F7-B08-M04-T14,Darslik,191,Takrorlash: momentlar,8,8.4,Takrorlash,hisob,b,F kuchni toping.,300 N,±0 %
+F7-B08-M01-T01,Mashq kitobi,87,"8.1-mashq, 1–2",8,8.1,Diqqat,hisob,1,Bir gapda yozing: kuch bajargan ish va uzatilgan energiya qanday bog‘langan?,namuna: Bajarilgan ish uzatilgan energiyaga teng: W = ΔE.,—
+F7-B08-M01-T01,Mashq kitobi,87,"8.1-mashq, 1–2",8,8.1,Diqqat,hisob,2a,Tushayotgan olma ustida qaysi kuch ish bajaradi?,"namuna: Olmaning og‘irlik kuchi, ya’ni Yerning tortish kuchi.",—
+F7-B08-M01-T01,Mashq kitobi,87,"8.1-mashq, 1–2",8,8.1,Diqqat,hisob,2b,"Olmaning kinetik energiyasi 2,0 J ga ortdi. Bu kuch qancha ish bajargan? Havo qarshiligi yo‘q deb oling.",2 J,±0 %
+F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3",8,8.1,Amaliy,sifat,a,Yukning qaysi energiyasi ortadi?,"namuna: Yuk yuqoriga ko‘tariladi, shuning uchun uning g.p.e.si ortadi.",—
+F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3",8,8.1,Amaliy,sifat,b,Bu energiya qayerdan keladi?,"namuna: Odam tanasidagi kimyoviy energiyadan, uni odam ovqatdan olgan.",—
+F7-B08-M01-T02,Mashq kitobi,88,"8.1-mashq, 3",8,8.1,Amaliy,sifat,d,Energiya yukka qanday uzatiladi?,"namuna: Odam arqonni kuch bilan tortadi, kuch yukni o‘z yo‘nalishida ko‘chiradi. Demak, energiya ish bajarish orqali uzatiladi.",—
+F7-B08-M01-T03,Mashq kitobi,88,"8.1-mashq, 4",8,8.1,Amaliy,sifat,,20 N kuch nega ko‘proq ish bajarganini ikki sabab bilan tushuntiring.,"namuna: Birinchidan, kuch kattaroq. Ikkinchidan, u qutini uzoqroq masofaga ko‘chirgan. Ish kuchga ham, masofaga ham bog‘liq.",—
+F7-B08-M01-T04,Mashq kitobi,88,"8.1-mashq, 5",8,8.1,Murakkab,sifat,,Buni «ish» so‘zidan foydalanib tushuntiring.,"namuna: Yurganda oyoq yerni orqaga itaradi, ishqalanish kuchi esa bizni oldinga suradi. Muzda ishqalanish juda kichik, oyoq orqaga sirpanadi. Mushaklar bajargan ishning ko‘p qismi oyoqning sirpanishiga va muvozanat saqlashga ketadi, tanani oldinga siljitishga oz qismi qoladi.",—
+F7-B08-M02-T01,Mashq kitobi,89,"8.2-mashq, 1",8,8.2,Diqqat,sifat,a,Tortish kuchini qaysi asbob bilan o‘lchaydi?,namuna: Dinamometr bilan.,—
+F7-B08-M02-T01,Mashq kitobi,89,"8.2-mashq, 1",8,8.2,Diqqat,sifat,b,Yukning qaysi ko‘chishini o‘lchash kerak?,"namuna: Yukning taxta bo‘ylab, ya’ni kuch yo‘nalishida bosib o‘tgan masofasi d ni.",—
+F7-B08-M02-T01,Mashq kitobi,89,"8.2-mashq, 1",8,8.2,Diqqat,sifat,d,Bajarilgan ish formulasini yozing.,namuna: W = F × d: bajarilgan ish = kuch × kuch yo‘nalishidagi masofa.,—
+F7-B08-M02-T01,Mashq kitobi,89,"8.2-mashq, 1",8,8.2,Diqqat,sifat,e,Natijalar jadvalida qanday ustunlar bo‘lishi kerak?,"namuna: Burchak (°), kuch F (N), masofa d (m) va ish W (J). To‘rtta burchak uchun to‘rtta qator.",—
+F7-B08-M02-T02,Mashq kitobi,90,"8.2-mashq, 2",8,8.2,Amaliy,hisob,,Bola qancha ish bajardi?,300 J,±0 %
+F7-B08-M02-T03,Mashq kitobi,90,"8.2-mashq, 3",8,8.2,Amaliy,hisob,a,Ko‘tarish kuchi qancha ish bajardi?,15 000 J,±0 %
+F7-B08-M02-T03,Mashq kitobi,90,"8.2-mashq, 3",8,8.2,Amaliy,hisob,b,G‘ishtlarga qancha energiya berildi?,15 000 J,±0 %
+F7-B08-M02-T03,Mashq kitobi,90,"8.2-mashq, 3",8,8.2,Amaliy,hisob,d,Bu qanday turdagi energiya?,namuna: Gravitatsiya potensial energiya (g.p.e.).,—
+F7-B08-M02-T04,Mashq kitobi,91,"8.2-mashq, 4",8,8.2,Amaliy,hisob,a,"Tik ko‘tarsa, qancha ish bajaradi?",192 J,±0 %
+F7-B08-M02-T04,Mashq kitobi,91,"8.2-mashq, 4",8,8.2,Amaliy,hisob,b,Taxta bo‘ylab itarganda bajarilgan ish nimalarga bog‘liq?,"namuna: Itarish kuchiga va taxta bo‘ylab bosib o‘tilgan masofaga. Kuchning o‘zi taxtaning qiyaligi, qutining og‘irligi va ishqalanishga bog‘liq.",—
+F7-B08-M02-T04,Mashq kitobi,91,"8.2-mashq, 4",8,8.2,Amaliy,hisob,d,Nega taxta bo‘ylab chiqarish osonroq?,namuna: Kerakli kuch kichikroq. Buning evaziga masofa uzunroq bo‘ladi.,—
+F7-B08-M02-T05,Mashq kitobi,91,"8.2-mashq, 5",8,8.2,Murakkab,sifat,,Energiya saqlanadi. Kuch kamayganda yana nima o‘zgarishi kerak?,"namuna: Kuch qo‘yilgan nuqta uzoqroq yo‘l bosishi kerak. Ishqalanish bo‘lmasa, F·d o‘zgarmaydi: kuch necha marta kamaysa, masofa shuncha marta ortadi. Ishqalanish bo‘lsa, bajariladigan ish yanada ko‘proq bo‘ladi.",—
+F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1",8,8.3,Diqqat,hisob,a,Lampa har sekundda qancha elektr energiyasini aylantiradi?,60 J,±0 %
+F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1",8,8.3,Diqqat,hisob,b,1 minutda-chi?,3 600 J,±0 %
+F7-B08-M03-T01,Mashq kitobi,92,"8.3-mashq, 1",8,8.3,Diqqat,hisob,d,Nega lampa har sekundda 60 J yorug‘lik bermaydi?,"namuna: Elektr energiyasining bir qismi, eski lampalarda hatto ko‘p qismi, issiqlikka aylanadi. Yorug‘likka 60 J dan kamrog‘i qoladi.",—
+F7-B08-M03-T02,Mashq kitobi,92,Qo‘shimcha 1,8,8.3,Amaliy,hisob,a,Har biri shtanga ustida qancha ish bajardi?,400 J,±0 %
+F7-B08-M03-T02,Mashq kitobi,92,Qo‘shimcha 1,8,8.3,Amaliy,hisob,b,Birinchi sportchining foydali quvvati qancha?,400 W,±0 %
+F7-B08-M03-T02,Mashq kitobi,92,Qo‘shimcha 1,8,8.3,Amaliy,hisob,d,Ikkinchi sportchining foydali quvvati qancha?,200 W,±0 %
+F7-B08-M03-T03,Mashq kitobi,92,Qo‘shimcha 2,8,8.3,Amaliy,hisob,a,Choynak qancha elektr energiyasi oldi?,360 kJ,±0 %
+F7-B08-M03-T03,Mashq kitobi,92,Qo‘shimcha 2,8,8.3,Amaliy,hisob,b,Suv qancha energiya oldi?,306 kJ,±0 %
+F7-B08-M03-T04,Mashq kitobi,92,Qo‘shimcha 3,8,8.3,Murakkab,hisob,a,Qaysi lift ko‘proq foydali ish bajaradi?,"namuna: Ikkalasining ishi teng: W = mgh, yuk ham, balandlik ham bir xil.",—
+F7-B08-M03-T04,Mashq kitobi,92,Qo‘shimcha 3,8,8.3,Murakkab,hisob,b,Birinchi lift 8 s da chiqdi. Ikkinchisi necha sekundda chiqadi?,16 s,±0 %
+F7-B08-M03-T04,Mashq kitobi,92,Qo‘shimcha 3,8,8.3,Murakkab,hisob,d,Tez liftning motori nega qimmatroq va kattaroq?,"namuna: U har sekundda ko‘proq energiya uzatishi kerak. Buning uchun katta tok, mustahkam mexanizm va yaxshi sovitish zarur.",—
+F7-B08-M04-T01,Mashq kitobi,92,"8.3-mashq, 2",8,8.4,Diqqat,hisob,,Uning o‘rtacha quvvatini toping. Javobni 10 W gacha yaxlitlang.,120 W,±2 %
+F7-B08-M04-T02,Mashq kitobi,92,"8.3-mashq, 3",8,8.4,Amaliy,hisob,a,Avtomobilga ta’sir qiluvchi to‘rtta kuchni ayting va ularni solishtiring.,"namuna: Og‘irlik kuchi pastga, yo‘lning reaksiya kuchi yuqoriga: ular teng. Motorning tortish kuchi oldinga, havo qarshiligi orqaga: ular ham teng, 1600 N dan. Tezlik shuning uchun o‘zgarmaydi.",—
+F7-B08-M04-T02,Mashq kitobi,92,"8.3-mashq, 3",8,8.4,Amaliy,hisob,b,Avtomobil havo qarshiligiga qarshi har sekundda qancha ish bajaradi?,48 000 J,±0 %
+F7-B08-M04-T02,Mashq kitobi,92,"8.3-mashq, 3",8,8.4,Amaliy,hisob,d,Motorning foydali quvvati qancha?,48 kW,±0 %
+F7-B08-M04-T03,Mashq kitobi,93,"8.3-mashq, 4",8,8.4,Murakkab,hisob,a,Avtomobilning nazariy eng katta tezligini hisoblang.,"97,7 m/s",±1 %
+F7-B08-M04-T03,Mashq kitobi,93,"8.3-mashq, 4",8,8.4,Murakkab,hisob,b,Haqiqiy eng katta tezlik 78 m/s. Farqni tushuntiring.,namuna: Motor quvvatining bir qismi uzatma va podshipniklardagi ishqalanishga ketadi. G‘ildiraklarning dumalash qarshiligi ham bor. Hisobda esa faqat havo qarshiligi olingan.,—
+F7-B08-M02-T06,Darslik,173,8.1-masala namunasi,8,8.2,Namuna,hisob,a,Ko‘tarish kuchi bajargan ish.,100 kJ,±0 %
+F7-B08-M02-T06,Darslik,173,8.1-masala namunasi,8,8.2,Namuna,hisob,b,Qutiga berilgan energiya.,100 kJ,±0 %
+F7-B08-M02-T07,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,a,Bola bajargan ish.,500 J,±0 %
+F7-B08-M02-T07,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,b,Qutining g.p.e. ortishi.,300 J,±0 %
+F7-B08-M02-T07,Darslik,174,8.2-masala namunasi,8,8.2,Namuna,hisob,c,Qiyalikning FIKi.,60 %,±0 %
+F7-B08-M02-T08,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,1,Nega Quyoshning tortishishi Yerga ish bajarmaydi?,namuna: Yer Quyosh atrofida deyarli aylana bo‘ylab harakatlanadi — tortishish kuchi yo‘nalishida (markazga) ko‘chish yo‘q.,—
+F7-B08-M02-T08,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,2,Bola bajargan ish.,12 500 J,±0 %
+F7-B08-M02-T08,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,3b,Og‘irlik kuchining ishi.,6 J,±0 %
+F7-B08-M02-T08,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4a,Odam bajargan ish.,704 J,±0 %
+F7-B08-M02-T08,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4b,Supermen bajargan ish (vertikal ko‘tardi).,520 J,±0 %
+F7-B08-M02-T08,Darslik,176,1–4-savollar,8,8.2,Savol,hisob,4e,Qiyalikning samaradorligi (FIK).,"73,9 %",±2 %
+F7-B08-M04-T04,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,n,Avtomobil quvvati.,25 kW,±0 %
+F7-B08-M04-T04,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,10,Lampa quvvati.,100 W,±0 %
+F7-B08-M04-T04,Darslik,178,8.3-masala namunasi va 10–11-savollar,8,8.4,Namuna,hisob,11,Ikkinchi holdagi quvvat.,"16,7 W",±3 %
+F7-B08-M04-T05,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,b,Suvning og‘irligi.,149 686 N,±2 %
+F7-B08-M04-T05,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,d,1 minutda bajarilgan ish.,45 624 J,±2 %
+F7-B08-M04-T05,Darslik,179,7-savol (ot kuchi),8,8.4,Savol,hisob,e,Otning quvvati.,760 W,±3 %
+F7-B08-M04-T06,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,a,Sprinterning o‘rtacha tezligi.,"10,44 m/s",±2 %
+F7-B08-M04-T06,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,b,O‘rtacha tezlikdagi k.e.,4 686 J,±3 %
+F7-B08-M04-T06,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,d,Miya 1 soatda sarflaydigan energiya.,144 kJ,±0 %
+F7-B08-M04-T06,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,e,2500 kkal joulda.,"10,45 MJ",±2 %
+F7-B08-M04-T06,Darslik,179,8.3-topshiriq (sprinter va inson),8,8.4,Murakkab,hisob,f,O‘rtacha odam quvvati.,121 W,±3 %
+F7-B08-M04-T07,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,1,"26,8 m/s tezlikdagi tormozlanish masofasi.","53,9 m",±3 %
+F7-B08-M04-T07,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,4,"Tormoz kuchi 2 marta kamaysa, 26,8 m/s da masofa.","107,7 m",±3 %
+F7-B08-M04-T07,Darslik,181,Loyiha: to‘xtash masofasi,8,8.4,Murakkab,hisob,3,Tormozlanish kuchini nima kamaytiradi?,"namuna: Ho‘l, muzlagan yoki qumli yo‘l; yeyilgan shinalar va tormoz kolodkalari; og‘ir yuk.",—
+F7-B08-M04-T08,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,1,Ish birligi: A) nyuton; B) vatt; D) kilogramm; E) joul.,namuna: E) joul.,—
+F7-B08-M04-T08,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,2,Quvvat birligi.,namuna: B) vatt.,—
+F7-B08-M04-T08,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,3,Issiqlikka aylangan energiya.,500 J,±0 %
+F7-B08-M04-T08,Darslik,182,Nazorat 1–4,8,8.4,Nazorat,hisob,4,Bo‘sh joylarni to‘ldiring: a) kichikroq kuch … ish; b) uzoqroq ko‘chsa … ish; d) quvvat — … ni uzatish tezligi; e) quvvat — … ning bajarilish tezligi.,namuna: a) kamroq; b) ko‘proq; d) energiya; e) ish.,—
+F7-B08-M04-T09,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,a,Sportchining og‘irligi.,"612,5 N",±0 %
+F7-B08-M04-T09,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,d,Bajarilgan ish (kJ).,196 kJ,±0 %
+F7-B08-M04-T09,Darslik,183,Nazorat 5,8,8.4,Nazorat,hisob,f,O‘rtacha quvvat.,342 W,±3 %
+F7-B08-M04-T10,Darslik,183,Nazorat 6,8,8.4,Nazorat,hisob,a,Baland platformaning afzalligi?,namuna: Kirishda poyezd yuqoriga chiqib k.e.ni g.p.e.ga aylantiradi — tormoz kamroq ish bajaradi (kamroq issiqlik); chiqishda pastga tushib g.p.e. k.e.ga o‘tadi — motor kamroq ish bajaradi.,—
+F7-B08-M04-T10,Darslik,183,Nazorat 6,8,8.4,Nazorat,hisob,ii,Poyezdning maksimal tezligi.,"24,6 m/s",±2 %
+F7-B08-M04-T11,Darslik,185,Takrorlash 1–2,8,8.4,Takrorlash,sifat,1,Silindr yordamida toshning qaysi xususiyati aniqlanadi?,namuna: D) hajmi (siqib chiqarilgan suv bo‘yicha).,—
+F7-B08-M04-T11,Darslik,185,Takrorlash 1–2,8,8.4,Takrorlash,sifat,2,Toshlar qanday tushadi va nega?,"namuna: Ikkalasi bir vaqtda tushadi, chunki erkin tushish tezlanishi bir xil (o‘zgarmas).",—
+F7-B08-M04-T12,Darslik,186,Takrorlash 5–6,8,8.4,Takrorlash,hisob,5,Jismning Marsdagi og‘irligi.,"7,4 N",±0 %
+F7-B08-M04-T12,Darslik,186,Takrorlash 5–6,8,8.4,Takrorlash,hisob,6,Suyuqlik zichligi.,"0,8 g/cm³",±0 %
+F7-B08-M04-T13,Darslik,188,Takrorlash 9–10,8,8.4,Takrorlash,sifat,9,Qaysi holda ish bajarilmaydi: A) sirpanib to‘xtayotgan avtomobil; B) yuk ko‘tarayotgan kran; D) sterjenga osilgan yuk; E) qutini sudrayotgan o‘quvchi?,namuna: D — ko‘chish yo‘q.,—
+F7-B08-M04-T13,Darslik,188,Takrorlash 9–10,8,8.4,Takrorlash,sifat,10,"Isitish, yorug‘lik tushirish, tok o‘tkazish — qaysilari energiya uzatadi?","namuna: E) uchalasi ham: issiqlik, nurlanish va elektr toki orqali uzatish.",—
+F7-B08-M04-T14,Darslik,189,Takrorlash: bosim va og‘irlik,8,8.4,Takrorlash,hisob,p,Kitobning stolga bosimi.,200 Pa,±0 %
+F7-B08-M04-T14,Darslik,189,Takrorlash: bosim va og‘irlik,8,8.4,Takrorlash,hisob,o,Jismning Oydagi og‘irligi.,"3,2 N",±0 %
+F7-B08-M04-T15,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,f,Ishqalanish kuchi.,45 N,±0 %
+F7-B08-M04-T15,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,P,Dvigatel quvvati.,2 kW,±0 %
+F7-B08-M04-T15,Darslik,190,"Takrorlash: kuch, quvvat, impuls",8,8.4,Takrorlash,hisob,i,Devorga ta’sir qilgan kuch impulsi.,8 N·s,±0 %
+F7-B08-M04-T16,Darslik,191,Takrorlash: momentlar,8,8.4,Takrorlash,hisob,b,F kuchni toping.,300 N,±0 %

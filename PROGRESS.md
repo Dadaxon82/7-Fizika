@@ -35,10 +35,10 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | model-5-1 … 5-5 (3D) | ✓ 20 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | mavzu-6-1 … 6-4, mashq-6-1 … 6-4 | ✓ 2-1 dagi tuzilma va tartib, Sankey diagrammalari va blok-sxemalar, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | model-6-1 … 6-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
-| mavzu-5-1 … 5-5, mashq-5-1 … 5-5 | ✓ 2-1 dagi tuzilma va tartib, grafiklar va kuch–cho‘zilish jadvallari, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2027-12-22) |
-| model-5-1 … 5-5 (3D) | ✓ 20 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2027-12-22) |
-| mavzu-7-1 … 7-2, mashq-7-1 … 7-2 | ✓ 2-1 dagi tuzilma va tartib, Sankey diagrammalari va blok-sxemalar, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2027-12-22) |
-| model-7-1 … 7-2 (3D) | ✓ 8 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2027-12-22) |
+| mavzu-7-1 … 7-2, mashq-7-1 … 7-2 | ✓ 2-1 dagi tuzilma va tartib, Sankey diagrammalari va blok-sxemalar, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| model-7-1 … 7-2 (3D) | ✓ 8 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| mavzu-8-1 … 8-4, mashq-8-1 … 8-4 | ✓ 2-1 dagi tuzilma va tartib, grafik, richag va Sankey sxemalari, 10 tadan test | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| model-8-1 … 8-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
