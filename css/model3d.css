@@ -76,3 +76,6 @@ body.mas #hud{left:10px;right:10px;bottom:10px;max-width:none}body.mas.touring #
 @media (max-width:760px){#cap{position:absolute;bottom:8px;width:calc(100% - 20px);font-size:13px;padding:8px 10px}body.touring #hud{top:150px;max-width:calc(100% - 20px)}body.mas.touring #hud{top:58px}#cap .show{font-size:15px}}
 @media (min-width:761px){body.touring:not(.mas) #cap{left:14px;transform:none;width:calc(100% - 400px);max-width:640px}}
 body.touring:not(.mas) #side{opacity:.5;pointer-events:none}
+@media (max-width:760px){body.touring:not(.mas) #scenes{display:none}body.touring:not(.mas) #hud{top:60px}}
+.tmr{display:none}@media (max-width:760px){.tmr{display:inline-block;margin:0 0 8px;padding:6px 12px;border-radius:8px;background:#06100b;color:#6ee7a0;font:700 20px 'JetBrains Mono',monospace}}
+@media (max-height:500px) and (min-width:761px){body.touring:not(.mas) #scenes,body.touring:not(.mas) #side{display:none}body.touring:not(.mas) #hud{top:12px;left:62px}body.touring:not(.mas) #cap{width:calc(100% - 28px);max-width:none;bottom:8px;padding:7px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}#cap p{flex:1 1 300px}body.touring:not(.mas) #cap .tb{margin:0}#cap .show{margin:0}}
