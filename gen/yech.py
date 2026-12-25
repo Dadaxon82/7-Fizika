@@ -61,7 +61,7 @@ SAHNA = {"2.1": {
  "T13": dict(s="orbita", P=dict(v=8), h="v = 8,0 km/s · s = 44 000 km"),
  "T14": dict(s="yol", P=dict(L=100, y="track", r=12, mv=[dict(k="yur", v=100 / 9.58, z=1.2, n=T3("sprinter", "спринтер", "sprinter")), dict(k="gep", v=100 / 3.11, z=-1.4, n=T3("qoplon (foto)", "гепард (фото)", "cheetah (photo)"))]), h="s = 100 m · 9,58 s · 3,11 s"),
  "T15": dict(s="samolyot", P=dict(v=300), h="s = 900 m · t = 3,0 s", pm=dict(v="s/t")),
- "T16": dict(s="yol", P=dict(L=150, y="dala", r=16, mv=[dict(k="gep", v=31, z=0, n=T3("qoplon (foto)", "гепард (фото)", "cheetah (photo)")), dict(k="kiy", v=25, z=0, x0=26, n=T3("kiyik (foto)", "антилопа (фото)", "antelope (photo)"))]), h="v₁ = 31 m/s · v₂ = 25 m/s"),
+ "T16": dict(s="yol", P=dict(L=150, y="dala", r=16, mv=[dict(k="gep", v=31, z=0, n=T3("qoplon (foto)", "гепард (фото)", "cheetah (photo)")), dict(k="kiy", v=25, z=-1.3, x0=26, n=T3("kiyik (foto)", "антилопа (фото)", "antelope (photo)"))]), h="v₁ = 31 m/s · v₂ = 25 m/s"),
  "T17": dict(s="yol", P=dict(L=2000, r=13, mv=[avto(40 / 3.6, 0x1d4ed8, 1.6, T3("Sindor", "Синдор", "Sindor")), dict(k="pie", v=5 / 3.6, z=-3.4, x0=8, n=T3("Husniya", "Хусния", "Husniya"))]), h="40 km/h · 5 km/h · 88 km/h"),
  "T18": dict(s="shilliq", P=dict(v=.0043), h="s = 180 cm · t = 7,0 min"),
 }}

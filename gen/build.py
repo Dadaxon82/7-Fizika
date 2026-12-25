@@ -359,7 +359,7 @@ def topic_page(t, prev, nxt):
     M3 = MODELS.get(t["n"])
     if M3:
         S_.append(sec("model3d", "", f"Interaktiv model: {M3[1]} (3D)",
-                      f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="fullscreen"></iframe></div>'
+                      f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="autoplay; fullscreen"></iframe></div>'
                       f'<div class="m3d-bar"><button class="voice-btn" type="button" data-m3d-tour>{SPEAKER}<span>Ovozli namoyish</span></button><a class="secondary btn" href="{M3[0]}" target="_blank" rel="noopener">To‘liq oynada ochish ↗</a></div>'))
     S_.append(sec("reja", "3", f"Reja bandlari ({len(t['reja'])} ta) — 3D model bilan",
                   '<p class="muted">Har bir band o‘z 3D holatini yuklaydi. Qadamlarni ketma-ket bajaring: taxminingiz saqlanadi va «Tushuntir» qadamida tekshiriladi.</p>'
@@ -437,7 +437,7 @@ def mashq11_page(t, nxt, m, probs, xato, hero_):
     """Boyitilgan mashq sahifasi (gen/mashq11.py, gen/mashq12.py) — har topshiriq oldidan tushuntirish va rasmlar, 3D model, mundarijada barcha bo‘limlar."""
     M3 = MODELS.get(t["n"])
     mod = (f"Interaktiv model: {M3[1]} (3D)",
-           f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="fullscreen"></iframe></div>'
+           f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="autoplay; fullscreen"></iframe></div>'
            f'<div class="m3d-bar"><button class="voice-btn" type="button" data-m3d-tour>{SPEAKER}<span>Ovozli namoyish</span></button><a class="secondary btn" href="{M3[0]}" target="_blank" rel="noopener">To‘liq oynada ochish ↗</a></div>') if M3 else None
     if t["n"] in MX:
         S = boyit.mashq_bolimlar(t, MX[t["n"]], probs, mod, yangi_card if t["n"] in YANGI else problem_card, m, xato); desc = "tayanch tushunchalar, asosiy formulalar, eslatma"
@@ -602,7 +602,8 @@ MODELS.update({n: (f"model-{n.replace('.', '-')}.html", a, b, f"model-{n.replace
 
 
 def TAJRIBA(js):  # modelda «Mustaqil tajriba» (scene.exp) bormi
-    return ".exp = {" in open(os.path.join(OUT, "js", js), encoding="utf-8").read()
+    with open(os.path.join(OUT, "js", js), encoding="utf-8") as fh:
+        return ".exp = {" in fh.read()
 
 
 def model_page(file, title, js):

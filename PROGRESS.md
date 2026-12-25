@@ -63,3 +63,10 @@ Foydalanuvchi pilotni ko‘rib chiqishi: matn sifati, ovoz namunalari (kalit bo�
 - Mavzu matni `gen/bN.py`, boyitma `gen/tNN.py` (QOSH/TH2/X/MX), model `js/model-N-N.js` + `gen/modellar.py`, tarjima `i18n/src/boblar.tsv` (uz⇥ru⇥en) yoki matn ichida `L(uz, ru, en)`. Tayyor mavzu `matn.TAYYOR` ga qo‘shiladi.
 - Tarjimasiz bo‘laklar: `i18n/src/_yoq.json` (build yozadi). 3D manzaralardan rasm: `node tools/kadr.js 2-2` (odamsiz sahnalar).
 - MP3 faqat `audio/` da papkasi bor sahifalar uchun yangilanadi; yangi sahifalar qurilma ovozida o‘qiladi (GitHub Pages 1 GB chegarasi).
+
+## Uch sahifali andoza: 2.1 Tezlik namunasi (2026-12-25)
+
+- Andoza: mavzu bayoni (`mavzu-2-1`), mashq daftari (`mashq-2-1`), mustaqil masalalar (`masala-2-1`). Qolgan mavzular foydalanuvchi tasdig‘idan keyin. PR tasdiqsiz birlashtirilmaydi. 1-bob muzlatilgan (`gen/i18n.py` MUZ).
+- Yangi mavzuga o‘tkazish: `gen/build.py` YANGI; masala shartlari va 3D sahnalar `gen/yech.py`; o‘z masalalari `gen/m21.py`; o‘qituvchi, texnologiya, STEAM `gen/metod21.py`; surat va xarita `gen/foto21.py`; tajriba sahnaning `exp` xossasi (`js/tajriba.js`); qadamli namoyish `tour` (`js/m3d.js`).
+- Ovoz matni: `node tools/ovoz-matn.js` → `i18n/src/ovoz.json`; MP3: Actions → «Ovoz yaratish», `sahifalar` = `model-N-N yechim`. Sahifalarning to‘liq matni uchun MP3 yaratilmaydi (1 GB chegarasi), ular qurilma ovozida.
+- Sinov: `node tools/yechim.test.js` (tekshiruvchi va saytdagi har bir masala kaliti).

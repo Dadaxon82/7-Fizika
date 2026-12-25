@@ -43,7 +43,7 @@ TH = [
   + F(r"\(s = v\,t,\qquad t = \dfrac{s}{v}\)")
   + juft(FOTO["afrosiyob"],
          foto("tezlik/plane.webp", "Uchuvchi parvoz vaqtini baholash uchun yo‘lni o‘rtacha tezlikka bo‘ladi. 900 m ni 3 s da uchish 300 m/s ga mos keladi.", "Чтобы оценить время полёта, пилот делит путь на среднюю скорость. 900 м за 3 с соответствуют 300 м/с.", "To estimate flight time a pilot divides the distance by the average speed. Flying 900 m in 3 s corresponds to 300 m/s."))
-  + fig("xks", 960, 640, "", "Orbitadagi kema 44 000 km yo‘lni 8,0 km/s tezlikda 5500 s da, ya’ni taxminan 92 minutda bosib o‘tadi.", "Корабль на орбите проходит 44 000 км со скоростью 8,0 км/с за 5500 с, то есть примерно за 92 минуты.", "A spacecraft in orbit covers 44 000 km at 8.0 km/s in 5500 s, which is about 92 minutes.")
+  + fig("xks", 960, 587, "", "Orbitadagi kema 44 000 km yo‘lni 8,0 km/s tezlikda 5500 s da, ya’ni taxminan 92 minutda bosib o‘tadi.", "Корабль на орбите проходит 44 000 км со скоростью 8,0 км/с за 5500 с, то есть примерно за 92 минуты.", "A spacecraft in orbit covers 44 000 km at 8.0 km/s in 5500 s, which is about 92 minutes.")
   + m3("orbita", "orbita", "орбита", "orbit") + m3("poyezd", "poyezd va stansiya", "поезд и станция", "train and station")),
  (L("Vektor tezlik", "Вектор скорости", "Velocity"),
   P("Ba’zan yo‘nalish ham muhim: «50 km/h, shimolga». Yo‘nalishi bilan berilgan tezlik vektor kattalik bo‘ladi (3.6-mavzuda batafsil). Ikki jism qarama-qarshi yo‘nalishda harakatlansa, tezliklarini turli ishoralar bilan yozamiz.",
