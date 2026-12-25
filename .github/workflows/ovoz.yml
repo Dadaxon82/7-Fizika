@@ -51,6 +51,7 @@ jobs:
           args=(); for p in $SAHIFALAR; do [[ $p =~ ^[a-z0-9-]+$ ]] || exit 1; args+=("--sahifa=$p"); done
           python3 tools/ovoz.py test && python3 tools/ovoz.py matn "${args[@]}"
       - name: MP3
+        timeout-minutes: 75  # vaqt tugasa ham tayyorlari quyida commit qilinsin
         env:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
