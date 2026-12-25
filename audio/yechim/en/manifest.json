@@ -1,1 +1,165 @@
-{"voice": null, "items": {}}
+{
+"voice": "en-GB-RyanNeural",
+"items": {
+"v67822ef5": {
+"f": "audio/yechim/en/v67822ef5.mp3",
+"h": "7141929ccbb4",
+"d": 8.23
+},
+"v049322ce": {
+"f": "audio/yechim/en/v049322ce.mp3",
+"h": "2b30f0b765ca",
+"d": 5.62
+},
+"v1aef5815": {
+"f": "audio/yechim/en/v1aef5815.mp3",
+"h": "c0be12022c83",
+"d": 5.74
+},
+"v76099bed": {
+"f": "audio/yechim/en/v76099bed.mp3",
+"h": "18ad328f0691",
+"d": 6.17
+},
+"va533f945": {
+"f": "audio/yechim/en/va533f945.mp3",
+"h": "875a3352ce25",
+"d": 6.67
+},
+"v3c72fb7a": {
+"f": "audio/yechim/en/v3c72fb7a.mp3",
+"h": "58c7f4318b6f",
+"d": 6.5
+},
+"v5cd97cc4": {
+"f": "audio/yechim/en/v5cd97cc4.mp3",
+"h": "6b1583cc460e",
+"d": 6.94
+},
+"vd3c27050": {
+"f": "audio/yechim/en/vd3c27050.mp3",
+"h": "5f95c460e1ef",
+"d": 7.13
+},
+"v80ced9cc": {
+"f": "audio/yechim/en/v80ced9cc.mp3",
+"h": "5607bb978619",
+"d": 5.9
+},
+"v3af78823": {
+"f": "audio/yechim/en/v3af78823.mp3",
+"h": "eeb1e9c6c373",
+"d": 6.74
+},
+"vb82d3eca": {
+"f": "audio/yechim/en/vb82d3eca.mp3",
+"h": "d543fec08f46",
+"d": 8.33
+},
+"vb328eae0": {
+"f": "audio/yechim/en/vb328eae0.mp3",
+"h": "4a35c105071b",
+"d": 6.84
+},
+"v13146760": {
+"f": "audio/yechim/en/v13146760.mp3",
+"h": "86dfb5e3e006",
+"d": 6.72
+},
+"v6f776730": {
+"f": "audio/yechim/en/v6f776730.mp3",
+"h": "9d5a3664b500",
+"d": 6.91
+},
+"v64d09aab": {
+"f": "audio/yechim/en/v64d09aab.mp3",
+"h": "58f42e8e4e92",
+"d": 7.37
+},
+"vbe63663d": {
+"f": "audio/yechim/en/vbe63663d.mp3",
+"h": "54466248259f",
+"d": 7.06
+},
+"vedb07029": {
+"f": "audio/yechim/en/vedb07029.mp3",
+"h": "a2709619c4cc",
+"d": 7.2
+},
+"v6c05cbbd": {
+"f": "audio/yechim/en/v6c05cbbd.mp3",
+"h": "9a4cee2313f5",
+"d": 7.25
+},
+"v3769d4d3": {
+"f": "audio/yechim/en/v3769d4d3.mp3",
+"h": "bc03232f41a5",
+"d": 6.65
+},
+"va0a0b4c0": {
+"f": "audio/yechim/en/va0a0b4c0.mp3",
+"h": "ad91dcdbdfcd",
+"d": 7.03
+},
+"ve82960cc": {
+"f": "audio/yechim/en/ve82960cc.mp3",
+"h": "4c880a3886e6",
+"d": 3.38
+},
+"v6b523ac9": {
+"f": "audio/yechim/en/v6b523ac9.mp3",
+"h": "2a9cdfa5826d",
+"d": 7.2
+},
+"v2d75cc39": {
+"f": "audio/yechim/en/v2d75cc39.mp3",
+"h": "751ad813036d",
+"d": 7.68
+},
+"v962e0628": {
+"f": "audio/yechim/en/v962e0628.mp3",
+"h": "73d1ba2dc3bd",
+"d": 7.15
+},
+"v5e20e59c": {
+"f": "audio/yechim/en/v5e20e59c.mp3",
+"h": "257ba01c0179",
+"d": 4.82
+},
+"v76a79627": {
+"f": "audio/yechim/en/v76a79627.mp3",
+"h": "5faaaba8dfd5",
+"d": 6.96
+},
+"v96f15689": {
+"f": "audio/yechim/en/v96f15689.mp3",
+"h": "a8ca93b508e1",
+"d": 6.67
+},
+"v740e66d8": {
+"f": "audio/yechim/en/v740e66d8.mp3",
+"h": "bf7737ed0bf9",
+"d": 4.8
+},
+"v1ed44104": {
+"f": "audio/yechim/en/v1ed44104.mp3",
+"h": "6c216c31b429",
+"d": 6.07
+},
+"vf00be2c4": {
+"f": "audio/yechim/en/vf00be2c4.mp3",
+"h": "c008aeab04a8",
+"d": 4.13
+},
+"v831cab26": {
+"f": "audio/yechim/en/v831cab26.mp3",
+"h": "c23b6ab11d18",
+"d": 6.12
+},
+"v6cae4287": {
+"f": "audio/yechim/en/v6cae4287.mp3",
+"h": "43e64cd111b2",
+"d": 6.29
+}
+}
+}
