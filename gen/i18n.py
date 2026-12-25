@@ -216,6 +216,9 @@ class TM:
         return e.get(lang)
 
 
+MUZ = re.compile(r"(mavzu|mashq|model)-1-\d\.html$")
+
+
 def emit(root, pages, tm, full_pages=(), avto=None):
     """i18n/<sahifa>.{uz,ru,en}.json, voice/<sahifa>.json va qamrov hisobotini yozadi."""
     os.makedirs(os.path.join(root, "i18n"), exist_ok=True)
@@ -240,10 +243,12 @@ def emit(root, pages, tm, full_pages=(), avto=None):
                         todo.setdefault(p.name, {})[k] = {"uz": uz}
                     continue
                 out[k] = past(v)
+            if MUZ.match(p.name):
+                continue
             with open(os.path.join(root, "i18n", f"{base}.{lang}.json"), "w", encoding="utf-8", newline="\n") as fh:
                 json.dump(out, fh, ensure_ascii=False, indent=0, sort_keys=False)
                 fh.write("\n")
-        if p.voice:
+        if p.voice and not MUZ.match(p.name):
             with open(os.path.join(root, "voice", f"{base}.json"), "w", encoding="utf-8", newline="\n") as fh:
                 json.dump(p.voice, fh, ensure_ascii=False, indent=0)
                 fh.write("\n")

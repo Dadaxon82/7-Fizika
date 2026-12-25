@@ -24,9 +24,15 @@ for i in range(1, 9):
         pass
 
 # ---------------- Yordamchi funksiyalar ----------------
+# 1-bob sahifalari tasdiqlangan holatda muzlatilgan: generator ularni qayta yozmaydi (o‘zgartirish kerak bo‘lsa — shu qatorni oching)
+MUZ = i18n.MUZ
+
+
 def write(name, html):
     html = matn.tayyor(html)
     pg = i18n.Page(name, html).mark(); PAGES.append(pg)
+    if MUZ.match(name):
+        return
     html = pg.html()
     path = os.path.join(OUT, name)
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)

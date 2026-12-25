@@ -2,7 +2,10 @@
    Model fayli M3D({ page, scenes: [...], tour: [...] }) ni chaqiradi. 1 birlik = 1 m (sahna «k» masshtabi bilan boshqacha bo‘lishi mumkin).
    Matnlar uch tilda bitta joyda: ['o‘zbekcha', 'русский', 'English'] — tr() joriy tilni tanlaydi; o‘zbekcha matn yangi alifboga o‘tkaziladi.
    Sahna: { key, name, title, text, fml, env, cam:[x,y,z,r,th,ph], P:{…}, ctl:[…], build(s), reset(s), step(dt,s), view(s), hud(s), labels(s,L), plot(s), q(s) }
-   Ota sahifadan postMessage: {m3d:'tour'|'stop'|'scene', s}. Tekshirish: har sahnada fizika step() da SI birliklarida hisoblanadi. */
+   Sahna { hid: 1 } — faqat masalalarda ochiladi (ro‘yxatda ko‘rinmaydi).
+   tour: [{ s, P, say:[uz,ru,en] }] — sahnani ochib ishga tushiradi; qadamli ko‘rinishi: { s?, P?, cam?, go:0|1, until:s=>bool, show:[…], say }:
+   until bajarilganda jarayon kutib turadi, ovoz (yoki subtitr vaqti) tugagach keyingi qadamga o‘tiladi. s bo‘lmasa, sahna davom etadi.
+   Ota sahifadan postMessage: {m3d:'tour'|'stop'|'scene', s} va {m3d:'masala', id, giv, say} (data/masala-N-N.json). Tekshirish: har sahnada fizika step() da SI birliklarida hisoblanadi. */
 (() => {
   'use strict';
   const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
@@ -24,7 +27,7 @@
   // RK4: y — son massivi, D(y,t) → hosila
   const rk4 = (y, t, h, D) => { const n = y.length, ad = (a, b, k) => a.map((v, i) => v + b[i] * k), k1 = D(y, t), k2 = D(ad(y, k1, h / 2), t + h / 2), k3 = D(ad(y, k2, h / 2), t + h / 2), k4 = D(ad(y, k3, h), t + h); const o = new Array(n); for (let i = 0; i < n; i++) o[i] = y[i] + h / 6 * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i]); return o; };
 
-  let CFG, SC = 0, scene, camera, renderer, SUN, HEMI, SKY, STARS, READY = false, paused = false, slow = 1, ATH = null, ENVMAP = null;
+  let CFG, SC = 0, scene, camera, renderer, SUN, HEMI, SKY, STARS, READY = false, paused = false, slow = 1, TR = null, MAS = null, FLAT = false, VIS = true, QL = 1, ATH = null, ENVMAP = null;
   const stage = $('#stage'), TICK = [];
 
   /* ================= Materiallar va oddiy shakllar ================= */
@@ -243,8 +246,22 @@
   }
 
   /* ================= Sahna, yorug‘lik, osmon ================= */
+  /* WebGL bo‘lmasa: o‘sha sahna va o‘sha fizika, har jism qutisi 2D kanvasda (rassom algoritmi) chiziladi */
+  function flat() {
+    const c = document.createElement('canvas'), g = c.getContext('2d'), FC = [[0, 1, 3, 2, -1, 0, 0], [4, 6, 7, 5, 1, 0, 0], [0, 4, 5, 1, 0, -1, 0], [2, 3, 7, 6, 0, 1, 0], [0, 2, 6, 4, 0, 0, -1], [1, 5, 7, 3, 0, 0, 1]], col = new THREE.Color(); let t0 = 0;
+    return { domElement: c, flat: 1, shadowMap: {}, setPixelRatio() { }, setSize(w, h) { c.width = w; c.height = h; }, render(sc, cam) {
+      if (performance.now() - t0 < 60) return; t0 = performance.now(); const W = c.width, H = c.height, env = S().env, day = env === 'day', V = cam.matrixWorldInverse, Q = []; cam.updateMatrixWorld(); V.copy(cam.matrixWorld).invert(); sc.updateMatrixWorld();
+      const hz = V3(cam.position.x, 0, cam.position.z).add(cam.getWorldDirection(V3()).setY(0).normalize().multiplyScalar(3000)).project(cam), hy = clamp((1 - hz.y) / 2 * H, 0, H); g.fillStyle = day ? '#a9cfee' : '#0a1224'; g.fillRect(0, 0, W, H); if (day) { g.fillStyle = '#7da35a'; g.fillRect(0, hy, W, H); }
+      S().g.traverseVisible(o => {
+        if (!o.isMesh || !o.geometry || !o.material) return; const G = o.geometry; if (!G.boundingBox) G.computeBoundingBox(); const b = G.boundingBox, m = Array.isArray(o.material) ? o.material[0] : o.material, M = o.matrixWorld.clone().premultiply(V), P = []; for (let i = 0; i < 8; i++) P.push(V3(i & 4 ? b.max.x : b.min.x, i & 2 ? b.max.y : b.min.y, i & 1 ? b.max.z : b.min.z).applyMatrix4(M));
+        col.copy(m.color || col.set(0x888888)); if (m.map && col.getHex() === 0xffffff) col.set(0x9aa3ad); const hsl = {}; col.getHSL(hsl); const op = m.transparent ? Math.max(.12, m.opacity) : 1; if (op < .15) return;
+        FC.forEach(f => { let q = f.slice(0, 4).map(i => P[i]); const e = q[1].clone().sub(q[0]), k = q[3].clone().sub(q[0]), n = e.cross(k); if (n.lengthSq() < 1e-14 || n.dot(q[0]) > 0) return; const o2 = []; q.forEach((a, i) => { const d = q[(i + 1) % 4], ia = a.z < -cam.near, id = d.z < -cam.near; if (ia) o2.push(a); if (ia !== id) o2.push(a.clone().lerp(d, (-cam.near - a.z) / (d.z - a.z))); }); if (o2.length < 3) return; const z = q.reduce((a, v) => a + v.length(), 0) / 4; Q.push([z, o2.map(v => { v.applyMatrix4(cam.projectionMatrix); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H]; }), `hsla(${hsl.h * 360},${hsl.s * 100}%,${clamp(Math.sqrt(hsl.l) * 100 * (f[5] ? 1 : f[4] ? .72 : .86), 6, 92)}%,${op})`]); });
+      });
+      Q.sort((a, b) => b[0] - a[0]).forEach(([, p, k]) => { g.fillStyle = g.strokeStyle = k; g.beginPath(); p.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.closePath(); g.fill(); g.lineWidth = .6; g.stroke(); });
+    } };
+  }
   function initThree() {
-    renderer = new THREE.WebGLRenderer({ antialias: true }); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.outputEncoding = THREE.sRGBEncoding; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+    try { if (/[?&]2d\b/.test(location.search) || window.M3D_2D) throw 0; renderer = new THREE.WebGLRenderer({ antialias: true }); } catch (e) { renderer = flat(); FLAT = true; } renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.outputEncoding = THREE.sRGBEncoding; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
     stage.prepend(renderer.domElement); renderer.domElement.tabIndex = 0;
     scene = new THREE.Scene(); camera = new THREE.PerspectiveCamera(40, 1, .02, 6000);
     HEMI = new THREE.HemisphereLight(0xffffff, 0x445, .7); SUN = new THREE.DirectionalLight(0xfff1d6, 1.6); SUN.castShadow = true; SUN.shadow.mapSize.set(2048, 2048); SUN.shadow.bias = -.0004; SUN.shadow.normalBias = .02; scene.add(HEMI, SUN, SUN.target);
@@ -255,6 +272,7 @@
     SKY = new THREE.Mesh(new THREE.SphereGeometry(2800, 48, 24), new THREE.MeshBasicMaterial({ map: st, side: THREE.BackSide, fog: false, toneMapped: false })); scene.add(SKY);
     // aks yorug‘lik xaritasi (bo‘yoq va metall uchun)
     const es = new THREE.Scene(); es.add(new THREE.Mesh(new THREE.SphereGeometry(50, 32, 16), new THREE.MeshBasicMaterial({ side: THREE.BackSide, map: canvasTex(64, 256, (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#5f93cc'); g.addColorStop(.46, '#eef5fb'); g.addColorStop(.52, '#8a8f86'); g.addColorStop(1, '#3a3f38'); x.fillStyle = g; x.fillRect(0, 0, w, h); }) })));
+    if (FLAT) return;
     const pm = new THREE.PMREMGenerator(renderer); ENVMAP = pm.fromScene(es, .02).texture; scene.environment = ENVMAP;
   }
   function ground(kind) {
@@ -291,7 +309,7 @@
     SUN.target.position.copy(T); SUN.position.copy(T).add(SUN.userData.off); SKY.position.set(T.x, 0, T.z); if (GR.day) GR.day.children[1].position.set(T.x, 0, T.z); STARS.position.copy(camera.position);
   }
   function frame(now) { const c = S().cam, k = innerWidth < 760 ? 1.35 : 1, to = { r: c[3] * k, th: c[4], ph: c[5] }; if (now) { CAM.t.set(c[0], c[1], c[2]); Object.assign(CAM, to); fly = null; return; } while (to.th - CAM.th > PI) to.th -= 2 * PI; while (CAM.th - to.th > PI) to.th += 2 * PI; fly = { t0: performance.now() / 1000, ft: CAM.t.clone(), tt: V3(c[0], c[1], c[2]), f: { r: CAM.r, th: CAM.th, ph: CAM.ph }, to }; }
-  function resize() { const w = stage.clientWidth || innerWidth, h = stage.clientHeight || innerHeight; renderer.setPixelRatio(Math.min(3, Math.max(2, devicePixelRatio || 1)) * (window.M3D_LOW ? .5 : 1)); renderer.setSize(w, h); camera.aspect = w / h; viewOffset(); }
+  function resize() { const w = stage.clientWidth || innerWidth, h = stage.clientHeight || innerHeight; renderer.setPixelRatio(Math.min(3, Math.max(2, devicePixelRatio || 1)) * QL * (window.M3D_LOW ? .5 : 1)); renderer.setSize(w, h); camera.aspect = w / h; viewOffset(); }
   function viewOffset() { TOP = $('.top').getBoundingClientRect().bottom - stage.getBoundingClientRect().top + 6; const W = stage.clientWidth, H = stage.clientHeight, r = $('#side').getBoundingClientRect(), c = stage.getBoundingClientRect(), right = r.left > c.left + W * .4 && r.top < c.top + H * .5; camera.setViewOffset(W, H, right ? (c.right - r.left + 12) / 2 : 0, 0, W, H); camera.updateProjectionMatrix(); }
 
   /* ================= Yorliqlar: chizig‘i obyektga tegib turadi, bir-birini yopmaydi ================= */
@@ -305,7 +323,7 @@
       y = Math.max(y, e._h + TOP); used.push({ x, y, w: e._w, h: e._h }); seen.add(i.id); e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.setProperty('--d', Math.max(0, i.y - y) + 'px'); e.style.setProperty('--x', (i.x - x) + 'px'); }
     for (const k in lbs) if (!seen.has(k)) lbs[k].style.display = 'none';
   }
-  function hud() { const s = S(), h = s.hud ? s.hud(s) : ''; const e = $('#hud'); if (e._h !== h) { e._h = h; e.innerHTML = h; e.hidden = !h; } }
+  function hud() { const s = S(), h = MAS ? masHud() : s.hud ? s.hud(s) : ''; const e = $('#hud'); if (e._h !== h) { e._h = h; e.innerHTML = h; e.hidden = !h; } }
 
   /* ================= Grafik (kanvas): o‘qlar, chiziqlar, yuza, qiyalik uchburchagi ================= */
   // p = { x:[0,max], y:[min,max], xl, yl, lines:[{pts,col,dash,w,fill}], dots:[{x,y,col,t}], tri:{a:[x,y],b:[x,y],t:[…]}, vline }
@@ -327,7 +345,8 @@
   /* ================= Panel ================= */
   const dec = st => st >= 1 ? 0 : st >= .1 ? 1 : st >= .01 ? 2 : 3;
   function renderPanel() {
-    const s = S(), el = $('#side'), P = s.P, ctl = (s.ctl || []).filter(c => !c.if || c.if(P)).map((c, i) => {
+    const s = S(), el = $('#side'); if (MAS) { masBar(); return viewOffset(); } if (K3.side && K3.side(s, el)) { drawPlot(); return viewOffset(); }
+    const P = s.P, ctl = (s.ctl || []).filter(c => !c.if || c.if(P)).map((c, i) => {
       if (c.seg) return `${c.lab ? `<div class="lbl">${tr(c.lab)}</div>` : ''}<div class="seg">${c.seg.map(([v, l], j) => `<button type="button" class="btn${P[c.k] === v ? ' on' : ''}" data-seg="${c.k}|${j}" aria-pressed="${P[c.k] === v}">${tr(l)}</button>`).join('')}</div>`;
       return `<label class="lbl" for="r${i}">${tr(c.lab)}<b id="r${i}V">${f(P[c.k], c.d == null ? dec(c.st) : c.d)}${c.u ? ' ' + tr(c.u) : ''}</b></label><input type="range" id="r${i}" min="${c.min}" max="${c.max}" step="${c.st}" value="${P[c.k]}" data-k="${c.k}">`; }).join('');
     const q = s.q ? s.q(s) : null, qh = q ? `<div class="card"><h4>${X('O‘zingiz hisoblang', 'Вычислите сами', 'Work it out')}</h4><p style="margin-top:0">${tr(q.q)}</p>${q.opts ? `<div class="seg" style="flex-direction:column">${q.opts.map((o, i) => `<button type="button" class="btn" data-opt="${i}" style="white-space:normal;text-align:left;padding:7px 11px">${tr(o)}</button>`).join('')}</div>` : `<div class="ans"><input id="ansIn" inputmode="decimal" autocomplete="off" aria-label="${tr(q.q).replace(/<[^>]+>|"/g, '')}" placeholder="${X('javob', 'ответ', 'answer')}${q.u ? ', ' + tr(q.u) : ''}"><button class="btn" type="button" id="ansGo">${X('Tekshirish', 'Проверить', 'Check')}</button></div>`}<div class="fb" id="ansFb" aria-live="polite"></div></div>` : '';
@@ -335,14 +354,14 @@
     el.innerHTML = `<div class="kicker">${X(SC + 1 + '-sahna', SC + 1 + '-я сцена', 'Scene ' + (SC + 1))}${s.kick ? ' · ' + tr(s.kick) : ''}</div><h2>${tr(s.title)}</h2><p>${tr(s.text)}</p>${s.fml ? `<div class="fml">${tr(s.fml)}</div>` : ''}
       <div class="card"><h4>${X('Boshqaruv', 'Управление', 'Controls')}</h4>${ctl}${go}${s.go === false ? '' : `<div class="lbl" style="margin-top:10px">${X('Animatsiya tezligi', 'Скорость анимации', 'Animation speed')}</div><div class="seg">${[.25, .5, 1].concat(s.fast || []).map(v => `<button type="button" class="btn${slow === v ? ' on' : ''}" data-slow="${v}">${f(v, v < 1 ? (v === .25 ? 2 : 1) : 0)}×</button>`).join('')}</div>`}</div>
       ${n ? `<div class="card"><h4>${tr(s.plotT || ['Grafik', 'График', 'Graph'])}</h4>${Array.from({ length: n }, (_, i) => `<canvas data-plot="${i}" class="plot" role="img" aria-label="${X('Grafik', 'График', 'Graph')}"></canvas>`).join('')}</div>` : ''}<div id="bars"></div>${s.extra ? s.extra(s) : ''}${qh}
-      <p class="note">${X('Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–', 'Вращайте мышью, приближайте колёсиком. Клавиши: 1–', 'Drag to rotate, scroll to zoom. Keys: 1–')}${CFG.scenes.length}${X(' sahna, Probel — boshlash/pauza, R — qaytadan, F — to‘liq ekran.', ' — сцены, пробел — пуск/пауза, R — заново, F — полный экран.', ' scenes, Space start/pause, R restart, F full screen.')}</p>`;
+      <p class="note">${X('Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–', 'Вращайте мышью, приближайте колёсиком. Клавиши: 1–', 'Drag to rotate, scroll to zoom. Keys: 1–')}${CFG.scenes.filter(z => !z.hid).length}${X(' sahna, Probel — boshlash/pauza, R — qaytadan, F — to‘liq ekran.', ' — сцены, пробел — пуск/пауза, R — заново, F — полный экран.', ' scenes, Space start/pause, R restart, F full screen.')}</p>`;
     $$('input[type=range]', el).forEach(e => { e.oninput = () => { const c = s.ctl.find(z => z.k === e.dataset.k); P[c.k] = +e.value; $('#' + e.id + 'V').textContent = f(P[c.k], c.d == null ? dec(c.st) : c.d) + (c.u ? ' ' + tr(c.u) : ''); if (!c.live) restart(false); if (s.view) s.view(s); }; e.onchange = () => { const id = e.id; renderPanel(); const z = $('#' + id); if (z) z.focus(); }; });
     $$('[data-seg]', el).forEach(b => { b.onclick = () => { const [k, j] = b.dataset.seg.split('|'), c = s.ctl.find(z => z.k === k); P[k] = c.seg[+j][0]; if (c.on) c.on(P, s); if (!c.live) restart(false); if (s.view) s.view(s); renderPanel(); }; });
     $$('[data-slow]', el).forEach(b => { b.onclick = () => { slow = +b.dataset.slow; renderPanel(); }; });
     $$('[data-opt]', el).forEach(b => { b.onclick = () => { const i = +b.dataset.opt, ok = i === q.ok; b.classList.add(ok ? 'yes' : 'no'); fb(ok, (ok ? X('To‘g‘ri! ', 'Верно! ', 'Correct! ') : X('Yana o‘ylab ko‘ring. ', 'Подумайте ещё. ', 'Think again. ')) + (ok ? tr(q.why) : q.hint ? tr(q.hint) : '')); }; });
     const g = $('[data-go]', el); if (g) g.onclick = go_; const ag = $('#ansGo');
     if (ag) { const chk = () => { const v = num($('#ansIn').value); if (isNaN(v)) return fb(null, X('Son kiriting.', 'Введите число.', 'Enter a number.')); const Q = s.q(s), ok = Math.abs(v - Q.a) <= Math.max(Math.abs(Q.a) * (Q.tol == null ? .02 : Q.tol), 1e-9) || +v.toFixed(Q.d == null ? 9 : Q.d) === +Q.a.toFixed(Q.d == null ? 9 : Q.d); fb(ok, ok ? X('To‘g‘ri! ', 'Верно! ', 'Correct! ') + tr(Q.why) : X('Hali emas. Yordam: ', 'Пока нет. Подсказка: ', 'Not yet. Hint: ') + tr(Q.hint || s.fml)); }; ag.onclick = chk; $('#ansIn').onkeydown = e => { if (e.key === 'Enter') chk(); }; }
-    drawBars(); viewOffset();
+    if (K3.sideTop) K3.sideTop(s, el); drawBars(); viewOffset();
   }
   const fb = (ok, t) => { const e = $('#ansFb'); e.className = 'fb ' + (ok == null ? 'hint' : ok ? 'ok' : 'no'); e.innerHTML = t; };
   function restart(pan = true) { const s = S(); s.t = 0; s.run = s.done = false; paused = false; if (s.reset) s.reset(s); if (s.view) s.view(s); if (pan) renderPanel(); else { const g = $('[data-go]'); if (g) g.textContent = tr(s.goLab || ['▶ Boshlash', '▶ Начать', '▶ Start']); } }
@@ -350,45 +369,83 @@
   const stop_ = s => { s.run = false; s.done = true; if (s === S()) renderPanel(); };
 
   /* ================= Har kadr ================= */
-  let last = 0, k15 = 0;
+  let last = 0, k15 = 0, fn_ = 0, fs_ = 0;
   function loop() {
     requestAnimationFrame(loop); const now = performance.now() / 1000, dt = Math.min(.05, now - last); last = now; const s = S();
-    if (s.run && !paused) { const T = dt * slow * (s.ts ? (typeof s.ts === 'function' ? s.ts(s) : s.ts) : 1), n = Math.max(1, Math.ceil(T / (s.h || .01))), h = T / n; for (let i = 0; i < n && s.run; i++) { s.t += h; if (s.step(h, s) === false) stop_(s); } if (s.view) s.view(s); }
-    if (s.idle) s.idle(dt, s, now); TICK.forEach(fn => fn(dt)); camUpdate(); drawLabels(); hud(); if ((k15 += dt) > .06) { k15 = 0; drawPlot(); drawBars(); } renderer.render(scene, camera);
+    if (s.run && !paused) { const T = dt * slow * (s.ts ? (typeof s.ts === 'function' ? s.ts(s) : s.ts) : 1), n = Math.max(1, Math.ceil(T / (s.h || .01))), h = T / n; for (let i = 0; i < n && s.run; i++) { s.t += h; if (s.step(h, s) === false) stop_(s); else if (s.until && s.until(s)) { s.until = null; paused = true; break; } } if (s.view) s.view(s); }
+    if (s.idle) s.idle(dt, s, now); TICK.forEach(fn => fn(dt)); if (!VIS || document.hidden) return; camUpdate(); drawLabels(); hud(); if ((k15 += dt) > .06) { k15 = 0; drawPlot(); drawBars(); } renderer.render(scene, camera);
+    // zaif qurilma: 40 kadr o‘rtachasi 24 kadr/s dan past bo‘lsa, avval aniqlik, keyin soya kamayadi (fizika va o‘lchovlar o‘zgarmaydi)
+    if (!FLAT && !window.M3D_FIX && dt < .5 && ++fn_ && (fs_ += dt) && fn_ >= 40) { const a = fs_ / fn_; fn_ = fs_ = 0; if (a > 1 / 24) { if (QL > .5) { QL = Math.max(.5, QL * .75); resize(); } else if (SUN.castShadow) { SUN.castShadow = false; } } }
   }
   function setScene(i, now) {
     SC = i; const s = S(); if (!s.g) { s.g = grp(); scene.add(s.g); s.t = 0; s.build(s, s.g); }
-    CFG.scenes.forEach((z, k) => { if (z.g) z.g.visible = k === i; }); setEnv(s); $$('#scenes .btn').forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', k === i); }); restart(); frame(now);
+    CFG.scenes.forEach((z, k) => { if (z.g) z.g.visible = k === i; }); setEnv(s); $$('#scenes .btn').forEach(b => { const k = +b.dataset.s; b.classList.toggle('on', k === i); b.setAttribute('aria-pressed', k === i); }); restart(); frame(now);
   }
   const toggleFull = () => { const d = document; if (d.fullscreenElement) d.exitFullscreen(); else (d.documentElement.requestFullscreen || d.documentElement.webkitRequestFullscreen || (() => { })).call(d.documentElement); };
-  const names = () => { $('#scenes').innerHTML = CFG.scenes.map((s, i) => `<button type="button" class="btn${i === SC ? ' on' : ''}" data-s="${i}" aria-pressed="${i === SC}">${i + 1} · ${tr(s.name)}</button>`).join(''); $$('#scenes .btn').forEach(b => { b.onclick = () => { stopTour(); setScene(+b.dataset.s); }; }); renderer.domElement.setAttribute('aria-label', X('3D sahna: sichqoncha yoki strelkalar bilan aylantiring', '3D-сцена: вращайте мышью или стрелками', '3D scene: rotate with the mouse or arrow keys')); };
+  const names = () => { $('#scenes').innerHTML = CFG.scenes.map((s, i) => s.hid ? '' : `<button type="button" class="btn${i === SC ? ' on' : ''}" data-s="${i}" aria-pressed="${i === SC}">${i + 1} · ${tr(s.name)}</button>`).join(''); $$('#scenes .btn').forEach(b => { b.onclick = () => { stopTour(); setScene(+b.dataset.s); }; }); renderer.domElement.setAttribute('aria-label', X('3D sahna: sichqoncha yoki strelkalar bilan aylantiring', '3D-сцена: вращайте мышью или стрелками', '3D scene: rotate with the mouse or arrow keys')); };
   function bindUI() {
     names(); $('#full').onclick = toggleFull; document.addEventListener('fullscreenchange', () => $('#full').classList.toggle('on', !!document.fullscreenElement));
-    addEventListener('keydown', e => { if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.nodeName) && e.target.type !== 'range') return; const k = e.key; if (k >= '1' && +k <= CFG.scenes.length) setScene(+k - 1); else if (k === 'f' || k === 'F') toggleFull(); else if (k === 'r' || k === 'R') restart(); else if (k === ' ' && e.target.nodeName !== 'BUTTON') { e.preventDefault(); go_(); } });
+    addEventListener('keydown', e => { if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.nodeName) && e.target.type !== 'range') return; const k = e.key; if (k >= '1' && +k <= CFG.scenes.length && !CFG.scenes[+k - 1].hid && !MAS) { stopTour(); setScene(+k - 1); } else if (k === 'f' || k === 'F') toggleFull(); else if (k === 'r' || k === 'R') restart(); else if (k === ' ' && e.target.nodeName !== 'BUTTON') { e.preventDefault(); TR ? pauseTour() : go_(); } else if (k === 'Escape' && TR) { stopTour(); post({ m3d: 'tourend' }); } });
   }
 
   /* ================= Ovozli namoyish ================= */
   let tid = 0; const wait = ms => new Promise(r => setTimeout(r, ms)), ORG = () => location.origin === 'null' ? '*' : location.origin, post = m => { if (window.parent !== window) try { window.parent.postMessage(m, ORG()); } catch (e) { } };
-  function caption(t) { const c = $('#cap'); c._t = t; c.style.display = t ? 'block' : 'none'; if (t) c.textContent = tr(t); }
-  async function tour() {
-    const id = ++tid;
-    try { for (const { s, P, say } of CFG.tour) { const i = CFG.scenes.findIndex(z => z.key === s); if (P) Object.assign(CFG.scenes[i].P, P); setScene(i); await wait(900); if (id !== tid) return; if (S().go !== false) go_(); caption(say); const t0 = performance.now(), r = window.F7V ? await F7V.say(say[0], CFG.page, tr(say)) : 'none'; if (id !== tid) return; const rest = Math.max(2500, tr(say).length * 62) - (performance.now() - t0); if (r !== 'end' && rest > 0) await wait(rest); await wait(700); if (id !== tid) return; } } catch (e) { console.warn(e); }
-    if (id === tid) { caption(null); post({ m3d: 'tourend' }); }
+  // namoyish: ovoz, subtitr, kamera va jarayon bitta qadamlar ro‘yxatidan boshqariladi; TR — joriy holat
+  const wait_ = async ms => { while (ms > 0 && TR) { await wait(50); if (!TR || !TR.paused) ms -= 50; } }, flyTo = c => { const s = S(), o = s.cam; s.cam = c; frame(); s.cam = o; };
+  function caption(t, show) {
+    const c = $('#cap'); c._t = t; c._s = show; c.style.display = t ? 'block' : 'none'; document.body.classList.toggle('touring', !!t); if (!t) return;
+    if (!c.firstChild) { c.innerHTML = '<div class="show"></div><p></p><div class="tb"><button type="button" class="btn" data-tb="prev">⏮</button><button type="button" class="btn" data-tb="pause"></button><button type="button" class="btn" data-tb="next">⏭</button><button type="button" class="btn" data-tb="stop">⏹</button><span></span></div>'; $$('[data-tb]', c).forEach(b => { b.onclick = () => ({ prev: () => jump(-1), next: () => jump(1), pause: pauseTour, stop: () => { stopTour(); post({ m3d: 'tourend' }); } })[b.dataset.tb](); }); }
+    const sh = $('.show', c); sh.innerHTML = show ? eq(tr(show)) : ''; sh.hidden = !show; $('p', c).textContent = tr(t); const T = TR || {}, lb = { prev: X('Oldingi qadam', 'Предыдущий шаг', 'Previous step'), next: X('Keyingi qadam', 'Следующий шаг', 'Next step'), stop: X('To‘xtatish', 'Остановить', 'Stop'), pause: T.paused ? X('Davom etish', 'Продолжить', 'Resume') : X('Pauza', 'Пауза', 'Pause') };
+    $$('[data-tb]', c).forEach(b => { b.title = lb[b.dataset.tb]; b.setAttribute('aria-label', b.title); }); $('[data-tb="pause"]', c).textContent = T.paused ? '▶' : '⏸'; $('.tb span', c).textContent = T.list ? `${T.i + 1} / ${T.list.length}` : '';
   }
-  function stopTour() { tid++; caption(null); if (window.F7V) F7V.stop(); }
-  addEventListener('f7:voice', () => { if ($('#cap').style.display === 'block') { stopTour(); post({ m3d: 'tourend' }); } });
-  addEventListener('f7:lang', () => { if (!READY) return; names(); $('#hud')._h = null; const s = S(); if (s.view) s.view(s); renderPanel(); const c = $('#cap'); if (c._t) c.textContent = tr(c._t); });
-  addEventListener('message', e => { if (e.source !== window.parent || (location.origin !== 'null' && e.origin !== location.origin)) return; const d = e.data; if (!d || typeof d !== 'object' || !READY) return; if (d.m3d === 'tour') tour(); else if (d.m3d === 'stop') stopTour(); else if (d.m3d === 'scene') { const i = CFG.scenes.findIndex(z => z.key === d.s); if (i >= 0) { stopTour(); setScene(i); } } });
+  const autoGo = q => q.go == null ? !!q.s : !!q.go;
+  function open_(q) { const i = CFG.scenes.findIndex(z => z.key === q.s); if (q.P) Object.assign(CFG.scenes[i].P, q.P); setScene(i); }
+  function begin(q) { const s = S(); if (!autoGo(q) || s.go === false) return; if (s.done && !q.s) return; if (!s.run) go_(); paused = false; s.until = q.until || null; }
+  async function tour(from = 0, list = CFG.tour) {
+    const id = ++tid; TR = { list, i: from, paused: false }; let j = from; while (j > 0 && !list[j].s) j--; // o‘rtadan boshlansa, sahna oldingi qadamlar oxirigacha hisoblab keltiriladi
+    for (; j < from; j++) { const q = list[j]; if (q.s) open_(q); begin(q); const s = S(), h = s.h || .01; for (let k = 0; k < 4e5 && s.run && !paused && q.until; k++) { s.t += h; if (s.step(h, s) === false) stop_(s); else if (s.until && s.until(s)) { s.until = null; paused = true; } } if (s.view) s.view(s); }
+    try {
+      for (let i = from; i < list.length; i++) {
+        const q = list[i]; TR.i = i; if (q.s) open_(q); if (q.cam) flyTo(q.cam); await wait_(q.s ? 900 : 350); if (id !== tid) return; begin(q); caption(q.say, q.show);
+        for (;;) { TR.re = 0; const r = window.F7V ? await F7V.say(q.say[0], CFG.page, tr(q.say)) : 'none'; if (id !== tid) return; if (TR.paused || TR.re) { while (id === tid && TR.paused) await wait(60); if (id !== tid) return; continue; } if (r !== 'end') await wait_(Math.max(2500, tr(q.say).length * 62)); break; }
+        const s = S(); while (id === tid && s.until && s.run) await wait(60); await wait_(q.rest == null ? 600 : q.rest); if (id !== tid) return;
+      }
+    } catch (e) { console.warn(e); }
+    if (id === tid) endTour();
+  }
+  function endTour() { const list = TR && TR.list; tid++; TR = null; caption(null); CFG.scenes.forEach(z => { z.until = null; }); if (MAS) restart(); else if (list) { CFG.scenes.forEach((z, i) => Object.assign(z.P, P0[i])); setScene(Math.max(0, CFG.scenes.findIndex(z => z.key === list[0].s))); if (K3.onTour) K3.onTour(); } post({ m3d: 'tourend' }); } // boshlang‘ich holat: o‘quvchi o‘zi bajaradi
+  function pauseTour() { if (!TR) return; const c = $('#cap'); if (TR.paused) { TR.paused = false; paused = TR.was; if (window.F7V && F7V.resume) F7V.resume(); } else { TR.paused = true; TR.was = paused; paused = true; if (window.F7V) F7V.pause ? F7V.pause() : F7V.stop(); } caption(c._t, c._s); }
+  function jump(d) { if (!TR) return; const l = TR.list, i = clamp(TR.i + d, 0, l.length - 1); if (window.F7V) F7V.stop(); tour(i, l); }
+  function stopTour() { const on = !!TR; tid++; TR = null; caption(null); if (window.F7V) F7V.stop(); if (on) { CFG.scenes.forEach((z, i) => { z.until = null; if (!MAS) Object.assign(z.P, P0[i]); }); restart(); frame(); } }
+  let P0 = [];
+
+  /* ================= Masala rejimi: sahna masalaning o‘z sonlari bilan; topiladigan kattalik ko‘rsatilmaydi ================= */
+  let DATA = null; const ratio = (e, a, b) => e.split('*').reduce((r, p) => { const [n, ...d] = p.split('/'), q = k => a[k] && b[k] ? a[k][0] / b[k][0] : 1; return r * q(n) / d.reduce((x, k) => x * q(k), 1); }, 1);
+  const masHud = () => `<div class="k">${X('Masala sharti', 'Условие задачи', 'The problem')}</div>${eq(Object.entries(MAS.now).map(([k, [v, u]]) => `${k.replace(/(\D)(\d)$/, '$1<sub>$2</sub>')} = <b>${numS(v)}</b> ${u}`).join(' · '))}${MAS.find ? ` · ${MAS.find} = <b>?</b>` : ''}`, numS = v => { const a = Math.abs(v); if (a >= 1e6) { const p = Math.floor(Math.log10(a)); return `${f(v / 10 ** p, v / 10 ** p % 1 ? 1 : 0)}·10<sup>${p}</sup>`; } return f(v, Math.min(4, (String(+v.toPrecision(5)).split('.')[1] || '').length)); };
+  function masBar() {
+    const s = S(); let e = $('#mb'); if (!e) { e = document.createElement('div'); e.id = 'mb'; stage.appendChild(e); }
+    e.innerHTML = `${s.go === false ? '' : `<button type="button" class="btn" data-go>${s.run ? (paused ? '▶' : '⏸') + ' ' + (paused ? X('Davom', 'Дальше', 'Resume') : X('Pauza', 'Пауза', 'Pause')) : '▶ ' + X('Harakat', 'Движение', 'Motion')}</button>`}<button type="button" class="btn" data-re aria-label="${X('Boshidan', 'Сначала', 'Restart')}">↺</button>${[.25, 1].map(v => `<button type="button" class="btn${slow === v ? ' on' : ''}" data-slow="${v}">${f(v, v < 1 ? 2 : 0)}×</button>`).join('')}`;
+    const g = $('[data-go]', e); if (g) g.onclick = go_; $('[data-re]', e).onclick = () => { restart(); frame(); }; $$('[data-slow]', e).forEach(b => { b.onclick = () => { slow = +b.dataset.slow; masBar(); }; });
+  }
+  async function masala(d) {
+    if (!DATA) { const r = await fetch('data/' + CFG.page.replace('model', 'masala') + '.json'); DATA = await r.json(); } const m = DATA[d.id]; if (!m) return; stopTour(); const g = d.giv || m.giv || {}, i = CFG.scenes.findIndex(z => z.key === m.s), P = JSON.parse(JSON.stringify(m.P || {}));
+    Object.entries(m.pm || {}).forEach(([k, e]) => { const p = k.split('.'), l = p.pop(); let o = P; p.forEach(z => { o = o[z]; }); o[l] *= ratio(e, g, m.giv); }); MAS = { ...m, now: g }; document.body.classList.add('mas'); const sc = CFG.scenes[i]; if (sc.fresh && sc.g) { scene.remove(sc.g); sc.g = null; } Object.assign(sc.P, P); setScene(i, true); resize();
+    if (d.say) tour(0, m.say.map((t, k) => ({ s: k ? undefined : m.s, P: k ? undefined : P, go: k === 1 ? 1 : 0, say: t, rest: 400 })));
+  }
+  addEventListener('f7:voice', () => { if (TR) { stopTour(); post({ m3d: 'tourend' }); } });
+  addEventListener('f7:lang', () => { if (!READY) return; names(); $('#hud')._h = null; const s = S(); if (s.view) s.view(s); renderPanel(); const c = $('#cap'); if (TR) { caption(c._t, c._s); TR.re = 1; if (window.F7V) F7V.stop(); } });
+  addEventListener('message', e => { if (e.source !== window.parent || (location.origin !== 'null' && e.origin !== location.origin)) return; const d = e.data; if (!d || typeof d !== 'object' || !READY) return; if (d.m3d === 'tour') { if (TR) stopTour(); tour(); } else if (d.m3d === 'stop') stopTour(); else if (d.m3d === 'scene') { const i = CFG.scenes.findIndex(z => z.key === d.s); if (i >= 0) { stopTour(); setScene(i); } } else if (d.m3d === 'masala') masala(d).catch(e => console.warn(e)); });
 
   async function init() {
     try {
       if (!window.THREE) throw new Error('three.js yuklanmadi'); initThree();
       if (CFG.people !== false) ATH = await new Promise((ok, no) => new THREE.GLTFLoader().load('assets/3d/sportchi.glb', ok, undefined, no));
+      P0 = CFG.scenes.map(z => ({ ...z.P })); if (location.hash === '#m') document.body.classList.add('mas'); if (innerWidth <= 760) stage.appendChild($('#cap')); if (window.IntersectionObserver) new IntersectionObserver(e => { VIS = e[e.length - 1].isIntersecting; }).observe(stage); if (FLAT) { const n = document.createElement('div'); n.id = 'flat'; n.textContent = X('WebGL yo‘q: soddalashtirilgan 2D ko‘rinish, hisob o‘sha', 'Нет WebGL: упрощённый 2D-вид, расчёт тот же', 'No WebGL: simplified 2D view, same physics'); stage.appendChild(n); }
       bindUI(); const find = () => CFG.scenes.findIndex(z => z.key === decodeURIComponent(location.hash.slice(1))); setScene(Math.max(0, find()), true); resize(); new ResizeObserver(resize).observe(stage); bindOrbit(); addEventListener('hashchange', () => { const i = find(); if (i >= 0) setScene(i); });
     } catch (err) { console.error(err); $('#loader').textContent = X('3D modelni ishga tushirib bo‘lmadi. Brauzeringiz WebGL’ni qo‘llab-quvvatlashini tekshiring.', 'Не удалось запустить 3D-модель. Проверьте, поддерживает ли браузер WebGL.', 'The 3D model could not start. Check that your browser supports WebGL.'); return; }
     $('#loader').style.opacity = 0; setTimeout(() => { const l = $('#loader'); if (l) l.remove(); }, 900); last = performance.now() / 1000; READY = true; loop(); post({ m3d: 'ready' });
   }
-  const K3 = window.K3 = { U, eq, X, tr, f, clamp, rnd, rk4, V3, PI, std, paint, metal, glass, box, cyl, sph, grp, rod, at, lathe, extr, loft, cast, canvasTex, tex, woodT, asphaltT, grassT, display, sign, wheel, car, roll, bus, train, rail, plane, trees, row, cloud, road, track, house, table, ruler, gate, timer, cart, arrow, person, lamp, bars, winStrip, speck, api: () => ({ adv: T => { const s = S(), h = s.h || .01; for (let t = 0; t < T && s.run; t += h) { s.t += h; if (s.step(h, s) === false) stop_(s); } if (s.view) s.view(s); }, scene, camera, S, go: go_, set: setScene, CFG, stop: stop_, panel: renderPanel }) };
+  const K3 = window.K3 = { U, eq, X, tr, f, clamp, rnd, rk4, V3, PI, std, paint, metal, glass, box, cyl, sph, grp, rod, at, lathe, extr, loft, cast, canvasTex, tex, woodT, asphaltT, grassT, display, sign, wheel, car, roll, bus, train, rail, plane, trees, row, cloud, road, track, house, table, ruler, gate, timer, cart, arrow, person, lamp, bars, winStrip, speck, hide: () => !!MAS, api: () => ({ tour, jump, pause: pauseTour, end: endTour, tr: () => TR, masala, restart, fly: flyTo, home: () => frame(), quality: () => QL, adv: T => { const s = S(), h = s.h || .01; for (let t = 0; t < T && s.run; t += h) { s.t += h; if (s.step(h, s) === false) stop_(s); } if (s.view) s.view(s); }, scene, camera, S, go: go_, set: setScene, CFG, stop: stop_, panel: renderPanel }) };
   /* ================= Bir necha mavzuda ishlatiladigan tayyor sahna va jismlar ================= */
   // parashyutchi (2.4, 3.3): o — almashtiriladigan maydonlar
   K3.chute = o => {

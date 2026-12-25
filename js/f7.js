@@ -320,6 +320,9 @@
     // 3D namoyish uchun: uz — o'zbekcha manba matni (kalit shundan), page — audio qaysi sahifada
     say: (uz, page = PAGE, txt) => { V.exclusive(); const s = txt || t(uz); return V.speak('v' + fnv(uz), s.replace(/<[^>]+>/g, ''), page); },
     stop: () => V.halt(), player: V,
+    // MP3 to‘xtagan joyidan davom etadi; qurilma ovozi to‘xtatiladi va gap boshidan o‘qiladi (Android’da synth.pause ishonchsiz)
+    pause: () => { const a = V.audio; if (a && !a.paused && !a.ended) { a.pause(); V.held = V.sid; } else V.halt(); },
+    resume: () => { if (V.held === V.sid && V.audio) V.audio.play().catch(() => V.halt()); V.held = null; },
   };
   // alifbo.js dagi A() endi tarjimani ham qiladi (eski chaqiruvlar o'zgarmaydi)
   if (W.YAF_ALIF) W.YAF_ALIF.A = s => t(s);
