@@ -7,6 +7,7 @@ MANBA = {  # kalit: (Commons fayli, muallif, yil, litsenziya)
  "afrosiyob": ("Talgo_250_Afrosiyob.jpg", "Sergey Bolashenko", "2016", "CC BY-SA 3.0"),
  "vodiy": ("Ferganadall_(Satellitebild).jpg", "NASA Visible Earth", "2002", "public domain"),
  "gepard": ("Cheetah_chase.jpg", "Hein waschefort", "2010", "CC BY-SA 3.0"),
+ "kiyik": ("Springbok_(Antidorcas_marsupialis)_pronking_2.jpg", "Charles J. Sharp", "2014", "CC BY-SA 4.0"),
  "xks": ("The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg", "NASA", "2021", "public domain"),
 }
 ch = lambda x, y, X, Y, c="#ffe08a", w=4: f'<path d="M{x} {y}L{X} {Y}" stroke="#0b1326" stroke-width="{w + 4}" stroke-linecap="round"/><path d="M{x} {y}L{X} {Y}" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>'
