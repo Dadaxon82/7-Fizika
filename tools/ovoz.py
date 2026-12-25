@@ -640,22 +640,31 @@ def _azure(ss):
             raise SystemExit(f"Azure xatosi {e.code}: {e.read()[:300]!r}")
 
 
+YIQILDI = [0]  # ketma-ket yaratilmagan bo‘laklar: xizmat umuman ishlamasa, soatlab urinmasdan to‘xtaymiz
+
+
 def _edge(text, name):
     # shortcut: Edge «Read aloud» xizmati SSML (pauza, harfma-harf) qabul qilmaydi — faqat matn va tezlik; rasmiy kafolat yo‘q.
     import asyncio
     import edge_tts
+    if YIQILDI[0] >= 8:
+        raise RuntimeError("Edge TTS javob bermayapti")
     with tempfile.TemporaryDirectory() as d:
         f = os.path.join(d, "a.mp3")
         for i in range(6):
             try:
-                asyncio.run(edge_tts.Communicate(text, name, rate=RATE).save(f))
+                asyncio.run(asyncio.wait_for(edge_tts.Communicate(text, name, rate=RATE).save(f), 60))
                 if os.path.getsize(f) > 400:
+                    YIQILDI[0] = 0
                     with open(f, "rb") as fh:
                         return fh.read()
             except Exception as e:  # tarmoq uzilishi, 403, NoAudioReceived
+                print(f"  qayta urinish {i + 1}: {type(e).__name__} {str(e)[:120]}", flush=True)
                 if i == 5:
+                    YIQILDI[0] += 1
                     raise RuntimeError(f"Edge TTS xatosi ({name}): {e}")
             time.sleep(2 ** i)
+        YIQILDI[0] += 1
         raise RuntimeError(f"Edge TTS bo‘sh audio qaytardi ({name}): {text[:80]!r}")
 
 
