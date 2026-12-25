@@ -323,13 +323,13 @@
       y = Math.max(y, e._h + TOP); used.push({ x, y, w: e._w, h: e._h }); seen.add(i.id); e.style.left = x + 'px'; e.style.top = y + 'px'; e.style.setProperty('--d', Math.max(0, i.y - y) + 'px'); e.style.setProperty('--x', (i.x - x) + 'px'); }
     for (const k in lbs) if (!seen.has(k)) lbs[k].style.display = 'none';
   }
-  function hud() { const s = S(), h = MAS ? masHud() : s.hud ? s.hud(s) : ''; const e = $('#hud'); if (e._h !== h) { e._h = h; e.innerHTML = h; e.hidden = !h; } }
+  function hud() { const s = S(), h = MAS ? masHud() : K3.ex && K3.ex.on ? K3.ex.hud(s) : s.hud ? s.hud(s) : ''; const e = $('#hud'); if (e._h !== h) { e._h = h; e.innerHTML = h; e.hidden = !h; } }
 
   /* ================= Grafik (kanvas): o‘qlar, chiziqlar, yuza, qiyalik uchburchagi ================= */
   // p = { x:[0,max], y:[min,max], xl, yl, lines:[{pts,col,dash,w,fill}], dots:[{x,y,col,t}], tri:{a:[x,y],b:[x,y],t:[…]}, vline }
   const nice = v => { const p = Math.pow(10, Math.floor(Math.log10(v))), m = v / p; return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p; };
   function drawPlot() {
-    const s = S(); $$('#side canvas[data-plot]').forEach(c => { const p = (s.plot || (() => null))(s, +c.dataset.plot); if (!p) return; const W = c.clientWidth || 300, H = c.clientHeight || 190, R = Math.min(3, Math.max(2, devicePixelRatio || 1)); if (c.width !== Math.round(W * R)) { c.width = Math.round(W * R); c.height = Math.round(H * R); } const g = c.getContext('2d'); g.setTransform(R, 0, 0, R, 0, 0); g.clearRect(0, 0, W, H);
+    const s = S(); $$('#side canvas[data-plot]').forEach(c => { const p = K3.ex && K3.ex.on ? K3.ex.plot(s) : (s.plot || (() => null))(s, +c.dataset.plot); if (!p) return; const W = c.clientWidth || 300, H = c.clientHeight || 190, R = Math.min(3, Math.max(2, devicePixelRatio || 1)); if (c.width !== Math.round(W * R)) { c.width = Math.round(W * R); c.height = Math.round(H * R); } const g = c.getContext('2d'); g.setTransform(R, 0, 0, R, 0, 0); g.clearRect(0, 0, W, H);
       const l = 46, r = 12, t = 20, b = 30, [x0, x1] = p.x, [y0, y1] = p.y, fx = v => l + (v - x0) / (x1 - x0) * (W - l - r), fy = v => H - b - (v - y0) / (y1 - y0) * (H - t - b); const sx = nice((x1 - x0) / 5), sy = nice((y1 - y0) / 5), dx = Math.max(0, -Math.floor(Math.log10(sx) + 1e-9)), dy = Math.max(0, -Math.floor(Math.log10(sy) + 1e-9));
       g.font = '10.5px "JetBrains Mono",monospace'; g.lineWidth = 1; g.strokeStyle = '#1d2b48'; g.fillStyle = '#93a1bd'; g.textAlign = 'center'; for (let v = Math.ceil(x0 / sx) * sx; v <= x1 + 1e-9; v += sx) { g.beginPath(); g.moveTo(fx(v), t); g.lineTo(fx(v), H - b); g.stroke(); g.fillText(p.xf ? p.xf(v) : f(v, dx), fx(v), H - b + 13); } g.textAlign = 'right'; for (let v = Math.ceil(y0 / sy) * sy; v <= y1 + 1e-9; v += sy) { g.beginPath(); g.moveTo(l, fy(v)); g.lineTo(W - r, fy(v)); g.stroke(); g.fillText(f(v, dy), l - 5, fy(v) + 3.5); }
       g.strokeStyle = '#8fa3c8'; g.lineWidth = 1.4; g.beginPath(); g.moveTo(l, t - 6); g.lineTo(l, H - b); g.moveTo(l, fy(clamp(0, y0, y1))); g.lineTo(W - r, fy(clamp(0, y0, y1))); g.stroke(); g.fillStyle = '#f5c45e'; g.textAlign = 'left'; g.font = '600 11px Inter,sans-serif'; g.fillText(tr(p.yl), 4, 11); g.textAlign = 'right'; g.fillText(tr(p.xl), W - r, H - 3);
@@ -345,7 +345,7 @@
   /* ================= Panel ================= */
   const dec = st => st >= 1 ? 0 : st >= .1 ? 1 : st >= .01 ? 2 : 3;
   function renderPanel() {
-    const s = S(), el = $('#side'); if (MAS) { masBar(); return viewOffset(); } if (K3.side && K3.side(s, el)) { drawPlot(); return viewOffset(); }
+    const s = S(), el = $('#side'); if (MAS) { masBar(); return viewOffset(); } if (K3.ex && !TR && K3.ex.side(s, el)) { drawPlot(); return viewOffset(); }
     const P = s.P, ctl = (s.ctl || []).filter(c => !c.if || c.if(P)).map((c, i) => {
       if (c.seg) return `${c.lab ? `<div class="lbl">${tr(c.lab)}</div>` : ''}<div class="seg">${c.seg.map(([v, l], j) => `<button type="button" class="btn${P[c.k] === v ? ' on' : ''}" data-seg="${c.k}|${j}" aria-pressed="${P[c.k] === v}">${tr(l)}</button>`).join('')}</div>`;
       return `<label class="lbl" for="r${i}">${tr(c.lab)}<b id="r${i}V">${f(P[c.k], c.d == null ? dec(c.st) : c.d)}${c.u ? ' ' + tr(c.u) : ''}</b></label><input type="range" id="r${i}" min="${c.min}" max="${c.max}" step="${c.st}" value="${P[c.k]}" data-k="${c.k}">`; }).join('');
@@ -361,7 +361,7 @@
     $$('[data-opt]', el).forEach(b => { b.onclick = () => { const i = +b.dataset.opt, ok = i === q.ok; b.classList.add(ok ? 'yes' : 'no'); fb(ok, (ok ? X('To‘g‘ri! ', 'Верно! ', 'Correct! ') : X('Yana o‘ylab ko‘ring. ', 'Подумайте ещё. ', 'Think again. ')) + (ok ? tr(q.why) : q.hint ? tr(q.hint) : '')); }; });
     const g = $('[data-go]', el); if (g) g.onclick = go_; const ag = $('#ansGo');
     if (ag) { const chk = () => { const v = num($('#ansIn').value); if (isNaN(v)) return fb(null, X('Son kiriting.', 'Введите число.', 'Enter a number.')); const Q = s.q(s), ok = Math.abs(v - Q.a) <= Math.max(Math.abs(Q.a) * (Q.tol == null ? .02 : Q.tol), 1e-9) || +v.toFixed(Q.d == null ? 9 : Q.d) === +Q.a.toFixed(Q.d == null ? 9 : Q.d); fb(ok, ok ? X('To‘g‘ri! ', 'Верно! ', 'Correct! ') + tr(Q.why) : X('Hali emas. Yordam: ', 'Пока нет. Подсказка: ', 'Not yet. Hint: ') + tr(Q.hint || s.fml)); }; ag.onclick = chk; $('#ansIn').onkeydown = e => { if (e.key === 'Enter') chk(); }; }
-    if (K3.sideTop) K3.sideTop(s, el); drawBars(); viewOffset();
+    if (K3.ex && !TR) K3.ex.btn(s, el); drawBars(); viewOffset();
   }
   const fb = (ok, t) => { const e = $('#ansFb'); e.className = 'fb ' + (ok == null ? 'hint' : ok ? 'ok' : 'no'); e.innerHTML = t; };
   function restart(pan = true) { const s = S(); s.t = 0; s.run = s.done = false; paused = false; if (s.reset) s.reset(s); if (s.view) s.view(s); if (pan) renderPanel(); else { const g = $('[data-go]'); if (g) g.textContent = tr(s.goLab || ['▶ Boshlash', '▶ Начать', '▶ Start']); } }
@@ -402,7 +402,7 @@
   function open_(q) { const i = CFG.scenes.findIndex(z => z.key === q.s); if (q.P) Object.assign(CFG.scenes[i].P, q.P); setScene(i); }
   function begin(q) { const s = S(); if (!autoGo(q) || s.go === false) return; if (s.done && !q.s) return; if (!s.run) go_(); paused = false; s.until = q.until || null; }
   async function tour(from = 0, list = CFG.tour) {
-    const id = ++tid; TR = { list, i: from, paused: false }; let j = from; while (j > 0 && !list[j].s) j--; // o‘rtadan boshlansa, sahna oldingi qadamlar oxirigacha hisoblab keltiriladi
+    const id = ++tid; if (K3.ex) K3.ex.on = false; TR = { list, i: from, paused: false }; let j = from; while (j > 0 && !list[j].s) j--; // o‘rtadan boshlansa, sahna oldingi qadamlar oxirigacha hisoblab keltiriladi
     for (; j < from; j++) { const q = list[j]; if (q.s) open_(q); begin(q); const s = S(), h = s.h || .01; for (let k = 0; k < 4e5 && s.run && !paused && q.until; k++) { s.t += h; if (s.step(h, s) === false) stop_(s); else if (s.until && s.until(s)) { s.until = null; paused = true; } } if (s.view) s.view(s); }
     try {
       for (let i = from; i < list.length; i++) {
@@ -413,7 +413,7 @@
     } catch (e) { console.warn(e); }
     if (id === tid) endTour();
   }
-  function endTour() { const list = TR && TR.list; tid++; TR = null; caption(null); CFG.scenes.forEach(z => { z.until = null; }); if (MAS) restart(); else if (list) { CFG.scenes.forEach((z, i) => Object.assign(z.P, P0[i])); setScene(Math.max(0, CFG.scenes.findIndex(z => z.key === list[0].s))); if (K3.onTour) K3.onTour(); } post({ m3d: 'tourend' }); } // boshlang‘ich holat: o‘quvchi o‘zi bajaradi
+  function endTour() { const list = TR && TR.list; tid++; TR = null; caption(null); CFG.scenes.forEach(z => { z.until = null; }); if (MAS) restart(); else if (list) { CFG.scenes.forEach((z, i) => Object.assign(z.P, P0[i])); setScene(Math.max(0, CFG.scenes.findIndex(z => z.key === list[0].s))); if (K3.ex) K3.ex.start(); } post({ m3d: 'tourend' }); } // boshlang‘ich holat: o‘quvchi o‘zi bajaradi
   function pauseTour() { if (!TR) return; const c = $('#cap'); if (TR.paused) { TR.paused = false; paused = TR.was; if (window.F7V && F7V.resume) F7V.resume(); } else { TR.paused = true; TR.was = paused; paused = true; if (window.F7V) F7V.pause ? F7V.pause() : F7V.stop(); } caption(c._t, c._s); }
   function jump(d) { if (!TR) return; const l = TR.list, i = clamp(TR.i + d, 0, l.length - 1); if (window.F7V) F7V.stop(); tour(i, l); }
   function stopTour() { const on = !!TR; tid++; TR = null; caption(null); if (window.F7V) F7V.stop(); if (on) { CFG.scenes.forEach((z, i) => { z.until = null; if (!MAS) Object.assign(z.P, P0[i]); }); restart(); frame(); } }
@@ -421,7 +421,8 @@
 
   /* ================= Masala rejimi: sahna masalaning o‘z sonlari bilan; topiladigan kattalik ko‘rsatilmaydi ================= */
   let DATA = null; const ratio = (e, a, b) => e.split('*').reduce((r, p) => { const [n, ...d] = p.split('/'), q = k => a[k] && b[k] ? a[k][0] / b[k][0] : 1; return r * q(n) / d.reduce((x, k) => x * q(k), 1); }, 1);
-  const masHud = () => `<div class="k">${X('Masala sharti', 'Условие задачи', 'The problem')}</div>${eq(Object.entries(MAS.now).map(([k, [v, u]]) => `${k.replace(/(\D)(\d)$/, '$1<sub>$2</sub>')} = <b>${numS(v)}</b> ${u}`).join(' · '))}${MAS.find ? ` · ${MAS.find} = <b>?</b>` : ''}`, numS = v => { const a = Math.abs(v); if (a >= 1e6) { const p = Math.floor(Math.log10(a)); return `${f(v / 10 ** p, v / 10 ** p % 1 ? 1 : 0)}·10<sup>${p}</sup>`; } return f(v, Math.min(4, (String(+v.toPrecision(5)).split('.')[1] || '').length)); };
+  const loc = t => window.F7I && F7I.lang === 'ru' ? t.replace(/(\d |\/)(km|m|s|h|min|cm)(?![a-z])/g, (z, a, u) => a + { km: 'км', m: 'м', s: 'с', h: 'ч', min: 'мин', cm: 'см' }[u]).replace(/(км|м)\/(ч|с)/g, '$1/$2') : window.F7I && F7I.lang === 'en' ? t.replace(/(\d),(\d)/g, '$1.$2') : t;
+  const masHud = () => !MAS.var_ ? `<div class="k">${X('Masala sharti', 'Условие задачи', 'The problem')}</div>${loc(MAS.h || '')}` : `<div class="k">${X('Masala sharti', 'Условие задачи', 'The problem')}</div>${eq(Object.entries(MAS.now).map(([k, [v, u]]) => `${k.replace(/(\D)(\d)$/, '$1<sub>$2</sub>')} = <b>${numS(v)}</b>${loc('0 ' + u).slice(1)}`).join(' · '))}${MAS.find ? ` · ${MAS.find} = <b>?</b>` : ''}`, numS = v => { const a = Math.abs(v); if (a >= 1e6) { const p = Math.floor(Math.log10(a)); return `${f(v / 10 ** p, v / 10 ** p % 1 ? 1 : 0)}·10<sup>${p}</sup>`; } return f(v, Math.min(4, (String(+v.toPrecision(5)).split('.')[1] || '').length)); };
   function masBar() {
     const s = S(); let e = $('#mb'); if (!e) { e = document.createElement('div'); e.id = 'mb'; stage.appendChild(e); }
     e.innerHTML = `${s.go === false ? '' : `<button type="button" class="btn" data-go>${s.run ? (paused ? '▶' : '⏸') + ' ' + (paused ? X('Davom', 'Дальше', 'Resume') : X('Pauza', 'Пауза', 'Pause')) : '▶ ' + X('Harakat', 'Движение', 'Motion')}</button>`}<button type="button" class="btn" data-re aria-label="${X('Boshidan', 'Сначала', 'Restart')}">↺</button>${[.25, 1].map(v => `<button type="button" class="btn${slow === v ? ' on' : ''}" data-slow="${v}">${f(v, v < 1 ? 2 : 0)}×</button>`).join('')}`;
@@ -429,7 +430,7 @@
   }
   async function masala(d) {
     if (!DATA) { const r = await fetch('data/' + CFG.page.replace('model', 'masala') + '.json'); DATA = await r.json(); } const m = DATA[d.id]; if (!m) return; stopTour(); const g = d.giv || m.giv || {}, i = CFG.scenes.findIndex(z => z.key === m.s), P = JSON.parse(JSON.stringify(m.P || {}));
-    Object.entries(m.pm || {}).forEach(([k, e]) => { const p = k.split('.'), l = p.pop(); let o = P; p.forEach(z => { o = o[z]; }); o[l] *= ratio(e, g, m.giv); }); MAS = { ...m, now: g }; document.body.classList.add('mas'); const sc = CFG.scenes[i]; if (sc.fresh && sc.g) { scene.remove(sc.g); sc.g = null; } Object.assign(sc.P, P); setScene(i, true); resize();
+    Object.entries(m.pm || {}).forEach(([k, e]) => { const p = k.split('.'), l = p.pop(); let o = P; p.forEach(z => { o = o[z]; }); o[l] *= ratio(e, g, m.giv); }); MAS = { ...m, now: g, var_: !!d.giv }; document.body.classList.add('mas'); const sc = CFG.scenes[i]; if (sc.fresh && sc.g) { scene.remove(sc.g); sc.g = null; } Object.keys(sc.P).forEach(k => { delete sc.P[k]; }); Object.assign(sc.P, P0[i], P); setScene(i, true); resize();
     if (d.say) tour(0, m.say.map((t, k) => ({ s: k ? undefined : m.s, P: k ? undefined : P, go: k === 1 ? 1 : 0, say: t, rest: 400 })));
   }
   addEventListener('f7:voice', () => { if (TR) { stopTour(); post({ m3d: 'tourend' }); } });

@@ -8,7 +8,7 @@
   /* ================= Parser ================= */
   const SUP = { '⁰': 0, '¹': 1, '²': 2, '³': 3, '⁴': 4, '⁵': 5, '⁶': 6, '⁷': 7, '⁸': 8, '⁹': 9, '⁻': '-' }, SUB = '₀₁₂₃₄₅₆₇₈₉';
   const WORD = { tezlik: 'v', 'yo‘l': 's', 'yöl': 's', masofa: 's', vaqt: 't', скорость: 'v', путь: 's', расстояние: 's', время: 't', speed: 'v', distance: 's', time: 't' };
-  const norm = s => String(s).replace(/[−–—]/g, '-').replace(/[×·⋅∙•]/g, '*').replace(/[÷]/g, '/').replace(/:/g, '/').replace(/½/g, '0.5').replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/[ʻʼ'`’]/g, '‘')
+  const norm = s => String(s).replace(/(\d+)\s*(?:h|soat|ч)\s*(\d+)\s*(?:min|мин|minut)(?![a-zа-я])/gi, '($1 h+$2 min)').replace(/[−–—]/g, '-').replace(/[×·⋅∙•]/g, '*').replace(/[÷]/g, '/').replace(/:/g, '/').replace(/½/g, '0.5').replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/[ʻʼ'`’]/g, '‘')
     .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, m => '^' + [...m].map(c => SUP[c]).join('')).replace(/[₀-₉]/g, c => SUB.indexOf(c)).replace(/(\d) (?=\d{3}(?!\d))/g, '$1').replace(/(\d),(?=\d)/g, '$1.').replace(/≈|≃/g, '=');
   const UNIT = /^[a-zA-Zа-яА-Яµ°%]+(?:\^-?\d)?(?:\/[a-zA-Zа-яА-Я]+(?:\^-?\d)?)?/;
   function lex(src, mode) {
@@ -107,7 +107,7 @@
         let nm = null; try { const q = parse(p[0]); if (q.k === 'i') nm = q.v; } catch (e) { }
         if (nm === Y.find && !(nm in Y.giv)) continue; const x = ev(v, {}, true), d = hasU(v) ? dim(v) : null;
         const key = [...left].sort((a, b) => (b === nm) - (a === nm)).find(k => { const [gv, gu] = Y.giv[k], U = F7.parseUnit(gu); return d ? U.d.every((z, i) => z === d[i]) && rel(x, gv * U.f) < .002 : false; });
-        if (key) { left.delete(key); if (nm && nm !== key) map[nm] = key; } else { const n = [...left].find(k => rel(ev(v), Y.giv[k][0]) < 1e-9); wrong.push(n && !d ? { u: g } : g); } }
+        if (key) { left.delete(key); if (nm && nm !== key) map[nm] = key; } else if (nm && Object.keys(Y.giv).some(k => { const U = F7.parseUnit(Y.giv[k][1]); return k !== nm && !(nm in Y.giv) && d && U.d.every((z, i) => z === d[i]) && rel(x, Y.giv[k][0] * U.f) < .002 && (map[nm] = k); })) { /* bir xil qiymat ikki belgi bilan yozilgan: s₁ = s₂ */ } else { const n = [...left].find(k => rel(ev(v), Y.giv[k][0]) < 1e-9); wrong.push(n && !d ? { u: g } : g); } }
       if (wrong.length) bad('giv', wrong[0].u ? 'giv_birlik' : 'giv_xato', { t: wrong[0].u || wrong[0] }); else if (left.size) bad('giv', 'giv_kam', { n: left.size }); else ok('giv');
     }
     /* 2. Topish kerak */
@@ -241,7 +241,7 @@
   const KEYS = [['a⁄b', '()/()', 1], ['+', ' + '], ['−', ' − '], ['×', ' · '], [':', ' : '], ['( )', '()', 1], ['=', ' = '], ['x²', '²'], ['x³', '³'], ['xⁿ', '^'], ['√', '√()', 2], ['×10ⁿ', ' × 10^'], ['₁', '₁'], ['₂', '₂'], ['Δ', 'Δ'], [';', '; ']];
   const UK = ['m', 'km', 'cm', 's', 'min', 'h', 'm/s', 'km/h'];
   const val = (Y, k) => Y.giv[k];
-  const givTxt = Y => Object.entries(Y.giv).map(([k, [v, u]]) => `${k.replace(/(\d)$/, d => SUB[d])} = ${nf(v)} ${un(u)}`).join('; ');
+  const givTxt = Y => Y.gt && !Y.isVar ? (window.F7I && F7I.lang === 'en' ? Y.gt.replace(/(\d),(\d)/g, '$1.$2') : Y.gt).replace(/(\d |\/)?(km\/s|m\/s|km|m|s|h|min)(?![a-z\d])(?! =)/g, (z, a, u) => a ? a + un(u) : z) : Object.entries(Y.giv).map(([k, [v, u]]) => `${k.replace(/(\d)$/, d => SUB[d])} = ${nf(v)} ${un(u)}`).join('; ');
   const variant = Y => { const giv = {}; for (const k in Y.giv) giv[k] = [(Y.var && Y.var[k]) ?? Y.giv[k][0], Y.giv[k][1]]; const Z = Object.assign({}, Y, { giv, isVar: 1, alt: null, fm: null }), w = world(Z), U = F7.parseUnit(Y.ans[1]).f; Z.ans = [Y.rel && Y.rel.length ? w.si[Y.find] / U : giv[Object.keys(giv)[0]][0] * F7.parseUnit(giv[Object.keys(giv)[0]][1]).f / U, Y.ans[1]]; return Z; };
   const speak = m => window.F7V && F7V.say(m[0], 'yechim', tr(m));
 

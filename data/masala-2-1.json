@@ -1,0 +1,1399 @@
+{
+"F7-B02-M01-T12": {
+"s": "yol",
+"P": {
+"L": 1500,
+"r": 8,
+"n": 6,
+"mv": [
+{
+"k": "bike",
+"v": 40,
+"z": 1,
+"n": [
+"velosipedchi",
+"велосипедист",
+"cyclist"
+]
+}
+]
+},
+"h": "s = 1500 m · t = 37,5 s",
+"pm": {
+"mv.0.v": "s/t"
+},
+"giv": {
+"s": [
+1500,
+"m"
+],
+"t": [
+37.5,
+"s"
+]
+},
+"say": [
+[
+"Velosipedchi 1500 m ni 37,5 s da o‘tdi.",
+"Велосипедист проехал 1500 м за 37,5 с.",
+"A cyclist covers 1500 m in 37.5 s."
+],
+[
+"O‘rtacha tezlikni toping.",
+"Найдите среднюю скорость.",
+"Find the average speed."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T13": {
+"s": "orbita",
+"P": {
+"v": 8
+},
+"h": "v = 8,0 km/s · s = 44 000 km",
+"giv": {
+"v": [
+8,
+"km/s"
+],
+"s": [
+44000,
+"km"
+]
+},
+"say": [
+[
+"Kosmik kema 8,0 km/s tezlikda 44 000 km orbitani aylanadi.",
+"Космический корабль облетает орбиту длиной 44 000 км со скоростью 8,0 км/с.",
+"A spacecraft travels round a 44 000 km orbit at 8.0 km/s."
+],
+[
+"Bir aylanish vaqtini toping.",
+"Найдите время одного оборота.",
+"Find the time for one orbit."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T14": {
+"s": "yol",
+"P": {
+"L": 100,
+"y": "track",
+"r": 12,
+"mv": [
+{
+"k": "yur",
+"v": 10.438413361169102,
+"z": 1.2,
+"n": [
+"sprinter",
+"спринтер",
+"sprinter"
+]
+},
+{
+"k": "gep",
+"v": 32.154340836012864,
+"z": -1.4,
+"n": [
+"qoplon (foto)",
+"гепард (фото)",
+"cheetah (photo)"
+]
+}
+]
+},
+"h": "s = 100 m · 9,58 s · 3,11 s",
+"giv": {
+"s": [
+100,
+"m"
+],
+"t": [
+3.11,
+"s"
+]
+},
+"say": [
+[
+"Sprinter va qoplon tezligi.",
+"Скорость спринтера и гепарда.",
+"Speeds of a sprinter and a cheetah."
+],
+[
+"Usain Bolt 100 m ni 9,58 s da yugurdi. O‘rtacha tezligi? Uning eng katta tezligi bundan katta bo‘lganini qanday bilamiz? Qoplon 100 m ni 3,11 s da o‘tadi. Tezligi?",
+"Усэйн Болт пробежал 100 м за 9,58 с. Какова его средняя скорость? Откуда мы знаем, что его наибольшая скорость была больше этой? Гепард пробегает 100 м за 3,11 с. Какова его скорость?",
+"Usain Bolt ran 100 m in 9.58 s. What was his average speed? How do we know that his top speed was greater than this? A cheetah runs 100 m in 3.11 s. What is its speed?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T15": {
+"s": "samolyot",
+"P": {
+"v": 300
+},
+"h": "s = 900 m · t = 3,0 s",
+"pm": {
+"v": "s/t"
+},
+"giv": {
+"s": [
+149000000.0,
+"km"
+],
+"t": [
+31536000,
+"s"
+],
+"v": [
+300000000.0,
+"m/s"
+]
+},
+"say": [
+[
+"Tezlik, yo‘l va vaqtni hisoblash.",
+"Вычисление скорости, пути и времени.",
+"Calculating speed, distance and time."
+],
+[
+"Samolyot 3,0 s da 900 m uchdi. Tezligi? Avtomobil 400 km ni 3,5 soatda o‘tdi. Tezligi km/h da? Xuddi shu tezlik m/s da? «Voyajer» 17 000 m/s tezlikda bir yilda qancha km uchadi? Yorug‘lik (3 × 10⁸ m/s) Quyoshdan (149 mln km) qancha vaqtda yetib keladi?",
+"Самолёт за 3,0 с пролетел 900 м. Какова его скорость? Автомобиль прошёл 400 км за 3,5 часа. Какова его скорость в км/ч? А эта же скорость в м/с? Сколько километров за год пролетает «Вояджер» со скоростью 17 000 м/с? За какое время свет (3 × 10⁸ м/с) доходит от Солнца (149 млн км)?",
+"An aircraft flies 900 m in 3.0 s. What is its speed? A car travels 400 km in 3.5 hours. What is its speed in km/h? What is this speed in m/s? How many kilometres does Voyager travel in a year at 17 000 m/s? How long does light (3 × 10⁸ m/s) take to reach us from the Sun (149 million km)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T16": {
+"s": "yol",
+"P": {
+"L": 150,
+"y": "dala",
+"r": 16,
+"mv": [
+{
+"k": "gep",
+"v": 31,
+"z": 0,
+"n": [
+"qoplon (foto)",
+"гепард (фото)",
+"cheetah (photo)"
+]
+},
+{
+"k": "kiy",
+"v": 25,
+"z": 0,
+"x0": 26,
+"n": [
+"kiyik (foto)",
+"антилопа (фото)",
+"antelope (photo)"
+]
+}
+]
+},
+"h": "v₁ = 31 m/s · v₂ = 25 m/s",
+"giv": {
+"s": [
+100,
+"m"
+],
+"v1": [
+31,
+"m/s"
+],
+"v2": [
+25,
+"m/s"
+]
+},
+"say": [
+[
+"Qoplon 31 m/s tezligini 100 m gacha saqlaydi; kiyik 25 m/s da yuguradi.",
+"Гепард держит скорость 31 м/с на протяжении 100 м; олень бежит со скоростью 25 м/с.",
+"A cheetah can keep up 31 m/s for 100 m; a deer runs at 25 m/s."
+],
+[
+"Qoplon 100 m ni qancha vaqtda o‘tadi? Yaqinlashish tezligi (tezliklar farqi). Kiyik qochib qutulishi uchun qoplondan kamida qancha uzoqda bo‘lishi kerak?",
+"За какое время гепард пробежит 100 м? Скорость сближения (разность скоростей). На каком наименьшем расстоянии от гепарда должен быть олень, чтобы спастись?",
+"How long does the cheetah take to run 100 m? Closing speed (difference in speeds). How far from the cheetah must the deer be, at least, to escape?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T17": {
+"s": "yol",
+"P": {
+"L": 2000,
+"r": 13,
+"mv": [
+{
+"k": "car",
+"v": 11.11111111111111,
+"c": 1920728,
+"z": 1.6,
+"n": [
+"Sindor",
+"Синдор",
+"Sindor"
+]
+},
+{
+"k": "pie",
+"v": 1.3888888888888888,
+"z": -3.4,
+"x0": 8,
+"n": [
+"Husniya",
+"Хусния",
+"Husniya"
+]
+}
+]
+},
+"h": "40 km/h · 5 km/h · 88 km/h",
+"giv": {
+"s": [
+22,
+"km"
+],
+"v": [
+40,
+"km/h"
+],
+"s1": [
+0.3,
+"km"
+],
+"v1": [
+5,
+"km/h"
+],
+"t1": [
+3,
+"min"
+],
+"s2": [
+22,
+"km"
+],
+"v2": [
+88,
+"km/h"
+],
+"s3": [
+0.7,
+"km"
+]
+},
+"say": [
+[
+"Husniya: uydan bekatgacha 0,3 km piyoda (5 km/h), 3 min kutadi, poyezdda 22 km (88 km/h), bekatdan maktabgacha 0,7 km piyoda. Sindorni onasi mashinada 40 km/h o‘rtacha tezlikda olib boradi (22 km deb oling).",
+"Хусния идёт от дома до станции 0,3 км пешком (5 км/ч), ждёт 3 мин, едет на поезде 22 км (88 км/ч) и идёт от станции до школы 0,7 км. Синдора мама везёт на машине со средней скоростью 40 км/ч (считайте 22 км).",
+"Husniya walks 0.3 km from home to the station (5 km/h), waits 3 min, travels 22 km by train (88 km/h) and walks 0.7 km from the station to school. Sindor’s mother drives him at an average speed of 40 km/h (take the distance as 22 km)."
+],
+[
+"Sindor maktabga necha minutda yetadi? Husniya necha minutda yetadi?",
+"За сколько минут Синдор доедет до школы? За сколько минут доберётся Хусния?",
+"How many minutes does Sindor take to get to school? How many minutes does Husniya take?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T18": {
+"s": "shilliq",
+"P": {
+"v": 0.0043
+},
+"h": "s = 180 cm · t = 7,0 min",
+"giv": {
+"s": [
+180,
+"cm"
+],
+"t": [
+7,
+"min"
+]
+},
+"say": [
+[
+"Shilliqqurt 180 cm yo‘lni 7,0 minutda o‘tdi.",
+"Улитка проползла 180 см за 7,0 минуты.",
+"A snail travels 180 cm in 7.0 minutes."
+],
+[
+"O‘rtacha tezligini toping.",
+"Найдите её среднюю скорость.",
+"Find its average speed."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T01": {
+"s": "darcha",
+"P": {
+"v": 0.8,
+"d": 1
+},
+"h": "v = s / t",
+"giv": {
+"t": [
+1,
+"h"
+]
+},
+"say": [
+[
+"Yo‘l, vaqt va tezlik kattaliklari.",
+"Величины: путь, время и скорость.",
+"The quantities distance, time and speed."
+],
+[
+"Har uch kattalikning SI dagi birligini yozing. SI ga kirmaydigan boshqa birliklarini va o‘lchash asboblarini yozing. 1 soatda necha sekund bor?",
+"Запишите единицу СИ для каждой из трёх величин. Запишите другие, внесистемные единицы и измерительные приборы. Сколько секунд в 1 часе?",
+"Write the SI unit of each of the three quantities. Write other, non-SI units and the measuring instruments. How many seconds are there in 1 hour?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T02": {
+"s": "darcha",
+"P": {
+"v": 2.8,
+"d": 2.24
+},
+"h": "s = 2,24 m · t = 0,80 s",
+"pm": {
+"v": "s/t",
+"d": "s"
+},
+"giv": {
+"s": [
+2.24,
+"m"
+],
+"t": [
+0.8,
+"s"
+]
+},
+"say": [
+[
+"Aravacha tezligi ikki nurli darcha yordamida o‘lchanmoqda.",
+"Скорость тележки измеряют с помощью двух световых ворот.",
+"The speed of a trolley is being measured with two light gates."
+],
+[
+"Tezlikni topish uchun yana nimani o‘lchash kerak? Darchalar orasi 2,24 m, aravacha uni 0,80 s da o‘tdi. O‘rtacha tezlikni hisoblang.",
+"Что ещё нужно измерить, чтобы найти скорость? Расстояние между воротами 2,24 м, тележка прошла его за 0,80 с. Вычислите среднюю скорость.",
+"What else must be measured to find the speed? The gates are 2.24 m apart and the trolley takes 0.80 s to travel between them. Calculate the average speed."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T03": {
+"s": "detektor",
+"P": {
+"v": 24
+},
+"h": "s = 1,2 m · t = 0,050 s",
+"pm": {
+"v": "s/t"
+},
+"giv": {
+"s": [
+1.2,
+"m"
+],
+"t": [
+0.05,
+"s"
+],
+"v": [
+25,
+"m/s"
+]
+},
+"say": [
+[
+"Yo‘lga ko‘milgan ikki detektor orasi 1,2 m; tezlik chegarasi 25 m/s. Avtomobil bu masofani 0,050 s da o‘tdi.",
+"Два датчика в дороге находятся на расстоянии 1,2 м; ограничение скорости 25 м/с. Автомобиль прошёл это расстояние за 0,050 с.",
+"Two detectors in the road are 1.2 m apart; the speed limit is 25 m/s. A car covers this distance in 0.050 s."
+],
+[
+"Avtomobil tezligi qanday hisoblanadi? Avtomobil tezligini hisoblang. Chegarani buzmaydigan avtomobil detektorlar orasini kamida qancha vaqtda o‘tishi kerak?",
+"Как вычисляется скорость автомобиля? Вычислите скорость автомобиля. За какое наименьшее время автомобиль может пройти между датчиками, не нарушая ограничения?",
+"How is the speed of the car worked out? Calculate the speed of the car. What is the shortest time a car can take between the detectors without breaking the limit?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T04": {
+"s": "detektor",
+"P": {
+"v": 30
+},
+"h": "s = 1,2 m",
+"giv": {},
+"say": [
+[
+"Tezlik chegarasi buzilganda ogohlantirish chirog‘i yonishi kerak.",
+"При превышении скорости должна загораться предупреждающая лампа.",
+"A warning light must come on when the speed limit is broken."
+],
+[
+"Bunday tizim qanday ishlashini qisqacha yozing.",
+"Кратко опишите, как работает такая система.",
+"Briefly describe how such a system could work."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T05": {
+"s": "yol",
+"P": {
+"L": 100,
+"r": 17,
+"mv": [
+{
+"k": "car",
+"v": 23.80952380952381,
+"c": 13114910,
+"z": -2.4,
+"n": [
+"qizil",
+"красный",
+"red"
+]
+},
+{
+"k": "car",
+"v": 26.315789473684212,
+"c": 1409085,
+"z": 0.2,
+"n": [
+"yashil",
+"зелёный",
+"green"
+]
+},
+{
+"k": "car",
+"v": 21.27659574468085,
+"c": 15381256,
+"z": 2.7,
+"n": [
+"sariq",
+"жёлтый",
+"yellow"
+]
+}
+]
+},
+"h": "s = 100 m · t = 4,2 s; 3,8 s; 4,7 s",
+"giv": {
+"s": [
+100,
+"m"
+],
+"t": [
+4.7,
+"s"
+]
+},
+"say": [
+[
+"Uch avtomobil 100 m ni bosib o‘tdi: qizil — 4,2 s, yashil — 3,8 s, sariq — 4,7 s.",
+"Три автомобиля проехали 100 м: красный — за 4,2 с, зелёный — за 3,8 с, жёлтый — за 4,7 с.",
+"Three cars travel 100 m: the red one in 4.2 s, the green one in 3.8 s and the yellow one in 4.7 s."
+],
+[
+"Qizil avtomobil tezligi. Yashil avtomobil tezligi. Sariq avtomobil tezligi.",
+"Скорость красного автомобиля. Скорость зелёного автомобиля. Скорость жёлтого автомобиля.",
+"Speed of the red car. Speed of the green car. Speed of the yellow car."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T06": {
+"s": "samolyot",
+"P": {
+"v": 250
+},
+"h": "s = 1200 km · t = 1 h 20 min",
+"giv": {
+"s": [
+1200,
+"km"
+],
+"t": [
+80,
+"min"
+]
+},
+"say": [
+[
+"Reaktiv samolyot 1 soat 20 minutda 1200 km uchadi.",
+"Реактивный самолёт пролетает 1200 км за 1 час 20 минут.",
+"A jet aircraft travels 1200 km in 1 hour 20 minutes."
+],
+[
+"Masofani metrda ifodalang. Parvoz vaqtini minutda ifodalang. Parvoz vaqtini sekundda ifodalang. O‘rtacha tezlikni hisoblang.",
+"Выразите расстояние в метрах. Выразите время полёта в минутах. Выразите время полёта в секундах. Вычислите среднюю скорость.",
+"Give the distance in metres. Give the flight time in minutes. Give the flight time in seconds. Calculate the average speed."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T07": {
+"s": "tosh",
+"P": {},
+"h": "0–2 s: 20 m · 2–3 s: 25 m",
+"giv": {
+"s": [
+20,
+"m"
+],
+"t": [
+2,
+"s"
+],
+"s1": [
+20,
+"m"
+],
+"t1": [
+2,
+"s"
+],
+"s2": [
+25,
+"m"
+],
+"t2": [
+1,
+"s"
+]
+},
+"say": [
+[
+"Tosh 20 m balandlikdan 2,0 s da tushdi; keyingi 1 s da yana 25 m tushdi.",
+"Камень упал с высоты 20 м за 2,0 с; за следующую 1 с он пролетел ещё 25 м.",
+"A stone falls 20 m in 2.0 s and then a further 25 m in the next 1 s."
+],
+[
+"Dastlabki 2,0 s dagi o‘rtacha tezlik. 3 s davomidagi o‘rtacha tezlik. Nega faqat o‘rtacha tezlikni hisoblay olamiz? Toshning vektor tezligi haqida yozing.",
+"Средняя скорость за первые 2,0 с. Средняя скорость за 3 с. Почему мы можем вычислить только среднюю скорость? Напишите о векторе скорости камня.",
+"Average speed during the first 2.0 s. Average speed during the 3 s. Why can we only calculate the average speed? Write about the velocity of the stone."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T08": {
+"s": "tolqin",
+"P": {
+"d": 200,
+"w": "radio"
+},
+"h": "v = 300 000 km/s · s = 200 m",
+"pm": {
+"d": "s"
+},
+"giv": {
+"v": [
+300000,
+"km/s"
+],
+"s": [
+200,
+"m"
+]
+},
+"say": [
+[
+"Radar 300 000 km/s tezlikdagi mikroto‘lqin yuboradi; buyum 200 m uzoqlikda.",
+"Радар посылает микроволны со скоростью 300 000 км/с; предмет находится на расстоянии 200 м.",
+"A radar sends out microwaves at 300 000 km/s; the object is 200 m away."
+],
+[
+"To‘lqin buyumga borib, qaytib kelishi uchun qancha vaqt ketadi?",
+"За какое время волна дойдёт до предмета и вернётся?",
+"How long does the wave take to reach the object and return?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T09": {
+"s": "yol",
+"P": {
+"L": 1000,
+"r": 17,
+"mv": [
+{
+"k": "car",
+"v": 22,
+"c": 1920728,
+"z": 1.6,
+"n": [
+"avtomobil",
+"автомобиль",
+"car"
+]
+},
+{
+"k": "qush",
+"v": 25,
+"z": -1.6,
+"n": [
+"qaldirg‘och (kattalashtirilgan)",
+"ласточка (увеличена)",
+"swallow (enlarged)"
+]
+}
+]
+},
+"h": "22 m/s, 35 s · 25 m/s, 1,0 km",
+"giv": {
+"v": [
+25,
+"m/s"
+],
+"t": [
+35,
+"s"
+],
+"s": [
+1,
+"km"
+]
+},
+"say": [
+[
+"Tezlik formulasidan yo‘l va vaqtni topish.",
+"Нахождение пути и времени из формулы скорости.",
+"Finding distance and time from the speed formula."
+],
+[
+"Avtomobil 22 m/s tezlikda 35 s da qancha masofa o‘tadi? Qaldirg‘och 25 m/s tezlikda 1,0 km ni qancha vaqtda uchadi?",
+"Какое расстояние пройдёт автомобиль за 35 с со скоростью 22 м/с? За какое время ласточка пролетит 1,0 км со скоростью 25 м/с?",
+"How far does a car travel in 35 s at 22 m/s? How long does a swallow take to fly 1.0 km at 25 m/s?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T10": {
+"s": "poyezd",
+"P": {
+"v": 50,
+"S": 220,
+"T": 180
+},
+"h": "180 m · 50 m/s · 220 m",
+"giv": {
+"l": [
+180,
+"m"
+],
+"v": [
+50,
+"m/s"
+],
+"s": [
+220,
+"m"
+]
+},
+"say": [
+[
+"Uzunligi 180 m bo‘lgan tezyurar poyezd 50 m/s tezlikda harakatlanmoqda.",
+"Скорый поезд длиной 180 м движется со скоростью 50 м/с.",
+"An express train 180 m long is travelling at 50 m/s."
+],
+[
+"Chorrahada turgan odam yonidan qancha vaqtda o‘tadi? Uzunligi 220 m stansiyadan to‘liq o‘tib ketishi uchun-chi?",
+"За какое время он проедет мимо человека, стоящего на переезде? А чтобы полностью проехать станцию длиной 220 м?",
+"How long does it take to pass a person standing at a crossing? How long does it take to pass completely through a station 220 m long?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-T11": {
+"s": "yol",
+"P": {
+"L": 100,
+"y": "track",
+"r": 12,
+"mv": [
+{
+"k": "yur",
+"v": 10,
+"z": -1.2,
+"n": [
+"g‘olib",
+"победитель",
+"winner"
+]
+},
+{
+"k": "yur",
+"v": 9.803921568627452,
+"z": 1.2,
+"o": {
+"top": 2450411,
+"bot": 1120295,
+"shorts": 1,
+"sleeve": "vest",
+"skin": 11893328
+},
+"n": [
+"ikkinchi",
+"второй",
+"second"
+]
+}
+]
+},
+"h": "s = 100 m · 10,00 s · 10,20 s",
+"giv": {
+"s": [
+100,
+"m"
+],
+"t1": [
+10,
+"s"
+],
+"t2": [
+10.2,
+"s"
+]
+},
+"say": [
+[
+"100 m poygada g‘olib 10,00 s da, ikkinchi o‘rin 10,20 s da marraga yetdi (ikkalasi o‘rtacha tezlikda yugurgan deb oling).",
+"В забеге на 100 м победитель финишировал за 10,00 с, второй — за 10,20 с (считайте, что оба бежали со своей средней скоростью).",
+"In a 100 m race the winner finishes in 10.00 s and the runner-up in 10.20 s (assume both run at their average speed)."
+],
+[
+"G‘olib marrani kesgan paytda ikkinchi poygachi necha metr orqada edi?",
+"На сколько метров отставал второй бегун, когда победитель пересёк финиш?",
+"How many metres behind was the second runner when the winner crossed the line?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O01": {
+"s": "yol",
+"P": {
+"L": 300,
+"r": 11,
+"mv": [
+{
+"k": "car",
+"v": 12.5,
+"c": 16054008,
+"z": 1.6,
+"n": [
+"avtomobil",
+"автомобиль",
+"car"
+]
+}
+]
+},
+"h": "45 km/h · 128 460 km",
+"giv": {},
+"say": [
+[
+"Avtomobil panelida ikki son ko‘rinib turibdi: 45 km/h va 128 460 km.",
+"На панели автомобиля видны два числа: 45 км/ч и 128 460 км.",
+"Two numbers are shown on a car dashboard: 45 km/h and 128 460 km."
+],
+[
+"Qaysi biri tezlik, ikkinchisi nimani bildiradi? Faqat odometr va soat bilan safarning o‘rtacha tezligini qanday topasiz?",
+"Какое из них скорость и что означает второе? Как найти среднюю скорость поездки только с помощью одометра и часов?",
+"Which one is the speed, and what does the other one tell you? How can you find the average speed of a trip using only the odometer and a clock?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O02": {
+"s": "yol",
+"P": {
+"L": 900,
+"r": 9,
+"ts": 4,
+"mv": [
+{
+"k": "pie",
+"v": 1.25,
+"z": -3.4,
+"o": {
+"top": 16096779,
+"bot": 2042167,
+"sleeve": "long",
+"longHair": 1
+},
+"n": [
+"Madina",
+"Мадина",
+"Madina"
+]
+}
+]
+},
+"h": "s = 900 m · t = 12 min",
+"pm": {
+"mv.0.v": "s/t"
+},
+"giv": {
+"s": [
+900,
+"m"
+],
+"t": [
+12,
+"min"
+]
+},
+"say": [
+[
+"Madina uyidan maktabgacha 900 m yo‘lni 12 minutda piyoda bosib o‘tadi.",
+"Мадина проходит пешком 900 м от дома до школы за 12 минут.",
+"Madina walks 900 m from home to school in 12 minutes."
+],
+[
+"Madinaning o‘rtacha tezligini m/s da toping.",
+"Найдите среднюю скорость Мадины в м/с.",
+"Find Madina’s average speed in m/s."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O03": {
+"s": "yol",
+"P": {
+"L": 200,
+"r": 11,
+"mv": [
+{
+"k": "car",
+"v": 12.5,
+"c": 13114910,
+"z": 1.6,
+"n": [
+"avtomobil",
+"автомобиль",
+"car"
+]
+}
+]
+},
+"h": "v = 45 km/h · t = 4,0 s",
+"pm": {
+"mv.0.v": "v"
+},
+"giv": {
+"v": [
+45,
+"km/h"
+],
+"t": [
+4,
+"s"
+]
+},
+"say": [
+[
+"Fotosuratdagi haqiqiy spidometr 45 km/h ni ko‘rsatmoqda. Tezlik o‘zgarmaydi deb oling.",
+"Настоящий спидометр на фотографии показывает 45 км/ч. Считайте, что скорость не меняется.",
+"The real speedometer in the photo reads 45 km/h. Assume the speed stays the same."
+],
+[
+"Bu tezlikni m/s da ifodalang. Avtomobil 4,0 s da necha metr yuradi?",
+"Выразите эту скорость в м/с. Сколько метров проедет автомобиль за 4,0 с?",
+"Express this speed in m/s. How many metres does the car travel in 4.0 s?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O04": {
+"s": "xarita",
+"P": {
+"v": 70,
+"L": 84
+},
+"h": "s = 84 km · v = 70 km/h",
+"pm": {
+"v": "v"
+},
+"giv": {
+"s": [
+84,
+"km"
+],
+"v": [
+70,
+"km/h"
+]
+},
+"say": [
+[
+"Oila Qo‘qondan Farg‘onaga avtomobilda o‘rtacha 70 km/h tezlikda bordi. Yo‘l uzunligini 84 km deb oling. Masofa shartli misol: aniq yo‘l uzunligini xarita ilovasidan o‘zingiz tekshiring.",
+"Семья ехала на автомобиле из Коканда в Фергану со средней скоростью 70 км/ч. Длину дороги примите равной 84 км. Расстояние условное: точную длину дороги проверьте в картографическом приложении.",
+"A family drove from Kokand to Fergana at an average speed of 70 km/h. Take the road to be 84 km long. The distance is an assumed value: check the exact road length in a map app."
+],
+[
+"Safar necha minut davom etdi?",
+"Сколько минут длилась поездка?",
+"How many minutes did the trip take?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O05": {
+"s": "poyezd",
+"P": {
+"v": 41.666666666666664,
+"S": 220,
+"T": 180
+},
+"h": "s = 330 km · t = 2 h 12 min",
+"giv": {
+"s": [
+330,
+"km"
+],
+"t": [
+132,
+"min"
+]
+},
+"say": [
+[
+"Tezyurar poyezd 330 km yo‘lni 2 soat 12 minutda bosib o‘tdi (shartli misol).",
+"Скоростной поезд прошёл 330 км за 2 часа 12 минут (условный пример).",
+"A high-speed train covered 330 km in 2 hours 12 minutes (an assumed example)."
+],
+[
+"Poyezdning o‘rtacha tezligini km/h da toping.",
+"Найдите среднюю скорость поезда в км/ч.",
+"Find the average speed of the train in km/h."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O06": {
+"s": "darcha",
+"P": {
+"v": 0.45,
+"d": 1.2
+},
+"h": "s = 2,7 m · t = 6,0 s",
+"giv": {
+"s": [
+2.7,
+"m"
+],
+"t": [
+6,
+"s"
+],
+"s1": [
+2.7,
+"m"
+],
+"t1": [
+6,
+"s"
+],
+"t2": [
+10,
+"s"
+]
+},
+"say": [
+[
+"O‘quvchilar elektr aravachaning yo‘lini har 2 sekundda belgilab borishdi. Natijalar jadvalda va grafikda berilgan.",
+"Ученики отмечали путь электрической тележки каждые 2 секунды. Результаты даны в таблице и на графике.",
+"Students marked the distance of an electric trolley every 2 seconds. The results are in the table and the graph."
+],
+[
+"Jadvalning oxirgi ustunidan foydalanib, aravacha tezligini toping. Harakat o‘zgarmasa, aravacha 10 s da qancha yo‘l bosadi? Grafikda chiziq tikroq bo‘lsa, bu nimani anglatadi?",
+"По последнему столбцу таблицы найдите скорость тележки. Какой путь пройдёт тележка за 10 с, если движение не изменится? Что означает более крутая линия на графике?",
+"Use the last column of the table to find the speed of the trolley. How far will the trolley travel in 10 s if the motion does not change? What does a steeper line on the graph mean?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O07": {
+"s": "yol",
+"P": {
+"L": 600,
+"r": 12,
+"n": 2,
+"mv": [
+{
+"k": "car",
+"v": 16.666666666666668,
+"c": 1920728,
+"z": 1.6,
+"n": [
+"avtomobil",
+"автомобиль",
+"car"
+],
+"v2": 8.333333333333334
+}
+],
+"bel": [
+[
+"0",
+"30 km",
+"60 km"
+]
+]
+},
+"h": "30 km: 60 km/h · 30 km: 30 km/h",
+"pm": {
+"mv.0.v": "v1",
+"mv.0.v2": "v2"
+},
+"giv": {
+"s": [
+30,
+"km"
+],
+"v1": [
+60,
+"km/h"
+],
+"v2": [
+30,
+"km/h"
+]
+},
+"say": [
+[
+"Avtomobil 30 km yo‘lni 60 km/h, keyingi 30 km ni 30 km/h tezlikda o‘tdi.",
+"Автомобиль проехал 30 км со скоростью 60 км/ч и следующие 30 км со скоростью 30 км/ч.",
+"A car travels 30 km at 60 km/h and the next 30 km at 30 km/h."
+],
+[
+"Avval hisoblamasdan ayting: o‘rtacha tezlik 45 km/h dan kattami, kichikmi yoki tengmi? Sababini yozing. Butun yo‘ldagi o‘rtacha tezlikni toping.",
+"Сначала без вычислений: средняя скорость больше, меньше 45 км/ч или равна? Объясните. Найдите среднюю скорость на всём пути.",
+"Before calculating: is the average speed more than, less than or equal to 45 km/h? Explain. Find the average speed for the whole journey."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O08": {
+"s": "tolqin",
+"P": {
+"d": 85,
+"w": "tovush"
+},
+"h": "v = 340 m/s · t = 0,50 s",
+"giv": {
+"v": [
+340,
+"m/s"
+],
+"t": [
+0.5,
+"s"
+]
+},
+"say": [
+[
+"O‘quvchi qoya ro‘parasida turib chapak chaldi va aks-sadoni 0,50 s dan keyin eshitdi. Havoda tovush tezligi 340 m/s.",
+"Ученик хлопнул в ладоши перед скалой и услышал эхо через 0,50 с. Скорость звука в воздухе 340 м/с.",
+"A student claps in front of a cliff and hears the echo 0.50 s later. The speed of sound in air is 340 m/s."
+],
+[
+"Qoyagacha bo‘lgan masofani toping. Bu usul bilan 5 m masofani sekundomer yordamida o‘lchab bo‘ladimi?",
+"Найдите расстояние до скалы. Можно ли таким способом с секундомером измерить расстояние 5 м?",
+"Find the distance to the cliff. Could you measure a distance of 5 m this way with a stopwatch?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O09": {
+"s": "poyezd",
+"P": {
+"v": 25,
+"S": 350,
+"T": 150
+},
+"h": "6,0 s · 350 m: 20 s",
+"giv": {
+"s": [
+350,
+"m"
+],
+"t1": [
+6,
+"s"
+],
+"t2": [
+20,
+"s"
+]
+},
+"say": [
+[
+"Poyezd yo‘l chetidagi ustun yonidan 6,0 s da, uzunligi 350 m ko‘prikdan esa 20 s da to‘liq o‘tdi. Tezligi o‘zgarmas.",
+"Поезд прошёл мимо столба за 6,0 с, а мост длиной 350 м полностью проехал за 20 с. Скорость постоянна.",
+"A train passes a post in 6.0 s and completely crosses a 350 m bridge in 20 s. Its speed is constant."
+],
+[
+"Poyezd tezligini toping. Poyezd uzunligini toping.",
+"Найдите скорость поезда. Найдите длину поезда.",
+"Find the speed of the train. Find the length of the train."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O10": {
+"s": "yol",
+"P": {
+"L": 100,
+"r": 11,
+"mv": [
+{
+"k": "car",
+"v": 20,
+"c": 1409085,
+"z": 1.6,
+"n": [
+"avtomobil",
+"автомобиль",
+"car"
+]
+}
+]
+},
+"h": "v = 72 km/h · t = 2,0 s",
+"pm": {
+"mv.0.v": "v"
+},
+"giv": {
+"v": [
+72,
+"km/h"
+],
+"t": [
+2,
+"s"
+]
+},
+"say": [
+[
+"72 km/h tezlikda ketayotgan haydovchi telefonga 2,0 s qaradi.",
+"Водитель, едущий со скоростью 72 км/ч, на 2,0 с посмотрел в телефон.",
+"A driver travelling at 72 km/h looks at a phone for 2.0 s."
+],
+[
+"Shu vaqtda avtomobil yo‘lga qaralmagan holda necha metr yurdi? Yo‘lda piyoda uchun bu nimani anglatadi? Bitta xavfsizlik qoidasini yozing.",
+"Сколько метров автомобиль проехал, пока водитель не смотрел на дорогу? Что это значит для пешехода? Запишите одно правило безопасности.",
+"How many metres did the car travel while the driver was not watching the road? What does this mean for a pedestrian? Write one safety rule."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O11": {
+"s": "darcha",
+"P": {
+"v": 1,
+"d": 1.26
+},
+"h": "1,24 s · 1,30 s · 1,22 s · 1,28 s",
+"giv": {
+"t1": [
+1.24,
+"s"
+],
+"t2": [
+1.3,
+"s"
+],
+"t3": [
+1.22,
+"s"
+],
+"t4": [
+1.28,
+"s"
+]
+},
+"say": [
+[
+"Darchalar orasi 1,26 m. O‘quvchi tajribani bir xil turtki bilan to‘rt marta takrorladi: 1,24 s; 1,30 s; 1,22 s; 1,28 s.",
+"Расстояние между воротами 1,26 м. Ученик четыре раза повторил опыт с одинаковым толчком: 1,24 с; 1,30 с; 1,22 с; 1,28 с.",
+"The gates are 1.26 m apart. A student repeats the experiment four times with the same push: 1.24 s, 1.30 s, 1.22 s and 1.28 s."
+],
+[
+"O‘rtacha vaqtni toping. Beshinchi o‘lchash 1,62 s chiqdi. Uni o‘rtachaga qo‘shasizmi? Avval nimani tekshirasiz?",
+"Найдите среднее время. Пятое измерение дало 1,62 с. Включите ли вы его в среднее? Что проверите сначала?",
+"Find the mean time. A fifth reading is 1.62 s. Would you include it in the mean? What would you check first?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M01-O12": {
+"s": "detektor",
+"P": {
+"v": 11
+},
+"h": "s = 1,5 m · v = 30 km/h",
+"giv": {
+"s": [
+1.5,
+"m"
+],
+"v": [
+30,
+"km/h"
+]
+},
+"say": [
+[
+"Maktab oldidagi yo‘lda tezlik chegarasi 30 km/h. Siz yo‘lga oralig‘i 1,5 m bo‘lgan ikki detektor o‘rnatib, tez ketayotgan haydovchini ogohlantiruvchi tablo loyihalaysiz.",
+"На дороге у школы ограничение 30 км/ч. Вы проектируете табло, предупреждающее быстрых водителей: в дороге два датчика на расстоянии 1,5 м.",
+"The speed limit outside a school is 30 km/h. You design a sign that warns fast drivers, using two detectors 1.5 m apart in the road."
+],
+[
+"Tablo qaysi vaqtdan qisqa bo‘lganda yonishi kerak? Loyihangizni chizing va yozing: qurilma qismlari, o‘lchash xatosi manbasi, sinash rejasi. Uni quyidagi mezonlar bilan baholang.",
+"При времени меньше какого значения должно загораться табло? Нарисуйте и опишите проект: части устройства, источник погрешности, план испытания. Оцените его по критериям ниже.",
+"Below what time should the sign light up? Draw and describe your design: the parts, a source of error and a test plan. Mark it with the criteria below."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

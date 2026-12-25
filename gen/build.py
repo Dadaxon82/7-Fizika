@@ -11,6 +11,9 @@ import matn
 import mashq11
 import mashq12
 import boyit
+import yech
+import m21
+from matn import L as TT
 
 PAGES = []  # i18n.Page — tarjima birliklari va ovoz bloklari
 FULL = {"mavzu-1-1.html", "model-1-1.html", "mashq-1-1.html", "mavzu-1-2.html", "model-1-2.html", "mashq-1-2.html", "mavzu-1-3.html", "model-1-3.html", "mashq-1-3.html"} | {f"{k}-{n.replace('.', '-')}.html" for n in matn.TAYYOR for k in ("mavzu", "mashq", "model")}  # to'liq uch tilli sahifalar (pilot); qolganlari bobma-bob qo'shiladi
@@ -183,6 +186,34 @@ def tol_note(s):
     return f'<span class="u">{tag}Ruxsat etilgan farq ±{round(s["tol"]*100)} %.{bir}</span>'
 
 
+# Uch sahifali yangi andoza (mavzu bayoni → mashq daftari → masalalar): namuna tasdiqlangach mavzular shu yerga qo‘shiladi
+YANGI = {"2.1": m21}
+FULL |= {f"masala-{n.replace('.', '-')}.html" for n in YANGI}
+UCH = [("mavzu", TT("Mavzu bayoni", "Объяснение темы", "Lesson")), ("mashq", TT("Mashq daftari", "Рабочая тетрадь", "Workbook")), ("masala", TT("Mustaqil masalalar", "Самостоятельные задачи", "Independent problems"))]
+
+
+def uch(t, joriy):
+    if t["n"] not in YANGI:
+        return ""
+    x = t["n"].replace(".", "-")
+    return ('<nav class="uch" aria-label="' + TT("Mavzu sahifalari", "Страницы темы", "Topic pages") + '"><div class="container">' + "".join(
+        f'<a href="{k}-{x}.html"{" aria-current=" + chr(34) + "page" + chr(34) if k == joriy else ""}><b>{i}</b> <span>{nom}</span></a>' for i, (k, nom) in enumerate(UCH, 1)) + "</div></nav>")
+
+
+def yangi_card(p):
+    """Bosqichma-bosqich tekshiriladigan karta: 3D sahna, ovozli shart va yechim muharriri (gen/yech.py)."""
+    k = p["id"][-3:]; B, sahna = yech.BAND[p["topic"]].get(k, {}), yech.SAHNA[p["topic"]][k]
+    subs = []
+    for i, s in enumerate(p["subs"]):
+        y = B.get(i); assert bool(y) == bool(s["ans"]), (p["id"], i)
+        if y:
+            v, u = s["ans"][0]; assert u == y["ans"][1] and abs(v / y["ans"][0] - 1) < .01, (p["id"], i, v, y["ans"])
+        subs.append((s["l"], s["q"], y, steps8(s) if y else s["model"]))
+    yech.shart(p["topic"], p["id"], sahna, p["cond"], [s["q"] for s in p["subs"]], [y for _, _, y, _ in subs])
+    chips = f'<span class="chip c">{src_txt(p)}</span><span class="chip">{DARAJA[p["daraja"]]}</span><span class="chip v">{TUR[p["tur"]]}</span>'
+    return yech.karta(p["id"], chips, p["cond"], subs, f'data-topic="{p["topic"]}" data-bob="{p["bob"]}"')
+
+
 def problem_card(p, h="h3"):
     # extra — kitobda yo‘q, shuning uchun kitob manbasi yozilmaydi
     chips = (("" if p["extra"] else f'<span class="chip c">{src_txt(p)}</span>') + f'<span class="chip">{DARAJA[p["daraja"]]}</span><span class="chip v">{TUR[p["tur"]]}</span>'
@@ -304,7 +335,7 @@ def teacher_plan(t):
 
 
 def page(title, desc, active, body, three=False):
-    return head(title, desc) + header(active) + f'<main id="main">{body}</main>' + footer(three=three)
+    return head(title, desc) + header(active) + f'<main id="main">{body}</main>' + footer(three=three).replace("</body>", f'<script src="js/yechim.js?v={V}" defer></script></body>' if " data-y=" in body else "</body>")
 
 
 def topic_page(t, prev, nxt):
@@ -340,7 +371,14 @@ def topic_page(t, prev, nxt):
     else:
         qz = [(q, *shuffled(o, a, zlib.crc32((t["id"] + q).encode())), ex) for q, o, a, ex in t["quiz"]]
         S_.append(sec("test", "4", "Bilimingizni tekshiring", quiz(qz, t["id"].lower() + "-q").replace('class="quiz"', f'class="quiz" data-tid="{t["id"]}"')))
-    S_.append(sec("masalalar", "5", f"Topshiriqlar ({len(probs)} ta)",
+    if t["n"] in YANGI:
+        dp = [p for p in probs if p["src"] == "D"]; x_ = t["n"].replace(".", "-")
+        S_.append(sec("masalalar", "5", f"Topshiriqlar ({len(dp)} ta)",
+                      f'<p class="muted">{TT("Bu yerda darslik savollari. Yechimni qadamlab yozing: har qadam alohida tekshiriladi, javob oldindan ochilmaydi.", "Здесь вопросы учебника. Записывайте решение по шагам: каждый шаг проверяется отдельно, ответ заранее не открывается.", "These are the textbook questions. Write your solution step by step: each step is checked separately and the answer is not shown in advance.")}</p>'
+                      + "".join(yangi_card(p) for p in dp)
+                      + f'<div class="actions"><a class="primary btn" href="mashq-{x_}.html">{TT("Mashq daftariga o‘tish →", "К рабочей тетради →", "Go to the workbook →")}</a><a class="secondary btn" href="masala-{x_}.html">{TT("Mustaqil masalalar →", "Самостоятельные задачи →", "Independent problems →")}</a></div>'))
+    else:
+        S_.append(sec("masalalar", "5", f"Topshiriqlar ({len(probs)} ta)",
                   '<p class="muted">Darslik va mashq kitobidagi topshiriqlar (sharti, sonlari va birliklari kitobdagidek). «O‘zim yechaman» — avval o‘zingiz; «Yechish usulini o‘rganaman» — 8 bosqichli yechim ketma-ket ochiladi.</p>'
                   + "".join(problem_card(p) for p in probs) + f'<p><a class="secondary btn" href="masalalar.html?mavzu={t["n"]}">Barcha topshiriqlar bo‘limida ochish →</a></p>'
                   # boyitilgan sahifada laboratoriya alohida bo‘lim emas (mundarija 12 band): topshiriqlar oxirida
@@ -361,7 +399,7 @@ def topic_page(t, prev, nxt):
     d = doc(toc, S_, pg)
     if X_:
         d = d.replace("<ol>", '<ol class="raqam">', 1)
-    return page(f"{t['n']}. {t['title']}", strip_tags(t["savol"]), "index.html#mavzular", hero_ + d, three=True)
+    return page(f"{t['n']}. {t['title']}", strip_tags(t["savol"]), "index.html#mavzular", hero_ + uch(t, "mavzu") + d, three=True)
 
 
 # ---------------- Mashq sahifalari (N.N-mashq) ----------------
@@ -397,7 +435,7 @@ def mashq11_page(t, nxt, m, probs, xato, hero_):
            f'<p class="muted">{M3[2]}</p><div class="m3d-wrap"><iframe class="m3d" src="{M3[0]}" title="Interaktiv model: {M3[1]} (3D)" loading="lazy" allow="fullscreen"></iframe></div>'
            f'<div class="m3d-bar"><button class="voice-btn" type="button" data-m3d-tour>{SPEAKER}<span>Ovozli namoyish</span></button><a class="secondary btn" href="{M3[0]}" target="_blank" rel="noopener">To‘liq oynada ochish ↗</a></div>') if M3 else None
     if t["n"] in MX:
-        S = boyit.mashq_bolimlar(t, MX[t["n"]], probs, mod, problem_card, m, xato); desc = "tayanch tushunchalar, asosiy formulalar, eslatma"
+        S = boyit.mashq_bolimlar(t, MX[t["n"]], probs, mod, yangi_card if t["n"] in YANGI else problem_card, m, xato); desc = "tayanch tushunchalar, asosiy formulalar, eslatma"
     else:
         mod_, desc = MASHQ_X[t["n"]]
         S = mod_.sections(t, probs, mod, problem_card)
@@ -406,7 +444,21 @@ def mashq11_page(t, nxt, m, probs, xato, hero_):
     toc = [(i, h) for i, h, _ in S]
     pg = pager((t["file"], f"{t['n']}. {t['title']}"), (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else ("qoshimcha.html", "Qo‘shimcha ma’lumotlar"))
     d = doc(toc, S_, pg).replace("<ol>", '<ol class="raqam">', 1)
-    return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: {desc}", "index.html#mavzular", hero_ + d, three=True)
+    return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: {desc}", "index.html#mavzular", hero_ + uch(t, "mashq") + d, three=True)
+
+
+# ---------------- Mustaqil masalalar (masala-N-N.html) ----------------
+def masala_page(t):
+    n = t["n"]; x = n.replace(".", "-"); B = BOB_OF[t["bob"]]
+    S = YANGI[n].bolimlar(yech.karta, yech.shart, lambda k: YANGI[n].FOTO.get(k, "") if hasattr(YANGI[n], "FOTO") else "", lambda s: f"<p>{s}</p>")
+    nk = sum(b.count('class="mcard"') for _, _, b in S)
+    nom = TT(f"{n}. Mustaqil masalalar", f"{n}. Самостоятельные задачи", f"{n}. Independent problems")
+    izoh = TT(f"«{t['title']}» mavzusi bo‘yicha mualliflik masalalari: 3D sahna, ovozli shart va bosqichma-bosqich tekshiruv.", *YANGI[n].IZOH)
+    h = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], n), (None, UCH[2][1])], f"{t['bob']}-BOB · {B['title']}", nom, izoh,
+             [("g", TT(f"{nk} ta masala", f"Задач: {nk}", f"{nk} problems")), ("a", TT("4 daraja", "4 уровня", "4 levels"))], read=True)
+    pg = pager((t["mfile"], f"{n}-mashq"), (t["file"], f"{n}. {t['title']}"))
+    d = doc([(i, b) for i, b, _ in S], [sec(i, str(k), b, c) for k, (i, b, c) in enumerate(S, 1)], pg).replace("<ol>", '<ol class="raqam">', 1)
+    return page(nom, izoh, "index.html#mavzular", h + uch(t, "masala") + d, three=True)
 
 
 # ---------------- Yakuniy bo'limlar ----------------
@@ -541,6 +593,10 @@ from modellar import M as _M
 MODELS.update({n: (f"model-{n.replace('.', '-')}.html", a, b, f"model-{n.replace('.', '-')}.js") for n, (a, b) in _M.items()})
 
 
+def TAJRIBA(js):  # modelda «Mustaqil tajriba» (scene.exp) bormi
+    return ".exp = {" in open(os.path.join(OUT, "js", js), encoding="utf-8").read()
+
+
 def model_page(file, title, js):
     return f"""<!doctype html>
 <html lang="uz-Latn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -550,7 +606,7 @@ def model_page(file, title, js):
 <body><div id="stage"><div id="labels"></div><div id="lupa" hidden><span>Lupa</span></div><div id="hud" aria-live="polite"></div></div>
 <div class="top"><button class="ibtn" id="full" type="button" aria-label="To‘liq ekran" title="To‘liq ekran (F)">⛶</button><nav id="scenes" aria-label="Sahnalar"></nav></div>
 <aside id="side" aria-label="Boshqaruv paneli"></aside><div id="cap" role="status"></div><div id="loader">3D MODEL TAYYORLANMOQDA…</div>
-<script src="vendor/three/three.min.js"></script>{GLTF if js == "model-vaqt.js" or js.startswith("model-") and js[6].isdigit() else ""}<script src="js/f7.js?v={V}"></script>{f'<script src="js/m3d.js?v={V}"></script>' if js[6].isdigit() else ""}<script src="js/{js}?v={V}"></script></body></html>
+<script src="vendor/three/three.min.js"></script>{GLTF if js == "model-vaqt.js" or js.startswith("model-") and js[6].isdigit() else ""}<script src="js/f7.js?v={V}"></script>{f'<script src="js/m3d.js?v={V}"></script>' if js[6].isdigit() else ""}{f'<script src="js/tajriba.js?v={V}"></script>' if TAJRIBA(js) else ""}<script src="js/{js}?v={V}"></script></body></html>
 """
 
 
@@ -621,13 +677,17 @@ def natijalar_page():
     return page("Natijalarim", "Fizika 7: o‘quvchi natijalari", "natijalarim.html", body)
 
 
+def masala_li(t):
+    return f'<li><a href="masala-{t["n"].replace(".", "-")}.html">{TT(f"{t['n']}-masalalar", f"{t['n']}-задачи", f"{t['n']} problems")}</a></li>' if t["n"] in YANGI else ""
+
+
 def index_page():
     bobs = []
     for B in BOBLAR:
         b = B.BOB; ts = [t for t in TOPICS if t["bob"] == b["n"]]
         np_ = sum(1 for p in PROBLEMS if p["bob"] == b["n"]); nl = sum(1 for L in LABS if L["bob"] == b["n"])
         lis = "".join(f'<li><a href="{t["file"]}"><b>{t["n"]}</b> {t["title"]}</a> <span class="muted">· {t["bet"]}-bet</span>'
-                      + (f'<ul class="mashq-li"><li><a href="{t["mfile"]}">{t["n"]}-mashq</a></li></ul>' if t["mfile"] else "") + '</li>' for t in ts)
+                      + (f'<ul class="mashq-li"><li><a href="{t["mfile"]}">{t["n"]}-mashq</a></li>{masala_li(t)}</ul>' if t["mfile"] else "") + '</li>' for t in ts)
         bobs.append(f'<div class="card" id="bob{b["n"]}"><span class="badge">darslik {b["bet"][0]}–{b["bet"][1]}-betlar</span><h3>{b["n"]}-BOB. {b["title"]}</h3><p class="muted">{b["intro"]}</p><ul>{lis}</ul><p class="muted" style="font-size:.8rem">{np_} ta topshiriq · {nl} ta 3D laboratoriya</p></div>')
     nb = sum(len(t["reja"]) for t in TOPICS)
     body = f"""<section class="hero7"><div class="container"><div><span class="eyebrow">7-SINF · FIZIKA · INTERAKTIV 3D DARSLIK</span>
@@ -708,6 +768,9 @@ def main():
     for i, t in enumerate(TOPICS):
         if t["mfile"]:
             write(t["mfile"], mashq_page(t, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
+    for t in TOPICS:
+        if t["n"] in YANGI:
+            write(f"masala-{t['n'].replace('.', '-')}.html", masala_page(t))
     for f, pg in zip([f for f, _ in END], [qoshimcha_page(), glossariy_page(), formulalar_page(), indeks_page(), minnatdorlik_page()]):
         write(f, pg)
     for n, (mf, mt, _, js) in MODELS.items():
@@ -725,6 +788,7 @@ def main():
     write_raw("MASALALAR.csv", "﻿" + masalalar_csv())
     matn.TMX = i18n.TM(OUT)
     matn.jadval(f"{OUT}/i18n/src/boblar.tsv")
+    yech.yoz(OUT)
     rep, todo = i18n.emit(OUT, PAGES, matn.TMX, FULL, matn.tarjima)
     write_raw("i18n/src/_yoq.json", json.dumps(matn.YOQ, ensure_ascii=False, indent=1) + "\n")  # tarjimasiz bo‘laklar
     print(f"  i18n ui: {i18n.emit_ui(OUT)} ta skript matni")

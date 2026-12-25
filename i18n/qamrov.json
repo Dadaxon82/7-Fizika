@@ -19,10 +19,10 @@
 "voice": 377
 },
 "mavzu-2-1.html": {
-"n": 704,
-"ru": 704,
-"en": 704,
-"voice": 667
+"n": 461,
+"ru": 461,
+"en": 461,
+"voice": 367
 },
 "mavzu-2-2.html": {
 "n": 427,
@@ -205,10 +205,10 @@
 "voice": 78
 },
 "mashq-2-1.html": {
-"n": 320,
-"ru": 320,
-"en": 320,
-"voice": 300
+"n": 259,
+"ru": 259,
+"en": 259,
+"voice": 243
 },
 "mashq-2-2.html": {
 "n": 184,
@@ -365,6 +365,12 @@
 "ru": 178,
 "en": 178,
 "voice": 104
+},
+"masala-2-1.html": {
+"n": 201,
+"ru": 201,
+"en": 201,
+"voice": 81
 },
 "qoshimcha.html": {
 "n": 123,
@@ -661,10 +667,10 @@
 "voice": 3
 },
 "index.html": {
-"n": 167,
+"n": 168,
 "ru": 17,
 "en": 17,
-"voice": 135
+"voice": 136
 },
 "annotatsiya.html": {
 "n": 41,
