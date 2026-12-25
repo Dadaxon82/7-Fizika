@@ -8,7 +8,7 @@ LV = {1: L("tayanch", "базовый", "basic"), 2: L("o‘rta", "средни�
 SIFAT, SON, GRAF, TAJ, HAYOT, TADQ = (L("sifat", "качественная", "qualitative"), L("hisob", "расчётная", "calculation"), L("jadval va grafik", "таблица и график", "table and graph"), L("tajriba", "экспериментальная", "experimental"),
                                       L("hayotiy", "жизненная", "real life"), L("tadqiqot", "исследование", "investigation"))
 IZOH = ("Авторские задачи по теме «Скорость»: 3D-сцена, озвученное условие и пошаговая проверка.", "Original problems on speed: a 3D scene, a spoken problem and step-by-step checking.")
-FOTO = {}  # rasmlar gen/foto21.py da
+from foto21 import FOTO
 
 
 def masalalar(foto_):
@@ -67,7 +67,7 @@ def masalalar(foto_):
      ("O12", 4, TADQ, L("Maktab oldidagi yo‘lda tezlik chegarasi 30 km/h. Siz yo‘lga oralig‘i 1,5 m bo‘lgan ikki detektor o‘rnatib, tez ketayotgan haydovchini ogohlantiruvchi tablo loyihalaysiz.", "На дороге у школы ограничение 30 км/ч. Вы проектируете табло, предупреждающее быстрых водителей: в дороге два датчика на расстоянии 1,5 м.", "The speed limit outside a school is 30 km/h. You design a sign that warns fast drivers, using two detectors 1.5 m apart in the road."),
       [("a", L("Tablo qaysi vaqtdan qisqa bo‘lganda yonishi kerak?", "При времени меньше какого значения должно загораться табло?", "Below what time should the sign light up?"), Y(dict(s=(1.5, "m"), v=(30, "km/h")), "t=s/v", "t", (.18, "s"), 1, var=dict(v=20), xul=T3("Vaqt 0,18 s dan qisqa bo‘lsa, tezlik 30 km/h dan katta va tablo yonadi.", "Если время меньше 0,18 с, скорость больше 30 км/ч и табло загорается.", "If the time is shorter than 0.18 s the speed is above 30 km/h and the sign lights up.")), L("30 km/h = 30 : 3,6 m/s; t = 1,5 × 3,6 : 30 = 0,18 s.", "30 км/ч = 30 : 3,6 м/с; t = 1,5 × 3,6 : 30 = 0,18 с.", "30 km/h = 30 ÷ 3.6 m/s; t = 1.5 × 3.6 ÷ 30 = 0.18 s.")),
        ("b", L("Loyihangizni chizing va yozing: qurilma qismlari, o‘lchash xatosi manbasi, sinash rejasi. Uni quyidagi mezonlar bilan baholang.", "Нарисуйте и опишите проект: части устройства, источник погрешности, план испытания. Оцените его по критериям ниже.", "Draw and describe your design: the parts, a source of error and a test plan. Mark it with the criteria below."), None, L("Namuna: ikki detektor, taymer, 0,18 s bilan solishtiruvchi qurilma va tablo. Detektorlar orasini 1 cm xato o‘lchash tezlikda qariyb 0,7 % xato beradi. Tezligi ma’lum velosiped va avtomobil bilan kamida uch martadan sinayman.", "Пример: два датчика, таймер, устройство сравнения с 0,18 с и табло. Ошибка в 1 см при измерении расстояния даёт около 0,7 % ошибки скорости. Испытаю не менее трёх раз с велосипедом и автомобилем известной скорости.", "Example: two detectors, a timer, a device that compares with 0.18 s, and a sign. A 1 cm error in the separation gives about 0.7% error in speed. I would test it at least three times with a bicycle and a car of known speed."))],
-      dict(s="detektor", P=dict(v=11), h="s = 1,5 m · v = 30 km/h"), ""),
+      dict(s="detektor", P=dict(v=11, D=1.5, lim=30), h="s = 1,5 m · v = 30 km/h"), ""),
     ]
 
 

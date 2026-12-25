@@ -550,6 +550,8 @@ def ui_voice():
         if cur and line.strip():
             uz, ru, en = line.split("\t")
             out.setdefault(cur, []).append(("v" + fnv(uz), {"uz": uz, "ru": ru, "en": en}, False, False))
+    for page, a in load(os.path.join(ROOT, "i18n", "src", "ovoz.json"), {}).items():  # tools/ovoz-matn.js yozadi: namoyish, masala shartlari, yechim izohlari
+        out.setdefault(page, []).extend(("v" + fnv(uz), {"uz": uz, "ru": ru, "en": en}, False, False) for uz, ru, en in a)
     return out
 
 

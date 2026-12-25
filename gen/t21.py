@@ -1,5 +1,6 @@
 """2.1 Tezlik — nazariya (darslik 34–39-betlar tartibida, o‘z so‘zlarimiz bilan), boyitma va mashq qismlari."""
 from matn import L
+from foto21 import FOTO, fig, ch, uch_, yoz
 from boyit import P, F, m3, bil, sina, misol, foto, juft, jad, toldir
 
 V = L("Tezlik", "Скорость", "Speed")
@@ -8,8 +9,7 @@ TH = [
   P("Tezlik jismning qanchalik tez harakatlanayotganini ko‘rsatadi: u 1 sekundda yoki 1 soatda bosib o‘tiladigan yo‘lga teng. Ikki jismdan qaysi biri tezroq ekanini bilish uchun ularning bir xil vaqtda o‘tgan yo‘lini yoki bir xil yo‘lga ketgan vaqtini solishtiramiz.",
     "Скорость показывает, насколько быстро движется тело: она равна пути, пройденному за 1 секунду или за 1 час. Чтобы узнать, какое из двух тел быстрее, сравнивают их пути за одинаковое время или время на одинаковом пути.",
     "Speed tells us how fast an object is moving: it equals the distance covered in 1 second or 1 hour. To find which of two objects is faster, compare the distances they cover in the same time, or the times they take for the same distance.")
-  + foto("tezlik/camera.webp", "Yo‘l kameralari va dronlar harakatni kuzatadi. Ikki nuqta orasidagi o‘rtacha tezlikni topish uchun shu nuqtalar oralig‘i va o‘tish vaqti kerak.",
-         "Камеры и дроны следят за движением. Чтобы найти среднюю скорость между двумя точками, нужны расстояние между ними и время проезда.", "Cameras and drones monitor traffic. To find the average speed between two points you need their separation and the travel time.")
+  + FOTO["spidometr"]
   + F(r"\(\text{tezlik} = \dfrac{\text{masofa}}{\text{vaqt}},\qquad v = \dfrac{s}{t}\)")),
  (L("O‘rtacha tezlik", "Средняя скорость", "Average speed"),
   P("Real harakatda tezlik doim o‘zgarib turadi: avtobus bekatda to‘xtaydi, keyin tezlashadi. Butun yo‘lni butun vaqtga bo‘lsak, <b>o‘rtacha tezlik</b> chiqadi. Harakatning ayrim paytlaridagi tezlik undan katta ham, kichik ham bo‘lishi mumkin.",
@@ -41,15 +41,15 @@ TH = [
     "Если известны две величины из трёх, найдём третью: путь — скорость умножить на время, время — путь разделить на скорость. Перед вычислением согласуйте единицы.",
     "If you know two of the three quantities you can find the third: multiply speed by time to get distance, or divide distance by speed to get time. Match the units before calculating.")
   + F(r"\(s = v\,t,\qquad t = \dfrac{s}{v}\)")
-  + juft(foto("tezlik/train.webp", "Mashinist o‘zgarmas tezlikda t vaqt ichida o‘tiladigan yo‘lni s = v · t bilan topadi.", "При постоянной скорости машинист находит путь за время t по формуле s = v · t.", "At constant speed a train driver finds the distance covered in time t from s = v · t."),
+  + juft(FOTO["afrosiyob"],
          foto("tezlik/plane.webp", "Uchuvchi parvoz vaqtini baholash uchun yo‘lni o‘rtacha tezlikka bo‘ladi. 900 m ni 3 s da uchish 300 m/s ga mos keladi.", "Чтобы оценить время полёта, пилот делит путь на среднюю скорость. 900 м за 3 с соответствуют 300 м/с.", "To estimate flight time a pilot divides the distance by the average speed. Flying 900 m in 3 s corresponds to 300 m/s."))
-  + foto("tezlik/orbit.webp", "Orbitadagi kema 44 000 km yo‘lni 8,0 km/s tezlikda 5500 s da, ya’ni taxminan 92 minutda bosib o‘tadi.", "Корабль на орбите проходит 44 000 км со скоростью 8,0 км/с за 5500 с, то есть примерно за 92 минуты.", "A spacecraft in orbit covers 44 000 km at 8.0 km/s in 5500 s, which is about 92 minutes.")
+  + fig("xks", 960, 640, "", "Orbitadagi kema 44 000 km yo‘lni 8,0 km/s tezlikda 5500 s da, ya’ni taxminan 92 minutda bosib o‘tadi.", "Корабль на орбите проходит 44 000 км со скоростью 8,0 км/с за 5500 с, то есть примерно за 92 минуты.", "A spacecraft in orbit covers 44 000 km at 8.0 km/s in 5500 s, which is about 92 minutes.")
   + m3("orbita", "orbita", "орбита", "orbit") + m3("poyezd", "poyezd va stansiya", "поезд и станция", "train and station")),
  (L("Vektor tezlik", "Вектор скорости", "Velocity"),
   P("Ba’zan yo‘nalish ham muhim: «50 km/h, shimolga». Yo‘nalishi bilan berilgan tezlik vektor kattalik bo‘ladi (3.6-mavzuda batafsil). Ikki jism qarama-qarshi yo‘nalishda harakatlansa, tezliklarini turli ishoralar bilan yozamiz.",
     "Иногда важно и направление: «50 км/ч на север». Скорость с указанным направлением — векторная величина (подробнее в теме 3.6). Если два тела движутся навстречу, их скорости записывают с разными знаками.",
     "Sometimes direction matters too: “50 km/h north”. A speed given with its direction is a velocity, a vector quantity (more in topic 3.6). If two objects move in opposite directions, we give their velocities opposite signs.")
-  + foto("tezlik/chase.webp", "Bir yo‘nalishda quvishda oraliq masofa har sekundda tezliklar ayirmasiga qisqaradi: 31 m/s va 25 m/s uchun bu 6 m.", "При погоне в одном направлении расстояние каждую секунду сокращается на разность скоростей: для 31 м/с и 25 м/с это 6 м.", "In a chase in one direction the gap closes each second by the difference in speeds: for 31 m/s and 25 m/s this is 6 m.")
+  + fig("gepard", 954, 492, ch(640, 74, 262, 74) + uch_(258, 74, -1, 0) + yoz(450, 46, L("tezlik v = 31 m/s", "скорость v = 31 м/с", "speed v = 31 m/s"), 310), "Bir yo‘nalishda quvishda oraliq masofa har sekundda tezliklar ayirmasiga qisqaradi: 31 m/s va 25 m/s uchun bu 6 m.", "При погоне в одном направлении расстояние каждую секунду сокращается на разность скоростей: для 31 м/с и 25 м/с это 6 м.", "In a chase in one direction the gap closes each second by the difference in speeds: for 31 m/s and 25 m/s this is 6 m.")
   + m3("quvish", "quvib yetish", "погоня", "catching up")),
  (L("Loyiha: shamol yugurishga qanday ta’sir qiladi?", "Проект: как ветер влияет на бег?", "Project: how does wind affect a race?"),
   P("400 m li yo‘lakda shamol bir tomonda yordam beradi, boshqa tomonda xalaqit beradi. Bu ta’sirlar bir-birini yo‘qotadimi? Yo‘q: shamolga qarshi sekin yugurilgani uchun u qismga ko‘proq vaqt ketadi, umumiy vaqt shamolsiz kundagidan katta bo‘ladi.",

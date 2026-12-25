@@ -13,6 +13,8 @@ import mashq12
 import boyit
 import yech
 import m21
+import metod21
+from foto21 import MANBA as FOTO21
 from matn import L as TT
 
 PAGES = []  # i18n.Page — tarjima birliklari va ovoz bloklari
@@ -188,6 +190,7 @@ def tol_note(s):
 
 # Uch sahifali yangi andoza (mavzu bayoni → mashq daftari → masalalar): namuna tasdiqlangach mavzular shu yerga qo‘shiladi
 YANGI = {"2.1": m21}
+METOD = {"2.1": metod21}
 FULL |= {f"masala-{n.replace('.', '-')}.html" for n in YANGI}
 UCH = [("mavzu", TT("Mavzu bayoni", "Объяснение темы", "Lesson")), ("mashq", TT("Mashq daftari", "Рабочая тетрадь", "Workbook")), ("masala", TT("Mustaqil masalalar", "Самостоятельные задачи", "Independent problems"))]
 
@@ -352,7 +355,7 @@ def topic_page(t, prev, nxt):
                   + (f'<h3>Asosiy formulalar</h3>' + "".join(f'<div class="formula">{f}</div>' for f in t["formula"]) if t["formula"] else "")
                   + f'<p class="muted" style="font-size:.85rem">Manba: darslik {t["bet"]}-bet; mashq kitobi — {t["wb"]}. Tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>'
                   + (f'<p><a class="secondary btn" href="{t["mfile"]}">{t["n"]}-mashq: tayanch tushunchalar, formulalar, eslatma →</a></p>' if t["mfile"] else "")))
-    S_.append(sec("nazariya", "2", "Nazariya" if len(t["th"]) > 6 or t["n"] in MX else "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"])))
+    S_.append(sec("nazariya", "2", "Nazariya" if len(t["th"]) > 6 or t["n"] in MX else "Qisqacha nazariya", "".join(f"<h3>{h}</h3>{x}" for h, x in t["th"] + ([METOD[t["n"]].HAYOT] if t["n"] in METOD else []))))
     M3 = MODELS.get(t["n"])
     if M3:
         S_.append(sec("model3d", "", f"Interaktiv model: {M3[1]} (3D)",
@@ -371,6 +374,8 @@ def topic_page(t, prev, nxt):
     else:
         qz = [(q, *shuffled(o, a, zlib.crc32((t["id"] + q).encode())), ex) for q, o, a, ex in t["quiz"]]
         S_.append(sec("test", "4", "Bilimingizni tekshiring", quiz(qz, t["id"].lower() + "-q").replace('class="quiz"', f'class="quiz" data-tid="{t["id"]}"')))
+    if t["n"] in METOD:
+        S_.append(sec(METOD[t["n"]].LOYIHA[0], "", *METOD[t["n"]].LOYIHA[1:]))
     if t["n"] in YANGI:
         dp = [p for p in probs if p["src"] == "D"]; x_ = t["n"].replace(".", "-")
         S_.append(sec("masalalar", "5", f"Topshiriqlar ({len(dp)} ta)",
@@ -388,7 +393,7 @@ def topic_page(t, prev, nxt):
         S_.append(sec("lab", str(n), "3D laboratoriya", "".join(card_link(L["file"], L["id"], L["title"], L["maqsad"]) for L in labs))); n += 1
     if X_:
         S_.append(sec("adabiyot", "", "Adabiyotlar", ul(X_["adab"]).replace("<ul", "<ul class=\"novoice\"", 1)))
-    S_.append(sec("oqituvchi", str(n), "O‘qituvchi uchun", teacher_plan(t) + (teacher_x(t) if X_ else "") + (f'<h3>Uy vazifasi</h3><p>{t["uy"]}</p>' if t["uy"] else "")))
+    S_.append(sec("oqituvchi", str(n), "O‘qituvchi uchun", teacher_plan(t) + (METOD[t["n"]].OQITUVCHI if t["n"] in METOD else "") + (teacher_x(t) if X_ else "") + (f'<h3>Uy vazifasi</h3><p>{t["uy"]}</p>' if t["uy"] else "")))
     S_ = [re.sub(r'<h2>(<span class="num">[^<]*</span>)?', f'<h2><span class="num">{i}</span>', x, count=1) for i, x in enumerate(S_, 1)]
     # Mundarija: boyitilgan mavzuda — sahifadagi barcha bo‘limlar, tartib raqami bilan (foydalanuvchi talabi); boshqalarida — qisqa ro‘yxat
     if X_:
@@ -450,7 +455,7 @@ def mashq11_page(t, nxt, m, probs, xato, hero_):
 # ---------------- Mustaqil masalalar (masala-N-N.html) ----------------
 def masala_page(t):
     n = t["n"]; x = n.replace(".", "-"); B = BOB_OF[t["bob"]]
-    S = YANGI[n].bolimlar(yech.karta, yech.shart, lambda k: YANGI[n].FOTO.get(k, "") if hasattr(YANGI[n], "FOTO") else "", lambda s: f"<p>{s}</p>")
+    S = YANGI[n].bolimlar(yech.karta, yech.shart, YANGI[n].FOTO.get, lambda s: f"<p>{s}</p>")
     nk = sum(b.count('class="mcard"') for _, _, b in S)
     nom = TT(f"{n}. Mustaqil masalalar", f"{n}. Самостоятельные задачи", f"{n}. Independent problems")
     izoh = TT(f"«{t['title']}» mavzusi bo‘yicha mualliflik masalalari: 3D sahna, ovozli shart va bosqichma-bosqich tekshiruv.", *YANGI[n].IZOH)
@@ -563,6 +568,7 @@ FOTO_MUALLIF = [
     ("Pulse_evaluation.JPG", "Pia von Lützau", "GFDL 1.2"),
     ("Christiaan-huygens4.jpg", "Bernard Vaillant (1686, pastel)", "jamoat mulki"),
 ]
+FOTO_JOY = [(f, a, "jamoat mulki" if l == "public domain" else l) for f, a, _, l in FOTO21.values()]  # hayotiy fotolar: ustiga o‘lchov chiziqlari qo‘shilgan
 
 
 def minnatdorlik_page():
@@ -574,6 +580,8 @@ def minnatdorlik_page():
             + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar va Yer xaritasi teksturasi (NASA suratlari asosida);', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', 'MakeHuman jamoasi va NAVER «Anny» asosidagi skeletli inson modeli (CC0, gamecraft misollaridan) — 3D sahnalardagi odamlar;', "ochiq litsenziyali shriftlar."])
             + "<p>Rasmlardagi odamlar — Wikimedia Commons’dagi erkin litsenziyali fotolar (foni olib tashlangan, kesilgan; o‘zgartirilgan nusxalar ham shu litsenziyada):</p>"
             + ul([f'<a href="https://commons.wikimedia.org/wiki/File:{f}" target="_blank" rel="noopener">{f.replace("_", " ")}</a> — {a}, {l};' for f, a, l in FOTO_MUALLIF])
+            + "<p>" + TT("Hayotiy fotolar va sun’iy yo‘ldosh surati (o‘lchami o‘zgartirilgan, kesilgan, ustiga o‘lchov chiziqlari qo‘shilgan):", "Фотографии из жизни и спутниковый снимок (изменён размер, обрезаны, добавлены измерительные линии):", "Real-life photos and the satellite image (resized, cropped, with measuring lines added):") + "</p>"
+            + ul([f'<a href="https://commons.wikimedia.org/wiki/File:{f}" target="_blank" rel="noopener">{f.replace("_", " ")}</a> — {a}, {l};' for f, a, l in FOTO_JOY])
             + "<p>Kitoblardagi rasmlar saytda ishlatilmagan; barcha tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>")
     return end_page("minnatdorlik.html", "Minnatdorlik", "Manbalar va foydalanilgan vositalar mualliflariga rahmat.", body)
 

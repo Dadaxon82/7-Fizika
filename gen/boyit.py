@@ -15,6 +15,8 @@ F = lambda f: f'<div class="formula">{f}</div>'
 
 def foto(src, uz, ru, en):
     """Rasm va izohi; src — img/ ichidagi yo‘l (3D sahnadan olingan kadr: 3d/N-N-kalit.webp)."""
+    if src.startswith("tezlik/"):  # foto emas: sun’iy chizilgan rasm haqiqiy surat deb ko‘rsatilmaydi
+        uz, ru, en = uz + " Illyustratsiya.", ru + " Иллюстрация.", en + " Illustration."
     L(uz, ru, en)
     return f'<figure class="foto"><img src="img/{src}" alt="{uz}" loading="lazy" decoding="async"><figcaption>{uz}</figcaption></figure>'
 

@@ -22,6 +22,10 @@ on:
         type: choice
         options: [m, f]
         default: m
+      sahifalar:
+        description: "bo‘sh — ovozi bor sahifalar; yangi sahifa uchun nomlari, masalan: model-2-1 yechim"
+        type: string
+        default: ""
 permissions:
   contents: write
   pages: write
@@ -35,6 +39,7 @@ jobs:
     env:
       BUYRUQ: ${{ inputs.buyruq || 'audio' }}
       JINS: ${{ inputs.jins || 'm' }}
+      SAHIFALAR: ${{ inputs.sahifalar }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -48,7 +53,8 @@ jobs:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
         run: |
-          if [ "$BUYRUQ" = "namuna" ]; then python3 tools/ovoz.py namuna; else python3 tools/ovoz.py audio --jins "$JINS"; fi
+          args=(); for p in $SAHIFALAR; do [[ $p =~ ^[a-z0-9-]+$ ]] || exit 1; args+=("--sahifa=$p"); done
+          if [ "$BUYRUQ" = "namuna" ]; then python3 tools/ovoz.py namuna; else python3 tools/ovoz.py audio --jins "$JINS" "${args[@]}"; fi
       - name: Commit
         if: ${{ !cancelled() }}  # bitta bo‘lak xato bersa ham tayyor MP3 lar yo‘qolmasin
         run: |
@@ -57,10 +63,10 @@ jobs:
           git add -A audio voice
           if git diff --cached --quiet; then echo "O‘zgarish yo‘q"; exit 0; fi
           git commit -m "Ovoz: $BUYRUQ ($JINS)"
-          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
+          for i in 1 2 3; do git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push && break; sleep 5; done
       # bot push i sayt yig‘ilishini o‘zi boshlamaydi
       - name: Saytni yangilash
-        if: always()
+        if: ${{ always() && github.ref_name == 'main' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
