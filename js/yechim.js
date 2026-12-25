@@ -231,7 +231,8 @@
     jav_son: ['Yakuniy javob hisoblash natijasiga mos emas. Yaxlitlash va ko‘chirib yozishni tekshiring.', 'Ответ не совпадает с результатом вычисления. Проверьте округление и запись.', 'The final answer does not match the calculation. Check the rounding and copying.'],
     xul_bosh: ['Hisob to‘g‘ri. Endi javob nimani anglatishini o‘z so‘zlaringiz bilan yozing.', 'Вычисление верно. Теперь напишите своими словами, что означает ответ.', 'The calculation is right. Now write in your own words what the answer means.'],
   };
-  window.F7Y = { parse, ev, tex, grade, world, MSG, STEP };
+  const variant = Y => { const giv = {}; for (const k in Y.giv) giv[k] = [(Y.var && Y.var[k]) ?? Y.giv[k][0], Y.giv[k][1]]; const Z = Object.assign({}, Y, { giv, isVar: 1, alt: null, fm: null }), w = world(Z), U = F7.parseUnit(Y.ans[1]).f; Z.ans = [Y.rel && Y.rel.length ? w.si[Y.find] / U : giv[Object.keys(giv)[0]][0] * F7.parseUnit(giv[Object.keys(giv)[0]][1]).f / U, Y.ans[1]]; return Z; };
+  window.F7Y = { parse, ev, tex, grade, world, variant, MSG, STEP };
   if (!window.document) return;
 
   /* ================= Muharrir ================= */
@@ -242,7 +243,6 @@
   const UK = ['m', 'km', 'cm', 's', 'min', 'h', 'm/s', 'km/h'];
   const val = (Y, k) => Y.giv[k];
   const givTxt = Y => Y.gt && !Y.isVar ? (window.F7I && F7I.lang === 'en' ? Y.gt.replace(/(\d),(\d)/g, '$1.$2') : Y.gt).replace(/(\d |\/)?(km\/s|m\/s|km|m|s|h|min)(?![a-z\d])(?! =)/g, (z, a, u) => a ? a + un(u) : z) : Object.entries(Y.giv).map(([k, [v, u]]) => `${k.replace(/(\d)$/, d => SUB[d])} = ${nf(v)} ${un(u)}`).join('; ');
-  const variant = Y => { const giv = {}; for (const k in Y.giv) giv[k] = [(Y.var && Y.var[k]) ?? Y.giv[k][0], Y.giv[k][1]]; const Z = Object.assign({}, Y, { giv, isVar: 1, alt: null, fm: null }), w = world(Z), U = F7.parseUnit(Y.ans[1]).f; Z.ans = [Y.rel && Y.rel.length ? w.si[Y.find] / U : giv[Object.keys(giv)[0]][0] * F7.parseUnit(giv[Object.keys(giv)[0]][1]).f / U, Y.ans[1]]; return Z; };
   const speak = m => window.F7V && F7V.say(m[0], 'yechim', tr(m));
 
   function editor(box) {
@@ -304,7 +304,7 @@
     const label = () => { $('span', b).textContent = !fr ? X('Ovozli shartni tinglash (3D)', 'Прослушать условие (3D)', 'Hear the problem (3D)') : on ? X('To‘xtatish', 'Остановить', 'Stop') : X('Qayta tinglash', 'Прослушать снова', 'Hear it again'); }, post = m => fr && fr.contentWindow.postMessage(m, O), go = () => { on = true; label(); post({ m3d: 'masala', id: c.id, giv, say: 1 }); };
     c._y3off = () => { if (!fr) return; fr.remove(); fr = null; on = false; box.hidden = true; label(); };
     addEventListener('message', e => { if (!fr || e.source !== fr.contentWindow || !e.data) return; if (e.data.m3d === 'ready') go(); if (e.data.m3d === 'tourend') { on = false; label(); } });
-    b.onclick = () => { if (!fr) { $$('.mcard').forEach(z => z !== c && z._y3off && z._y3off()); fr = D.createElement('iframe'); fr.className = 'm3d-m'; fr.allow = 'autoplay; fullscreen'; fr.title = X('Masalaning 3D sahnasi', '3D-сцена задачи', '3D scene for the problem'); fr.src = `${box.dataset.src}#m`; box.hidden = false; box.replaceChildren(fr); on = true; label(); } else if (on) { on = false; post({ m3d: 'stop' }); label(); } else go(); };
+    b.onclick = () => { if (!fr) { $$('.mcard').forEach(z => z !== c && z._y3off && z._y3off()); fr = D.createElement('iframe'); fr.className = 'm3d-m'; fr.allow = 'autoplay; fullscreen'; fr.title = X('Masalaning 3D sahnasi', '3D-сцена задачи', '3D scene for the problem'); fr.src = `${box.dataset.src}#m`; box.hidden = false; box.replaceChildren(fr); on = true; box.scrollIntoView({ block: 'center' }); label(); } else if (on) { on = false; post({ m3d: 'stop' }); label(); } else go(); };
     c.addEventListener('y:variant', e => { giv = e.detail; if (fr) { on = false; label(); post({ m3d: 'masala', id: c.id, giv }); } }); addEventListener('f7:lang', label); label();
   }
   const start = () => { $$('[data-y]').forEach(editor); $$('.mcard').forEach(init3d); summary(); addEventListener('f7:lang', summary); };

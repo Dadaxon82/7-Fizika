@@ -26,4 +26,17 @@ c('begona son', V, { ...v, qoy: '3,5/0,8', his: '4,375', jav: '4,375 m/s' }, 'qo
 c('berilgan kam', V, { ...v, giv: 's = 2,24 m' }, 'giv:giv_kam'); c('berilgan birliksiz', V, { ...v, giv: 's = 2,24; t = 0,80 s' }, 'giv:giv_birlik'); c('berilgan xato', V, { ...v, giv: 's = 2,42 m; t = 0,80 s' }, 'giv:giv_xato'); c('topish xato', V, { ...v, top: 't' }, 'top:top_xato'); c('ifodalanmagan', V, { ...v, for: 's = v·t' }, 'ifo:ifo_bosh'); c('noma’lum belgi', V, { ...v, for: 'v = m/t' }, 'for:form_belgi');
 // chegaraviy va noto‘g‘ri kirish
 c('hammasi bo‘sh', V, {}, 'giv:bosh'); c('nolga bo‘lish', V, { ...v, qoy: '2,24/0' }, 'qoy:qoy_son'); c('qavs', V, { ...v, for: 'v = (s/t' }, 'for:parse'); c('kod', V, { ...v, for: 'v = alert(1)' }, 'for:form_belgi'); c('belgi', V, { ...v, qoy: '2,24 # 0,8' }, 'qoy:parse'); c('xulosasiz', V, { ...v, xul: '' }, 'xul:xul_bosh');
+c('1 soat 20 minut', { giv: { s: [1200, 'km'], t: [80, 'min'] }, rel: ['v=s/t'], find: 'v', ans: [250, 'm/s'], conv: 1 }, { giv: 's = 1200 km; t = 1 h 20 min', top: 'v', bir: '1200 km = 1200000 m; 80 min = 4800 s', for: 'v = s/t', qoy: '1200000/4800', his: '250', jav: '250 m/s', xul: X }, 'ok');
+// saytdagi har bir masala: bog‘lanishlar kalit javobni beradi, namuna yechim qabul qilinadi, 10 % xato javob rad etiladi; o‘xshash yangi masala ham
+const { world, variant } = w.F7Y, U = u => w.F7.parseUnit(u).f, near = (a, b) => Math.abs(a - b) <= 1e-9 * Math.max(Math.abs(a), Math.abs(b)), un = s => s.replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'), R = path.join(__dirname, '..'); let bet = 0;
+for (const f of fs.readdirSync(R).filter(x => /^(mavzu|mashq|masala)-\d-\d\.html$/.test(x))) for (const m of fs.readFileSync(path.join(R, f), 'utf8').matchAll(/ data-y=(?:"([^"]*)"|'([^']*)')/g)) {
+  const Y0 = JSON.parse(un(m[1] || m[2])); bet++;
+  for (const Y of Y0.var ? [Y0, variant(Y0)] : [Y0]) {
+    const nom = `${f} ${bet} ${Y.isVar ? 'yangi' : 'asl'} ${JSON.stringify(Y.giv)}`, W = world(Y), si = Y.ans[0] * U(Y.ans[1]); n++; if (Y.rel.length && !near(W.si[Y.find], si)) { bad++; console.log('✗ kalit', nom, W.si[Y.find], si); }
+    const sub = e => e.replace(/[a-zA-Z]\w*/g, k => '(' + W.si[k] + ')'), giv = Object.entries(Y.giv).map(([k, [v, u]]) => `${k} = ${v} ${u}`).join('; '), bir = Object.entries(Y.giv).filter(([, [, u]]) => U(u) !== 1).map(([k, [v, u]]) => `${v} ${u} = ${W.si[k]} ${{ 'km/h': 'm/s', 'km/s': 'm/s', km: 'm', cm: 'm', mm: 'm', h: 's', min: 's', ms: 's' }[u] || u}`).join('; ');
+    const A = k => ({ giv, top: Y.find, bir, for: Y.rel.join('; '), ifo: Y.rel.join('; '), qoy: Y.rel.map(r => r.split('=')[0] + ' = ' + sub(r.split('=')[1])).join('; '), his: Y.rel.length ? String(si * k) : '', jav: `${Y.ans[0] * k} ${Y.ans[1]}`, xul: X });
+    c(nom, Y, A(1), 'ok'); n++; const r = grade(Y, A(1.1)); if (r.ok) { bad++; console.log('✗ xato javob o‘tib ketdi', nom); }
+  }
+}
+if (!bet) { bad++; console.log('✗ sahifalarda masala topilmadi'); }
 console.log(`${n - bad}/${n} sinov o‘tdi`); process.exit(bad ? 1 : 0);

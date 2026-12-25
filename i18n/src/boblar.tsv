@@ -2565,7 +2565,7 @@ g.p.e.ga	в п. э.	into g.p.e.
 Tekis harakatda tortiş kuçi işqalaniş kuçiga qanday nisbatda?	Как соотносятся сила тяги и сила трения при равномерном движении?	How do the pulling force and friction compare during steady motion?
 Tekis sudraşda bajarilgan iş işqalaniş orqali sirtlarni isitadi. Muzda işqalaniş kiçik: oyoq orqaga sirpanadi va bizni oldinga itaruvçi kuç iş bajara olmaydi.	При равномерном перетаскивании работа через трение нагревает поверхности. На льду трение мало: нога проскальзывает назад, и сила, толкающая нас вперёд, не может совершить работу.	When a block is dragged steadily, the work done heats the surfaces through friction. On ice friction is small: your foot slips backwards and the force that pushes you forward cannot do work.
 Işqalaniş har doim zararli.	Трение всегда вредно.	Friction is always harmful.
-Bola qutini 75 N kuç bilan 4,0 m ga sudradi. Bajarilgan iş?	Ребёнок протащил коробку на 4,0 м силой 75 Н. Совершённая работа?	A child dragged a box 4,0 m with a force of 75 N. What work was done?
+Bola qutini 75 N kuç bilan 4,0 m ga sudradi. Bajarilgan iş?	Ребёнок протащил коробку на 4,0 м силой 75 Н. Совершённая работа?	A child dragged a box 4.0 m with a force of 75 N. What work was done?
 Tuşayotgan olma	Падающее яблоко	A falling apple
 Olma daraxtdan tuşdi. Uni kim harakatga keltirdi va qança iş bajarildi?	Яблоко упало с дерева. Что привело его в движение и какая работа совершена?	An apple fell from a tree. What set it in motion, and how much work was done?
 Tuşayotgan olmaga iş bajaradigan kuç:	Сила, совершающая работу над падающим яблоком:	The force that does work on the falling apple is:
@@ -2575,14 +2575,14 @@ Vakuum muhitida olmani taşlang. Tezlik va balandlik qanday özgarişini kuzatin
 Olmaning k.e.si ortişi oğirlik kuçining işiga tengmi?	Равен ли прирост к. э. яблока работе силы тяжести?	Is the gain in the apple’s k.e. equal to the work done by its weight?
 Oğirlik kuçi olmani pastga köçiradi va iş bajaradi: \(W = mgh\). Bu iş olmaning g.p.e.sini k.e.ga aylantiradi.	Сила тяжести перемещает яблоко вниз и совершает работу: \(W = mgh\). Эта работа превращает п. э. яблока в к. э.	The weight moves the apple downwards and does work: \(W = mgh\). This work changes the apple’s g.p.e. into k.e.
 Olma yerga tuşganda energiya yöq böladi.	Когда яблоко падает на землю, энергия исчезает.	When the apple hits the ground, energy disappears.
-0,1 kg olma 6 m dan tuşdi (g = 10 N/kg). Oğirlik kuçi bajargan iş?	Яблоко массой 0,1 кг упало с высоты 6 м (g = 10 Н/кг). Работа силы тяжести?	A 0,1 kg apple fell 6 m (g = 10 N/kg). What work was done by its weight?
+0,1 kg olma 6 m dan tuşdi (g = 10 N/kg). Oğirlik kuçi bajargan iş?	Яблоко массой 0,1 кг упало с высоты 6 м (g = 10 Н/кг). Работа силы тяжести?	A 0.1 kg apple fell 6 m (g = 10 N/kg). What work was done by its weight?
 Iş va energiya qanday boğlangan? Olma daraxtdan tuşib, tezligi ortib bormoqda.	Как связаны работа и энергия? Яблоко падает с дерева, и его скорость растёт.	How are work and energy related? An apple falls from a tree and gets faster and faster.
 Bir gapda yozing: kuç bajargan iş va uzatilgan energiya qanday boğlangan?	Напишите одним предложением: как связаны работа силы и переданная энергия?	Write in one sentence how the work done by a force and the energy transferred are related.
 Bajarilgan iş uzatilgan energiyaga teng: W = ΔE.	Совершённая работа равна переданной энергии: W = ΔE.	The work done equals the energy transferred: W = ΔE.
 Tuşayotgan olma ustida qaysi kuç iş bajaradi?	Какая сила совершает работу над падающим яблоком?	Which force does work on the falling apple?
 Olmaning oğirlik kuçi, ya’ni Yerning tortiş kuçi.	Сила тяжести яблока, то есть притяжение Земли.	The weight of the apple, that is, the pull of the Earth.
-Olmaning kinetik energiyasi 2,0 J ga ortdi. Bu kuç qança iş bajargan? Havo qarşiligi yöq deb oling.	Кинетическая энергия яблока выросла на 2,0 Дж. Какую работу совершила эта сила? Сопротивлением воздуха пренебречь.	The kinetic energy of the apple increased by 2,0 J. How much work did this force do? Ignore air resistance.
-ΔE_k = 2,0 J	ΔE_k = 2,0 Дж	ΔE_k = 2,0 J
+Olmaning kinetik energiyasi 2,0 J ga ortdi. Bu kuç qança iş bajargan? Havo qarşiligi yöq deb oling.	Кинетическая энергия яблока выросла на 2,0 Дж. Какую работу совершила эта сила? Сопротивлением воздуха пренебречь.	The kinetic energy of the apple increased by 2.0 J. How much work did this force do? Ignore air resistance.
+ΔE_k = 2,0 J	ΔE_k = 2,0 Дж	ΔE_k = 2.0 J
 Odam arqonni tortib, blok orqali oğir yukni kötarmoqda.	Человек тянет верёвку и через блок поднимает тяжёлый груз.	A person pulls a rope and lifts a heavy load over a pulley.
 Yukning qaysi energiyasi ortadi?	Какая энергия груза увеличивается?	Which energy of the load increases?
 Yuk yuqoriga kötariladi, şuning uçun uning g.p.e.si ortadi.	Груз поднимается вверх, поэтому растёт его п. э.	The load is raised, so its g.p.e. increases.
@@ -2621,10 +2621,10 @@ Oddiy mexanizm	Простой механизм	Simple machine
 kuçni kamaytiradigan yoki yönalişini özgartiradigan qurilma (riçag, blok, qiya tekislik, domkrat)	устройство, которое уменьшает силу или меняет её направление (рычаг, блок, наклонная плоскость, домкрат)	a device that reduces a force or changes its direction (lever, pulley, ramp, jack)
 Mexanizm FIKi	КПД механизма	Efficiency of a machine
 foydali iş (mgh) ning sarflangan işga (F·d) nisbati	отношение полезной работы (mgh) к затраченной (F·d)	the ratio of the useful work (mgh) to the work put in (F·d)
-\(W = F\cdot d\): iş = kuç × kuç yönalişidagi köçiş. Kran 5,0 kN kuç bilan qutini 20 m kötarsa: W = 5000 × 20 = 100 000 J = 100 kJ, va qutining g.p.e.si ham 100 kJ ga ortadi. Demak, kötarişda \(W = mgh\).	\(W = F\cdot d\): работа = сила × перемещение в направлении силы. Если кран поднимает ящик на 20 м силой 5,0 кН: W = 5000 × 20 = 100 000 Дж = 100 кДж, и п. э. ящика тоже растёт на 100 кДж. Значит, при подъёме \(W = mgh\).	\(W = F\cdot d\): work = force × distance moved in the direction of the force. If a crane lifts a crate 20 m with a force of 5,0 kN, W = 5000 × 20 = 100 000 J = 100 kJ, and the g.p.e. of the crate also increases by 100 kJ. So for lifting \(W = mgh\).
+\(W = F\cdot d\): iş = kuç × kuç yönalişidagi köçiş. Kran 5,0 kN kuç bilan qutini 20 m kötarsa: W = 5000 × 20 = 100 000 J = 100 kJ, va qutining g.p.e.si ham 100 kJ ga ortadi. Demak, kötarişda \(W = mgh\).	\(W = F\cdot d\): работа = сила × перемещение в направлении силы. Если кран поднимает ящик на 20 м силой 5,0 кН: W = 5000 × 20 = 100 000 Дж = 100 кДж, и п. э. ящика тоже растёт на 100 кДж. Значит, при подъёме \(W = mgh\).	\(W = F\cdot d\): work = force × distance moved in the direction of the force. If a crane lifts a crate 20 m with a force of 5.0 kN, W = 5000 × 20 = 100 000 J = 100 kJ, and the g.p.e. of the crate also increases by 100 kJ. So for lifting \(W = mgh\).
 Iş bajarmaydigan kuçlar	Силы, которые не совершают работы	Forces that do no work
 Stulda ötirganingizda oğirlik kuçi va stulning reaksiya kuçi ta’sir qiladi, lekin köçiş yöq — iş nol. Aylana orbitadagi yöldoşni Yer tortadi, ammo yöldoş markazga yaqinlaşmaydi — tortişiş iş bajarmaydi, tezlik va balandlik özgarmaydi.	Когда вы сидите на стуле, на вас действуют сила тяжести и реакция стула, но перемещения нет — работа равна нулю. Земля притягивает спутник на круговой орбите, но спутник не приближается к центру — притяжение не совершает работы, скорость и высота не меняются.	When you sit on a chair, your weight and the contact force of the chair act on you, but nothing moves, so the work done is zero. The Earth pulls a satellite in a circular orbit, but the satellite does not get closer to the centre, so gravity does no work and the speed and height stay the same.
-Bola 400 N qutini 200 N kuç bilan 2,5 m qiyalik böylab 0,75 m balandlikka çiqaradi: sarflangan iş 500 J, qutining g.p.e.si 300 J, qolgan 200 J işqalanişga ketadi. Kuç kiçraydi, lekin masofa ortadi — iş kamaymaydi (köpinça hatto ortadi). FIK = 300/500 = 60 %.	Мальчик поднимает коробку весом 400 Н силой 200 Н по наклонной плоскости длиной 2,5 м на высоту 0,75 м: затраченная работа 500 Дж, п. э. коробки 300 Дж, остальные 200 Дж уходят на трение. Сила уменьшается, но расстояние растёт — работа не уменьшается (обычно даже растёт). КПД = 300/500 = 60 %.	A boy pushes a 400 N box with a 200 N force up a 2,5 m ramp to a height of 0,75 m: the work put in is 500 J, the box gains 300 J of g.p.e. and the other 200 J goes into friction. The force is smaller but the distance is larger, so the work does not decrease (it usually increases). Efficiency = 300/500 = 60%.
+Bola 400 N qutini 200 N kuç bilan 2,5 m qiyalik böylab 0,75 m balandlikka çiqaradi: sarflangan iş 500 J, qutining g.p.e.si 300 J, qolgan 200 J işqalanişga ketadi. Kuç kiçraydi, lekin masofa ortadi — iş kamaymaydi (köpinça hatto ortadi). FIK = 300/500 = 60 %.	Мальчик поднимает коробку весом 400 Н силой 200 Н по наклонной плоскости длиной 2,5 м на высоту 0,75 м: затраченная работа 500 Дж, п. э. коробки 300 Дж, остальные 200 Дж уходят на трение. Сила уменьшается, но расстояние растёт — работа не уменьшается (обычно даже растёт). КПД = 300/500 = 60 %.	A boy pushes a 400 N box with a 200 N force up a 2.5 m ramp to a height of 0.75 m: the work put in is 500 J, the box gains 300 J of g.p.e. and the other 200 J goes into friction. The force is smaller but the distance is larger, so the work does not decrease (it usually increases). Efficiency = 300/500 = 60%.
 Vertikal balandlik muhim	Важна высота по вертикали	The vertical height is what matters
 Bola tepalikdan uzun egri yöl bilan sirğanib tuşdi. Oğirlik kuçining işini hisoblaşda qaysi masofani olamiz?	Ребёнок съехал с горки по длинному извилистому пути. Какое расстояние взять для работы силы тяжести?	A child slid down a hill along a long, winding path. Which distance do we use for the work done by the child’s weight?
 Oğirlik kuçining işi uçun masofa:	Расстояние для работы силы тяжести:	The distance for the work done by weight is:
@@ -2646,7 +2646,7 @@ Massani va balandlikni tanlang. Yuk töxtaganda «Bajarilgan iş» qatorini F ×
 Massa 2 marta ortganda iş neça marta ortdi?	Во сколько раз выросла работа, когда масса увеличилась в 2 раза?	By what factor did the work increase when the mass doubled?
 Tekis kötarişda kuç oğirlikka teng: F = mg. Iş \(W = mgh\) — aynan yukning g.p.e. ortişi.	При равномерном подъёме сила равна силе тяжести: F = mg. Работа \(W = mgh\) — это как раз рост п. э. груза.	In steady lifting the force equals the weight: F = mg. The work \(W = mgh\) is exactly the gain in g.p.e. of the load.
 Kran yukni sekinroq kötarsa, kamroq iş bajaradi.	Если кран поднимает груз медленнее, он совершает меньше работы.	If a crane lifts a load more slowly, it does less work.
-Kranning kötariş kuçi 2500 N, yuk 6,0 m kötarildi. Iş?	Подъёмная сила крана 2500 Н, груз поднят на 6,0 м. Работа?	The lifting force of a crane is 2500 N and the load is raised 6,0 m. What work is done?
+Kranning kötariş kuçi 2500 N, yuk 6,0 m kötarildi. Iş?	Подъёмная сила крана 2500 Н, груз поднят на 6,0 м. Работа?	The lifting force of a crane is 2500 N and the load is raised 6.0 m. What work is done?
 Qiya tekislik FIKi	КПД наклонной плоскости	Efficiency of a ramp
 Kir yuviş maşinasini taxta böylab yuk maşinasiga itarib çiqariş yoki töğridan-töğri kötariş — qaysi biri kamroq iş talab qiladi?	Закатить стиральную машину в грузовик по доске или поднять её прямо вверх — где нужно меньше работы?	Pushing a washing machine up a plank into a lorry or lifting it straight up: which needs less work?
 Işqalaniş bölsa, qiyalik böylab bajarilgan iş mgh dan:	Если есть трение, работа вдоль наклонной плоскости по сравнению с mgh:	If there is friction, the work done along the ramp compared with mgh is:
@@ -2655,8 +2655,8 @@ Isrofni işqalaniş deb oling. Isrof 0 bölsa, qiyalik FIKi neça foiz?	Счит
 Isrof 30 % bölsa, FIK qança?	Каков КПД, если потери 30 %?	What is the efficiency if the losses are 30%?
 Qiyalik kuçni kamaytiradi, lekin işni emas. Işqalanişsiz FIK 100 % bölardi; işqalaniş bor ekan, sarflangan iş foydali işdan (mgh) katta.	Наклонная плоскость уменьшает силу, но не работу. Без трения КПД был бы 100 %; раз трение есть, затраченная работа больше полезной (mgh).	A ramp reduces the force but not the work. Without friction the efficiency would be 100%; because there is friction, the work put in is greater than the useful work (mgh).
 Qiya tekislik işni kamaytiradi.	Наклонная плоскость уменьшает работу.	A ramp reduces the work.
-650 N maşina 1,6 m taxta böylab 440 N kuç bilan 0,80 m balandlikka çiqarildi. Qiyalik FIKi?	Машину весом 650 Н подняли на 0,80 м по доске длиной 1,6 м силой 440 Н. КПД наклонной плоскости?	A 650 N machine was pushed up a 1,6 m plank with a 440 N force to a height of 0,80 m. What is the efficiency of the ramp?
-foydali 650 × 0,8 = 520 J; sarflangan 440 × 1,6 = 704 J; 520/704 ≈ 74 %.	полезная 650 × 0,8 = 520 Дж; затраченная 440 × 1,6 = 704 Дж; 520/704 ≈ 74 %.	useful 650 × 0,8 = 520 J; put in 440 × 1,6 = 704 J; 520/704 ≈ 74%.
+650 N maşina 1,6 m taxta böylab 440 N kuç bilan 0,80 m balandlikka çiqarildi. Qiyalik FIKi?	Машину весом 650 Н подняли на 0,80 м по доске длиной 1,6 м силой 440 Н. КПД наклонной плоскости?	A 650 N machine was pushed up a 1.6 m plank with a 440 N force to a height of 0.80 m. What is the efficiency of the ramp?
+foydali 650 × 0,8 = 520 J; sarflangan 440 × 1,6 = 704 J; 520/704 ≈ 74 %.	полезная 650 × 0,8 = 520 Дж; затраченная 440 × 1,6 = 704 Дж; 520/704 ≈ 74 %.	useful 650 × 0.8 = 520 J; put in 440 × 1.6 = 704 J; 520/704 ≈ 74%.
 Öquvçi yukni qiya taxta böylab tortib, bajargan işini ölçamoqda. U taxta burçagini tört marta özgartiradi.	Ученик тянет груз по наклонной доске и измеряет свою работу. Он меняет угол доски четыре раза.	A student pulls a load up a sloping plank and measures the work done. The student uses four different angles.
 Tortiş kuçini qaysi asbob bilan ölçaydi?	Каким прибором он измеряет силу тяги?	Which instrument measures the pulling force?
 Dinamometr bilan.	Динамометром.	A newtonmeter (forcemeter).
@@ -2666,13 +2666,13 @@ Bajarilgan iş formulasini yozing.	Запишите формулу работы.
 W = F × d: bajarilgan iş = kuç × kuç yönalişidagi masofa.	W = F × d: работа = сила × расстояние в направлении силы.	W = F × d: work done = force × distance in the direction of the force.
 Natijalar jadvalida qanday ustunlar bölişi kerak?	Какие столбцы должны быть в таблице результатов?	Which columns should the results table have?
 Burçak (°), kuç F (N), masofa d (m) va iş W (J). Törtta burçak uçun törtta qator.	Угол (°), сила F (Н), расстояние d (м) и работа W (Дж). Четыре строки для четырёх углов.	Angle (°), force F (N), distance d (m) and work W (J). Four rows for the four angles.
-Bola oğir qutini pol böylab 75 N kuç bilan itardi. Quti 4,0 m siljidi.	Мальчик толкал тяжёлую коробку по полу силой 75 Н. Коробка сдвинулась на 4,0 м.	A boy pushed a heavy box along the floor with a force of 75 N. The box moved 4,0 m.
+Bola oğir qutini pol böylab 75 N kuç bilan itardi. Quti 4,0 m siljidi.	Мальчик толкал тяжёлую коробку по полу силой 75 Н. Коробка сдвинулась на 4,0 м.	A boy pushed a heavy box along the floor with a force of 75 N. The box moved 4.0 m.
 Bola qança iş bajardi?	Какую работу совершил мальчик?	How much work did the boy do?
-Kran ğiştlarni 2500 N kuç bilan 6,0 m balandlikka kötardi.	Кран поднял кирпичи на высоту 6,0 м силой 2500 Н.	A crane lifted bricks to a height of 6,0 m with a force of 2500 N.
+Kran ğiştlarni 2500 N kuç bilan 6,0 m balandlikka kötardi.	Кран поднял кирпичи на высоту 6,0 м силой 2500 Н.	A crane lifted bricks to a height of 6.0 m with a force of 2500 N.
 Kötariş kuçi qança iş bajardi?	Какую работу совершила подъёмная сила?	How much work did the lifting force do?
 Ğiştlarga qança energiya berildi?	Сколько энергии передано кирпичам?	How much energy was given to the bricks?
 Bu qanday turdagi energiya?	Какой это вид энергии?	What type of energy is it?
-Qiz 120 N oğirlikdagi qutini 1,6 m balandlikka çiqarmoqçi. U qutini tik kötarişi yoki qiya taxta böylab itarişi mumkin.	Девочка хочет поднять коробку весом 120 Н на высоту 1,6 м. Она может поднять её прямо вверх или толкать по наклонной доске.	A girl wants to raise a 120 N box to a height of 1,6 m. She can lift it straight up or push it up a sloping plank.
+Qiz 120 N oğirlikdagi qutini 1,6 m balandlikka çiqarmoqçi. U qutini tik kötarişi yoki qiya taxta böylab itarişi mumkin.	Девочка хочет поднять коробку весом 120 Н на высоту 1,6 м. Она может поднять её прямо вверх или толкать по наклонной доске.	A girl wants to raise a 120 N box to a height of 1.6 m. She can lift it straight up or push it up a sloping plank.
 Tik kötarsa, qança iş bajaradi?	Какую работу она совершит, поднимая прямо вверх?	How much work does she do if she lifts it straight up?
 Taxta böylab itarganda bajarilgan iş nimalarga boğliq?	От чего зависит работа при толкании по доске?	What does the work done in pushing it up the plank depend on?
 Itariş kuçiga va taxta böylab bosib ötilgan masofaga. Kuçning özi taxtaning qiyaligi, qutining oğirligi va işqalanişga boğliq.	От силы толчка и расстояния, пройденного вдоль доски. Сама сила зависит от наклона доски, веса коробки и трения.	On the pushing force and the distance moved along the plank. The force itself depends on the slope of the plank, the weight of the box and friction.
@@ -2682,18 +2682,18 @@ Riçag va domkrat oğir yukni kiçik kuç bilan kötarişga yordam beradi.	Ры�
 Energiya saqlanadi. Kuç kamayganda yana nima özgarişi kerak?	Энергия сохраняется. Если сила уменьшилась, что ещё должно измениться?	Energy is conserved. If the force is smaller, what else must change?
 Kuç qöyilgan nuqta uzoqroq yöl bosişi kerak. Işqalaniş bölmasa, F·d özgarmaydi: kuç neça marta kamaysa, masofa şunça marta ortadi. Işqalaniş bölsa, bajariladigan iş yanada köproq böladi.	Точка приложения силы должна пройти больший путь. Без трения F·d не меняется: во сколько раз меньше сила, во столько раз больше расстояние. С трением работа ещё больше.	The point where the force acts must move further. Without friction F·d does not change: if the force is so many times smaller, the distance is the same number of times larger. With friction even more work is needed.
 8.1-masala namunasi	Образец решения 8.1	Worked example 8.1
-Kran qutini 5,0 kN kuç bilan 20 m balandlikka kötaradi.	Кран поднимает ящик на высоту 20 м силой 5,0 кН.	A crane lifts a crate to a height of 20 m with a force of 5,0 kN.
+Kran qutini 5,0 kN kuç bilan 20 m balandlikka kötaradi.	Кран поднимает ящик на высоту 20 м силой 5,0 кН.	A crane lifts a crate to a height of 20 m with a force of 5.0 kN.
 Kötariş kuçi bajargan iş.	Работа подъёмной силы.	The work done by the lifting force.
 Qutiga berilgan energiya.	Энергия, переданная ящику.	The energy given to the crate.
 100 kJ (g.p.e.ga)	100 кДж (в п. э.)	100 kJ (as g.p.e.)
 8.2-masala namunasi	Образец решения 8.2	Worked example 8.2
-Bola 400 N qutini 200 N kuç bilan 2,5 m uzun qiyalik böylab 0,75 m balandlikdagi platformaga çiqaradi.	Мальчик поднимает коробку весом 400 Н силой 200 Н по наклонной плоскости длиной 2,5 м на платформу высотой 0,75 м.	A boy pushes a 400 N box with a 200 N force up a 2,5 m ramp onto a platform 0,75 m high.
+Bola 400 N qutini 200 N kuç bilan 2,5 m uzun qiyalik böylab 0,75 m balandlikdagi platformaga çiqaradi.	Мальчик поднимает коробку весом 400 Н силой 200 Н по наклонной плоскости длиной 2,5 м на платформу высотой 0,75 м.	A boy pushes a 400 N box with a 200 N force up a 2.5 m ramp onto a platform 0.75 m high.
 Bola bajargan iş.	Работа мальчика.	The work done by the boy.
 Qutining g.p.e. ortişi.	Рост п. э. коробки.	The gain in g.p.e. of the box.
 300 J (200 J işqalanişga)	300 Дж (200 Дж на трение)	300 J (200 J goes into friction)
 Qiyalikning FIKi.	КПД наклонной плоскости.	The efficiency of the ramp.
 foydali 300 J; sarf 500 J	полезная 300 Дж; затрачено 500 Дж	useful 300 J; put in 500 J
-2: çana 50 N bilan 250 m. 3: 100 g olma 6 m dan tuşdi (g = 10). 4: 650 N kir yuviş maşinasi 1,6 m taxta böylab 440 N kuç bilan 0,80 m balandlikka çiqarildi.	2: санки тянут силой 50 Н на 250 м. 3: яблоко 100 г упало с 6 м (g = 10). 4: стиральную машину весом 650 Н подняли на 0,80 м по доске 1,6 м силой 440 Н.	2: a sledge is pulled 250 m with 50 N. 3: a 100 g apple fell 6 m (g = 10). 4: a 650 N washing machine was pushed up a 1,6 m plank with 440 N to a height of 0,80 m.
+2: çana 50 N bilan 250 m. 3: 100 g olma 6 m dan tuşdi (g = 10). 4: 650 N kir yuviş maşinasi 1,6 m taxta böylab 440 N kuç bilan 0,80 m balandlikka çiqarildi.	2: санки тянут силой 50 Н на 250 м. 3: яблоко 100 г упало с 6 м (g = 10). 4: стиральную машину весом 650 Н подняли на 0,80 м по доске 1,6 м силой 440 Н.	2: a sledge is pulled 250 m with 50 N. 3: a 100 g apple fell 6 m (g = 10). 4: a 650 N washing machine was pushed up a 1.6 m plank with 440 N to a height of 0.80 m.
 Nega Quyoşning tortişişi Yerga iş bajarmaydi?	Почему притяжение Солнца не совершает работы над Землёй?	Why does the pull of the Sun do no work on the Earth?
 Yer Quyoş atrofida deyarli aylana böylab harakatlanadi — tortişiş kuçi yönalişida (markazga) köçiş yöq.	Земля движется вокруг Солнца почти по окружности — в направлении силы притяжения (к центру) перемещения нет.	The Earth moves round the Sun in an almost circular orbit, so it does not move in the direction of the pull (towards the centre).
 Oğirlik kuçining işi.	Работа силы тяжести.	The work done by the weight.
@@ -2732,7 +2732,7 @@ Quvvat birligi — vatt: 1 W = 1 J/s. 60 W lampa har sekundda 60 J elektr energi
 Quvvat va FIK	Мощность и КПД	Power and efficiency
 FIKni quvvatlar orqali ham hisoblaş mumkin: \(\eta = P_{\text{foydali}}/P_{\text{sarf}}\times 100\%\). Avtomobil dvigateli 100 kW sarflab, ğildiraklarga atigi 25 kW foydali quvvat berişi mumkin.	КПД можно вычислить и через мощности: \(\eta = P_{\text{полезн}}/P_{\text{затр}}\times 100\%\). Двигатель автомобиля может потреблять 100 кВт, а колёсам отдавать лишь 25 кВт полезной мощности.	Efficiency can also be calculated from power: \(\eta = P_{\text{useful}}/P_{\text{input}}\times 100\%\). A car engine may take in 100 kW and give the wheels only 25 kW of useful power.
 Tezroq kötariş	Подъём быстрее	Lifting faster
-Bir xil yukni ikki kran kötaradi: biri 0,5 m/s, ikkinçisi 1 m/s tezlikda. Işlari va quvvatlari qanday farq qiladi?	Два крана поднимают одинаковый груз: один со скоростью 0,5 м/с, другой — 1 м/с. Чем отличаются их работа и мощность?	Two cranes lift the same load, one at 0,5 m/s and the other at 1 m/s. How do their work and power differ?
+Bir xil yukni ikki kran kötaradi: biri 0,5 m/s, ikkinçisi 1 m/s tezlikda. Işlari va quvvatlari qanday farq qiladi?	Два крана поднимают одинаковый груз: один со скоростью 0,5 м/с, другой — 1 м/с. Чем отличаются их работа и мощность?	Two cranes lift the same load, one at 0.5 m/s and the other at 1 m/s. How do their work and power differ?
 Tezroq kran:	Более быстрый кран:	The faster crane does:
 bir xil iş, katta quvvat	та же работа, большая мощность	the same work with more power
 köproq iş, bir xil quvvat	больше работы, та же мощность	more work with the same power
@@ -2742,8 +2742,8 @@ Tezlikni özgartirib, vaqt, iş va quvvat qatorlarini yozing.	Меняйте с�
 Tezlik 2 marta ortganda vaqt va quvvat qanday özgardi?	Как изменились время и мощность, когда скорость выросла в 2 раза?	How did the time and the power change when the speed doubled?
 Iş bir xil, vaqt 2 marta kam — quvvat 2 marta katta. Tekis kötarişda \(P = Fv = mgv\).	Работа та же, время в 2 раза меньше — мощность в 2 раза больше. При равномерном подъёме \(P = Fv = mgv\).	The work is the same and the time is halved, so the power is doubled. For steady lifting \(P = Fv = mgv\).
 Kuçliroq (quvvatliroq) dvigatel bir xil yukni kötarişda köproq iş bajaradi.	Более мощный двигатель совершает больше работы при подъёме того же груза.	A more powerful motor does more work in lifting the same load.
-200 kg yuk 0,5 m/s da tekis kötarilmoqda. Foydali quvvat (g = 9,8)?	Груз 200 кг равномерно поднимают со скоростью 0,5 м/с. Полезная мощность (g = 9,8)?	A 200 kg load is lifted steadily at 0,5 m/s. What is the useful power (g = 9,8)?
-P = mgv = 200 × 9,8 × 0,5 = 980 W.	P = mgv = 200 × 9,8 × 0,5 = 980 Вт.	P = mgv = 200 × 9,8 × 0,5 = 980 W.
+200 kg yuk 0,5 m/s da tekis kötarilmoqda. Foydali quvvat (g = 9,8)?	Груз 200 кг равномерно поднимают со скоростью 0,5 м/с. Полезная мощность (g = 9,8)?	A 200 kg load is lifted steadily at 0.5 m/s. What is the useful power (g = 9.8)?
+P = mgv = 200 × 9,8 × 0,5 = 980 W.	P = mgv = 200 × 9,8 × 0,5 = 980 Вт.	P = mgv = 200 × 9.8 × 0.5 = 980 W.
 Oğirroq yuk	Более тяжёлый груз	A heavier load
 Sport zalida trener «bir minutda neça marta kötara olasan?» deb söraydi. Bu nima uçun quvvatni ölçaydi?	В спортзале тренер спрашивает: «Сколько раз ты можешь поднять за минуту?» Почему это измеряет мощность?	In the gym the coach asks: “How many times can you lift it in one minute?” Why does this measure power?
 Bir xil vaqtda oğirroq yuk kötarilsa, quvvat:	Если за то же время поднять более тяжёлый груз, мощность:	If a heavier load is lifted in the same time, the power:
@@ -2759,20 +2759,20 @@ FIKni 100 % dan 50 % gaça kamaytiring. «Dvigatel iste’mol quvvati» qatorini
 FIK 2 marta kamaysa, iste’mol quvvati neça marta ortadi?	Во сколько раз вырастет потребляемая мощность, если КПД уменьшится в 2 раза?	By what factor does the input power increase if the efficiency is halved?
 \(P_{\text{sarf}} = P_{\text{foydali}}/\eta\). Yaxşi moylangan, samarali dvigatel kam energiya isrof qiladi.	\(P_{\text{затр}} = P_{\text{полезн}}/\eta\). Хорошо смазанный, эффективный двигатель теряет мало энергии.	\(P_{\text{input}} = P_{\text{useful}}/\eta\). A well-oiled, efficient motor wastes little energy.
 Dvigatel FIKi 100 % dan oşişi mumkin.	КПД двигателя может быть больше 100 %.	The efficiency of a motor can be more than 100%.
-Elektr dvigateli 100 J ni avval 8,0 s da, keyin 6,0 s da uzatdi. Ikkinçi holdagi quvvat?	Электродвигатель передал 100 Дж сначала за 8,0 с, потом за 6,0 с. Мощность во втором случае?	An electric motor transferred 100 J first in 8,0 s and then in 6,0 s. What was the power the second time?
-100 : 6,0 ≈ 16,7 W (avval 12,5 W) — ortdi.	100 : 6,0 ≈ 16,7 Вт (раньше 12,5 Вт) — выросла.	100 : 6,0 ≈ 16,7 W (12,5 W before), so it increased.
+Elektr dvigateli 100 J ni avval 8,0 s da, keyin 6,0 s da uzatdi. Ikkinçi holdagi quvvat?	Электродвигатель передал 100 Дж сначала за 8,0 с, потом за 6,0 с. Мощность во втором случае?	An electric motor transferred 100 J first in 8.0 s and then in 6.0 s. What was the power the second time?
+100 : 6,0 ≈ 16,7 W (avval 12,5 W) — ortdi.	100 : 6,0 ≈ 16,7 Вт (раньше 12,5 Вт) — выросла.	100 : 6.0 ≈ 16.7 W (12.5 W before), so it increased.
 Lampaga 60 W deb yozilgan.	На лампе написано 60 Вт.	A lamp is marked 60 W.
 Lampa har sekundda qança elektr energiyasini aylantiradi?	Сколько электроэнергии лампа преобразует каждую секунду?	How much electrical energy does the lamp transfer each second?
 1 minutda-çi?	А за 1 минуту?	And in 1 minute?
 Nega lampa har sekundda 60 J yoruğlik bermaydi?	Почему лампа не даёт 60 Дж света каждую секунду?	Why does the lamp not give 60 J of light every second?
 Elektr energiyasining bir qismi, eski lampalarda hatto köp qismi, issiqlikka aylanadi. Yoruğlikka 60 J dan kamroği qoladi.	Часть электроэнергии, а в старых лампах даже большая часть, превращается в тепло. На свет остаётся меньше 60 Дж.	Some of the electrical energy, in old lamps even most of it, becomes heat. Less than 60 J is left for light.
 Qöşimça 1	Дополнительно 1	Extra 1
-Ikki sportçi oğirligi 200 N bölgan ştangani 2,0 m balandlikka kötardi. Birinçisi 1,0 s, ikkinçisi 2,0 s sarfladi.	Два спортсмена подняли штангу весом 200 Н на высоту 2,0 м. Первый затратил 1,0 с, второй — 2,0 с.	Two athletes lifted a 200 N barbell to a height of 2,0 m. The first took 1,0 s and the second took 2,0 s.
+Ikki sportçi oğirligi 200 N bölgan ştangani 2,0 m balandlikka kötardi. Birinçisi 1,0 s, ikkinçisi 2,0 s sarfladi.	Два спортсмена подняли штангу весом 200 Н на высоту 2,0 м. Первый затратил 1,0 с, второй — 2,0 с.	Two athletes lifted a 200 N barbell to a height of 2.0 m. The first took 1.0 s and the second took 2.0 s.
 Har biri ştanga ustida qança iş bajardi?	Какую работу совершил каждый над штангой?	How much work did each one do on the barbell?
 Birinçi sportçining foydali quvvati qança?	Какова полезная мощность первого спортсмена?	What was the useful power of the first athlete?
 Ikkinçi sportçining foydali quvvati qança?	Какова полезная мощность второго спортсмена?	What was the useful power of the second athlete?
 Qöşimça 2	Дополнительно 2	Extra 2
-2,4 kW li çoynak suvni 150 s da qaynatdi. Energiyaning 85 % qismi suvga ötdi.	Чайник мощностью 2,4 кВт вскипятил воду за 150 с. Воде передано 85 % энергии.	A 2,4 kW kettle boiled water in 150 s. 85% of the energy went into the water.
+2,4 kW li çoynak suvni 150 s da qaynatdi. Energiyaning 85 % qismi suvga ötdi.	Чайник мощностью 2,4 кВт вскипятил воду за 150 с. Воде передано 85 % энергии.	A 2.4 kW kettle boiled water in 150 s. 85% of the energy went into the water.
 Çoynak qança elektr energiyasi oldi?	Сколько электроэнергии получил чайник?	How much electrical energy did the kettle take in?
 Suv qança energiya oldi?	Сколько энергии получила вода?	How much energy did the water gain?
 E_foydali	E_полезн	E_useful
@@ -2806,7 +2806,7 @@ Tortiş quvvati	Мощность тяги	Driving power
 Ot kuçi	Лошадиная сила	Horsepower
 taxminan 746 W ga teng tarixiy quvvat birligi	историческая единица мощности, примерно 746 Вт	a historical unit of power equal to about 746 W
 Kilokaloriya	Килокалория	Kilocalorie
-oziq-ovqat energiyasi birligi: 1 kkal = 4,18 kJ	единица энергии пищи: 1 ккал = 4,18 кДж	a unit of food energy: 1 kcal = 4,18 kJ
+oziq-ovqat energiyasi birligi: 1 kkal = 4,18 kJ	единица энергии пищи: 1 ккал = 4,18 кДж	a unit of food energy: 1 kcal = 4.18 kJ
 Manba: darslik 177-bet; maşq kitobi — 8.3	Источник: учебник, с. 177; рабочая тетрадь — 8.3	Source: textbook p. 177; workbook 8.3
 2–4 (92–93-betlar). Tuşuntirişlar öz sözlarimiz bilan yozilgan.	2–4 (с. 92–93). Объяснения написаны своими словами.	2–4 (pp. 92–93). The explanations are in our own words.
 Hisoblaş tartibi	Порядок вычисления	How to calculate it
@@ -2814,10 +2814,10 @@ Avval bajarilgan işni yoki energiya özgarişini toping, keyin vaqtga böling. 
 Tekis harakatda quvvat	Мощность при равномерном движении	Power in steady motion
 Avtomobil özgarmas tezlikda yursa, tortiş kuçi havo qarşiligiga teng. Har sekundda bajarilgan iş F × (1 s da bosilgan yöl) = F·v. Masalan, 1600 N va 30 m/s: P = 48 000 W = 48 kW.	Если автомобиль едет с постоянной скоростью, сила тяги равна сопротивлению воздуха. Работа за каждую секунду — F × (путь за 1 с) = F·v. Например, 1600 Н и 30 м/с: P = 48 000 Вт = 48 кВт.	If a car moves at constant speed, the driving force equals the air resistance. The work done each second is F × (distance in 1 s) = F·v. For example, 1600 N and 30 m/s: P = 48 000 W = 48 kW.
 Turli birliklar	Разные единицы	Different units
-Ot kuçi: ot 1 minutda ~15 000 kg suvni 1 fut (0,3048 m) kötaradi — taxminan 750 W. Inson kuniga ~10 MJ ovqat energiyasi oladi: örtaça quvvat 10 000 000 : 86 400 ≈ 120 W. Miya ~40 W işlatadi.	Лошадиная сила: за 1 минуту лошадь поднимает ~15 000 кг воды на 1 фут (0,3048 м) — примерно 750 Вт. Человек получает с пищей ~10 МДж в день: средняя мощность 10 000 000 : 86 400 ≈ 120 Вт. Мозг потребляет ~40 Вт.	Horsepower: in 1 minute a horse raises ~15 000 kg of water by 1 foot (0,3048 m), about 750 W. A person gets ~10 MJ of energy from food each day: the average power is 10 000 000 : 86 400 ≈ 120 W. The brain uses ~40 W.
+Ot kuçi: ot 1 minutda ~15 000 kg suvni 1 fut (0,3048 m) kötaradi — taxminan 750 W. Inson kuniga ~10 MJ ovqat energiyasi oladi: örtaça quvvat 10 000 000 : 86 400 ≈ 120 W. Miya ~40 W işlatadi.	Лошадиная сила: за 1 минуту лошадь поднимает ~15 000 кг воды на 1 фут (0,3048 м) — примерно 750 Вт. Человек получает с пищей ~10 МДж в день: средняя мощность 10 000 000 : 86 400 ≈ 120 Вт. Мозг потребляет ~40 Вт.	Horsepower: in 1 minute a horse raises ~15 000 kg of water by 1 foot (0.3048 m), about 750 W. A person gets ~10 MJ of energy from food each day: the average power is 10 000 000 : 86 400 ≈ 120 W. The brain uses ~40 W.
 Kran quvvatini ölçaş	Измерение мощности крана	Measuring the power of a crane
 Kran quvvatini sekundomer va ölçov lentasi bilan qanday topamiz?	Как найти мощность крана с помощью секундомера и рулетки?	How can we find the power of a crane with a stopwatch and a tape measure?
-250 kg yuk 8 m ga 20 s da kötarildi (g = 9,8). Quvvat:	Груз 250 кг подняли на 8 м за 20 с (g = 9,8). Мощность:	A 250 kg load was lifted 8 m in 20 s (g = 9,8). The power is:
+250 kg yuk 8 m ga 20 s da kötarildi (g = 9,8). Quvvat:	Груз 250 кг подняли на 8 м за 20 с (g = 9,8). Мощность:	A 250 kg load was lifted 8 m in 20 s (g = 9.8). The power is:
 Yukni kötaring, oxirida vaqtni öqing. W = mgh va P = W/t ni hisoblang.	Поднимите груз и в конце прочитайте время. Вычислите W = mgh и P = W/t.	Lift the load and read the time at the end. Calculate W = mgh and P = W/t.
 Hisoblagan P «Foydali quvvat» qatoriga mos keldimi?	Совпала ли вычисленная P со строкой «Полезная мощность»?	Does your calculated P match the “Useful power” line?
 Tajribada quvvat bevosita ölçanmaydi: biz kuç (oğirlik), balandlik va vaqtni ölçab, \(P = mgh/t\) ni hisoblaymiz.	В опыте мощность не измеряют напрямую: мы измеряем силу (вес), высоту и время и вычисляем \(P = mgh/t\).	In the experiment power is not measured directly: we measure the force (weight), the height and the time, and calculate \(P = mgh/t\).
@@ -2850,38 +2850,38 @@ Oğirlik kuçi pastga, yölning reaksiya kuçi yuqoriga: ular teng. Motorning to
 Avtomobil havo qarşiligiga qarşi har sekundda qança iş bajaradi?	Какую работу против сопротивления воздуха совершает автомобиль каждую секунду?	How much work does the car do against air resistance each second?
 F = 1600 N; 1 s da d = 30 m	F = 1600 Н; за 1 с d = 30 м	F = 1600 N; in 1 s d = 30 m
 Motorning foydali quvvati qança?	Какова полезная мощность двигателя?	What is the useful power of the engine?
-Sport avtomobilining eng katta quvvati 317 kW. Unga ta’sir qiluvçi havo qarşiligi F = kv², bu yerda k = 0,34 N·s²/m².	Наибольшая мощность спортивного автомобиля 317 кВт. Сопротивление воздуха F = kv², где k = 0,34 Н·с²/м².	The maximum power of a sports car is 317 kW. The air resistance on it is F = kv², where k = 0,34 N·s²/m².
+Sport avtomobilining eng katta quvvati 317 kW. Unga ta’sir qiluvçi havo qarşiligi F = kv², bu yerda k = 0,34 N·s²/m².	Наибольшая мощность спортивного автомобиля 317 кВт. Сопротивление воздуха F = kv², где k = 0,34 Н·с²/м².	The maximum power of a sports car is 317 kW. The air resistance on it is F = kv², where k = 0.34 N·s²/m².
 Avtomobilning nazariy eng katta tezligini hisoblang.	Вычислите теоретическую наибольшую скорость автомобиля.	Calculate the theoretical top speed of the car.
 P = F·v = k·v³, bundan v = ∛(P : k) = ∛932 353	P = F·v = k·v³, отсюда v = ∛(P : k) = ∛932 353	P = F·v = k·v³, so v = ∛(P : k) = ∛932 353
 Haqiqiy eng katta tezlik 78 m/s. Farqni tuşuntiring.	Настоящая наибольшая скорость 78 м/с. Объясните разницу.	The real top speed is 78 m/s. Explain the difference.
 Motor quvvatining bir qismi uzatma va podşipniklardagi işqalanişga ketadi. Ğildiraklarning dumalaş qarşiligi ham bor. Hisobda esa faqat havo qarşiligi olingan.	Часть мощности двигателя уходит на трение в трансмиссии и подшипниках. Есть и сопротивление качению колёс. А в расчёте учтено только сопротивление воздуха.	Part of the engine’s power goes into friction in the transmission and bearings. The wheels also have rolling resistance. The calculation includes only air resistance.
 8.3-masala namunasi va 10–11	Образец решения 8.3 и вопросы 10–11	Worked example 8.3 and questions 10–11
-800 kg avtomobil tinç holatdan 10 s da 25 m/s ga yetdi. 10: lampa 10 s da 1000 J. 11: dvigatel 100 J ni avval 8,0 s, keyin 6,0 s da uzatdi.	Автомобиль 800 кг разогнался с места до 25 м/с за 10 с. 10: лампа за 10 с — 1000 Дж. 11: двигатель передал 100 Дж сначала за 8,0 с, потом за 6,0 с.	An 800 kg car reached 25 m/s from rest in 10 s. 10: a lamp transfers 1000 J in 10 s. 11: a motor transferred 100 J first in 8,0 s, then in 6,0 s.
+800 kg avtomobil tinç holatdan 10 s da 25 m/s ga yetdi. 10: lampa 10 s da 1000 J. 11: dvigatel 100 J ni avval 8,0 s, keyin 6,0 s da uzatdi.	Автомобиль 800 кг разогнался с места до 25 м/с за 10 с. 10: лампа за 10 с — 1000 Дж. 11: двигатель передал 100 Дж сначала за 8,0 с, потом за 6,0 с.	An 800 kg car reached 25 m/s from rest in 10 s. 10: a lamp transfers 1000 J in 10 s. 11: a motor transferred 100 J first in 8.0 s, then in 6.0 s.
 Avtomobil quvvati.	Мощность автомобиля.	The power of the car.
 P = ΔE/t; E_k = ½mv²	P = ΔE/t; E_k = ½mv²	P = ΔE/t; E_k = ½mv²
 Lampa quvvati.	Мощность лампы.	The power of the lamp.
 Ikkinçi holdagi quvvat.	Мощность во втором случае.	The power the second time.
-16,7 W > 12,5 W — ortdi	16,7 Вт > 12,5 Вт — выросла	16,7 W > 12,5 W, so it increased
+16,7 W > 12,5 W — ortdi	16,7 Вт > 12,5 Вт — выросла	16.7 W > 12.5 W, so it increased
 7-savol (ot kuçi)	Вопрос 7 (лошадиная сила)	Question 7 (horsepower)
-Bir ot kuçi — 33 000 funt (14 968,6 kg) suvni 1 minutda 1 fut (0,3048 m) kötariş quvvati (g = 10 N/kg).	Одна лошадиная сила — это мощность подъёма 33 000 фунтов (14 968,6 кг) воды на 1 фут (0,3048 м) за 1 минуту (g = 10 Н/кг).	One horsepower is the power needed to raise 33 000 pounds (14 968,6 kg) of water by 1 foot (0,3048 m) in 1 minute (g = 10 N/kg).
+Bir ot kuçi — 33 000 funt (14 968,6 kg) suvni 1 minutda 1 fut (0,3048 m) kötariş quvvati (g = 10 N/kg).	Одна лошадиная сила — это мощность подъёма 33 000 фунтов (14 968,6 кг) воды на 1 фут (0,3048 м) за 1 минуту (g = 10 Н/кг).	One horsepower is the power needed to raise 33 000 pounds (14 968.6 kg) of water by 1 foot (0.3048 m) in 1 minute (g = 10 N/kg).
 Suvning oğirligi.	Вес воды.	The weight of the water.
 W_oğ	W_тяж	W_weight
 1 minutda bajarilgan iş.	Работа за 1 минуту.	The work done in 1 minute.
 Otning quvvati.	Мощность лошади.	The power of the horse.
-≈ 760 W (g = 9,8 bilan ≈ 746 W)	≈ 760 Вт (при g = 9,8 ≈ 746 Вт)	≈ 760 W (with g = 9,8 it is ≈ 746 W)
+≈ 760 W (g = 9,8 bilan ≈ 746 W)	≈ 760 Вт (при g = 9,8 ≈ 746 Вт)	≈ 760 W (with g = 9.8 it is ≈ 746 W)
 8.3-topşiriq (sprinter va inson)	Задание 8.3 (спринтер и человек)	Activity 8.3 (sprinter and human)
-100 m — 9,58 s; sprinter massasi 86 kg. Miya ~40 W. Odam kuniga 2500 kkal ovqat iste’mol qiladi (1 kkal = 4,18 kJ).	100 м — 9,58 с; масса спринтера 86 кг. Мозг ~40 Вт. Человек получает с пищей 2500 ккал в день (1 ккал = 4,18 кДж).	100 m in 9,58 s; the sprinter’s mass is 86 kg. The brain uses ~40 W. A person eats 2500 kcal of food per day (1 kcal = 4,18 kJ).
+100 m — 9,58 s; sprinter massasi 86 kg. Miya ~40 W. Odam kuniga 2500 kkal ovqat iste’mol qiladi (1 kkal = 4,18 kJ).	100 м — 9,58 с; масса спринтера 86 кг. Мозг ~40 Вт. Человек получает с пищей 2500 ккал в день (1 ккал = 4,18 кДж).	100 m in 9.58 s; the sprinter’s mass is 86 kg. The brain uses ~40 W. A person eats 2500 kcal of food per day (1 kcal = 4.18 kJ).
 Sprinterning örtaça tezligi.	Средняя скорость спринтера.	The average speed of the sprinter.
 Örtaça tezlikdagi k.e.	К. э. при средней скорости.	The k.e. at the average speed.
 Miya 1 soatda sarflaydigan energiya.	Энергия, которую мозг расходует за 1 час.	The energy the brain uses in 1 hour.
 2500 kkal joulda.	2500 ккал в джоулях.	2500 kcal in joules.
-1 kkal = 4,18 kJ	1 ккал = 4,18 кДж	1 kcal = 4,18 kJ
+1 kkal = 4,18 kJ	1 ккал = 4,18 кДж	1 kcal = 4.18 kJ
 Örtaça odam quvvati.	Средняя мощность человека.	The average power of a person.
 Loyiha: töxtaş masofasi	Проект: тормозной путь	Project: stopping distance
 Avtomobil 1500 kg, tormozlaniş kuçi 10 000 N. Tormoz bajargan iş k.e.ni issiqlikka aylantiradi: ½mv² = F·d.	Автомобиль 1500 кг, тормозящая сила 10 000 Н. Работа тормозов превращает к. э. в тепло: ½mv² = F·d.	A 1500 kg car, braking force 10 000 N. The work done by the brakes changes k.e. into heat: ½mv² = F·d.
-26,8 m/s tezlikdagi tormozlaniş masofasi.	Тормозной путь при скорости 26,8 м/с.	The braking distance at 26,8 m/s.
+26,8 m/s tezlikdagi tormozlaniş masofasi.	Тормозной путь при скорости 26,8 м/с.	The braking distance at 26.8 m/s.
 ½mv² = F·d	½mv² = F·d	½mv² = F·d
-Tormoz kuçi 2 marta kamaysa, 26,8 m/s da masofa.	Путь при 26,8 м/с, если сила торможения в 2 раза меньше.	The distance at 26,8 m/s if the braking force is halved.
+Tormoz kuçi 2 marta kamaysa, 26,8 m/s da masofa.	Путь при 26,8 м/с, если сила торможения в 2 раза меньше.	The distance at 26.8 m/s if the braking force is halved.
 ≈ 108 m — 2 marta uzun	≈ 108 м — в 2 раза длиннее	≈ 108 m, twice as long
 Tormozlaniş kuçini nima kamaytiradi?	Что уменьшает силу торможения?	What reduces the braking force?
 Höl, muzlagan yoki qumli yöl; yeyilgan şinalar va tormoz kolodkalari; oğir yuk.	Мокрая, обледенелая или песчаная дорога; изношенные шины и тормозные колодки; тяжёлый груз.	A wet, icy or sandy road; worn tyres and brake pads; a heavy load.
@@ -2892,11 +2892,11 @@ Quvvat birligi.	Единица мощности.	The unit of power.
 Issiqlikka aylangan energiya.	Энергия, превратившаяся в тепло.	The energy that became heat.
 Böş joylarni töldiring: a) kiçikroq kuç … iş; b) uzoqroq köçsa … iş; d) quvvat — … ni uzatiş tezligi; e) quvvat — … ning bajariliş tezligi.	Заполните пропуски: a) меньшая сила … работы; b) перемещение дальше … работы; d) мощность — быстрота передачи …; e) мощность — быстрота совершения … .	Fill in the gaps: a) a smaller force does … work; b) moving further means … work; d) power is the rate of transferring …; e) power is the rate of doing … .
 a) kamroq; b) köproq; d) energiya; e) iş.	a) меньше; b) больше; d) энергии; e) работы.	a) less; b) more; d) energy; e) work.
-Osmonöpar binoga yuguriş: 320 m balandlik, rekord 9 min 33 s, sportçi massasi 62,5 kg (g = 9,8 N/kg).	Забег на небоскрёб: высота 320 м, рекорд 9 мин 33 с, масса спортсмена 62,5 кг (g = 9,8 Н/кг).	A race up a skyscraper: height 320 m, record 9 min 33 s, athlete’s mass 62,5 kg (g = 9,8 N/kg).
+Osmonöpar binoga yuguriş: 320 m balandlik, rekord 9 min 33 s, sportçi massasi 62,5 kg (g = 9,8 N/kg).	Забег на небоскрёб: высота 320 м, рекорд 9 мин 33 с, масса спортсмена 62,5 кг (g = 9,8 Н/кг).	A race up a skyscraper: height 320 m, record 9 min 33 s, athlete’s mass 62.5 kg (g = 9.8 N/kg).
 Sportçining oğirligi.	Вес спортсмена.	The weight of the athlete.
 Bajarilgan iş (kJ).	Совершённая работа (кДж).	The work done (kJ).
 Örtaça quvvat.	Средняя мощность.	The average power.
-Metro: platforma tunneldan balandroq. Poyezd massasi 270 000 kg, maksimal k.e. 81,7 MJ.	Метро: платформа выше тоннеля. Масса поезда 270 000 кг, наибольшая к. э. 81,7 МДж.	Metro: the platform is higher than the tunnel. The mass of the train is 270 000 kg and its maximum k.e. is 81,7 MJ.
+Metro: platforma tunneldan balandroq. Poyezd massasi 270 000 kg, maksimal k.e. 81,7 MJ.	Метро: платформа выше тоннеля. Масса поезда 270 000 кг, наибольшая к. э. 81,7 МДж.	Metro: the platform is higher than the tunnel. The mass of the train is 270 000 kg and its maximum k.e. is 81.7 MJ.
 Baland platformaning afzalligi?	Чем хороша высокая платформа?	What is the advantage of a raised platform?
 Kirişda poyezd yuqoriga çiqib k.e.ni g.p.e.ga aylantiradi — tormoz kamroq iş bajaradi (kamroq issiqlik); çiqişda pastga tuşib g.p.e. k.e.ga ötadi — motor kamroq iş bajaradi.	При прибытии поезд поднимается, и к. э. переходит в п. э. — тормоза совершают меньше работы (меньше тепла); при отправлении он спускается, и п. э. переходит в к. э. — двигатель совершает меньше работы.	On arrival the train goes uphill and its k.e. becomes g.p.e., so the brakes do less work (less heat); on departure it goes downhill and the g.p.e. becomes k.e., so the motor does less work.
 Poyezdning maksimal tezligi.	Наибольшая скорость поезда.	The maximum speed of the train.
@@ -2908,7 +2908,7 @@ hajmi (siqib çiqarilgan suv böyiça).	объём (по вытесненной 
 Toşlar qanday tuşadi va nega?	Как падают камни и почему?	How do the stones fall, and why?
 Ikkalasi bir vaqtda tuşadi, çunki erkin tuşiş tezlanişi bir xil (özgarmas).	Оба падают за одно и то же время, потому что ускорение свободного падения одинаково (постоянно).	Both land at the same time, because the acceleration of free fall is the same (constant).
 Takrorlaş 5–6	Повторение 5–6	Review 5–6
-5: Marsda g = 3,7 m/s², jism 2,0 kg. 6: böş kolba 34 g, 20 cm³ suyuqlik bilan 50 g.	5: на Марсе g = 3,7 м/с², тело 2,0 кг. 6: пустая колба 34 г, с 20 см³ жидкости — 50 г.	5: on Mars g = 3,7 m/s², the object is 2,0 kg. 6: an empty flask is 34 g; with 20 cm³ of liquid it is 50 g.
+5: Marsda g = 3,7 m/s², jism 2,0 kg. 6: böş kolba 34 g, 20 cm³ suyuqlik bilan 50 g.	5: на Марсе g = 3,7 м/с², тело 2,0 кг. 6: пустая колба 34 г, с 20 см³ жидкости — 50 г.	5: on Mars g = 3.7 m/s², the object is 2.0 kg. 6: an empty flask is 34 g; with 20 cm³ of liquid it is 50 g.
 Jismning Marsdagi oğirligi.	Вес тела на Марсе.	The weight of the object on Mars.
 Suyuqlik ziçligi.	Плотность жидкости.	The density of the liquid.
 Takrorlaş 9–10	Повторение 9–10	Review 9–10
@@ -2918,19 +2918,19 @@ D — köçiş yöq.	D — перемещения нет.	D: nothing moves.
 Isitiş, yoruğlik tuşiriş, tok ötkaziş — qaysilari energiya uzatadi?	Нагревание, освещение, пропускание тока — что из этого передаёт энергию?	Heating, shining light, passing a current: which of these transfer energy?
 E) uçalasi ham: issiqlik, nurlaniş va elektr toki orqali uzatiş.	E) все три: передача теплом, излучением и электрическим током.	E) all three: by heating, by radiation and by an electric current.
 Takrorlaş: bosim va oğirlik	Повторение: давление и вес	Review: pressure and weight
-Kitob 400 g, stolga tegib turgan yuzasi 0,10 m × 0,20 m (g = 10 N/kg). 2,0 kg jism Yerdan (10 N/kg) Oyga (1,6 N/kg) olib çiqildi.	Книга 400 г, площадь соприкосновения со столом 0,10 м × 0,20 м (g = 10 Н/кг). Тело 2,0 кг перенесли с Земли (10 Н/кг) на Луну (1,6 Н/кг).	A 400 g book touches the table over an area of 0,10 m × 0,20 m (g = 10 N/kg). A 2,0 kg object was taken from the Earth (10 N/kg) to the Moon (1,6 N/kg).
+Kitob 400 g, stolga tegib turgan yuzasi 0,10 m × 0,20 m (g = 10 N/kg). 2,0 kg jism Yerdan (10 N/kg) Oyga (1,6 N/kg) olib çiqildi.	Книга 400 г, площадь соприкосновения со столом 0,10 м × 0,20 м (g = 10 Н/кг). Тело 2,0 кг перенесли с Земли (10 Н/кг) на Луну (1,6 Н/кг).	A 400 g book touches the table over an area of 0.10 m × 0.20 m (g = 10 N/kg). A 2.0 kg object was taken from the Earth (10 N/kg) to the Moon (1.6 N/kg).
 Kitobning stolga bosimi.	Давление книги на стол.	The pressure of the book on the table.
 Jismning Oydagi oğirligi.	Вес тела на Луне.	The weight of the object on the Moon.
-3,2 N (Yerda 20 N)	3,2 Н (на Земле 20 Н)	3,2 N (20 N on the Earth)
+3,2 N (Yerda 20 N)	3,2 Н (на Земле 20 Н)	3.2 N (20 N on the Earth)
 Takrorlaş: kuç, quvvat, impuls	Повторение: сила, мощность, импульс	Review: force, power, momentum
-Aravaça 10 kg, 50 N kuç bilan itariladi, tezlanişi 0,50 m/s². Dvigatel 2,0 minutda 240 kJ uzatadi. 2,0 kg şar devorga 3,0 m/s bilan urilib, 1,0 m/s bilan qaytadi.	Тележку 10 кг толкают силой 50 Н, её ускорение 0,50 м/с². Двигатель передаёт 240 кДж за 2,0 минуты. Шар 2,0 кг ударяется о стену со скоростью 3,0 м/с и отскакивает со скоростью 1,0 м/с.	A 10 kg trolley is pushed with 50 N and accelerates at 0,50 m/s². An engine transfers 240 kJ in 2,0 minutes. A 2,0 kg ball hits a wall at 3,0 m/s and bounces back at 1,0 m/s.
+Aravaça 10 kg, 50 N kuç bilan itariladi, tezlanişi 0,50 m/s². Dvigatel 2,0 minutda 240 kJ uzatadi. 2,0 kg şar devorga 3,0 m/s bilan urilib, 1,0 m/s bilan qaytadi.	Тележку 10 кг толкают силой 50 Н, её ускорение 0,50 м/с². Двигатель передаёт 240 кДж за 2,0 минуты. Шар 2,0 кг ударяется о стену со скоростью 3,0 м/с и отскакивает со скоростью 1,0 м/с.	A 10 kg trolley is pushed with 50 N and accelerates at 0.50 m/s². An engine transfers 240 kJ in 2.0 minutes. A 2.0 kg ball hits a wall at 3.0 m/s and bounces back at 1.0 m/s.
 Işqalaniş kuçi.	Сила трения.	The force of friction.
 F_işq	F_тр	F_friction
 F − F_işq = ma	F − F_тр = ma	F − F_friction = ma
 Dvigatel quvvati.	Мощность двигателя.	The power of the engine.
 Devorga ta’sir qilgan kuç impulsi.	Импульс силы, действовавшей на стену.	The impulse of the force on the wall.
 Takrorlaş: momentlar	Повторение: моменты	Review: moments
-Taxta ğolada muvozanatda. Qizçaning oğirlik momenti ≈ 480 N·m; akasi öqdan 1,6 m masofada F kuç bilan bosadi.	Доска на бревне в равновесии. Момент веса девочки ≈ 480 Н·м; брат давит силой F на расстоянии 1,6 м от оси.	A plank is balanced on a log. The moment of the girl’s weight is ≈ 480 N·m; her brother pushes down with a force F 1,6 m from the pivot.
+Taxta ğolada muvozanatda. Qizçaning oğirlik momenti ≈ 480 N·m; akasi öqdan 1,6 m masofada F kuç bilan bosadi.	Доска на бревне в равновесии. Момент веса девочки ≈ 480 Н·м; брат давит силой F на расстоянии 1,6 м от оси.	A plank is balanced on a log. The moment of the girl’s weight is ≈ 480 N·m; her brother pushes down with a force F 1.6 m from the pivot.
 F kuçni toping.	Найдите силу F.	Find the force F.
 Kran quvvatini aniqlaş	Определение мощности крана	Finding the power of a crane
 Yukni turli tezliklarda kötarib, kötariş vaqtini ölçaş; bajarilgan iş va quvvatni hisoblaş.	Поднимать груз с разной скоростью и измерять время подъёма; вычислить работу и мощность.	Lift a load at different speeds and measure the time; calculate the work done and the power.
