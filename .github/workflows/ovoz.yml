@@ -30,7 +30,7 @@ permissions:
   contents: write
   pages: write
 concurrency:
-  group: ovoz
+  group: ovoz-${{ github.ref }}-${{ inputs.sahifalar }}  # turli sahifalar parallel, bir xil sahifalar navbat bilan
   cancel-in-progress: false
 jobs:
   ovoz:
@@ -66,7 +66,7 @@ jobs:
           git add -A audio voice
           if git diff --cached --quiet; then echo "O‘zgarish yo‘q"; exit 0; fi
           git commit -m "Ovoz: $BUYRUQ ($JINS)"
-          for i in 1 2 3; do git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push && break; sleep 5; done
+          ok=; for i in 1 2 3 4 5 6 7 8; do git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push && ok=1 && break; sleep $((RANDOM % 15 + 5)); done; [ -n "$ok" ]
       # bot push i sayt yig‘ilishini o‘zi boshlamaydi
       - name: Saytni yangilash
         if: ${{ always() && github.ref_name == 'main' }}
