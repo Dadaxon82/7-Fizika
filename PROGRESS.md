@@ -26,20 +26,20 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | model-1-3 (3D) | ✓ 7 sahna: 100 m yugurish, kurantlar, yorug‘lik darvozasi, mayatnik (RK4), T(L) grafigi, Gyuygens soati, video kadrlari | ✓ 8/8 + 3D matnlari | ✓ 7 bo‘lak × 3 til | main ga tushganda | — |
 | mashq-1-3 | ✓ mashq kitobi 12–14-betlar, jadvallar, xavfsizlik eslatmasi | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
 | mavzu-2-1 … 2-4, mashq-2-1 … 2-4 | ✓ 2-1 dagi tuzilma va tartib, grafiklar, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
-| model-2-1 … 2-4 (3D) | ✓ 7 + 4 + 5 + 5 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar (serverda) | ✓ (2026-12-26) |
+| model-2-1 … 2-4 (3D) | ✓ 7 + 4 + 5 + 5 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | mavzu-3-1 … 3-6, mashq-3-1 … 3-5 | ✓ 2-1 dagi tuzilma va tartib, grafiklar, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
-| model-3-1 … 3-6 (3D) | ✓ 24 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar (serverda) | ✓ (2026-12-26) |
+| model-3-1 … 3-6 (3D) | ✓ 24 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | mavzu-4-1 … 4-3, mashq-4-1 … 4-3 | ✓ 2-1 dagi tuzilma va tartib, richag sxemalari, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
-| model-4-1 … 4-3 (3D) | ✓ 12 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar (serverda) | ✓ (2026-12-26) |
+| model-4-1 … 4-3 (3D) | ✓ 12 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | mavzu-5-1 … 5-5, mashq-5-1 … 5-5 | ✓ 2-1 dagi tuzilma va tartib, grafiklar va kuch–cho‘zilish jadvallari, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
-| model-5-1 … 5-5 (3D) | ✓ 20 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar (serverda) | ✓ (2026-12-26) |
+| model-5-1 … 5-5 (3D) | ✓ 20 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | mavzu-6-1 … 6-4, mashq-6-1 … 6-4 | ✓ 2-1 dagi tuzilma va tartib, Sankey diagrammalari va blok-sxemalar, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
-| model-6-1 … 6-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar (serverda) | ✓ (2026-12-26) |
+| model-6-1 … 6-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | mavzu-7-1 … 7-2, mashq-7-1 … 7-2 | ✓ 2-1 dagi tuzilma va tartib, Sankey diagrammalari va blok-sxemalar, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
-| model-7-1 … 7-2 (3D) | ✓ 8 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar (serverda) | ✓ (2026-12-26) |
+| model-7-1 … 7-2 (3D) | ✓ 8 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | mavzu-8-1 … 8-4, mashq-8-1 … 8-4 | ✓ 2-1 dagi tuzilma va tartib, grafik, richag va Sankey sxemalari, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
-| model-8-1 … 8-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar (serverda) | ✓ (2026-12-26) |
-| masala-2-1 … 8-4 | ✓ har mavzuda 12 ta mualliflik masalasi, har birida 3D sahna, bosqichli tekshiruv | ✓ | ✓ | ✓ namoyish va masalalar (serverda) | ✓ (2026-12-26) |
+| model-8-1 … 8-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| masala-2-1 … 8-4 | ✓ har mavzuda 12 ta mualliflik masalasi, har birida 3D sahna, bosqichli tekshiruv | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
