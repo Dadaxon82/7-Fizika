@@ -15,6 +15,9 @@
 "v6f776730": "You cannot add or subtract quantities with different units. Recall how they are related.",
 "v64d09aab": "Average speed is not half the sum of the speeds. Divide the total distance by the total time.",
 "vbe63663d": "This equation is always true but does not help. Write a formula that links the quantities.",
+"vbeffb5e0": "One quantity in the formula is squared. Did you leave out the power?",
+"v43ffff71": "The quantities are linked correctly, but the number in front is wrong. Check the two or the one half in the formula.",
+"v83f5cf03": "Check the order of subtraction: which value is taken from which?",
 "vedb07029": "This relationship does not fit the problem. Compare it with the textbook and say what each letter means.",
 "v6c05cbbd": "The formula is right. Now make the unknown the subject so that it stands alone on one side.",
 "v3769d4d3": "The unknown is not alone yet. Do the same operation on both sides of the equation.",
@@ -29,6 +32,7 @@
 "v740e66d8": "The value may be right, but the problem asks for a different unit.",
 "v1ed44104": "The answer is off by a conversion factor. Check the final unit again.",
 "vf00be2c4": "Check the sign: this quantity should be positive here.",
+"v1d1393e1": "Check the sign: here the quantity decreases or points the opposite way, so the answer is negative.",
 "v831cab26": "The final answer does not match the calculation. Check the rounding and copying.",
 "v6cae4287": "The calculation is right. Now write in your own words what the answer means."
 }
