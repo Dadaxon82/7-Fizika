@@ -1,0 +1,220 @@
+{
+"voice": "uz-UZ-SardorNeural",
+"items": {
+"v916115d7": {
+"f": "audio/model-5-5/uz/v916115d7.mp3",
+"h": "3b0db9866fa4",
+"d": 11.45
+},
+"v18a14c1f": {
+"f": "audio/model-5-5/uz/v18a14c1f.mp3",
+"h": "5f1aa008758d",
+"d": 11.02
+},
+"v400dc0ed": {
+"f": "audio/model-5-5/uz/v400dc0ed.mp3",
+"h": "f43c5fcb372f",
+"d": 6.1
+},
+"v27d6b9d8": {
+"f": "audio/model-5-5/uz/v27d6b9d8.mp3",
+"h": "34fce5327bee",
+"d": 8.4
+},
+"v1330325f": {
+"f": "audio/model-5-5/uz/v1330325f.mp3",
+"h": "4469bbe4a6ff",
+"d": 7.58
+},
+"vaebae9ae": {
+"f": "audio/model-5-5/uz/vaebae9ae.mp3",
+"h": "a6d3a59018ab",
+"d": 8.3
+},
+"v759e9319": {
+"f": "audio/model-5-5/uz/v759e9319.mp3",
+"h": "d58c437fe1c1",
+"d": 2.18
+},
+"v1e1ecbe7": {
+"f": "audio/model-5-5/uz/v1e1ecbe7.mp3",
+"h": "9ea078d08dc1",
+"d": 18.46
+},
+"v827f8bec": {
+"f": "audio/model-5-5/uz/v827f8bec.mp3",
+"h": "6bee5e6febf3",
+"d": 5.23
+},
+"v92f0c309": {
+"f": "audio/model-5-5/uz/v92f0c309.mp3",
+"h": "05a764db3fb1",
+"d": 20.35
+},
+"vebe648a7": {
+"f": "audio/model-5-5/uz/vebe648a7.mp3",
+"h": "85b892d5412a",
+"d": 8.78
+},
+"v91541654": {
+"f": "audio/model-5-5/uz/v91541654.mp3",
+"h": "19df7d50c2b9",
+"d": 6.6
+},
+"v9cccd152": {
+"f": "audio/model-5-5/uz/v9cccd152.mp3",
+"h": "f56089299078",
+"d": 31.34
+},
+"v62ab31eb": {
+"f": "audio/model-5-5/uz/v62ab31eb.mp3",
+"h": "3dfd4f721c3a",
+"d": 23.33
+},
+"v09567af8": {
+"f": "audio/model-5-5/uz/v09567af8.mp3",
+"h": "7bb4e9b917c3",
+"d": 11.18
+},
+"vd3587c24": {
+"f": "audio/model-5-5/uz/vd3587c24.mp3",
+"h": "8e54b4e5c9db",
+"d": 2.42
+},
+"v0e22d24a": {
+"f": "audio/model-5-5/uz/v0e22d24a.mp3",
+"h": "227993441909",
+"d": 21.26
+},
+"vf58a657f": {
+"f": "audio/model-5-5/uz/vf58a657f.mp3",
+"h": "8213bcbd018f",
+"d": 2.23
+},
+"v5a0216e7": {
+"f": "audio/model-5-5/uz/v5a0216e7.mp3",
+"h": "09e8b8d9ad7c",
+"d": 32.33
+},
+"va94787d2": {
+"f": "audio/model-5-5/uz/va94787d2.mp3",
+"h": "6fd33b6eb350",
+"d": 6.77
+},
+"v92242308": {
+"f": "audio/model-5-5/uz/v92242308.mp3",
+"h": "c57016e27451",
+"d": 3.14
+},
+"ve1bd035e": {
+"f": "audio/model-5-5/uz/ve1bd035e.mp3",
+"h": "34d8f602f1e7",
+"d": 6.77
+},
+"vd18089e1": {
+"f": "audio/model-5-5/uz/vd18089e1.mp3",
+"h": "42153e054c8e",
+"d": 2.06
+},
+"v2844727b": {
+"f": "audio/model-5-5/uz/v2844727b.mp3",
+"h": "c1cd57b75a3d",
+"d": 10.85
+},
+"v204cbdc0": {
+"f": "audio/model-5-5/uz/v204cbdc0.mp3",
+"h": "35453f025463",
+"d": 3.89
+},
+"v77a10be0": {
+"f": "audio/model-5-5/uz/v77a10be0.mp3",
+"h": "dc292f7857de",
+"d": 8.09
+},
+"v40b1343b": {
+"f": "audio/model-5-5/uz/v40b1343b.mp3",
+"h": "58a4c7037b36",
+"d": 8.78
+},
+"vf8bb422a": {
+"f": "audio/model-5-5/uz/vf8bb422a.mp3",
+"h": "0867f34ecb46",
+"d": 7.54
+},
+"v87423dbe": {
+"f": "audio/model-5-5/uz/v87423dbe.mp3",
+"h": "d88998fb424d",
+"d": 8.09
+},
+"v8b98a6f1": {
+"f": "audio/model-5-5/uz/v8b98a6f1.mp3",
+"h": "3515190a3323",
+"d": 8.33
+},
+"vb3ea2aa0": {
+"f": "audio/model-5-5/uz/vb3ea2aa0.mp3",
+"h": "d16566ca9980",
+"d": 9.24
+},
+"v13a1b519": {
+"f": "audio/model-5-5/uz/v13a1b519.mp3",
+"h": "1c6e39d7cecc",
+"d": 12.74
+},
+"va9fd4162": {
+"f": "audio/model-5-5/uz/va9fd4162.mp3",
+"h": "5a9b4e1c566f",
+"d": 5.74
+},
+"v7708c03f": {
+"f": "audio/model-5-5/uz/v7708c03f.mp3",
+"h": "3e71c9f988c7",
+"d": 8.28
+},
+"v695f3d0f": {
+"f": "audio/model-5-5/uz/v695f3d0f.mp3",
+"h": "0e3fed1307b6",
+"d": 5.81
+},
+"vac59d490": {
+"f": "audio/model-5-5/uz/vac59d490.mp3",
+"h": "6c6edf1093af",
+"d": 12.12
+},
+"v198ace7e": {
+"f": "audio/model-5-5/uz/v198ace7e.mp3",
+"h": "f2bd8fc4589f",
+"d": 5.38
+},
+"v1487d21f": {
+"f": "audio/model-5-5/uz/v1487d21f.mp3",
+"h": "a1c1e168300f",
+"d": 13.44
+},
+"v87a7c6a5": {
+"f": "audio/model-5-5/uz/v87a7c6a5.mp3",
+"h": "1a5fd9daa7d9",
+"d": 5.33
+},
+"v1b52bda9": {
+"f": "audio/model-5-5/uz/v1b52bda9.mp3",
+"h": "f931c7b9be9e",
+"d": 17.33
+},
+"v743293a7": {
+"f": "audio/model-5-5/uz/v743293a7.mp3",
+"h": "aa0a6e58f5d3",
+"d": 11.76
+},
+"v2d7da8dc": {
+"f": "audio/model-5-5/uz/v2d7da8dc.mp3",
+"h": "2c539dc02841",
+"d": 13.01
+},
+"v869c4f52": {
+"f": "audio/model-5-5/uz/v869c4f52.mp3",
+"h": "332d351b3ff7",
+"d": 17.86
+}
+}
+}
