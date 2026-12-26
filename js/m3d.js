@@ -408,7 +408,7 @@
     try {
       for (let i = from; i < list.length; i++) {
         const q = list[i]; TR.i = i; if (q.s) open_(q); if (q.cam) flyTo(q.cam); await wait_(q.s ? 900 : 350); if (id !== tid) return; begin(q); caption(q.say, q.show);
-        for (;;) { TR.re = 0; const r = window.F7V ? await F7V.say(q.say[0], CFG.page, tr(q.say)) : 'none'; if (id !== tid) return; if (TR.paused || TR.re) { while (id === tid && TR.paused) await wait(60); if (id !== tid) return; continue; } if (r !== 'end') await wait_(Math.max(2500, tr(q.say).length * 62)); break; }
+        for (;;) { TR.re = 0; const r = window.F7V ? await F7V.say(q.say[0], MAS && VP || CFG.page, tr(q.say)) : 'none'; if (id !== tid) return; if (TR.paused || TR.re) { while (id === tid && TR.paused) await wait(60); if (id !== tid) return; continue; } if (r !== 'end') await wait_(Math.max(2500, tr(q.say).length * 62)); break; }
         const s = S(); while (id === tid && s.until && s.run) await wait(60); await wait_(q.rest == null ? 600 : q.rest); if (id !== tid) return;
       }
     } catch (e) { console.warn(e); }
@@ -421,16 +421,17 @@
   let P0 = [];
 
   /* ================= Masala rejimi: sahna masalaning o‘z sonlari bilan; topiladigan kattalik ko‘rsatilmaydi ================= */
-  let DATA = null; const ratio = (e, a, b) => e.split('*').reduce((r, p) => { const [n, ...d] = p.split('/'), q = k => a[k] && b[k] ? a[k][0] / b[k][0] : 1; return r * q(n) / d.reduce((x, k) => x * q(k), 1); }, 1);
-  const loc = t => window.F7I && F7I.lang === 'ru' ? t.replace(/(\d |\/)(km|m|s|h|min|cm)(?![a-z])/g, (z, a, u) => a + { km: 'км', m: 'м', s: 'с', h: 'ч', min: 'мин', cm: 'см' }[u]).replace(/(км|м)\/(ч|с)/g, '$1/$2') : window.F7I && F7I.lang === 'en' ? t.replace(/(\d),(\d)/g, '$1.$2') : t;
-  const masHud = () => !MAS.var_ ? `<div class="k">${X('Masala sharti', 'Условие задачи', 'The problem')}</div>${loc(MAS.h || '')}` : `<div class="k">${X('Masala sharti', 'Условие задачи', 'The problem')}</div>${eq(Object.entries(MAS.now).map(([k, [v, u]]) => `${k.replace(/(\D)(\d)$/, '$1<sub>$2</sub>')} = <b>${numS(v)}</b>${loc('0 ' + u).slice(1)}`).join(' · '))}${MAS.find ? ` · ${MAS.find} = <b>?</b>` : ''}`, numS = v => { const a = Math.abs(v); if (a >= 1e6) { const p = Math.floor(Math.log10(a)); return `${f(v / 10 ** p, v / 10 ** p % 1 ? 1 : 0)}·10<sup>${p}</sup>`; } return f(v, Math.min(4, (String(+v.toPrecision(5)).split('.')[1] || '').length)); };
+  const DATA = {}; let VP = null; const ratio = (e, a, b) => e.split('*').reduce((r, p) => { const [n, ...d] = p.split('/'), q = k => a[k] && b[k] ? a[k][0] / b[k][0] : 1; return r * q(n) / d.reduce((x, k) => x * q(k), 1); }, 1);
+  const loc = t => window.F7U ? F7U.loc(t) : t;
+  const masHud = () => !MAS.var_ ? `<div class="k">${X('Masala sharti', 'Условие задачи', 'The problem')}</div>${loc(MAS.h || '')}` : `<div class="k">${X('Masala sharti', 'Условие задачи', 'The problem')}</div>${eq(Object.entries(MAS.now).map(([k, [v, u]]) => `${k.replace(/(\D)(\d)$/, '$1<sub>$2</sub>').replace(/^E([kp])/, 'E<sub>$1</sub>')} = <b>${numS(v)}</b>${loc('0 ' + u).slice(1)}`).join(' · '))}${MAS.find ? ` · ${MAS.find} = <b>?</b>` : ''}`, numS = v => { const a = Math.abs(v); if (a >= 1e6) { const p = Math.floor(Math.log10(a)); return `${f(v / 10 ** p, v / 10 ** p % 1 ? 1 : 0)}·10<sup>${p}</sup>`; } return f(v, Math.min(4, (String(+v.toPrecision(5)).split('.')[1] || '').length)); };
   function masBar() {
     const s = S(); let e = $('#mb'); if (!e) { e = document.createElement('div'); e.id = 'mb'; stage.appendChild(e); }
     e.innerHTML = `${s.go === false ? '' : `<button type="button" class="btn" data-go>${s.run ? (paused ? '▶' : '⏸') + ' ' + (paused ? X('Davom', 'Дальше', 'Resume') : X('Pauza', 'Пауза', 'Pause')) : '▶ ' + X('Harakat', 'Движение', 'Motion')}</button>`}<button type="button" class="btn" data-re aria-label="${X('Boshidan', 'Сначала', 'Restart')}">↺</button>${[.25, 1].map(v => `<button type="button" class="btn${slow === v ? ' on' : ''}" data-slow="${v}">${f(v, v < 1 ? 2 : 0)}×</button>`).join('')}`;
     const g = $('[data-go]', e); if (g) g.onclick = go_; $('[data-re]', e).onclick = () => { restart(); frame(); }; $$('[data-slow]', e).forEach(b => { b.onclick = () => { slow = +b.dataset.slow; masBar(); }; });
   }
   async function masala(d) {
-    if (!DATA) { const r = await fetch('data/' + CFG.page.replace('model', 'masala') + '.json'); DATA = await r.json(); } const m = DATA[d.id]; if (!m) return; stopTour(); const g = d.giv || m.giv || {}, i = CFG.scenes.findIndex(z => z.key === m.s), P = JSON.parse(JSON.stringify(m.P || {}));
+    const F = /^\d-\d$/.test(d.f) ? d.f : CFG.page.slice(6); if (!DATA[F]) { const r = await fetch(`data/masala-${F}.json`); DATA[F] = await r.json(); } VP = 'model-' + F; const m = DATA[F][d.id]; // masala boshqa mavzu modelidagi sahnadan foydalanishi mumkin: matn va ovoz masala sahifasiniki
+    if (!m) return; stopTour(); const g = d.giv || m.giv || {}, i = CFG.scenes.findIndex(z => z.key === m.s), P = JSON.parse(JSON.stringify(m.P || {}));
     Object.entries(m.pm || {}).forEach(([k, e]) => { const p = k.split('.'), l = p.pop(); let o = P; p.forEach(z => { o = o[z]; }); o[l] *= ratio(e, g, m.giv); }); MAS = { ...m, now: g, var_: !!d.giv }; document.body.classList.add('mas'); const sc = CFG.scenes[i]; if (sc.fresh && sc.g) { scene.remove(sc.g); sc.g = null; } Object.keys(sc.P).forEach(k => { delete sc.P[k]; }); Object.assign(sc.P, P0[i], P); setScene(i, true); resize();
     if (d.say) tour(0, m.say.map((t, k) => ({ s: k ? undefined : m.s, P: k ? undefined : P, go: k === 1 ? 1 : 0, say: t, rest: 400 })));
   }

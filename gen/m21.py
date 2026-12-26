@@ -83,8 +83,8 @@ BOLIM = [("tayanch", 1, L("Tayanch masalalar", "Базовые задачи", "B
          ("murakkab", 3, L("Murakkab masalalar", "Сложные задачи", "Advanced problems")), ("ijodiy", 4, L("Ijodiy va tadqiqot masalalari", "Творческие и исследовательские задачи", "Creative and research problems"))]
 
 
-def bolimlar(karta, shart, foto_, sol_html):
-    M = masalalar(foto_); n = "2.1"
+def bolimlar(karta, shart, foto_, sol_html, M=None, n="2.1"):
+    M = M or masalalar(foto_); b, m = n.split(".")
     S = [("boshlash", L("Qanday ishlaymiz?", "Как работать?", "How to work"),
           P("Bu yerda 12 ta mualliflik masalasi bor, ular mashq daftarini takrorlamaydi. Har birida 3D sahna va ovozli shart ochiladi. Yechimni qadamlab yozing, «Bajardim, tekshir» tugmasi qaysi qadamda xato borligini aytadi. Javob oldindan ko‘rsatilmaydi.",
             "Здесь 12 авторских задач, они не повторяют рабочую тетрадь. В каждой открываются 3D-сцена и озвученное условие. Записывайте решение по шагам: кнопка «Готово, проверить» покажет, на каком шаге ошибка. Ответ заранее не показывается.",
@@ -95,11 +95,11 @@ def bolimlar(karta, shart, foto_, sol_html):
         for (k, d, tur, cond, subs, sahna, fig) in M:
             if d != lv:
                 continue
-            pid = f"F7-B02-M01-{k}"; shart(n, pid, sahna, cond, [q for _, q, _, _ in subs], [y for _, _, y, _ in subs])
+            pid = f"F7-B0{b}-M0{m}-{k}"; shart(n, pid, sahna, cond, [q for _, q, _, _ in subs], [y for _, _, y, _ in subs])
             chips = f'<span class="chip">{LV[d]}</span><span class="chip v">{tur}</span><span class="chip a">{L("mualliflik", "авторская", "original")}</span>'
-            o += karta(pid, chips, cond, [(l, q, y, sol_html(s) if y else s) for l, q, y, s in subs], fig=fig)
+            o += karta(pid, chips, cond, [(l, q, y, sol_html(s) if y else s) for l, q, y, s in subs], fig=fig, sahna=sahna)
         S.append((bid, h, o + (f'<h3>{L("Loyihani baholash mezonlari", "Критерии оценки проекта", "Project marking criteria")}</h3>' + RUBRIKA + JAMI if lv == 4 else "")))
     S.append(("natija", L("Ko‘nikmalarim", "Мои навыки", "My skills"), '<div data-y-sum class="card"></div>' + P("Hisob faqat shu qurilmada saqlanadi va hech qayerga yuborilmaydi.", "Результаты хранятся только на этом устройстве и никуда не отправляются.", "Your results stay on this device and are not sent anywhere.")))
-    kal = "".join(f'<tr><th scope="row">{k}</th><td>{"".join("<p>" + (f"<b>{l})</b> " if l else "") + s + "</p>" for l, _, _, s in subs)}</td></tr>' for k, _, _, _, subs, _, _ in M)
+    kal = "".join(f'<tr><th scope="row">{k}</th><td>{"".join("<p>" + (f"<b>{l})</b> " if l else "") + x + "</p>" for l, _, _, s in subs for l, x in [(l, s.split(" | ")[0])] + [("", z) for z in s.split(" | ")[1:]])}</td></tr>' for k, _, _, _, subs, _, _ in M)
     S.append(("oqituvchi", L("O‘qituvchi uchun", "Для учителя", "For the teacher"), f'<details class="teacher"><summary>{L("O‘qituvchi kaliti: javoblar", "Ключ учителя: ответы", "Teacher key: answers")}</summary><div class="tw novoice"><table class="t"><thead><tr><th>№</th><th>{L("Yechim", "Решение", "Solution")}</th></tr></thead><tbody>{kal}</tbody></table></div></details>'))
     return S

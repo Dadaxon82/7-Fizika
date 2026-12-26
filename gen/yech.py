@@ -71,9 +71,9 @@ plain = lambda h: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", h)).strip()
 jat = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("&", "&amp;").replace("'", "&#39;").replace("<", "&lt;")
 
 
-def karta(pid, chips, cond, subs, attrs="", fig="", model="model-2-1.html"):
+def karta(pid, chips, cond, subs, attrs="", fig="", sahna=()):
     """subs: [(harf, savol, Y | None, yechim yoki namuna HTML)]"""
-    o = []
+    f = dict(sahna).get("f") or "-".join(str(int(x[1:])) for x in pid.split("-")[1:3]); model = f"model-{f}.html"; o = []
     for i, (l, q, y, sol) in enumerate(subs):
         lab = f"<b>{l})</b> " if l else ""
         if y:

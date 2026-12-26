@@ -189,8 +189,8 @@ def tol_note(s):
 
 
 # Uch sahifali yangi andoza (mavzu bayoni → mashq daftari → masalalar): namuna tasdiqlangach mavzular shu yerga qo‘shiladi
-YANGI = {"2.1": m21}
-METOD = {"2.1": metod21}
+YANGI = {"2.1": m21, **{f"{f[1]}.{f[2]}": importlib.import_module(f[:-3]) for f in sorted(os.listdir(os.path.dirname(os.path.abspath(__file__)))) if re.fullmatch(r"y\d\d\.py", f)}}  # gen/yNN.py qo‘shilishi bilan mavzu yoqiladi
+METOD = {**YANGI, "2.1": metod21}
 FULL |= {f"masala-{n.replace('.', '-')}.html" for n in YANGI}
 UCH = [("mavzu", TT("Mavzu bayoni", "Объяснение темы", "Lesson")), ("mashq", TT("Mashq daftari", "Рабочая тетрадь", "Workbook")), ("masala", TT("Mustaqil masalalar", "Самостоятельные задачи", "Independent problems"))]
 
@@ -210,11 +210,11 @@ def yangi_card(p):
     for i, s in enumerate(p["subs"]):
         y = B.get(i); assert bool(y) == bool(s["ans"]), (p["id"], i)
         if y:
-            v, u = s["ans"][0]; assert u == y["ans"][1] and abs(v / y["ans"][0] - 1) < .01, (p["id"], i, v, y["ans"])
+            v, u = s["ans"][0]; assert u == y["ans"][1] and abs(v - y["ans"][0]) <= .01 * abs(y["ans"][0]), (p["id"], i, v, y["ans"])
         subs.append((s["l"], s["q"], y, steps8(s) if y else s["model"]))
     yech.shart(p["topic"], p["id"], sahna, p["cond"], [s["q"] for s in p["subs"]], [y for _, _, y, _ in subs])
     chips = f'<span class="chip c">{src_txt(p)}</span><span class="chip">{DARAJA[p["daraja"]]}</span><span class="chip v">{TUR[p["tur"]]}</span>'
-    return yech.karta(p["id"], chips, p["cond"], subs, f'data-topic="{p["topic"]}" data-bob="{p["bob"]}"')
+    return yech.karta(p["id"], chips, p["cond"], subs, f'data-topic="{p["topic"]}" data-bob="{p["bob"]}"', sahna=dict(sahna, f=sahna.get("f") or p["topic"].replace(".", "-")))
 
 
 def problem_card(p, h="h3"):
@@ -569,6 +569,7 @@ FOTO_MUALLIF = [
     ("Christiaan-huygens4.jpg", "Bernard Vaillant (1686, pastel)", "jamoat mulki"),
 ]
 FOTO_JOY = [(f, a, "jamoat mulki" if l == "public domain" else l) for f, a, _, l in FOTO21.values()]  # hayotiy fotolar: ustiga o‘lchov chiziqlari qo‘shilgan
+FOTO_JOY += [(q[0], q[1], "jamoat mulki" if q[3] in ("public domain", "CC0") else q[3]) for n, m in YANGI.items() if n != "2.1" for q in m.MANBA.values() if q[0] not in {f for f, *_ in FOTO_JOY}]
 
 
 def minnatdorlik_page():

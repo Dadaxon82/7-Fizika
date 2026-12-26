@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const K = window.K3, { X, f, V3, PI, at, grp, box, rnd } = K;
-  const U = { m: ['m'], s: ['s', 'с', 's'], ms: ['m/s', 'м/с', 'm/s'], kmh: ['km/h', 'км/ч', 'km/h'] };
+  const U = { m: ['m', 'м', 'm'], s: ['s', 'с', 's'], ms: ['m/s', 'м/с', 'm/s'], kmh: ['km/h', 'км/ч', 'km/h'] };
   const ms = () => X('m/s', 'м/с', 'm/s'), kmh = () => X('km/h', 'км/ч', 'km/h'), m = () => X('m', 'м', 'm'), s_ = () => X('s', 'с', 's');
   const k = t => `<div class="k">${t}</div>`;
 
@@ -217,7 +217,11 @@
 
   /* ================= Mustaqil tajriba (js/tajriba.js): namoyishdagi o‘sha qurilma ================= */
   gates.exp = {
-    P: { d: 1, p: 1 }, turtki: [[.55, ['Kuchsiz', 'Слабый', 'Gentle']], [.8, ['O‘rtacha', 'Средний', 'Medium']], [1.15, ['Kuchli', 'Сильный', 'Strong']]], tarqoq: .03, d: [.5, 1.4, .1], T: s => s.t2 == null ? null : s.t2 - s.t1, taymer: [0, .09, -.25, .95, 0, 1.3],
+    P: { d: 1, v: .8 }, tarqoq: .03, set: (d, v, r) => ({ d, v: v * r }),
+    a: { k: 'v', lab: ['Turtki', 'Толчок', 'Push'], o: [[.55, ['Kuchsiz', 'Слабый', 'Gentle']], [.8, ['O‘rtacha', 'Средний', 'Medium']], [1.15, ['Kuchli', 'Сильный', 'Strong']]] },
+    x: { k: 'd', sym: 's', u: U.m, lab: ['Darchalar orasi s', 'Расстояние между воротами s', 'Gate separation s'], min: .5, max: 1.4, st: .1 },
+    y: { sym: 't', u: U.s, d: 3, read: s => s.t2 - s.t1, cam: [0, .09, -.25, .95, 0, 1.3], lab: ['Taymer to‘xtadi', 'Таймер остановился', 'The timer has stopped'] }, z: { sym: 'v', u: U.ms, f: (s, t) => s / t }, plot: { h: 'y', v: 'x', fit: 1 },
+    dalil: ['Masofa ortganda vaqt ham shuncha marta ortadi, ularning nisbati deyarli o‘zgarmaydi. Kichik farqlar har safar turtki biroz boshqacha bo‘lgani uchun chiqadi.', 'С ростом расстояния во столько же раз растёт и время, а их отношение почти не меняется. Небольшие различия возникают потому, что толчок каждый раз немного другой.', 'When the distance grows, the time grows by the same factor, so their ratio hardly changes. Small differences appear because each push is slightly different.'],
     faraz: { q: ['Bir xil turtki bilan darchalar orasini 2 marta uzaytirsak, o‘lchangan tezlik qanday bo‘ladi?', 'Если при одинаковом толчке увеличить расстояние между воротами в 2 раза, какой будет измеренная скорость?', 'If the push is the same but the gates are twice as far apart, what happens to the measured speed?'], o: [['Ortadi', 'Увеличится', 'It increases'], ['Deyarli o‘zgarmaydi', 'Почти не изменится', 'It stays almost the same'], ['Kamayadi', 'Уменьшится', 'It decreases']], ok: 1 },
     xato: { r: ['1,20', '1,50', '1,25'], q: ['Sinfdoshingiz shu qatorni yozdi. Qaysi ustunda xato bor?', 'Одноклассник записал такую строку. В каком столбце ошибка?', 'A classmate wrote this row. Which column is wrong?'], ok: 2, why: ['To‘g‘ri: v = 1,20 : 1,50 = 0,80 m/s. Sinfdoshingiz vaqtni masofaga bo‘lgan.', 'Верно: v = 1,20 : 1,50 = 0,80 м/с. Одноклассник разделил время на расстояние.', 'Right: v = 1.20 ÷ 1.50 = 0.80 m/s. Your classmate divided time by distance.'] }
   };

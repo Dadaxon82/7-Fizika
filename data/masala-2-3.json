@@ -1,0 +1,701 @@
+{
+"F7-B02-M03-T03": {
+"s": "toxtash",
+"P": {
+"v": 20,
+"r": 0.7,
+"w": 0
+},
+"h": "v = 20 m/s · t = 0,7 s · 3,3 s",
+"giv": {
+"v": [
+20,
+"m/s"
+],
+"t": [
+3.3,
+"s"
+]
+},
+"say": [
+[
+"Mashina 20 m/s da; 0,7 s reaksiya vaqtidan so‘ng tormoz bosildi va mashina yana 3,3 s da to‘xtadi.",
+"Машина едет 20 м/с; через 0,7 с (время реакции) нажат тормоз, и ещё через 3,3 с машина остановилась.",
+"A car travels at 20 m/s; after a reaction time of 0.7 s the brakes are applied and the car stops in a further 3.3 s."
+],
+[
+"v(t) grafigini tavsiflang. O‘ylash masofasi. Tormozlanish masofasi.",
+"Опишите график v(t). Путь реакции. Тормозной путь.",
+"Describe the v(t) graph. Thinking distance. Braking distance."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-T04": {
+"s": "poyezd",
+"P": {
+"v1": 6,
+"v2": 14
+},
+"h": "20 s: 6,0 m/s · 40 s: 6,0–14,0 m/s",
+"giv": {
+"v1": [
+6,
+"m/s"
+],
+"v2": [
+14,
+"m/s"
+],
+"t1": [
+20,
+"s"
+],
+"t2": [
+40,
+"s"
+]
+},
+"say": [
+[
+"Poyezd 20 s davomida 6,0 m/s da, keyingi 40 s da 6,0 dan 14,0 m/s gacha tekis tezlashdi (2.16-rasm).",
+"Поезд 20 с ехал со скоростью 6,0 м/с, а следующие 40 с равномерно ускорялся от 6,0 до 14,0 м/с (рис. 2.16).",
+"A train travels at 6.0 m/s for 20 s, then accelerates steadily from 6.0 to 14.0 m/s in the next 40 s (Fig. 2.16)."
+],
+[
+"60 s dagi yo‘lni toping.",
+"Найдите путь за 60 с.",
+"Find the distance travelled in 60 s."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-T05": {
+"s": "poyezd",
+"P": {
+"v1": 6,
+"v2": 12
+},
+"h": "6 m/s · 12 m/s · 5 s · 5 s",
+"giv": {
+"v1": [
+6,
+"m/s"
+],
+"v2": [
+12,
+"m/s"
+],
+"t1": [
+5,
+"s"
+],
+"t2": [
+5,
+"s"
+]
+},
+"say": [
+[
+"Avtomobil 6 m/s dan 5 s davomida tekis tezlashib 12 m/s ga yetdi, so‘ng 5 s da 12 m/s da yurdi.",
+"Автомобиль за 5 с равномерно ускорился с 6 м/с до 12 м/с, затем 5 с ехал со скоростью 12 м/с.",
+"A car accelerates steadily from 6 m/s to 12 m/s in 5 s, then travels at 12 m/s for 5 s."
+],
+[
+"10 s dagi yo‘lni hisoblang.",
+"Вычислите путь за 10 с.",
+"Calculate the distance travelled in 10 s."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-T06": {
+"s": "poyezd",
+"P": {
+"v1": 5,
+"v2": 15
+},
+"h": "v = f(t)",
+"giv": {},
+"say": [
+[
+"Tezlik–vaqt grafigi: boshida qiya chiziq, so‘ng gorizontal qism, oxirida pastga qiya chiziq.",
+"График «скорость — время»: в начале наклонная линия, затем горизонтальный участок, в конце линия с наклоном вниз.",
+"A speed–time graph: a sloping line at first, then a horizontal section, then a line sloping down."
+],
+[
+"O‘zgarmas tezlik grafikning qaysi qismida? Bosib o‘tilgan yo‘l qanday topiladi?",
+"На каком участке графика скорость постоянна? Как найти пройденный путь?",
+"In which part of the graph is the speed constant? How is the distance travelled found?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-T07": {
+"s": "avtomobil",
+"P": {
+"T": 4
+},
+"h": "7,33 s · 2,69 s · s = 520 m",
+"giv": {
+"s": [
+520,
+"m"
+],
+"t1": [
+7.33,
+"s"
+],
+"t2": [
+2.69,
+"s"
+]
+},
+"say": [
+[
+"«Formula-1» avtomobili tinch holatdan 7,33 s tezlashdi, so‘ng 2,69 s da to‘xtadi; jami 520 m yo‘l o‘tdi (v(t) grafigi — uchburchak).",
+"Болид «Формулы-1» 7,33 с разгонялся из состояния покоя, затем за 2,69 с остановился; всего он прошёл 520 м (график v(t) — треугольник).",
+"A Formula 1 car accelerates from rest for 7.33 s and then stops in 2.69 s, covering 520 m in all (the v(t) graph is a triangle)."
+],
+[
+"Taqribiy maksimal tezlikni toping.",
+"Найдите приблизительную максимальную скорость.",
+"Find the approximate maximum speed."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-T01": {
+"s": "poyezd",
+"P": {
+"v1": 6,
+"v2": 14
+},
+"h": "A · B · D · E",
+"giv": {},
+"say": [
+[
+"To‘rtta tezlik–vaqt grafigi (2.3-rasm): A — gorizontal; B — qiya to‘g‘ri chiziq yuqoriga; D — avval ko‘tarilib, keyin tushuvchi; E — ko‘tarilib, gorizontalga o‘tuvchi.",
+"Четыре графика «скорость — время» (рис. 2.3): A — горизонтальный; B — прямая с наклоном вверх; D — сначала растёт, затем падает; E — растёт и переходит в горизонтальный.",
+"Four speed–time graphs (Fig. 2.3): A — horizontal; B — a straight line sloping up; D — rises and then falls; E — rises and then becomes horizontal."
+],
+[
+"Har bir harakatga mos grafikni ko‘rsating.",
+"Укажите график для каждого движения.",
+"Match a graph to each motion."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-T02": {
+"s": "poyezd",
+"P": {
+"v1": 8,
+"v2": 16
+},
+"h": "20 s · 10 s · 20 s · 10 s",
+"giv": {},
+"say": [
+[
+"Avtomobil 20 s o‘zgarmas tezlikda yurdi, 10 s da tezlashdi, 20 s yangi tezlikda yurdi, so‘ng 10 s da to‘xtadi.",
+"Автомобиль 20 с ехал с постоянной скоростью, за 10 с ускорился, 20 с ехал с новой скоростью и за 10 с остановился.",
+"A car travels at constant speed for 20 s, accelerates for 10 s, travels at the new speed for 20 s and then stops in 10 s."
+],
+[
+"v(t) grafigini tavsiflang.",
+"Опишите график v(t).",
+"Describe the v(t) graph."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O01": {
+"s": "poyezd",
+"P": {
+"v1": 6,
+"v2": 14
+},
+"h": "v = f(t)",
+"giv": {},
+"say": [
+[
+"Uchta velosipedchining tezlik–vaqt grafigi: Lola — gorizontal chiziq, Sardor — yuqoriga qiya chiziq, Temur — pastga qiya chiziq.",
+"Графики «скорость — время» трёх велосипедистов: у Лолы горизонтальная линия, у Сардора наклон вверх, у Темура наклон вниз.",
+"Speed–time graphs of three cyclists: Lola has a horizontal line, Sardor a line sloping up and Temur a line sloping down."
+],
+[
+"Kim tezlashmoqda, kim sekinlashmoqda, kimning tezligi o‘zgarmayapti? Gorizontal chiziq yo‘l–vaqt grafigida nimani, tezlik–vaqt grafigida nimani bildiradi?",
+"Кто разгоняется, кто замедляется, у кого скорость не меняется? Что означает горизонтальная линия на графике пути и на графике скорости?",
+"Who is speeding up, who is slowing down and whose speed is constant? What does a horizontal line mean on a distance–time graph and on a speed–time graph?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O02": {
+"s": "avtomobil",
+"P": {
+"T": 11
+},
+"h": "0–90 km/h · t = 10 s",
+"giv": {
+"v": [
+90,
+"km/h"
+],
+"t": [
+10,
+"s"
+]
+},
+"say": [
+[
+"Avtomobil 10 s davomida tekis tezlashib, tezligini 0 dan 90 km/h gacha oshirdi.",
+"Автомобиль равномерно разгонялся 10 с и увеличил скорость от 0 до 90 км/ч.",
+"A car speeds up steadily from 0 to 90 km/h in 10 s."
+],
+[
+"Tezlik har sekundda necha km/h ga ortgan?",
+"На сколько км/ч росла скорость каждую секунду?",
+"By how many km/h did the speed grow every second?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O03": {
+"s": "changi",
+"P": {
+"T": 8,
+"v": 24
+},
+"h": "v = 24 m/s · t = 8,0 s",
+"pm": {
+"T": "t",
+"v": "v"
+},
+"giv": {
+"v": [
+24,
+"m/s"
+],
+"t": [
+8,
+"s"
+]
+},
+"say": [
+[
+"Suratdagi kabi chang‘ichi tinch holatdan 8,0 s da 24 m/s tezlikka tekis tezlashib yetdi.",
+"Лыжник, как на фотографии, равномерно разогнался из состояния покоя до 24 м/с за 8,0 с.",
+"A skier like the one in the photo speeds up steadily from rest to 24 m/s in 8.0 s."
+],
+[
+"U qancha yo‘l bosgan?",
+"Какой путь он прошёл?",
+"How far did the skier travel?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O04": {
+"s": "lift",
+"P": {},
+"h": "0–2 s · 2–8 s: 3,0 m/s · 8–10 s",
+"f": "8-3",
+"giv": {
+"v": [
+3,
+"m/s"
+],
+"t": [
+6,
+"s"
+],
+"t1": [
+2,
+"s"
+],
+"t2": [
+6,
+"s"
+],
+"t3": [
+2,
+"s"
+]
+},
+"say": [
+[
+"Lift grafigi: 0–2 s da tezlik 0 dan 3,0 m/s gacha ortadi, 2–8 s da o‘zgarmaydi, 8–10 s da 0 gacha kamayadi.",
+"График лифта: за 0–2 с скорость растёт от 0 до 3,0 м/с, в 2–8 с не меняется, за 8–10 с падает до 0.",
+"A lift’s graph: the speed rises from 0 to 3.0 m/s in 0–2 s, stays constant in 2–8 s and falls to 0 in 8–10 s."
+],
+[
+"Faqat o‘zgarmas tezlikdagi yo‘lni toping. Lift jami necha metr ko‘tarilgan?",
+"Найдите путь только при постоянной скорости. На сколько метров всего поднялся лифт?",
+"Find the distance covered at constant speed only. How many metres did the lift rise altogether?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O05": {
+"s": "poyezd",
+"P": {
+"v1": 10,
+"v2": 20
+},
+"h": "v = 20 m/s · t = 30 s",
+"giv": {
+"v": [
+20,
+"m/s"
+],
+"t": [
+30,
+"s"
+]
+},
+"say": [
+[
+"Poyezd 20 m/s tezlikda ketmoqda. U 30 s davomida tekis tormozlanib to‘xtadi.",
+"Поезд движется со скоростью 20 м/с. Он равномерно тормозит и через 30 с останавливается.",
+"A train is moving at 20 m/s. It brakes steadily and stops in 30 s."
+],
+[
+"Tormozlanish yo‘lini toping.",
+"Найдите тормозной путь.",
+"Find the braking distance."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O06": {
+"s": "toxtash",
+"P": {
+"v": 15,
+"r": 0.8,
+"w": 0
+},
+"h": "v = 15 m/s · 0,8 s · 2,5 s",
+"giv": {
+"v": [
+15,
+"m/s"
+],
+"t": [
+0.8,
+"s"
+],
+"t1": [
+0.8,
+"s"
+],
+"t2": [
+2.5,
+"s"
+]
+},
+"say": [
+[
+"Shahar ichida avtomobil 15 m/s tezlikda ketmoqda. Haydovchining reaksiya vaqti 0,8 s, tormozlanish 2,5 s davom etadi.",
+"В городе автомобиль едет со скоростью 15 м/с. Время реакции водителя 0,8 с, торможение длится 2,5 с.",
+"In town a car is moving at 15 m/s. The driver’s reaction time is 0.8 s and braking takes 2.5 s."
+],
+[
+"O‘ylash masofasini toping. To‘liq to‘xtash masofasini toping.",
+"Найдите путь за время реакции. Найдите полный остановочный путь.",
+"Find the thinking distance. Find the total stopping distance."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O07": {
+"s": "estafeta",
+"P": {
+"d": 20,
+"a": 2.5
+},
+"h": "0–4,0 s: 0–10 m/s · 100 m",
+"giv": {
+"v": [
+10,
+"m/s"
+],
+"t": [
+4,
+"s"
+],
+"t1": [
+4,
+"s"
+],
+"s": [
+100,
+"m"
+]
+},
+"say": [
+[
+"Yuguruvchining tezligi 4,0 s da 0 dan 10 m/s gacha tekis ortdi, so‘ng o‘zgarmadi.",
+"Скорость бегуна за 4,0 с равномерно выросла от 0 до 10 м/с и дальше не менялась.",
+"A sprinter’s speed rises steadily from 0 to 10 m/s in 4.0 s and then stays constant."
+],
+[
+"Tezlashish paytida u necha metr yugurdi? 100 m masofani necha sekundda yugurib o‘tadi?",
+"Сколько метров он пробежал при разгоне? За сколько секунд он пробежит 100 м?",
+"How many metres did the sprinter cover while speeding up? How long does the sprinter take for 100 m?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O08": {
+"s": "poyezd",
+"P": {
+"v1": 5,
+"v2": 11
+},
+"h": "s = 400 m · 10 s · v = 10 m/s · 10 s",
+"giv": {
+"s": [
+400,
+"m"
+],
+"v": [
+10,
+"m/s"
+],
+"t1": [
+10,
+"s"
+],
+"t3": [
+10,
+"s"
+]
+},
+"say": [
+[
+"Tramvay ikki bekat orasidagi 400 m ni shunday o‘tadi: 10 s tekis tezlashadi, bir muddat o‘zgarmas 10 m/s tezlikda yuradi, 10 s tekis tormozlanadi.",
+"Трамвай проходит 400 м между остановками так: 10 с равномерно разгоняется, некоторое время едет с постоянной скоростью 10 м/с, 10 с равномерно тормозит.",
+"A tram covers 400 m between two stops: it speeds up steadily for 10 s, moves at a constant 10 m/s for a while and brakes steadily for 10 s."
+],
+[
+"O‘zgarmas tezlikda qancha vaqt yurgan?",
+"Сколько времени он ехал с постоянной скоростью?",
+"For how long did it move at constant speed?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O09": {
+"s": "changi",
+"P": {
+"T": 6,
+"v": 20
+},
+"h": "0–20 m/s · t = 6,0 s",
+"pm": {
+"T": "t"
+},
+"giv": {
+"v": [
+20,
+"m/s"
+],
+"t": [
+6,
+"s"
+]
+},
+"say": [
+[
+"O‘quvchi chang‘ichining yo‘lini bunday hisobladi: s = 20 m/s · 6,0 s = 120 m. Grafikda tezlik 0 dan 20 m/s gacha tekis ortgan.",
+"Ученик так вычислил путь лыжника: s = 20 м/с · 6,0 с = 120 м. На графике скорость равномерно растёт от 0 до 20 м/с.",
+"A student works out a skier’s distance as s = 20 m/s × 6.0 s = 120 m. On the graph the speed rises steadily from 0 to 20 m/s."
+],
+[
+"Xato nimada? To‘g‘ri yo‘lni hisoblang.",
+"В чём ошибка? Вычислите верный путь.",
+"What is the mistake? Work out the correct distance."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O10": {
+"s": "avtomobil",
+"P": {
+"T": 9
+},
+"h": "0 · 6,0 m/s · 12 m/s · 18 m/s",
+"giv": {
+"v": [
+18,
+"m/s"
+],
+"t": [
+6,
+"s"
+]
+},
+"say": [
+[
+"Avtomobil spidometri videoga olindi. Natijalar: 0 s — 0; 2,0 s — 6,0 m/s; 4,0 s — 12 m/s; 6,0 s — 18 m/s.",
+"Спидометр автомобиля сняли на видео. Результаты: 0 с — 0; 2,0 с — 6,0 м/с; 4,0 с — 12 м/с; 6,0 с — 18 м/с.",
+"A car’s speedometer is filmed. The readings are 0 s: 0; 2.0 s: 6.0 m/s; 4.0 s: 12 m/s; 6.0 s: 18 m/s."
+],
+[
+"Tezlik tekis ortganmi? Dalil keltiring. 6,0 s da bosib o‘tilgan yo‘lni toping.",
+"Равномерно ли росла скорость? Приведите доказательство. Найдите путь за 6,0 с.",
+"Did the speed rise steadily? Give evidence. Find the distance covered in 6.0 s."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O11": {
+"s": "toxtash",
+"P": {
+"v": 16.7,
+"r": 0.9,
+"w": 0
+},
+"h": "60 km/h · 40 km/h · 0,9 s",
+"pm": {
+"v": "v/3.6"
+},
+"giv": {
+"v": [
+60,
+"km/h"
+],
+"t": [
+0.9,
+"s"
+]
+},
+"say": [
+[
+"Maktab yonidagi ko‘chada tezlik chegarasini 60 km/h dan 40 km/h ga tushirish taklif qilindi. Reaksiya vaqti 0,9 s, tormozlanishda avtomobil har sekundda 6,0 m/s ga sekinlashadi.",
+"Возле школы предлагают снизить предел скорости с 60 до 40 км/ч. Время реакции 0,9 с, при торможении скорость уменьшается на 6,0 м/с каждую секунду.",
+"A plan would lower the speed limit near a school from 60 km/h to 40 km/h. The reaction time is 0.9 s and braking reduces the speed by 6.0 m/s every second."
+],
+[
+"60 km/h da o‘ylash masofasini toping. Taklif foydalimi? Ikkala tezlikdagi to‘xtash masofasini solishtirib, yana qanday ma’lumot kerakligini yozing.",
+"Найдите путь за время реакции при 60 км/ч. Полезно ли предложение? Сравните остановочный путь при двух скоростях и напишите, какие ещё данные нужны.",
+"Find the thinking distance at 60 km/h. Is the plan worthwhile? Compare the stopping distances at both speeds and say what other data you need."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B02-M03-O12": {
+"s": "avtobus",
+"P": {
+"v1": 12,
+"w": 10,
+"v2": 8
+},
+"h": "900 m · 15 s · 12 m/s · 15 s",
+"f": "2-2",
+"giv": {
+"v": [
+12,
+"m/s"
+],
+"t1": [
+15,
+"s"
+],
+"t2": [
+15,
+"s"
+]
+},
+"say": [
+[
+"Siz ikki bekat orasidagi 900 m uchun elektrobus dasturini loyihalaysiz. Yo‘lovchilar yiqilmasligi uchun tezlashish 15 s, tormozlanish 15 s davom etishi, eng katta tezlik 12 m/s bo‘lishi kerak.",
+"Вы проектируете программу электробуса для участка 900 м между остановками. Чтобы пассажиры не падали, разгон и торможение длятся по 15 с, наибольшая скорость 12 м/с.",
+"You design the drive programme of an electric bus for 900 m between two stops. To keep passengers safe it takes 15 s to speed up and 15 s to brake, and its top speed is 12 m/s."
+],
+[
+"Tezlashish va tormozlanishda jami necha metr o‘tiladi? Tezlik–vaqt grafigini chizing, safar vaqtini toping va loyihangizni mezonlar bilan baholang.",
+"Сколько метров всего проходит автобус при разгоне и торможении? Постройте график «скорость — время», найдите время поездки и оцените проект по критериям.",
+"How many metres are covered while speeding up and braking altogether? Draw the speed–time graph, find the journey time and mark your design with the criteria."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}
