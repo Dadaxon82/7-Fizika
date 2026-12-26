@@ -6,7 +6,7 @@ Halol holat: darslik 8 bob va 31 bo‘limning hammasini qamraydi, lekin quyidagi
 2. **Kitob rasmlari** mualliflik huquqi sababli olinmagan; o‘rniga 3D modellar va so‘zli tavsif.
 3. **3D modellar soddalashtirilgan**: ishqalanish va havo qarshiligi oddiy modelda, masshtablar ba’zan o‘zgartirilgan (sahnada yozilgan).
 4. **Natijalar faqat brauzerda saqlanadi**; o‘qituvchi paneli (sinf bo‘yicha yig‘ma) yo‘q.
-5. **To‘liq sahifa o‘qilishi** 90 sahifadan 5 tasida tayyor MP3 bilan (mavzu-1-1, 1-2, 1-3, mashq-1-1, 1-2); qolgan 85 tasida qurilmaning o‘z ovozi ishlaydi. 3D namoyish, masala sharti va tekshiruv xabarlari hamma mavzuda uch tilda MP3. Yetishmayotgani: har tilda taxminan 13 300 bo‘lak, jami 1,2 GB; GitHub Pages chegarasi 1 GB, shuning uchun alohida joy kerak.
-6. **Masalalar sahifasi 1.1, 1.2 va 1.3 mavzularda yo‘q** (jami 28/31). 1-bob himoyalangan, qo‘shish uchun alohida ruxsat kerak. Bob yakunidagi BSB sahifasi ham yo‘q.
+5. **To‘liq sahifa o‘qilishi** 93 sahifadan 5 tasida asosiy ombordagi tayyor MP3 bilan (mavzu-1-1, 1-2, 1-3, mashq-1-1, 1-2). Qolganlari uchun MP3 alohida omborlarda: `7-fizika-ovoz-uz`, `-ru`, `-en` (Pages chegarasi 1 GB bo‘lgani uchun). Ular ochiq qilinib, GitHub Pages yoqilgach, har birida «Ovoz yaratish» ishi ishga tushiriladi (`tools/ovoz.py audio --yangi --til=… --bob=…`). Fayl bo‘lmasa, sayt qurilma ovoziga o‘tadi.
+6. **Bob yakunidagi BSB sahifasi yo‘q.** Masalalar sahifasi hamma 31 mavzuda bor.
 7. Muallif va taqrizchilar ma’lumotlari (annotatsiya sahifasi) tasdiqlanishi kerak.
 8. Haqiqiy o‘quvchilar bilan sinov (foydalanish qulayligi, vaqt) hali o‘tkazilmagan.

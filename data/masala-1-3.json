@@ -1,0 +1,504 @@
+{
+"F7-B01-M03-O01": {
+"s": "soat",
+"P": {
+"k": "sek",
+"t": 9.4
+},
+"h": "60 m · 0,01 s",
+"f": "1-m",
+"giv": {},
+"say": [
+[
+"Uch vaqtni o‘lchash kerak: 60 metrga yugurish, tuxumning qaynab pishishi va bir maktab chorak davomiyligi.",
+"Нужно измерить три промежутка: бег на 60 метров, варку яйца и длительность школьной четверти.",
+"Three times must be measured: a 60-metre sprint, the boiling of an egg and the length of a school term."
+],
+[
+"Har biri uchun mos asbob va birlikni tanlang. Tanlovingizni asoslang.",
+"Выберите подходящий прибор и единицу для каждого. Обоснуйте выбор.",
+"Choose a suitable instrument and unit for each one. Give your reasons."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O02": {
+"s": "mayatnik",
+"P": {
+"L": 0.487,
+"n": 10
+},
+"h": "n = 10 · t = 14 s",
+"f": "1-m",
+"giv": {
+"t": [
+70,
+"s"
+],
+"n": [
+10,
+""
+],
+"T": [
+1.4,
+"s"
+]
+},
+"say": [
+[
+"Ipga osilgan yuk 10 marta to‘liq tebranishi uchun 14 s vaqt ketdi.",
+"Груз на нити совершил 10 полных колебаний за 14 с.",
+"A mass on a string makes 10 full swings in 14 s."
+],
+[
+"Mayatnikning davrini toping. Shu mayatnik 1 minut 10 sekundda necha marta tebranadi?",
+"Найдите период маятника. Сколько колебаний он совершит за 1 минуту 10 секунд?",
+"Find the period of the pendulum. How many swings does it make in 1 minute 10 seconds?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O03": {
+"s": "soat",
+"P": {
+"k": "devor",
+"h0": 18,
+"m0": 20
+},
+"h": "18:20 · 1 h 45 min",
+"f": "1-m",
+"giv": {
+"t": [
+105,
+"min"
+]
+},
+"say": [
+[
+"Film soat 18:20 da boshlandi va 1 soat 45 minut davom etdi.",
+"Фильм начался в 18:20 и длился 1 час 45 минут.",
+"A film starts at 18:20 and lasts 1 hour 45 minutes."
+],
+[
+"Film necha sekund davom etgan? Film soat nechada tugadi? Sinfdoshi 18:20 ga 1,45 ni qo‘shib 19:65 chiqardi. Xatosi nimada?",
+"Сколько секунд длился фильм? Во сколько закончился фильм? Одноклассник прибавил к 18:20 число 1,45 и получил 19:65. В чём ошибка?",
+"How many seconds does the film last? At what time does the film end? A classmate added 1.45 to 18:20 and got 19:65. What is the mistake?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O04": {
+"s": "mayatnik",
+"P": {
+"L": 0.25,
+"n": 25
+},
+"h": "0,2 s · n = 25",
+"f": "1-m",
+"giv": {
+"x": [
+0.2,
+"s"
+],
+"n": [
+25,
+""
+]
+},
+"say": [
+[
+"Odam sekundomerni bosishda odatda 0,2 s ga yaqin adashadi. O‘quvchi avval bitta tebranishni, keyin 25 ta tebranishni birga o‘lchadi.",
+"При нажатии на секундомер человек обычно ошибается примерно на 0,2 с. Ученик сначала измерил одно колебание, а потом 25 колебаний вместе.",
+"When people press a stopwatch they are usually out by about 0.2 s. A student first times one swing and then times 25 swings together."
+],
+[
+"Ikkinchi usulda bitta tebranishga qancha xato to‘g‘ri keladi? Nega 1000 ta tebranishni o‘lchash yaxshi fikr emas?",
+"Какая ошибка приходится на одно колебание во втором способе? Почему измерять 1000 колебаний — плохая идея?",
+"In the second method, how large is the error for one swing? Why is timing 1000 swings not a good idea?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O05": {
+"s": "soat",
+"P": {
+"k": "sek",
+"t": 15
+},
+"h": "n = 27 · t = 15 s",
+"f": "1-m",
+"giv": {
+"n1": [
+27,
+""
+],
+"t1": [
+15,
+"s"
+],
+"t2": [
+1,
+"min"
+]
+},
+"say": [
+[
+"Mashg‘ulotdan keyin Nodira bilagidagi pulsni sanadi: 15 s da 27 ta urish.",
+"После тренировки Нодира посчитала пульс на запястье: 27 ударов за 15 с.",
+"After training, Nodira counts the pulse at her wrist: 27 beats in 15 s."
+],
+[
+"Yuragi 1 minutda necha marta uradi? Bir marta adashib sanash 1 minutlik natijani qanchaga o‘zgartiradi? Aniqroq usul taklif qiling.",
+"Сколько ударов сердце делает за 1 минуту? На сколько изменится результат за минуту, если ошибиться в счёте на один удар? Предложите более точный способ.",
+"How many times does her heart beat in 1 minute? By how much does one miscounted beat change the result for a minute? Suggest a more accurate method."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O06": {
+"s": "mayatnik",
+"P": {
+"L": 0.994,
+"n": 0,
+"sw": 0
+},
+"h": "100 cm · n = 15",
+"f": "1-m",
+"giv": {
+"T": [
+2,
+"s"
+],
+"n": [
+15,
+""
+]
+},
+"say": [
+[
+"Grafikda mayatnik davrining ip uzunligiga bog‘liqligi ko‘rsatilgan.",
+"На графике показана зависимость периода маятника от длины нити.",
+"The graph shows how the period of a pendulum depends on the length of the string."
+],
+[
+"Ip uzunligi 100 cm bo‘lsa, 15 ta tebranishga qancha vaqt ketadi? Uzunlik 25 cm dan 100 cm ga, ya’ni 4 marta oshganda davr necha marta ortadi? Davr uzunlikka proporsionalmi?",
+"Сколько времени займут 15 колебаний при длине нити 100 см? Длина выросла с 25 до 100 см, то есть в 4 раза. Во сколько раз увеличился период? Пропорционален ли он длине?",
+"How long do 15 swings take when the string is 100 cm long? The length increases 4 times, from 25 cm to 100 cm. How many times larger is the period? Is it proportional to the length?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O07": {
+"s": "yol",
+"P": {
+"L": 60,
+"y": "track",
+"r": 11,
+"mv": [
+{
+"k": "yur",
+"v": 8,
+"z": 0,
+"n": [
+"yuguruvchi",
+"бегун",
+"runner"
+]
+}
+]
+},
+"h": "240 · 1 s · 36",
+"f": "2-1",
+"giv": {
+"n1": [
+240,
+""
+],
+"t1": [
+1,
+"s"
+],
+"n": [
+36,
+""
+]
+},
+"say": [
+[
+"Telefon kamerasi har sekundda 240 ta kadr oladi. Yozuvda yuguruvchi marra chizig‘ini bosganidan to‘liq o‘tib ketguncha 36 ta kadr bor.",
+"Камера телефона снимает 240 кадров за каждую секунду. От момента, когда бегун коснулся линии финиша, до полного пересечения на записи 36 кадров.",
+"A phone camera takes 240 frames every second. The recording has 36 frames from the moment a runner reaches the finish line until the runner has crossed it completely."
+],
+[
+"Marradan o‘tish necha sekund davom etgan? Nega buni qo‘l sekundomeri bilan o‘lchab bo‘lmaydi?",
+"Сколько секунд длилось пересечение финиша? Почему это нельзя измерить ручным секундомером?",
+"How many seconds does crossing the line take? Why can this not be measured with a hand-held stopwatch?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O08": {
+"s": "soat",
+"P": {
+"k": "devor",
+"h0": 10,
+"m0": 8
+},
+"h": "20 s · 30",
+"f": "1-m",
+"giv": {
+"x": [
+20,
+"s"
+],
+"n": [
+30,
+""
+],
+"t": [
+1,
+"h"
+]
+},
+"say": [
+[
+"Eski devor soati har sutkada 20 s orqada qoladi. Bugun u to‘g‘rilandi.",
+"Старые настенные часы отстают на 20 с в сутки. Сегодня их установили точно.",
+"An old wall clock loses 20 s every day. Today it is set to the correct time."
+],
+[
+"30 kundan keyin soat necha minut orqada bo‘ladi? Necha kundan keyin u roppa-rosa 1 soat orqada qoladi? Bu soatni qanday tekshirib turish mumkin?",
+"На сколько минут часы отстанут через 30 дней? Через сколько дней они отстанут ровно на 1 час? Как можно проверять эти часы?",
+"How many minutes slow will it be after 30 days? After how many days will it be exactly 1 hour slow? How could you keep checking this clock?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O09": {
+"s": "mayatnik",
+"P": {
+"L": 0.574,
+"n": 0,
+"sw": 0
+},
+"h": "15,1; 15,3; 13,7; 15,2; 15,2 s",
+"f": "1-m",
+"giv": {
+"t1": [
+15.1,
+"s"
+],
+"t2": [
+15.3,
+"s"
+],
+"t3": [
+15.2,
+"s"
+],
+"t4": [
+15.2,
+"s"
+],
+"n": [
+10,
+""
+]
+},
+"say": [
+[
+"O‘quvchi 10 ta tebranish vaqtini besh marta o‘lchadi: 15,1; 15,3; 13,7; 15,2; 15,2 s.",
+"Ученик пять раз измерил время 10 колебаний: 15,1; 15,3; 13,7; 15,2; 15,2 с.",
+"A student times 10 swings five times: 15.1 s, 15.3 s, 13.7 s, 15.2 s and 15.2 s."
+],
+[
+"Shubhali natijani chiqarib tashlab, davrning o‘rtacha qiymatini toping. 13,7 s qanday xatodan kelib chiqqan? Hisob bilan ko‘rsating.",
+"Отбросьте сомнительный результат и найдите среднее значение периода. Из-за какой ошибки получилось 13,7 с? Покажите расчётом.",
+"Leave out the doubtful result and find the mean period. What mistake gives 13.7 s? Show it with a calculation."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O10": {
+"s": "mayatnik",
+"P": {
+"k": "met",
+"T": 0.625
+},
+"h": "1 min · n = 96 · 3 min 20 s",
+"f": "1-m",
+"pm": {
+"T": "t/n"
+},
+"giv": {
+"t": [
+200,
+"s"
+],
+"n": [
+96,
+""
+],
+"T": [
+0.625,
+"s"
+]
+},
+"say": [
+[
+"Metronom 1 minutda 96 marta uradi. Kuy 3 minut 20 sekund davom etadi.",
+"Метроном делает 96 ударов в минуту. Мелодия длится 3 минуты 20 секунд.",
+"A metronome beats 96 times in 1 minute. A tune lasts 3 minutes 20 seconds."
+],
+[
+"Ikki urish orasidagi vaqt necha sekund? Kuy davomida metronom necha marta uradi?",
+"Сколько секунд проходит между двумя ударами? Сколько ударов сделает метроном за всю мелодию?",
+"How many seconds pass between two beats? How many beats does the metronome make during the tune?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O11": {
+"s": "soat",
+"P": {
+"k": "tomchi",
+"T": 0.12,
+"t": 40,
+"n1": [
+"suv oqimi",
+"струя воды",
+"stream of water"
+]
+},
+"h": "10 s · 25 cm³ · 50 cm² · 5 min",
+"f": "1-m",
+"giv": {
+"V1": [
+25,
+"cm³"
+],
+"t1": [
+10,
+"s"
+],
+"t": [
+5,
+"min"
+],
+"V": [
+750,
+"cm³"
+],
+"S": [
+50,
+"cm²"
+]
+},
+"say": [
+[
+"Siz qadimgi suv soatini yasayapsiz. Kichik teshikdan har 10 s da 25 cm³ suv oqib, asosi 50 cm² bo‘lgan idishga tushadi.",
+"Вы делаете древние водяные часы. Из маленького отверстия каждые 10 с вытекает 25 см³ воды и попадает в сосуд с площадью дна 50 см².",
+"You are building an ancient water clock. A small hole lets 25 cm³ of water flow out every 10 s into a container with a base area of 50 cm²."
+],
+[
+"5 minutda necha kub santimetr suv yig‘iladi? «5 minut» belgisi idish tubidan qanday balandlikda chiziladi? Yuqori idishdagi suv kamaygan sari oqim sekinlashadi. Soatni qanday aniqroq qilasiz?",
+"Сколько кубических сантиметров воды соберётся за 5 минут? На какой высоте от дна провести отметку «5 минут»? Когда в верхнем сосуде воды становится меньше, она течёт медленнее. Как сделать часы точнее?",
+"How many cubic centimetres of water collect in 5 minutes? How high above the base should the “5 minutes” mark be drawn? The flow slows down as the water in the upper container falls. How will you make the clock more accurate?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M03-O12": {
+"s": "mayatnik",
+"P": {
+"L": 0.2485,
+"n": 0,
+"sw": 0
+},
+"h": "25 cm · 1,0 s · 2,0 s",
+"f": "1-m",
+"giv": {
+"L1": [
+25,
+"cm"
+],
+"T1": [
+1,
+"s"
+],
+"T2": [
+2,
+"s"
+],
+"t": [
+1,
+"h"
+],
+"T": [
+2,
+"s"
+]
+},
+"say": [
+[
+"Ip uzunligi 4 marta oshsa, mayatnik davri 2 marta ortadi. Uzunligi 25 cm bo‘lgan mayatnikning davri 1,0 s chiqdi. Endi davri 2,0 s bo‘lgan mayatnik kerak.",
+"Если длину нити увеличить в 4 раза, период маятника вырастет в 2 раза. При длине 25 см период оказался 1,0 с. Теперь нужен маятник с периодом 2,0 с.",
+"If the string is made 4 times longer, the period of a pendulum becomes 2 times longer. A 25 cm pendulum has a period of 1.0 s. Now a pendulum with a period of 2.0 s is needed."
+],
+[
+"Ip uzunligi necha santimetr bo‘lishi kerak? Bu mayatnik 1 soatda necha marta tebranadi? Davr yukning massasiga bog‘liqmi? Tekshirish rejasini tuzing.",
+"Какой длины в сантиметрах должна быть нить? Сколько колебаний сделает этот маятник за 1 час? Зависит ли период от массы груза? Составьте план проверки.",
+"How long must the string be, in centimetres? How many swings does this pendulum make in 1 hour? Does the period depend on the mass of the bob? Write a plan to test it."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

@@ -39,6 +39,7 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | model-7-1 … 7-2 (3D) | ✓ 8 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | mavzu-8-1 … 8-4, mashq-8-1 … 8-4 | ✓ 2-1 dagi tuzilma va tartib, grafik, richag va Sankey sxemalari, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
 | model-8-1 … 8-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| masala-1-1 … 1-3 | ✓ har mavzuda 12 ta mualliflik masalasi (`gen/m11.py`–`m13.py`), sahnalari `js/model-1-m.js`; 1-bobning mavzu va mashq sahifalariga faqat uch tugmali o‘tish qatori qo‘shildi | ✓ | ✓ | ✓ masala shartlari × 3 til | tekshirilmoqda (2026-12-26) |
 | masala-2-1 … 8-4 | ✓ har mavzuda 12 ta mualliflik masalasi, har birida 3D sahna, bosqichli tekshiruv | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | lab-*, bosh sahifa va yordamchi sahifalar | ✓ | ✓ 143 sahifaning hammasi 100 % | qurilma ovozi | qurilma ovozi | ✓ (2026-12-26) |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |

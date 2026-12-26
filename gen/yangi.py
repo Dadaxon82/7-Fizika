@@ -151,7 +151,7 @@ def _b20(n, D):
 
 def tayyorla(G):
     """yNN moduliga build.py kutadigan HAYOT, LOYIHA, OQITUVCHI, IZOH, bolimlar ni qo‘shadi va yech.BAND/SAHNA ni to‘ldiradi."""
-    n = G["N"]; D = G["DARS"]; G.setdefault("FOTO", {}); sol = lambda y: y.pop("_sol")
+    n = G["N"]; D = G["DARS"]; G.setdefault("FOTO", {})
     B = yech.BAND[n] = {}
     for k, v in G["BAND"].items():
         B[k] = {i: y for i, y in v.items()}
@@ -176,6 +176,12 @@ def tayyorla(G):
         + f'<details class="teacher"><summary>{L("Blum bo‘yicha olti kognitiv daraja", "Шесть уровней по Блуму", "Bloom’s six levels")}</summary>'
         + table([L("Daraja", "Уровень", "Level"), L("O‘quvchi nima qiladi", "Что делает ученик", "What the student does"), L("Topshiriq", "Задание", "Task")], [(a, l3(b), c) for a, b, c in zip(dar, D["blum"], top)]) + "</details>"
         + f'<details class="teacher"><summary>{L("Tajriba va loyihani baholash: 4 mezon, 8 ball", "Оценка опыта и проекта: 4 критерия, 8 баллов", "Marking the experiment and project: 4 criteria, 8 marks")}</summary>' + RUBRIKA + JAMI + "</details>")
+    masala_tayyorla(G)
+
+
+def masala_tayyorla(G):
+    """Masalalar sahifasi uchun IZOH, masalalar va bolimlar. gen/m11–m13.py (1-bob) faqat shuni chaqiradi: ularning mavzu va mashq sahifalari muzlatilgan."""
+    n = G["N"]; sol = lambda y: y.pop("_sol")
     G["IZOH"] = (f"Авторские задачи по теме «{G['NOM'][0]}»: 3D-сцена, озвученное условие и пошаговая проверка.", f"Original problems on {G['NOM'][1]}: a 3D scene, a spoken problem and step-by-step checking.")
     M = []
     for i, (d, tur, cond, subs, sahna, *fig) in enumerate(G["MASALA"], 1):

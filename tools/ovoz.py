@@ -20,6 +20,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "gen"))
 from i18n import fnv  # noqa: E402  (JS dagi kalit bilan bir xil)
 
+CHIQ = os.environ.get("OVOZ_CHIQISH") or ROOT  # MP3 papkasi: 7-fizika-ovoz-<til> omborlarida boshqa joy
+
 LANGS = ("uz", "ru", "en")
 # Rasmiy Azure neyron ovozlari (nomlar tekshirilishi kerak: README dagi havola). Butun loyihada bitta jins.
 VOICES = {
@@ -726,7 +728,7 @@ def cmd_audio(pages, jins, only_lang=None):
             if only_lang and l != only_lang:
                 continue
             voice = VOICES[l][jins]
-            mp = os.path.join(ROOT, "audio", page, l, "manifest.json")
+            mp = os.path.join(CHIQ, "audio", page, l, "manifest.json")
             man = load(mp, {}) or {}
             items = man.get("items", {}) if man.get("voice") == voice[1] else {}
             new, todo = {}, []
@@ -734,15 +736,15 @@ def cmd_audio(pages, jins, only_lang=None):
                 parts = [(speak_text(tx[l], l), BREAK_F if f else BREAK_H if h else 0)]
                 hh = hashlib.sha1((engine() + ssml(parts, l, voice)).encode()).hexdigest()[:12]
                 rel = f"audio/{page}/{l}/{cid}.mp3"
-                if cid in items and items[cid].get("h") == hh and os.path.exists(os.path.join(ROOT, rel)) and os.path.getsize(os.path.join(ROOT, rel)) > 0:
+                if cid in items and items[cid].get("h") == hh and os.path.exists(os.path.join(CHIQ, rel)) and os.path.getsize(os.path.join(CHIQ, rel)) > 0:
                     new[cid] = items[cid]
                 else:
                     todo.append((cid, parts, hh, rel))
-            os.makedirs(os.path.join(ROOT, "audio", page, l), exist_ok=True)
+            os.makedirs(os.path.join(CHIQ, "audio", page, l), exist_ok=True)
             tayyor = {**items, **new}
             def one(x):  # bitta bo‘lakdagi xizmat xatosi butun ishni to‘xtatmasin: qolganlari saqlanadi
                 try:
-                    d = tts(x[1], l, voice, os.path.join(ROOT, x[3]))
+                    d = tts(x[1], l, voice, os.path.join(CHIQ, x[3]))
                 except RuntimeError as e:
                     return e
                 with QULF:  # ish vaqti tugab uzilsa ham tayyor bo‘lak manifestda qolsin
@@ -767,7 +769,7 @@ def cmd_audio(pages, jins, only_lang=None):
             made = sum(1 for d in res if not isinstance(d, Exception))
             for old in set(items) - set(new):  # endi kerak bo‘lmagan fayllar
                 try:
-                    os.unlink(os.path.join(ROOT, items[old]["f"]))
+                    os.unlink(os.path.join(CHIQ, items[old]["f"]))
                 except OSError:
                     pass
             manifest_yoz(mp, voice, new)
@@ -892,7 +894,10 @@ if __name__ == "__main__":
             sys.exit("--jins f (ayol) yoki --jins m (erkak) ni tanlang")
         # MP3 bir sahifaga ~30–80 MB: hamma sahifa GitHub Pages ning 1 GB chegarasiga sig‘maydi, shuning uchun yangi sahifa faqat --sahifa= bilan
         pages = pg or [p for p in pages if glob.glob(os.path.join(ROOT, "audio", p, "*", "*.mp3"))]
-        cmd_audio(pages, j)
+        if "--yangi" in a:  # asosiy omborda MP3 si yo‘q mavzu, mashq va masala sahifalari (alohida ovoz omborlari uchun); --bob=N bilan bo‘linadi
+            bob = next((x[6:] for x in a if x.startswith("--bob=")), r"\d")
+            pages = [p for p in full_pages() if re.fullmatch(rf"(mavzu|mashq|masala)-{bob}-\d", p) and not glob.glob(os.path.join(ROOT, "audio", p, "*", "*.mp3"))]
+        cmd_audio(pages, j, next((x[6:] for x in a if x.startswith("--til=")), None))
     elif cmd == "namuna":
         check_voices("f"); check_voices("m")
         cmd_namuna()

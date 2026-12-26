@@ -139,13 +139,18 @@
     pause: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',
     stop: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>',
   };
+  const OVOZ = 'https://dadaxon82.github.io/7-fizika-ovoz-';
   const RATES = [0.75, 1, 1.25, 1.5];
   const synth = W.speechSynthesis;
   const V = {
     blocks: [], i: 0, state: 'idle', audio: null, bar: null, chip: null, sid: 0, rate: +(store.get('f7-rate') || 1) || 1,
     man: {}, script: {},
     audioEl() { if (!this.audio) { this.audio = new Audio(); this.audio.preload = 'none'; this.audio.addEventListener('timeupdate', () => this.time()); } return this.audio; },
-    manifest(page = PAGE, lang = LANG) { const k = page + '/' + lang; return this.man[k] || (this.man[k] = getJSON(`audio/${page}/${lang}/manifest.json`).then(j => (j && j.items) || {})); },
+    manifest(page = PAGE, lang = LANG) { const k = page + '/' + lang; return this.man[k] || (this.man[k] = getJSON(`audio/${page}/${lang}/manifest.json`).then(async j => {
+      const it = (j && j.items) || {}; if (Object.keys(it).length) return it;
+      const u = OVOZ + lang + '/', o = await getJSON(`${u}audio/${page}/${lang}/manifest.json`), r = {}; // sahifaning to‘liq ovozi alohida omborda (Pages chegarasi 1 GB)
+      for (const [id, x] of Object.entries((o && o.items) || {})) r[id] = { ...x, f: u + x.f }; return r;
+    })); },
     voiceText(page = PAGE, lang = LANG) { const k = page + '/' + lang; return this.script[k] || (this.script[k] = getJSON(`voice/${page}.${lang}.json`).then(j => j || {})); },
     collect() { this.blocks = $$('[data-v]'); return this.blocks; },
     readable(el) {
