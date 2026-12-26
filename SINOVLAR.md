@@ -35,3 +35,15 @@ Muhit: Chromium (Playwright), 360 × 740, 320 px va 1280 px; haqiqiy telefonda s
 | 3D namoyish: qadam, subtitr va MP3 tili, 31 model × 3 til | 93 / 93; oxirida mustaqil tajriba ochiladi (2–8-boblar) |
 | MP3 fayllar: 9063 ta, ffprobe bilan ochish, matn bilan mosligi | buzilgan 0, eskirgan 0 |
 | Laboratoriyalar L01–L10, natijalarim, masalalar (RU, EN) | tarjimasiz matn 0 |
+
+## 1.1–1.3 masalalar sahifalari (2026-12-26, PR 30)
+
+Muhit o‘sha: Chromium (Playwright); haqiqiy telefonda sinalmagan.
+
+| Tekshiruv | Natija |
+|---|---|
+| `node tools/yechim.test.js` | 4469 / 4469 |
+| `python3 tools/ovoz.py test` | 75 / 75 |
+| Masala tekshiruvi brauzerda, 49 band × 3 til: to‘g‘ri yechim, xato formula, birliksiz, xato son, bo‘sh, yordam | 147 / 147 |
+| Navigatsiya va siljish: 1-bobning 9 sahifasi × 3 til × 320/360/1280 px | 81 / 81 |
+| 36 masala sahnasi, 640 va 330 px kenglikda ko‘zdan kechirildi | yozuvlar tarjima qilingan, tugmalar bir-birini yopmaydi (tor ekranda tuzatildi) |
