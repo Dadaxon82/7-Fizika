@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "3.4", ("Сила, масса и ускорение", "force, mass and acceleration")
-MANBA = {"arava": ("", "", "", "")}
-FOTO = {"arava": ""}
+MANBA = {"arava": ("Man_smiling_while_pushing_shopping_cart_down_home_goods_store_aisle.jpg", "Shixart1985", 2025, "CC BY 2.0")}
+FOTO = {"arava": rasm(N, MANBA, "arava", korsat(270, 560, 240, ("aravacha", "тележка", "trolley"), 436, 500),
+        "Do‘kondagi aravacha. Bo‘sh aravachaning massasi kichik, shuning uchun uni tezlatishga kamroq kuch yetadi.",
+        "Тележка в магазине. У пустой тележки масса меньше, поэтому для разгона хватает меньшей силы.",
+        "A trolley in a shop. An empty trolley has less mass, so a smaller force is enough to speed it up.")}
 FN = ("F = m·a dagi F — natijaviy kuch. Avval shu kuchni toping.", "В формуле F = m·a сила F — равнодействующая. Сначала найдите её.", "In F = m·a, F is the resultant force. Find it first.")
 SIB = ("Barcha kattaliklarni SI birliklariga o‘tkazing: kN → N, t → kg, g → kg.", "Переведите всё в единицы СИ: кН → Н, т → кг, г → кг.", "Convert everything to SI units: kN → N, t → kg, g → kg.")
 BAND = {
