@@ -79,22 +79,22 @@
 "voice": 299
 },
 "mavzu-4-1.html": {
-"n": 409,
-"ru": 409,
-"en": 409,
-"voice": 258
+"n": 489,
+"ru": 489,
+"en": 489,
+"voice": 280
 },
 "mavzu-4-2.html": {
 "n": 559,
 "ru": 559,
 "en": 559,
-"voice": 453
+"voice": 380
 },
 "mavzu-4-3.html": {
-"n": 352,
-"ru": 352,
-"en": 352,
-"voice": 218
+"n": 465,
+"ru": 465,
+"en": 465,
+"voice": 265
 },
 "mavzu-5-1.html": {
 "n": 408,
@@ -265,22 +265,22 @@
 "voice": 79
 },
 "mashq-4-1.html": {
-"n": 144,
-"ru": 144,
-"en": 144,
-"voice": 75
+"n": 132,
+"ru": 132,
+"en": 132,
+"voice": 68
 },
 "mashq-4-2.html": {
-"n": 224,
-"ru": 224,
-"en": 224,
-"voice": 141
+"n": 193,
+"ru": 193,
+"en": 193,
+"voice": 118
 },
 "mashq-4-3.html": {
-"n": 118,
-"ru": 118,
-"en": 118,
-"voice": 50
+"n": 119,
+"ru": 119,
+"en": 119,
+"voice": 49
 },
 "mashq-5-1.html": {
 "n": 104,
@@ -430,6 +430,24 @@
 "n": 196,
 "ru": 196,
 "en": 196,
+"voice": 78
+},
+"masala-4-1.html": {
+"n": 189,
+"ru": 189,
+"en": 189,
+"voice": 76
+},
+"masala-4-2.html": {
+"n": 188,
+"ru": 188,
+"en": 188,
+"voice": 75
+},
+"masala-4-3.html": {
+"n": 194,
+"ru": 194,
+"en": 194,
 "voice": 78
 },
 "qoshimcha.html": {
@@ -727,10 +745,10 @@
 "voice": 3
 },
 "index.html": {
-"n": 178,
+"n": 181,
 "ru": 17,
 "en": 17,
-"voice": 146
+"voice": 149
 },
 "annotatsiya.html": {
 "n": 41,

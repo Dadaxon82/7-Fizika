@@ -155,7 +155,7 @@ def tayyorla(G):
     B = yech.BAND[n] = {}
     for k, v in G["BAND"].items():
         B[k] = {i: y for i, y in v.items()}
-        for y in v.values(): y.pop("_sol", None)
+        for y in filter(None, v.values()): y.pop("_sol", None)
     yech.SAHNA[n] = G["SAHNA"]
     for d in G["SAHNA"].values(): tekshir(n, d)
     G["HAYOT"] = (L("Hayotda, texnologiyada va boshqa fanlarda", "В жизни, технике и других науках", "In life, technology and other subjects"),

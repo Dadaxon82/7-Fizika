@@ -1,0 +1,442 @@
+{
+"F7-B04-M03-T02": {
+"s": "avtobus",
+"P": {
+"y": 1,
+"mx": 28
+},
+"h": "28°",
+"giv": {},
+"say": [
+[
+"Ikki qavatli avtobuslar 28° qiyalikda sinaladi.",
+"Двухэтажные автобусы испытывают при наклоне 28°.",
+"Double-decker buses are tested on a 28° slope."
+],
+[
+"Qiyalik yanada oshirilsa, nega avtobuslar ag‘dariladi? Yuqori qavatdagi yo‘lovchilar soni muvozanatga qanday ta’sir qiladi? Nega qum qoplari yuqori qavatga qo‘yiladi?",
+"Почему автобусы опрокинутся, если наклон ещё увеличить? Как влияет на равновесие число пассажиров наверху? Почему мешки с песком кладут на верхний этаж?",
+"Why do the buses topple if the slope is made steeper? How does the number of passengers upstairs affect stability? Why are the sandbags put on the upper deck?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-T01": {
+"s": "termos",
+"P": {
+"q": 20,
+"b": 8,
+"H": 28
+},
+"h": "θ → ?",
+"giv": {},
+"say": [
+[
+"Turg‘unlik va ag‘darilish.",
+"Устойчивость и опрокидывание.",
+"Stability and toppling."
+],
+[
+"Jism qachon ag‘dariladi? Qiyshaygan gultuvak va suvli stakandan qaysi biri qulaydi? Sport avtomobili va yo‘ltanlamasdan qaysi biri burilishdan katta tezlikda o‘ta oladi?",
+"Когда тело опрокидывается? Что упадёт: наклонённый цветочный горшок или стакан с водой? Кто пройдёт поворот на большей скорости: спортивный автомобиль или внедорожник?",
+"When does an object topple? Which will fall: the tilted flower pot or the glass of water? Which can take a bend at a higher speed: a sports car or an off-road vehicle?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O01": {
+"s": "dorboz",
+"P": {
+"L": 8
+},
+"h": "L",
+"giv": {},
+"say": [
+[
+"Dorboz arqonda yurayotganda uzun langar ushlab oladi va tizzasini biroz bukadi.",
+"Канатоходец держит длинный шест и немного сгибает колени.",
+"A tightrope walker carries a long pole and bends their knees a little."
+],
+[
+"Tizzani bukish nimaga yordam beradi? Langar nima uchun kerak?",
+"Чем помогает сгибание коленей? Зачем нужен шест?",
+"How does bending the knees help? What is the pole for?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O02": {
+"s": "termos",
+"P": {
+"q": 8,
+"b": 10,
+"H": 30
+},
+"h": "H = 30 cm",
+"giv": {
+"H": [
+30,
+"cm"
+]
+},
+"say": [
+[
+"Bir jinsli yog‘och g‘o‘laning balandligi 30 cm.",
+"Однородный деревянный брусок имеет высоту 30 см.",
+"A uniform wooden block is 30 cm high."
+],
+[
+"Og‘irlik markazi poldan qancha balandda?",
+"На какой высоте над полом его центр тяжести?",
+"How high above the floor is its centre of gravity?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O03": {
+"s": "burilish",
+"P": {
+"v": 14,
+"r": 30,
+"w": 0
+},
+"h": "v · r",
+"f": "3-3",
+"giv": {},
+"say": [
+[
+"Poyga avtomobili juda past va keng, yo‘ltanlamas esa baland.",
+"Гоночный автомобиль очень низкий и широкий, а внедорожник высокий.",
+"A racing car is very low and wide while an off-road car is tall."
+],
+[
+"Burilishda qaysi biri osonroq ag‘dariladi? Tushuntiring.",
+"Какой из них легче опрокинется в повороте? Объясните.",
+"Which one topples more easily in a bend? Explain."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O04": {
+"s": "termos",
+"P": {
+"q": 18,
+"b": 8,
+"H": 20
+},
+"h": "b = 8,0 cm · H = 20 cm",
+"giv": {
+"b": [
+8,
+"cm"
+],
+"H": [
+20,
+"cm"
+]
+},
+"say": [
+[
+"Termosning asosi 8,0 cm, balandligi 20 cm. Og‘irlik markazi o‘rtasida.",
+"Термос с основанием 8,0 см и высотой 20 см. Центр тяжести посередине.",
+"A flask has a base of 8.0 cm and a height of 20 cm. Its centre of gravity is in the middle."
+],
+[
+"Ag‘darilish boshlanadigan burchakni toping.",
+"Найдите угол, при котором начнётся опрокидывание.",
+"Find the angle at which it starts to topple."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O05": {
+"s": "avtobus",
+"P": {
+"y": 0,
+"mx": 28
+},
+"h": "h = 1,45 m · 2,30 m · 28°",
+"giv": {
+"b": [
+2.3,
+"m"
+],
+"h": [
+1.45,
+"m"
+]
+},
+"say": [
+[
+"Ikki qavatli avtobusda og‘irlik markazi yerdan 1,45 m balandda, g‘ildiraklar orasi 2,30 m.",
+"Центр тяжести двухэтажного автобуса на высоте 1,45 м, расстояние между колёсами 2,30 м.",
+"The centre of gravity of a double-decker bus is 1.45 m above the ground and its wheels are 2.30 m apart."
+],
+[
+"Avtobus qaysi burchakda ag‘dariladi? 28° li sinovdan o‘tadimi?",
+"При каком угле автобус опрокинется? Пройдёт ли он испытание на 28°?",
+"At what angle does the bus topple? Will it pass the 28° test?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O06": {
+"s": "shoqul",
+"P": {
+"n": 0
+},
+"h": "1 · 2 · 3",
+"giv": {},
+"say": [
+[
+"O‘quvchi karton shaklni uch teshigidan osib, shoqul bo‘ylab uchta chiziq chizdi. Chiziqlar bitta nuqtada kesishdi.",
+"Ученик подвесил картонную фигуру за три отверстия и провёл по отвесу три линии. Они пересеклись в одной точке.",
+"A student hangs a card shape from three holes and draws three lines along a plumb line. They cross at one point."
+],
+[
+"Bu nuqta nima? Uni qanday tekshirasiz? Nega ikki chiziq yetarli bo‘lsa ham, uchinchisi chiziladi?",
+"Что это за точка? Как её проверить? Почему чертят третью линию, если хватает двух?",
+"What is this point? How would you check it? Why draw a third line when two are enough?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O07": {
+"s": "termos",
+"P": {
+"q": 12,
+"b": 6,
+"H": 28
+},
+"h": "40 cm · 90 cm · 50 cm",
+"giv": {
+"b": [
+40,
+"cm"
+],
+"h": [
+50,
+"cm"
+]
+},
+"say": [
+[
+"Javonning eni 40 cm, og‘irlik markazi 90 cm balandda. Kitoblarni pastga joylasak, markaz 50 cm ga tushadi.",
+"Глубина шкафа 40 см, центр тяжести на высоте 90 см. Если переложить книги вниз, центр опустится до 50 см.",
+"A bookcase is 40 cm deep and its centre of gravity is 90 cm high. With the books at the bottom it falls to 50 cm."
+],
+[
+"Boshlang‘ich chegaraviy burchakni toping. Kitoblar pastga olingandan keyingi burchakni toping.",
+"Найдите начальный предельный угол. Найдите угол после перекладывания книг.",
+"Find the limiting angle at first. Find the angle after moving the books."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O08": {
+"s": "avtobus",
+"P": {
+"y": 1,
+"mx": 26
+},
+"h": "h = 2,0 m · 2,0 m",
+"giv": {
+"b": [
+2,
+"m"
+],
+"h": [
+2,
+"m"
+]
+},
+"say": [
+[
+"Yuk mashinasi qiya yo‘lda ketmoqda. Yuk bilan og‘irlik markazi 2,0 m balandda, g‘ildiraklar orasi 2,0 m.",
+"Грузовик едет по дороге с боковым уклоном. Центр тяжести с грузом на высоте 2,0 м, между колёсами 2,0 м.",
+"A lorry drives on a road that slopes sideways. With its load the centre of gravity is 2.0 m high and the wheels are 2.0 m apart."
+],
+[
+"Ag‘darilish chegarasini toping. Haydovchi nima qilsa, xavf kamayadi?",
+"Найдите предельный угол. Что должен сделать водитель, чтобы снизить риск?",
+"Find the toppling angle. What can the driver do to reduce the risk?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O09": {
+"s": "termos",
+"P": {
+"q": 10,
+"b": 14,
+"H": 12
+},
+"h": "θ",
+"giv": {},
+"say": [
+[
+"Vanka-vstanka o‘yinchog‘i yotqizilsa ham o‘zi turib oladi.",
+"Игрушка «ванька-встанька» встаёт сама, даже если её положить.",
+"A wobbly toy stands up by itself even when it is pushed over."
+],
+[
+"Buni og‘irlik markazi bilan tushuntiring. Qalamni uchida turg‘izsak, nega qulaydi?",
+"Объясните это с помощью центра тяжести. Почему падает карандаш, поставленный на кончик?",
+"Explain this with the centre of gravity. Why does a pencil standing on its tip fall over?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O10": {
+"s": "termos",
+"P": {
+"q": 26,
+"b": 12,
+"H": 24
+},
+"h": "H = 24 cm · 12 cm",
+"giv": {
+"b": [
+12,
+"cm"
+],
+"H": [
+24,
+"cm"
+]
+},
+"say": [
+[
+"Balandligi 24 cm li qutilar qiya taxtada sinaldi. Asos 6 cm: 14° da, 8 cm: 18° da, 12 cm: 27° da ag‘darildi.",
+"Коробки высотой 24 см проверяли на наклонной доске. Основание 6 см: опрокинулась при 14°, 8 см: при 18°, 12 см: при 27°.",
+"Boxes 24 cm high were tested on a sloping board. A 6 cm base toppled at 14°, 8 cm at 18° and 12 cm at 27°."
+],
+[
+"12 cm asos uchun nazariy burchakni hisoblang. Qanday qonuniyat bor? Qutilar sirg‘alib ketmasligi uchun nima qilinadi?",
+"Вычислите теоретический угол для основания 12 см. Какая закономерность видна? Что сделать, чтобы коробки не скользили?",
+"Work out the theoretical angle for the 12 cm base. What pattern is there? How can you stop the boxes sliding?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O11": {
+"s": "termos",
+"P": {
+"q": 13,
+"b": 8,
+"H": 30
+},
+"h": "90 cm · 30 cm · 45 cm",
+"giv": {
+"b": [
+45,
+"cm"
+],
+"h": [
+90,
+"cm"
+]
+},
+"say": [
+[
+"Ikki stul loyihasi bor. A: o‘rindiq balandligi 75 cm, oyoqlar orasi 30 cm. B: 75 cm, oyoqlar orasi 45 cm, lekin 40 % qimmat. Odam o‘tirganda og‘irlik markazi 90 cm da.",
+"Есть два проекта барного стула. A: высота 75 см, расстояние между ножками 30 см. B: 75 см и 45 см, но на 40 % дороже. С человеком центр тяжести на высоте 90 см.",
+"There are two bar-stool designs. A: 75 cm high with legs 30 cm apart. B: 75 cm and 45 cm, but 40 % more expensive. With a person the centre of gravity is 90 cm high."
+],
+[
+"B stul uchun chegaraviy burchakni toping. Maktab oshxonasi uchun qaysi birini tavsiya qilasiz?",
+"Найдите предельный угол для стула B. Какой вы посоветуете для школьной столовой?",
+"Find the limiting angle for stool B. Which would you recommend for a school canteen?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M03-O12": {
+"s": "termos",
+"P": {
+"q": 15,
+"b": 9,
+"H": 30
+},
+"h": "h = 60 cm · 15°",
+"giv": {
+"h": [
+60,
+"cm"
+],
+"k": [
+0.27,
+""
+]
+},
+"say": [
+[
+"Siz zilzilaga chidamli suv minorasi maketini loyihalaysiz. Bak markazi 60 cm balandda. Maket 15° ga og‘ganda ham ag‘darilmasligi kerak (tan 15° = 0,27).",
+"Вы проектируете макет водонапорной башни, устойчивой к землетрясению. Центр бака на высоте 60 см. Макет не должен падать при наклоне 15° (tan 15° = 0,27).",
+"You design a model water tower that resists earthquakes. The centre of the tank is 60 cm high. The model must not topple when tilted by 15° (tan 15° = 0.27)."
+],
+[
+"Asosning eng kichik enini toping. Barqarorlikni oshiruvchi yana ikki usulni taklif qiling va sinash rejasini yozing.",
+"Найдите наименьшую ширину основания. Предложите ещё два способа повысить устойчивость и план испытания.",
+"Find the smallest width of the base. Suggest two more ways to improve stability and write a test plan."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

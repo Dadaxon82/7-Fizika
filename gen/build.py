@@ -208,10 +208,10 @@ def yangi_card(p):
     k = p["id"][-3:]; B, sahna = yech.BAND[p["topic"]].get(k, {}), yech.SAHNA[p["topic"]][k]
     subs = []
     for i, s in enumerate(p["subs"]):
-        y = B.get(i); assert bool(y) == bool(s["ans"]), (p["id"], i)
+        y = B.get(i); assert i in B or not s["ans"], (p["id"], i)
         if y:
             v, u = s["ans"][0]; assert u == y["ans"][1] and abs(v - y["ans"][0]) <= .01 * abs(y["ans"][0]), (p["id"], i, v, y["ans"])
-        subs.append((s["l"], s["q"], y, steps8(s) if y else s["model"]))
+        subs.append((s["l"], s["q"], y, steps8(s) if s["ans"] else s["model"]))
     yech.shart(p["topic"], p["id"], sahna, p["cond"], [s["q"] for s in p["subs"]], [y for _, _, y, _ in subs])
     chips = f'<span class="chip c">{src_txt(p)}</span><span class="chip">{DARAJA[p["daraja"]]}</span><span class="chip v">{TUR[p["tur"]]}</span>'
     return yech.karta(p["id"], chips, p["cond"], subs, f'data-topic="{p["topic"]}" data-bob="{p["bob"]}"', sahna=dict(sahna, f=sahna.get("f") or p["topic"].replace(".", "-")))

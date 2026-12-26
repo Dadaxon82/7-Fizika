@@ -317,9 +317,9 @@
   const lbs = {}; let LQ = [], TOP = 60;
   const L = (id, txt, pos, col = '#e8ecf4') => LQ.push([id, txt, pos, col]);
   // masala rejimida faqat shartda bor sonlar ko‘rinadi: javob yoki begona son chiqib qolmasin
-  const sonlar = t => (String(t).replace(/(\d)[\s\u00a0\u202f](?=\d{3}(?!\d))/g, '$1').match(/\d+(?:[.,]\d+)?/g) || []).map(x => +x.replace(',', '.'));
+  const sonlar = t => [...String(t).replace(/(\d)[\s\u00a0\u202f](?=\d{3}(?!\d))/g, '$1').matchAll(/(\d+(?:[.,]\d+)?)\s*([a-zA-Zа-яА-Я°%][a-zA-Zа-яА-Я/·²³]*)?/g)].map(m => [+m[1].replace(',', '.'), m[2] || '']), bor = (a, b) => a[0] === b[0] && (!a[1] || !b[1] || a[1] === b[1]);
   function drawLabels() {
-    LQ = []; const s = S(); if (s.labels && !(MAS && MAS.nl)) s.labels(s, L); if (MAS) { const ok = sonlar(MAS.var_ ? Object.values(MAS.now).map(x => x[0]).join(' ; ') : JSON.stringify(MAS.h || "")); LQ = LQ.filter(q => sonlar(Array.isArray(q[1]) ? tr(q[1]) : q[1]).every(x => ok.includes(x))); } const W = stage.clientWidth, H = stage.clientHeight, used = [], seen = new Set();
+    LQ = []; const s = S(); if (s.labels && !(MAS && MAS.nl)) s.labels(s, L); if (MAS) { const ok = sonlar(loc(MAS.var_ ? Object.values(MAS.now).map(x => x.join(' ')).join('; ') : MAS.h || '')); LQ = LQ.filter(q => sonlar(Array.isArray(q[1]) ? tr(q[1]) : q[1]).every(x => ok.some(y => bor(x, y)))); } const W = stage.clientWidth, H = stage.clientHeight, used = [], seen = new Set();
     const items = LQ.map(([id, txt, pos, col]) => { const v = pos.clone().project(camera); return { id, txt: Array.isArray(txt) ? tr(txt) : txt, col, x: (v.x + 1) / 2 * W, y: (1 - v.y) / 2 * H, z: v.z }; }).filter(i => i.z < 1 && i.x > -40 && i.x < W + 40 && i.y > 0 && i.y < H + 20).sort((a, b) => b.y - a.y);
     for (const i of items) { let e = lbs[i.id]; if (!e) { e = lbs[i.id] = document.createElement('div'); e.className = 'lb pin'; $('#labels').appendChild(e); } if (e._t !== i.txt) { e._t = i.txt; e.textContent = i.txt; e._w = 0; } e.style.display = 'block'; e.style.color = i.col; if (!e._w) { e._w = e.offsetWidth; e._h = e.offsetHeight; }
       const x = clamp(i.x, e._w / 2 + 4, W - e._w / 2 - 4); let y = i.y - 16, n = 0; while (n++ < 12) { const h = used.find(u => Math.abs(u.x - x) < (u.w + e._w) / 2 + 4 && Math.abs(u.y - y) < (u.h + e._h) / 2 + 3); if (!h) break; y = h.y - (h.h + e._h) / 2 - 3; }
