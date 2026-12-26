@@ -896,7 +896,7 @@ if __name__ == "__main__":
         pages = pg or [p for p in pages if glob.glob(os.path.join(ROOT, "audio", p, "*", "*.mp3"))]
         if "--yangi" in a:  # asosiy omborda MP3 si yo‘q mavzu, mashq va masala sahifalari (alohida ovoz omborlari uchun); --bob=N bilan bo‘linadi
             bob = next((x[6:] for x in a if x.startswith("--bob=")), r"\d")
-            pages = [p for p in full_pages() if re.fullmatch(rf"(mavzu|mashq|masala)-{bob}-\d", p) and not glob.glob(os.path.join(ROOT, "audio", p, "*", "*.mp3"))]
+            pages = [p for p in full_pages() if re.fullmatch(rf"(mavzu|mashq|masala)-{bob}-\d|bsb-{bob}", p) and not glob.glob(os.path.join(ROOT, "audio", p, "*", "*.mp3"))]
         cmd_audio(pages, j, next((x[6:] for x in a if x.startswith("--til=")), None))
     elif cmd == "namuna":
         check_voices("f"); check_voices("m")

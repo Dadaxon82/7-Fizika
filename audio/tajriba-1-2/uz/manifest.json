@@ -1,0 +1,25 @@
+{
+"voice": "uz-UZ-SardorNeural",
+"items": {
+"v37259863": {
+"f": "audio/tajriba-1-2/uz/v37259863.mp3",
+"h": "6714d7438616",
+"d": 8.42
+},
+"v137ebaff": {
+"f": "audio/tajriba-1-2/uz/v137ebaff.mp3",
+"h": "d83d209fec4e",
+"d": 5.76
+},
+"vdd99cbbf": {
+"f": "audio/tajriba-1-2/uz/vdd99cbbf.mp3",
+"h": "85b3b36398b1",
+"d": 8.14
+},
+"vfa2e1bc3": {
+"f": "audio/tajriba-1-2/uz/vfa2e1bc3.mp3",
+"h": "0d0883a0dbdb",
+"d": 6.7
+}
+}
+}
