@@ -1,6 +1,11 @@
 {
 "voice": "ru-RU-DmitryNeural",
 "items": {
+"vd766cbfd": {
+"f": "audio/model-3-2/ru/vd766cbfd.mp3",
+"h": "5044f5d9786a",
+"d": 13.46
+},
 "vc2874335": {
 "f": "audio/model-3-2/ru/vc2874335.mp3",
 "h": "e03733987e1b",
