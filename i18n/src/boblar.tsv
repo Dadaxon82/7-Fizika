@@ -2462,7 +2462,7 @@ burçakka boğliq emas	это не зависит от угла	it does not depe
 panel gorizontal bölsa doim	всегда, если панель горизонтальна	always, if the panel is horizontal
 Quyoş balandligini özgartiring va panel qiyaligini şunday tanlangki, tuşayotgan quvvat eng katta bölsin.	Меняйте высоту Солнца и подбирайте наклон панели так, чтобы падающая мощность была наибольшей.	Change the height of the Sun and choose the tilt of the panel that gives the greatest incident power.
 Eng katta quvvatda «Quyoş balandligi + panel qiyaligi» yiğindisi neçaga teng böldi?	Чему равна сумма «высота Солнца + наклон панели» при наибольшей мощности?	What is the sum “height of the Sun + tilt of the panel” at the greatest power?
-Nur panel tekisligiga tik tuşganda (al + be = 90°) quvvat eng katta: \(P = 1000\,\text{W/m}^2 \times S\). Toşkentda yozda Quyoş baland, qişda past — panel qiyaligini mavsumga qarab özgartiriş foydali.	Мощность наибольшая, когда свет перпендикулярен плоскости панели (al + be = 90°): \(P = 1000\,\text{Вт/м}^2 \times S\). В Ташкенте летом Солнце высоко, а зимой низко, поэтому наклон панели полезно менять по сезону.	The power is greatest when the light is perpendicular to the panel (al + be = 90°): \(P = 1000\,\text{W/m}^2 \times S\). In Tashkent the Sun is high in summer and low in winter, so it helps to change the tilt with the season.
+Nur panel tekisligiga tik tuşganda (α + β = 90°) quvvat eng katta: \(P = 1000\,\text{W/m}^2 \times S\). Toşkentda yozda Quyoş baland, qişda past — panel qiyaligini mavsumga qarab özgartiriş foydali.	Мощность наибольшая, когда свет перпендикулярен плоскости панели (al + be = 90°): \(P = 1000\,\text{Вт/м}^2 \times S\). В Ташкенте летом Солнце высоко, а зимой низко, поэтому наклон панели полезно менять по сезону.	The power is greatest when the light is perpendicular to the panel (al + be = 90°): \(P = 1000\,\text{W/m}^2 \times S\). In Tashkent the Sun is high in summer and low in winter, so it helps to change the tilt with the season.
 Quyoş paneli tuşgan nurning hammasini elektrga aylantiradi.	Солнечная панель превращает в электричество весь упавший свет.	A solar panel turns all the light that falls on it into electricity.
 1,6 m² panelga nur tik tuşmoqda (1000 W/m²), FIK 20 %. Elektr quvvat?	На панель 1,6 м² свет падает перпендикулярно (1000 Вт/м²), КПД 20 %. Электрическая мощность?	Light falls at right angles on a 1.6 m² panel (1000 W/m²) with an efficiency of 20%. What is the electrical power?
 FIK va maydon	КПД и площадь	Efficiency and area
@@ -2951,3 +2951,308 @@ Skalyar kattalikning faqat son qiymati bor, vektor kattalikning esa yönalişi h
 Bir tomonga yönalgan vektorlar qöşiladi, qarama-qarşi yönalganlari ayiriladi.	Векторы одного направления складываются, противоположные вычитаются.	Vectors in the same direction are added; opposite ones are subtracted.
 Töğri burçak ostidagi ikki vektor uçun: \(R^2 = F_x^2 + F_y^2\).	Для двух векторов под прямым углом: \(R^2 = F_x^2 + F_y^2\).	For two vectors at right angles: \(R^2 = F_x^2 + F_y^2\).
 Natijaviy kuçning kattaligi bilan birga yönalişini ham yozing.	Вместе с величиной равнодействующей записывайте и её направление.	Write the direction of the resultant as well as its size.
+Sahifa topilmadi	Страница не найдена	Page not found
+Boş sahifaga qaytiş	Вернуться на главную	Back to the home page
+Glossariy	Глоссарий	Glossary
+Fizika 7: Glossariy	Физика 7: глоссарий	Physics 7: glossary
+Qöşimça	Дополнительно	More
+QÖŞIMÇA BÖLIMLAR	ДОПОЛНИТЕЛЬНЫЕ РАЗДЕЛЫ	EXTRA SECTIONS
+Mavzulardagi tayanç tuşunçalar alifbo tartibida; qavs içida — tuşunça uçraydigan mavzu.	Основные понятия из всех тем в порядке узбекского алфавита; в скобках — тема, где встречается понятие.	Key ideas from all topics, in Uzbek alphabetical order; the topic where each idea appears is in brackets.
+Indeks	Указатель	Index
+Fizika 7: Indeks	Физика 7: указатель	Physics 7: index
+Atamalar alifbo tartibida: mavzu raqami va darslikdagi beti.	Термины в порядке узбекского алфавита: номер темы и страница учебника.	Terms in Uzbek alphabetical order, with topic number and textbook page.
+Minnatdorlik	Благодарности	Acknowledgements
+Fizika 7: 3D laboratoriya işlari	Физика 7: лабораторные работы в 3D	Physics 7: 3D lab work
+3D laboratoriya işlari	Лабораторные работы в 3D	3D lab work
+Har bir iş ikki rejimda: «Avval kuzataman» — model özi qadamlab körsatadi va tuşuntiradi; «Özim bajaraman» — jihozlarni tanlaysiz, asbobdan öqiysiz, jadvalni töldirasiz, xatolar joyida tuşuntiriladi.	У каждой работы два режима: «Сначала наблюдаю» — модель сама по шагам показывает и объясняет; «Делаю сам(а)» — вы выбираете приборы, снимаете показания, заполняете таблицу, а ошибки объясняются сразу.	Each lab has two modes. In “Watch first” the model shows and explains every step. In “Do it myself” you choose the apparatus, read the instruments and fill in the table, and mistakes are explained on the spot.
+10 ta iş	10 работ	10 labs
+Three.js, WebGL	Three.js, WebGL	Three.js, WebGL
+Natijalar qurilmada saqlanadi	Результаты хранятся на устройстве	Results are saved on your device
+Fizika 7: öquvçi natijalari	Физика 7: результаты ученика	Physics 7: pupil’s results
+Taxminlaringiz, bajarilgan qadamlar, yeçilgan topşiriqlar va laboratoriya natijalari faqat şu qurilmadagi brauzerda (localStorage) saqlanadi. Şaxsiy ma’lumot söralmaydi va heç qayerga yuborilmaydi.	Ваши предположения, пройденные шаги, решённые задания и результаты лабораторных работ хранятся только в браузере этого устройства (localStorage). Личные данные не запрашиваются и никуда не отправляются.	Your predictions, completed steps, solved problems and lab results are stored only in this device’s browser (localStorage). No personal data is requested or sent anywhere.
+Çop etiş	Печать	Print
+CSV eksport	Экспорт в CSV	CSV export
+Hisobotni çop etiş	Распечатать отчёт	Print the report
+CSV yuklab oliş	Скачать CSV	Download CSV
+Natijalarni tozalaş	Очистить результаты	Clear results
+Yuklanmoqda…	Загрузка…	Loading…
+Fizika 7: Asosiy formulalar	Физика 7: основные формулы	Physics 7: main formulas
+Barça mavzulardagi asosiy formulalar boblar böyiça.	Основные формулы всех тем по главам.	The main formulas from all topics, chapter by chapter.
+Ölçaşlarni bajariş	Выполнение измерений	Making measurements
+Harakatni tavsiflaş	Описание движения	Describing motion
+Kuçlar va harakat	Силы и движение	Forces and motion
+Aylaniş effektlari	Вращающее действие сил	Turning effects
+Kuçlar va modda	Силы и вещество	Forces and matter
+Energiya turlari va uning bir turdan boşqa turga ötişi	Виды энергии и её превращения	Energy stores and transfers
+Energiya resurslari	Энергетические ресурсы	Energy resources
+Iş va quvvat	Работа и мощность	Work and power
+Fizika 7: tuzilma va manbalar	Физика 7: структура и источники	Physics 7: structure and sources
+Tuzilma, manbalar, foydalaniş va çeklovlar.	Структура, источники, использование и ограничения.	Structure, sources, use and limitations.
+Tuzilma	Структура	Structure
+3D modellar	3D-модели	3D models
+Manbalar	Источники	Sources
+Çeklovlar	Ограничения	Limitations
+darslikning 8 bobi va 31 bölimi. Har bir mavzu öz identifikatoriga ega (masalan, F7-B02-M01 — 2-bob, 1-mavzu).	8 глав и 31 раздел учебника. У каждой темы свой идентификатор (например, F7-B02-M01 — глава 2, тема 1).	the textbook’s 8 chapters and 31 sections. Each topic has its own identifier (for example, F7-B02-M01 is chapter 2, topic 1).
+har mavzuda 3–5 ta; har bir band öz 3D holatini yuklaydi va 7 qadamdan iborat: Qiziqtir → Taxmin qil → Bajar → Kuzat → Tuşuntir → Xatoni tekşir → Yangi vaziyatda qölla.	по 3–5 в каждой теме; каждый пункт загружает своё состояние 3D-модели и состоит из 7 шагов: Заинтересуйся → Предположи → Сделай → Наблюдай → Объясни → Проверь ошибку → Примени в новой ситуации.	3–5 in each topic; each one loads its own 3D set-up and has 7 stages: Engage → Predict → Do → Observe → Explain → Check the mistake → Apply to a new situation.
+«Avval kuzataman» va «Özim bajaraman» rejimlari, 10 balli baholaş (5 mezon × 0–2).	режимы «Сначала наблюдаю» и «Делаю сам(а)», оценивание по 10-балльной шкале (5 критериев × 0–2).	“Watch first” and “Do it myself” modes, marked out of 10 (5 criteria × 0–2).
+darslik va maşq kitobi topşiriqlari; qidiruv, javob tekşiruvi, 3 poğonali yordam, 8 bosqiçli yeçim.	задания учебника и рабочей тетради; поиск, проверка ответа, подсказки в 3 ступени, решение в 8 шагов.	textbook and workbook problems, with search, answer checking, three-level hints and 8-step solutions.
+natijalar faqat qurilmada saqlanadi; çop etiş va CSV.	результаты хранятся только на устройстве; печать и CSV.	results are stored only on your device; print and CSV export.
+3D modellar haqida	О 3D-моделях	About the 3D models
+Modellar Three.js (r128, MIT litsenziyasi) bilan çizilgan. Har bir sahnada bitta fizik funksiya körinişni, sonlarni, jadvalni, grafikni va tekşiruvni boşqaradi. Model vaqti kadr tezligiga boğliq emas (qat’iy qadam bilan hisoblanadi); «Pauza» bosilganda sekundomer ham töxtaydi. Şartli tasvirlar (kuç strelkalari, nurlar), özgartirilgan masştab yoki tezlaştirilgan vaqt sahna ustidagi yorliqlarda yozib qöyilgan. WebGL işlamasa, model sonlari va grafigi matn körinişida işlayveradi.	Модели построены на Three.js (r128, лицензия MIT). В каждой сцене одна физическая функция управляет изображением, числами, таблицей, графиком и проверкой. Модельное время не зависит от частоты кадров (расчёт идёт с фиксированным шагом); при нажатии «Пауза» останавливается и секундомер. Условные изображения (стрелки сил, лучи), изменённый масштаб или ускоренное время отмечены подписями на сцене. Если WebGL не работает, числа и график модели остаются доступны в текстовом виде.	The models are built with Three.js (r128, MIT licence). In every scene a single physics function drives the picture, the numbers, the table, the graph and the checking. Model time does not depend on the frame rate (it uses a fixed time step), and pressing “Pause” also stops the stopwatch. Symbolic elements (force arrows, rays), changed scales and speeded-up time are labelled on the scene. If WebGL is not available, the model’s numbers and graph still work as text.
+Manbalar va mualliflik huquqi	Источники и авторское право	Sources and copyright
+Asosiy manbalar — Cambridge University Press & Assessment tomonidan naşr etilgan 7-sinf darsligi va maşq kitobining özbekça naşrlari (2023). Kitoblar mualliflik huquqi bilan himoyalangan, şuning uçun bu saytda ularning matni va rasmlari köçirilmagan: nazariya öz sözlarimiz bilan qisqa bayon qilingan, topşiriqlarning faqat şarti (sonlari va birliklari bilan) keltirilgan va har biriga kitob beti körsatilgan. Kitobdagi rasm yoki grafikka tayangan topşiriqlarda kerakli ma’lumot şartga matn körinişida yozilgan.	Основные источники — узбекские издания учебника и рабочей тетради для 7 класса, выпущенные Cambridge University Press & Assessment (2023). Книги защищены авторским правом, поэтому их текст и рисунки на сайт не скопированы: теория кратко изложена своими словами, у заданий приведено только условие (с числами и единицами) и указана страница книги. В заданиях, опирающихся на рисунок или график книги, нужные данные записаны в условии текстом.	The main sources are the Uzbek editions of the Grade 7 textbook and workbook published by Cambridge University Press & Assessment (2023). The books are protected by copyright, so their text and pictures are not copied here: the theory is summarised in our own words, only the question itself (with its numbers and units) is given, and each has its page number in the book. Where a question relies on a figure or graph in the book, the data you need are written into the question.
+Virtual ölçaşlar real tajribaning örnini bosmaydi — ular tayyorgarlik va takrorlaş uçun.	Виртуальные измерения не заменяют реальный опыт — они нужны для подготовки и повторения.	Virtual measurements do not replace real experiments; they are for preparation and revision.
+Oçiq javobli (tuşuntiriş) topşiriqlar avtomatik baholanmaydi: öquvçi namuna javob bilan soliştiradi.	Задания с открытым ответом (на объяснение) автоматически не оцениваются: ученик сравнивает свой ответ с образцом.	Open-answer (explanation) questions are not marked automatically: pupils compare their answer with a sample answer.
+Natijalar boşqa qurilmaga köçmaydi (server yöq).	Результаты не переносятся на другое устройство (сервера нет).	Results do not transfer to another device (there is no server).
+Fizika 7: darslik va maşq kitobi topşiriqlari	Физика 7: задания учебника и рабочей тетради	Physics 7: textbook and workbook problems
+Masalalar va topşiriqlar	Задачи и задания	Problems and exercises
+Darslik va maşq kitobidagi topşiriqlar: bob, mavzu, bet, raqam va turi böyiça qidiring. Javob tekşiruvi vergul va nuqtani, manfiy sonlarni va teng kuçli birliklarni (masalan, 3 m/s = 10,8 km/h) tuşunadi.	Задания учебника и рабочей тетради: ищите по главе, теме, странице, номеру и типу. Проверка ответа понимает запятую и точку, отрицательные числа и равносильные единицы (например, 3 м/с = 10,8 км/ч).	Problems from the textbook and workbook: search by chapter, topic, page, number and type. The answer checker accepts decimal commas and points, negative numbers and equivalent units (for example, 3 m/s = 10.8 km/h).
+8 bosqiçli yeçim, 3 poğonali yordam	Решение в 8 шагов, подсказки в 3 ступени	8-step solutions, three-level hints
+söz yoki raqam: tezlik, 2.1	слово или номер: скорость, 2.1	word or number: speed, 2.1
+Hammasi	Все	All
+masalan, 35	например, 35	for example, 35
+masalan, 2.3-maşq yoki 7	например, упражнение 2.3 или 7	for example, Exercise 2.3 or 7
+Ikkalasi	Оба	Both
+Darslik	Учебник	Textbook
+Maşq kitobi	Рабочая тетрадь	Workbook
+Fizika 7: öqituvçi uçun qöllanma	Физика 7: пособие для учителя	Physics 7: teacher’s guide
+ÖQITUVÇI UÇUN	ДЛЯ УЧИТЕЛЯ	FOR TEACHERS
+Mavzular xaritasi, darsda foydalaniş tartibi va baholaş.	Карта тем, порядок использования на уроке и оценивание.	Topic map, how to use the site in class, and assessment.
+Xarita	Карта	Map
+Darsda	На уроке	In class
+Mavzular xaritasi	Карта тем	Topic map
+Mavzu	Тема	Topic
+Darslik beti	Страница учебника	Textbook page
+Reja bandi	Пункт плана	Lesson step
+Darsda foydalaniş	Использование на уроке	Using it in class
+Har bir mavzu sahifasining oxirida 45 daqiqalik dars rejasi bor (kiriş 5 daqiqa, reja bandlari 30 daqiqa, mustahkamlaş 7 daqiqa, yakun 3 daqiqa).	В конце страницы каждой темы есть план урока на 45 минут (введение 5 минут, пункты плана 30 минут, закрепление 7 минут, итог 3 минуты).	At the end of each topic page there is a 45-minute lesson plan (introduction 5 minutes, lesson steps 30 minutes, practice 7 minutes, round-up 3 minutes).
+Reja bandini proyektorda birga bajariş mumkin: taxminni sinf böyiça ovozga qöyib, keyin 3D modelda tekşiring.	Пункт плана можно выполнить вместе на проекторе: проголосуйте всем классом за предположение, затем проверьте его на 3D-модели.	You can work through a lesson step together on the projector: let the class vote on a prediction, then test it with the 3D model.
+Laboratoriya işini avval «Avval kuzataman» rejimida körsatib, söng öquvçilarga «Özim bajaraman» rejimini topşiring; natijani çop ettirib yoki CSV qilib oling.	Сначала покажите лабораторную работу в режиме «Сначала наблюдаю», затем дайте ученикам режим «Делаю сам(а)»; соберите результаты в распечатке или в CSV.	First show the lab in “Watch first” mode, then have pupils use “Do it myself”; collect the results as a printout or a CSV file.
+Masalalar bölimida mavzu yoki bet böyiça filtr qöyib, uy vazifasi havolasini yuboriş mumkin: <code>masalalar.html?mavzu=2.1</code>.	В разделе «Задачи» можно отфильтровать задания по теме или странице и отправить ссылку на домашнее задание: <code>masalalar.html?mavzu=2.1</code>.	In the Problems section you can filter by topic or page and send a homework link: <code>masalalar.html?mavzu=2.1</code>.
+Baholaş mezonlari (laboratoriya, 10 ball)	Критерии оценивания (лабораторная работа, 10 баллов)	Marking criteria (lab, 10 points)
+Jihozlarni tanlaş	Выбор приборов	Choosing apparatus
+notöğri	неверно	incorrect
+1–2 xato	1–2 ошибки	1–2 mistakes
+töliq töğri	полностью верно	fully correct
+Körsatişni öqiş	Снятие показаний	Reading instruments
+yarmidan kam töğri	верно меньше половины	less than half correct
+yarmi va undan köp	половина и больше	half or more
+hammasi töğri	всё верно	all correct
+Hisoblaş	Вычисления	Calculations
+yarmidan kam	меньше половины	less than half
+Jadval	Таблица	Table
+töldirilmagan	не заполнена	not filled in
+qisman	частично	partly
+töliq	полностью	complete
+qisqa / asossiz	краткий / без обоснования	brief / not justified
+ölçaşlarga tayangan	опирается на измерения	based on the measurements
+Fizika 7: Qöşimça ma’lumotlar	Физика 7: дополнительные сведения	Physics 7: extra information
+Belgilaşlar, birliklar va kerakli sonlar.	Обозначения, единицы и полезные числа.	Symbols, units and useful numbers.
+Belgilaşlar	Обозначения	Symbols
+Qöşimçalar	Приставки	Prefixes
+Kerakli kattaliklar	Полезные величины	Useful quantities
+Kattaliklar, belgilari va birliklari	Величины, их обозначения и единицы	Quantities, their symbols and units
+Fizik kattaliklarning odatiy belgilari va ular ölçanadigan birliklar (darslikning «Qöşimça ma’lumotlar» bölimi asosida, 192-bet).	Обычные обозначения физических величин и единицы их измерения (по разделу учебника «Дополнительные сведения», с. 192).	The usual symbols for physical quantities and the units they are measured in (based on the textbook’s “Extra information” section, p. 192).
+Asosiy kattaliklar	Основные величины	Main quantities
+Belgisi	Обозначение	Symbol
+yuza	площадь	area
+ziçlik	плотность	density
+erkin tuşiş tezlanişi	ускорение свободного падения	acceleration of free fall
+gravitatsion maydon kuçlanganligi	напряжённость гравитационного поля	gravitational field strength
+Qöşimça kattaliklar	Дополнительные величины	Extra quantities
+ms, µs	мс, мкс	ms, µs
+prujina bikrligi	жёсткость пружины	spring constant
+jism impulsi	импульс тела	momentum
+kuç impulsi	импульс силы	impulse
+Birliklar oldidagi qöşimçalar	Приставки к единицам	Unit prefixes
+Köpaytuvçi	Множитель	Multiplier
+kilo-	кило-	kilo-
+mega-	мега-	mega-
+giga-	гига-	giga-
+santi-	санти-	centi-
+milli-	милли-	milli-
+mikro-	микро-	micro-
+Yerda erkin tuşiş tezlanişi \(g \approx 9{,}8\ \text{m/s}^2\); masalalarda köpinça \(g = 10\ \text{N/kg}\) olinadi.	Ускорение свободного падения на Земле \(g \approx 9{,}8\ \text{м/с}^2\); в задачах часто берут \(g = 10\ \text{Н/кг}\).	The acceleration of free fall on Earth is \(g \approx 9.8\ \text{m/s}^2\); problems often use \(g = 10\ \text{N/kg}\).
+Suvning ziçligi 1000 kg/m³ = 1 g/cm³.	Плотность воды 1000 кг/м³ = 1 г/см³.	The density of water is 1000 kg/m³ = 1 g/cm³.
+Yoruğlikning vakuumdagi tezligi \(3{,}0 \times 10^8\ \text{m/s}\).	Скорость света в вакууме \(3{,}0 \times 10^8\ \text{м/с}\).	The speed of light in a vacuum is \(3.0 \times 10^8\ \text{m/s}\).
+Normal atmosfera bosimi taxminan 100 kPa.	Нормальное атмосферное давление — около 100 кПа.	Normal atmospheric pressure is about 100 kPa.
+Maqsad	Цель	Aim
+Muhokama	Обсуждение	Discussion
+Maqsad va xavfsizlik	Цель и безопасность	Aim and safety
+Aravaça stol çetidan tuşmasligi uçun tösiq qöying; yuklarni oyoğingiz ustiga tuşirmang.	Поставьте упор, чтобы тележка не упала с края стола; не роняйте грузы на ноги.	Put a stop at the end so that the trolley cannot fall off the bench; do not drop the weights on your feet.
+Tajriba virtual: asbob körsatişlari 3D modeldagi fizik hisobdan olinadi va ularni siz özingiz öqiysiz. Real laboratoriyada natijalar biroz farq qilişi tabiiy.	Опыт виртуальный: показания приборов получаются из физического расчёта 3D-модели, а снимаете их вы сами. В реальной лаборатории результаты, естественно, немного отличаются.	This is a virtual experiment: the instrument readings come from the physics calculation in the 3D model, and you read them yourself. In a real laboratory the results will naturally differ a little.
+Avval kuzataman	Сначала наблюдаю	Watch first
+Özim bajaraman	Делаю сам(а)	Do it myself
+Pauza	Пауза	Pause
+Davom etiş	Продолжить	Continue
+Oldingi qadam	Предыдущий шаг	Previous step
+Qayta köriş	Посмотреть снова	Watch again
+1-qadam. Jihozlarni tanlang	Шаг 1. Выберите приборы	Step 1. Choose the apparatus
+Aravaça va işqalanişsiz yönaltiruvçi	Тележка и направляющая без трения	Trolley and frictionless track
+Dinamometr yoki ip va yuklar	Динамометр или нить с грузами	Newton meter, or string and weights
+Nurli darçalar va taymer (yoki akselerometr)	Световые ворота и таймер (или акселерометр)	Light gates and timer (or accelerometer)
+Tarozi	Весы	Balance
+Menzurka	Мензурка	Measuring cylinder
+Termometr	Термометр	Thermometer
+Tanlovni tekşiriş	Проверить выбор	Check my choice
+2-qadam. Ölçang va jadvalni töldiring	Шаг 2. Измерьте и заполните таблицу	Step 2. Measure and fill in the table
+«Örnatiş» tugmasi modelni şu qator şartiga keltiradi. Körsatişni 3D modeldagi asbobdan (va «Şkala yaqindan» oynasidan) öqing; hisoblaş ustunlarini özingiz töldiring. Kasr qismini vergul yoki nuqta bilan yoziş mumkin.	Кнопка «Установить» приводит модель к условиям этой строки. Снимите показание с прибора на 3D-модели (и в окне «Шкала крупно»); столбцы с вычислениями заполните сами. Дробную часть можно писать через запятую или точку.	The “Set up” button puts the model into the conditions for that row. Read the value from the instrument in the 3D model (and in the “Scale close-up” window) and fill in the calculated columns yourself. You can use a decimal comma or a point.
+Massa m, kg	Масса m, кг	Mass m, kg
+Kuç F, N	Сила F, Н	Force F, N
+Tezlaniş a, m/s²	Ускорение a, м/с²	Acceleration a, m/s²
+Amal	Действие	Action
+Yordam	Подсказка	Hint
+3-qadam. Xulosa	Шаг 3. Вывод	Step 3. Conclusion
+m · a ustunidagi qiymatlar kuç F bilan mos keldimi? Kuç va massa tezlanişga qanday ta’sir qiladi?	Совпали ли значения в столбце m · a с силой F? Как сила и масса влияют на ускорение?	Do the values in the m · a column match the force F? How do force and mass affect the acceleration?
+Namuna xulosa bilan soliştiriş	Сравнить с образцом вывода	Compare with a sample conclusion
+m · a = F: tezlaniş kuçga töğri, massaga teskari proporsional.	m · a = F: ускорение прямо пропорционально силе и обратно пропорционально массе.	m · a = F: acceleration is directly proportional to force and inversely proportional to mass.
+Baholaş (10 ball)	Оценивание (10 баллов)	Marking (10 points)
+Ball (0–2)	Баллы (0–2)	Points (0–2)
+Jihozlarni töğri tanlaş	Правильный выбор приборов	Choosing the right apparatus
+Asbob körsatişlarini töğri öqiş	Правильное снятие показаний	Reading the instruments correctly
+Hisoblaşlar	Вычисления	Calculations
+Jadvalni töliq va birliklari bilan töldiriş	Полная таблица с единицами	Complete table with units
+Xulosa (ölçaşlarga tayangan)	Вывод (на основе измерений)	Conclusion (based on the measurements)
+Natijani saqlaş	Сохранить результат	Save the result
+Yana sinayman	Попробовать ещё раз	Try again
+Muhokama uçun savol	Вопрос для обсуждения	Discussion question
+Real tajribada işqalaniş bölsa, m · a qiymati F dan qanday farq qiladi? Nega?	Если в реальном опыте есть трение, как значение m · a отличается от F? Почему?	If there is friction in a real experiment, how does m · a differ from F? Why?
+Rejim	Режим	Mode
+Yukni katta burçakka oğdirmang; tebranayotgan yuk yölida turmang.	Не отклоняйте груз на большой угол; не стойте на пути качающегося груза.	Do not pull the bob to a large angle; keep out of the path of the swinging bob.
+Ştativ va qisqiç	Штатив с зажимом	Stand and clamp
+Ip va yuk (şoqul)	Нить с грузом (отвес)	String and bob (plumb line)
+Sekundomer	Секундомер	Stopwatch
+Metrli çizğiç	Метровая линейка	Metre rule
+Ip uzunligi L, m	Длина нити L, м	String length L, m
+20 tebraniş vaqti t, s	Время 20 колебаний t, с	Time for 20 swings t, s
+Davr T = t/20, s	Период T = t/20, с	Period T = t/20, s
+Davr ip uzunligiga qanday boğliq? Davri 1 s bölgan mayatnik uçun ip uzunligini grafikdan toping.	Как период зависит от длины нити? Найдите по графику длину нити маятника с периодом 1 с.	How does the period depend on the string length? Use the graph to find the length of a pendulum with a period of 1 s.
+Uzunlik ortsa, davr ortadi (uzunlik 4 marta ortsa, davr 2 marta). T = 1 s uçun L ≈ 0,25 m.	С увеличением длины период растёт (длина в 4 раза больше — период в 2 раза больше). Для T = 1 с L ≈ 0,25 м.	A longer string gives a longer period (4 times the length gives 2 times the period). For T = 1 s, L ≈ 0.25 m.
+Nima uçun 20 ta tebraniş ölçanadi? Sekundomerni çetki holatda emas, muvozanat holatida yoqiş qulayroqmi?	Почему измеряют 20 колебаний? Удобнее ли включать секундомер в положении равновесия, а не в крайнем положении?	Why do we time 20 swings? Is it better to start the stopwatch at the equilibrium position rather than at the end of a swing?
+Mayatnik tebranish davrining ip uzunligiga bog‘liqligi	Зависимость периода колебаний маятника от длины нити	How the period of a pendulum depends on its length
+Aravaça stoldan tuşib ketmasligi uçun yöl oxiriga tösiq qöying.	Поставьте упор в конце пути, чтобы тележка не упала со стола.	Put a stop at the end of the track so that the trolley does not fall off the bench.
+Aravaça va yönaltiruvçi	Тележка и направляющая	Trolley and track
+Ikkita nurli darça	Двое световых ворот	Two light gates
+Elektron taymer	Электронный таймер	Electronic timer
+Aravaça tezligi (sozlangan), m/s	Скорость тележки (заданная), м/с	Trolley speed (set), m/s
+Darçalar orasi d, m	Расстояние между воротами d, м	Distance between gates d, m
+Taymer t, s	Таймер t, с	Timer t, s
+Tezlik v = d/t, m/s	Скорость v = d/t, м/с	Speed v = d/t, m/s
+Darçalar orasi özgarganda ölçangan tezlik özgardimi? Nega?	Изменилась ли измеренная скорость при изменении расстояния между воротами? Почему?	Did the measured speed change when the distance between the gates changed? Why?
+Tekis harakatda tezlik masofaga boğliq emas: d ortsa, t ham şunça marta ortadi, d/t özgarmaydi.	При равномерном движении скорость не зависит от расстояния: если d растёт, t растёт во столько же раз, а d/t не меняется.	In uniform motion the speed does not depend on the distance: if d increases, t increases by the same factor and d/t stays the same.
+Qölda sekundomer bilan ölçaganda xato qançalik katta bölardi? Nurli darçaning afzalligi nimada?	Насколько большой была бы ошибка при измерении ручным секундомером? В чём преимущество световых ворот?	How large would the error be with a hand-held stopwatch? What is the advantage of light gates?
+Aravaçalarni juda katta tezlikda urmang; qölingizni ular orasiga qöymang.	Не сталкивайте тележки на слишком большой скорости; не кладите руки между ними.	Do not crash the trolleys at very high speed; keep your hands out from between them.
+Ikki aravaça (yopişqoq qismli)	Две тележки (с липкими сцепками)	Two trolleys (with sticky ends)
+Yönaltiruvçi	Направляющая	Track
+Nurli darçalar va taymer	Световые ворота и таймер	Light gates and timer
+Barometr	Барометр	Barometer
+Dinamometr	Динамометр	Newton meter
+v₁ (oldin), m/s	v₁ (до), м/с	v₁ (before), m/s
+Birgalikdagi tezlik u, m/s	Общая скорость u, м/с	Common speed u, m/s
+Oldingi impuls m₁v₁, kg·m/s	Импульс до m₁v₁, кг·м/с	Momentum before m₁v₁, kg·m/s
+Keyingi impuls (m₁+m₂)u, kg·m/s	Импульс после (m₁+m₂)u, кг·м/с	Momentum after (m₁+m₂)u, kg·m/s
+Oldingi va keyingi impulslar teng çiqdimi? Kinetik energiya saqlandimi?	Равны ли импульсы до и после? Сохранилась ли кинетическая энергия?	Are the momenta before and after equal? Was kinetic energy conserved?
+Impuls saqlanadi; yopişqoq töqnaşuvda kinetik energiyaning bir qismi issiqlikka aylanadi.	Импульс сохраняется; при неупругом столкновении часть кинетической энергии превращается в тепло.	Momentum is conserved; in a sticky collision some of the kinetic energy is transferred as heat.
+Agar aravaçalar işqalaniş bilan harakatlansa, impuls saqlaniş qonuni qanday buziladi?	Если тележки движутся с трением, как это нарушает сохранение импульса?	If the trolleys move with friction, how does this affect conservation of momentum?
+Yuklarni ehtiyotlab osing; balka keskin aylanib ketmasligi uçun qölingiz bilan uşlab turing.	Подвешивайте грузы осторожно; придерживайте балку рукой, чтобы она резко не повернулась.	Hang the weights carefully; hold the beam so that it does not swing round suddenly.
+Metr tayoq (balka) va tayanç	Метровая рейка (балка) и опора	Metre rule (beam) and pivot
+Ma’lum oğirlikdagi yuklar	Грузы известного веса	Known weights
+Çapdagi yuk F₁, N	Груз слева F₁, Н	Left weight F₁, N
+Yelka d₁, m	Плечо d₁, м	Distance d₁, m
+Öngdagi yuk F₂, N	Груз справа F₂, Н	Right weight F₂, N
+Yelka d₂, m	Плечо d₂, м	Distance d₂, m
+F₁d₁ va F₂d₂ ustunlari mos keldimi? Muvozanat şarti qanday?	Совпали ли столбцы F₁d₁ и F₂d₂? Каково условие равновесия?	Do the F₁d₁ and F₂d₂ columns match? What is the condition for equilibrium?
+Muvozanatda F₁d₁ = F₂d₂: soat mili böyiça va teskari momentlar teng.	В равновесии F₁d₁ = F₂d₂: моменты по часовой стрелке и против неё равны.	In equilibrium F₁d₁ = F₂d₂: the clockwise and anticlockwise moments are equal.
+Agar balka tayançga örtasidan emas, çetroqdan qöyilsa, hisobga yana nimani qöşiş kerak?	Если балка опирается не серединой, а ближе к краю, что ещё нужно учесть в расчёте?	If the beam is not pivoted at its middle but nearer one end, what else must you include in the calculation?
+Himoya közoynagini taqing; yuklarni ehtiyotlab qöşing, ostiga yumşoq narsa qöying.	Наденьте защитные очки; добавляйте грузы осторожно, подложите снизу что-нибудь мягкое.	Wear safety goggles; add the weights carefully and put something soft underneath.
+Pölat prujina va ilgiç	Стальная пружина и крючок	Steel spring and hook
+100 g li tirqişli yuklar (≈ 1 N)	Грузы с прорезью по 100 г (≈ 1 Н)	100 g slotted masses (≈ 1 N)
+Vertikal çizğiç (1 mm)	Вертикальная линейка (1 мм)	Vertical ruler (1 mm)
+Himoya közoynagi	Защитные очки	Safety goggles
+Yuklaniş F, N	Нагрузка F, Н	Load F, N
+Uzunlik L, cm	Длина L, см	Length L, cm
+Çöziliş x = L − 25,0, cm	Удлинение x = L − 25,0, см	Extension x = L − 25.0, cm
+Çöziliş yuklanişga proporsionalmi? k ustunidagi qiymatlar bir xil çiqdimi?	Пропорционально ли удлинение нагрузке? Одинаковы ли значения в столбце k?	Is the extension proportional to the load? Are the values in the k column the same?
+Ha, çegaragaça x ∝ F va k ≈ 40 N/m — özgarmas.	Да, до предела x ∝ F, а k ≈ 40 Н/м постоянна.	Yes: up to the limit x ∝ F, and k ≈ 40 N/m is constant.
+Agar çizğiç nol çiziği prujina uçiga töğri kelmasa, natijalar qanday özgaradi? Grafik koordinata boşidan ötadimi?	Если нулевая отметка линейки не совпадает с концом пружины, как изменятся результаты? Пройдёт ли график через начало координат?	If the ruler’s zero mark is not level with the end of the spring, how do the results change? Does the graph pass through the origin?
+Quyoşga töğridan-töğri qaramang; panel yuzasi qizib ketişi mumkin — qölqop bilan uşlang.	Не смотрите прямо на Солнце; поверхность панели может нагреться — держите её в перчатках.	Do not look directly at the Sun; the panel surface may get hot, so wear gloves.
+Quyoş paneli (1,6 m²) va burçak ölçagiç	Солнечная панель (1,6 м²) и угломер	Solar panel (1.6 m²) and angle gauge
+Piranometr (nurlaniş ölçagiç)	Пиранометр (измеритель излучения)	Pyranometer (radiation meter)
+Vattmetr (yoki voltmetr va ampermetr)	Ваттметр (или вольтметр и амперметр)	Wattmeter (or voltmeter and ammeter)
+Kompas	Компас	Compass
+Panel qiyaligi, °	Наклон панели, °	Panel tilt, °
+Tuşayotgan quvvat, W	Падающая мощность, Вт	Incoming power, W
+Elektr quvvat, W	Электрическая мощность, Вт	Electrical power, W
+FIK = P<sub>el</sub>/P<sub>tuş</sub> × 100 %, %	КПД = P<sub>эл</sub>/P<sub>пад</sub> × 100 %, %	Efficiency = P<sub>el</sub>/P<sub>in</sub> × 100 %, %
+FIK = Pel/Pin × 100 %, %	КПД = Pэл/Pпад × 100 %, %	Efficiency = Pel/Pin × 100 %, %
+Qaysi qiyalikda elektr quvvat eng katta? FIK qiyalikka boğliqmi?	При каком наклоне электрическая мощность наибольшая? Зависит ли КПД от наклона?	At which tilt is the electrical power greatest? Does the efficiency depend on the tilt?
+Eng katta quvvat α + β = 90° (β = 40°) da; FIK özgarmas (≈ 20 %) — burçak faqat tuşayotgan quvvatni özgartiradi.	Наибольшая мощность при α + β = 90° (β = 40°); КПД постоянен (≈ 20 %) — угол меняет только падающую мощность.	The power is greatest when α + β = 90° (β = 40°); the efficiency is constant (≈ 20 %), as the angle only changes the incoming power.
+Quyoş kun davomida va yil davomida balandligini özgartiradi. Qözğalmas panel uçun qanday qiyalik tanlaş kerak?	Высота Солнца меняется в течение дня и года. Какой наклон выбрать для неподвижной панели?	The Sun’s height changes during the day and the year. What tilt should be chosen for a fixed panel?
+Şarça trekdan çiqib ketmasligi uçun oxiriga tösiq qöying; polga tuşgan şarçani darhol oling.	Поставьте упор в конце, чтобы шарик не выкатился с трека; упавший на пол шарик сразу поднимите.	Put a stop at the end so that the ball does not leave the track; pick up any ball that falls on the floor at once.
+Egiluvçan trek (qiyalik)	Гибкий трек (горка)	Flexible track (slope)
+Pölat şarça (tarozida tortilgan)	Стальной шарик (взвешенный)	Steel ball (weighed)
+Çizğiç yoki ölçov lentasi	Линейка или мерная лента	Ruler or tape measure
+Nurli darça va tezlik ölçagiç	Световые ворота и измеритель скорости	Light gate and speed meter
+Balandlik h, m	Высота h, м	Height h, m
+Pastdagi tezlik v, m/s	Скорость внизу v, м/с	Speed at the bottom v, m/s
+k.e. = ½mv², J	к.э. = ½mv², Дж	k.e. = ½mv², J
+Har bir qatorda k.e. g.p.e.ga tengmi? Tezlik massaga boğliqmi?	В каждой ли строке к.э. равна г.п.э.? Зависит ли скорость от массы?	Is the k.e. equal to the g.p.e. in every row? Does the speed depend on the mass?
+Ha, işqalanişsiz k.e. ≈ g.p.e.; v = √(2gh) massaga boğliq emas.	Да, без трения к.э. ≈ г.п.э.; v = √(2gh) не зависит от массы.	Yes: without friction k.e. ≈ g.p.e.; v = √(2gh) does not depend on the mass.
+Haqiqiy trekda k.e. g.p.e.dan biroz kiçik çiqadi. Farq qayerga ketgan? Uni qanday kamaytiriş mumkin?	На реальном треке к.э. немного меньше г.п.э. Куда ушла разница? Как её уменьшить?	On a real track the k.e. is slightly less than the g.p.e. Where has the difference gone? How can it be reduced?
+Kötarilgan yuk ostida turmang; arqon va ilgakni oldindan tekşiring.	Не стойте под поднятым грузом; заранее проверьте трос и крюк.	Do not stand under a raised load; check the rope and hook beforehand.
+Elektr motorli model-kran (lebedka)	Модель крана с электромотором (лебёдка)	Model crane with an electric motor (winch)
+Yuklar töplami (tortilgan)	Набор грузов (взвешенных)	Set of loads (weighed)
+Ölçov lentasi	Мерная лента	Tape measure
+Kötariş vaqti t, s	Время подъёма t, с	Lifting time t, s
+Iş W = mgh, J	Работа W = mgh, Дж	Work W = mgh, J
+Quvvat P = W/t, W	Мощность P = W/t, Вт	Power P = W/t, W
+Bir xil yukda tezlik ortganda iş va quvvat qanday özgardi?	Как изменились работа и мощность при увеличении скорости с тем же грузом?	With the same load, how did the work and the power change as the speed increased?
+Iş özgarmadi (mgh), vaqt kamaydi, quvvat ortdi: P = mgv.	Работа не изменилась (mgh), время уменьшилось, мощность выросла: P = mgv.	The work stayed the same (mgh), the time went down and the power went up: P = mgv.
+Haqiqiy kran dvigateli elektr tarmoğidan hisoblaganingizdan köproq quvvat oladi. Nega? Uning FIKini qanday ölçaysiz?	Двигатель настоящего крана берёт из сети больше мощности, чем вы вычислили. Почему? Как измерить его КПД?	A real crane’s motor takes more power from the mains than you calculated. Why? How would you measure its efficiency?
+Oğir metall kublarni ehtiyotlab qöying, tarozi pallasiga taşlamang.	Ставьте тяжёлые металлические кубики осторожно, не бросайте их на чашу весов.	Put the heavy metal cubes down carefully; do not drop them on the balance pan.
+Elektron tarozi (0,1 g)	Электронные весы (0,1 г)	Electronic balance (0.1 g)
+Çizğiç (1 mm)	Линейка (1 мм)	Ruler (1 mm)
+Kub şaklidagi jismlar	Тела в форме куба	Cube-shaped objects
+Modda (namuna)	Вещество (образец)	Material (sample)
+Massa m, g	Масса m, г	Mass m, g
+Qirra a, cm	Ребро a, см	Edge a, cm
+Hajm V = a³, cm³	Объём V = a³, см³	Volume V = a³, cm³
+Ziçlik ρ = m/V, g/cm³	Плотность ρ = m/V, г/см³	Density ρ = m/V, g/cm³
+Ziçlik jismning ölçamiga boğliqmi? Ölçagan ziçligingiz böyiça qaysi moddalarni aniqladingiz?	Зависит ли плотность от размеров тела? Какие вещества вы определили по измеренной плотности?	Does density depend on the size of the object? Which materials did you identify from the density you measured?
+Ziçlik ölçamga boğliq emas, faqat moddaga boğliq. 2,7 g/cm³ — alyuminiy, 7,9 g/cm³ — temir, 8,9 g/cm³ — mis.	Плотность зависит не от размеров, а только от вещества. 2,7 г/см³ — алюминий, 7,9 г/см³ — железо, 8,9 г/см³ — медь.	Density does not depend on size, only on the material. 2.7 g/cm³ is aluminium, 7.9 g/cm³ is iron and 8.9 g/cm³ is copper.
+Qirrani 1 mm xato bilan ölçasak, ziçlik qançalik özgaradi? Nega kiçik kubda xato kattaroq?	Если измерить ребро с ошибкой 1 мм, насколько изменится плотность? Почему у маленького кубика ошибка больше?	If the edge is measured with an error of 1 mm, how much does the density change? Why is the error larger for a small cube?
+To‘g‘ri shakldagi jism zichligini aniqlash	Определение плотности тела правильной формы	Finding the density of a regular solid
+Fizika 7: Minnatdorlik	Физика 7: благодарности	Physics 7: acknowledgements
+Manbalar va foydalanilgan vositalar mualliflariga rahmat.	Спасибо авторам источников и использованных инструментов.	Thanks to the authors of the sources and tools we used.
+Uşbu elektron darslik quyidagi naşrlar asosida tayyorlandi va ularning mualliflari, tarjimonlari hamda mutaxassislariga minnatdorlik bildiramiz:	Этот электронный учебник подготовлен на основе следующих изданий; благодарим их авторов, переводчиков и специалистов:	This e-textbook is based on the following publications, and we thank their authors, translators and subject experts:
+Cambridge Assessment International Education — öquv dasturi va darslik majmuasi uçun.	Cambridge Assessment International Education — за учебную программу и учебный комплект.	Cambridge Assessment International Education — for the curriculum and the textbook set.
+Saytda oçiq kodli vositalardan foydalanilgan:	На сайте использованы инструменты с открытым кодом:	The site uses open-source tools:
+MakeHuman jamoasi va NAVER «Anny» asosidagi skeletli inson modeli (CC0, gamecraft misollaridan) — 3D sahnalardagi odamlar;	Модель человека со скелетом на основе MakeHuman и NAVER «Anny» (CC0, из примеров gamecraft) — люди в 3D-сценах;	A rigged human model based on MakeHuman and NAVER “Anny” (CC0, from the gamecraft samples) — the people in the 3D scenes;
+oçiq litsenziyali şriftlar.	шрифты с открытой лицензией.	openly licensed fonts.
+Rasmlardagi odamlar — Wikimedia Commons’dagi erkin litsenziyali fotolar (foni olib taşlangan, kesilgan; özgartirilgan nusxalar ham şu litsenziyada):	Люди на рисунках — фотографии со свободной лицензией с Wikimedia Commons (фон удалён, обрезаны; изменённые копии — под той же лицензией):	The people in the figures are freely licensed photos from Wikimedia Commons (background removed, cropped; the modified copies are under the same licence):
+Kitoblardagi rasmlar saytda işlatilmagan; barça tuşuntirişlar öz sözlarimiz bilan yozilgan.	Рисунки из книг на сайте не используются; все объяснения написаны своими словами.	No pictures from the books are used on this site; all explanations are in our own words.
+Fizika 7. Kuzat, ölça, tuşuntir	Физика 7. Наблюдай, измеряй, объясняй	Physics 7. Observe, measure, explain
+Fizika 7: 7-sinf uçun interaktiv 3D elektron darslik	Физика 7: интерактивный электронный 3D-учебник для 7 класса	Physics 7: an interactive 3D e-textbook for Grade 7
+Kuzat, ölça, tuşuntir	Наблюдай, измеряй, объясняй	Observe, measure, explain
+7-SINF · FIZIKA · INTERAKTIV 3D DARSLIK	7 КЛАСС · ФИЗИКА · ИНТЕРАКТИВНЫЙ 3D-УЧЕБНИК	GRADE 7 · PHYSICS · INTERACTIVE 3D TEXTBOOK
+Fizika 7. <span class="grad">Kuzat, ölça, tuşuntir</span>	Физика 7. <span class="grad">Наблюдай, измеряй, объясняй</span>	Physics 7. <span class="grad">Observe, measure, explain</span>
+Darslik va maşq kitobi asosidagi interaktiv elektron darslik: har bir mavzu 3D model bilan 7 qadamda örganiladi, laboratoriya işlari ikki rejimda bajariladi, topşiriqlar javobi birlik bilan tekşiriladi.	Интерактивный электронный учебник на основе учебника и рабочей тетради: каждая тема изучается с 3D-моделью в 7 шагов, лабораторные работы выполняются в двух режимах, ответы проверяются вместе с единицами.	An interactive e-textbook based on the textbook and workbook: each topic is studied with a 3D model in 7 stages, labs have two modes, and answers are checked together with their units.
+8 bob · 31 mavzu	8 глав · 31 тема	8 chapters · 31 topics
+Uzunlik, hajm va vaqtni ölçaş, ziçlikni aniqlaş, jismlarning suvda suzişi yoki çökişini oldindan aytiş.	Измерение длины, объёма и времени, определение плотности, предсказание того, плавает тело в воде или тонет.	Measuring length, volume and time, finding density, and predicting whether objects float or sink in water.
+Uzunlik va hajmni ölçaş	Измерение длины и объёма	Measuring length and volume
+Ziçlik	Плотность	Density
+Tezlikni ölçaş va hisoblaş, yöl–vaqt va tezlik–vaqt grafiklarini çiziş va öqiş, tezlanişni topiş.	Измерение и расчёт скорости, построение и чтение графиков пути и скорости от времени, нахождение ускорения.	Measuring and calculating speed, drawing and reading distance–time and speed–time graphs, and finding acceleration.
+Kuç va natijaviy kuç, massa va oğirlik, havo qarşiligi va aylana böylab harakat, F = ma, impuls va uning saqlanişi, vektorlarni qöşiş.	Сила и равнодействующая, масса и вес, сопротивление воздуха и движение по окружности, F = ma, импульс и его сохранение, сложение векторов.	Force and resultant force, mass and weight, air resistance and circular motion, F = ma, momentum and its conservation, and adding vectors.
+Kuç momenti, momentlar qoidasi va muvozanat şartlari, oğirlik markazi va jismlarning turğunligi.	Момент силы, правило моментов и условия равновесия, центр тяжести и устойчивость тел.	Moment of a force, the principle of moments and conditions for equilibrium, centre of gravity and stability.
+Kuç ta’sirida jismlarning deformatsiyasi, prujinalar va Guk qonuni, proporsionallik çegarasi va bikrlik, qattiq jism va suyuqlikdagi bosim.	Деформация тел под действием силы, пружины и закон Гука, предел пропорциональности и жёсткость, давление твёрдых тел и жидкостей.	How forces deform objects, springs and Hooke’s law, the limit of proportionality and the spring constant, and pressure in solids and liquids.
+Energiya zaxiralari va uzatilişi, energiyaning saqlaniş qonuni, Sankey diagrammalari, foydali iş koeffitsiyenti, kinetik va gravitatsiya potensial energiyani hisoblaş.	Запасы и передача энергии, закон сохранения энергии, диаграммы Сэнки, КПД, расчёт кинетической и потенциальной энергии.	Energy stores and transfers, conservation of energy, Sankey diagrams, efficiency, and calculating kinetic and gravitational potential energy.
+Qayta tiklanadigan va tiklanmaydigan manbalar, elektr energiyasini işlab çiqariş, Quyoş — energiyaning asosiy manbai, yadro bölinişi va termoyadro sintezi.	Возобновляемые и невозобновляемые источники, производство электроэнергии, Солнце — главный источник энергии, деление ядер и термоядерный синтез.	Renewable and non-renewable resources, generating electricity, the Sun as the main source of energy, nuclear fission and fusion.
+Iş — kuç yordamida uzatilgan energiya; W = F·d, iş bajarmaydigan kuçlar, qiya tekislik va uning FIKi; quvvat — işning bajariliş tezligi, vatt, avtomobil, inson va ot kuçi quvvati. Bob oxirida butun kurs böyiça takrorlaş.	Работа — энергия, переданная с помощью силы; W = F·d, силы, не совершающие работу, наклонная плоскость и её КПД; мощность — быстрота выполнения работы, ватт, мощность автомобиля и человека, лошадиная сила. В конце главы — повторение всего курса.	Work is energy transferred by a force; W = F·d, forces that do no work, the inclined plane and its efficiency; power is the rate of doing work, the watt, the power of cars and people, and horsepower. The chapter ends with revision of the whole course.
+Sinab köring: energiyaning aylanişi	Попробуйте: превращения энергии	Try it: energy transfers
+Mazmun foydalanuvçi bergan naşrga asoslangan va boşqa naşr bilan aralaştirilmagan:	Содержание основано на следующих изданиях и не смешано с другими:	The content is based on these editions and is not mixed with any other:
+Kitob matni köçirilmagan: tuşuntirişlar öz sözlarimiz bilan yozilgan; topşiriqlarning şarti, sonlari va birliklari saqlangan, beti körsatilgan. Batafsil: <a href="annotatsiya.html">Darslik haqida</a>.	Текст книги не скопирован: объяснения написаны своими словами; условия, числа и единицы заданий сохранены, страницы указаны. Подробнее: <a href="annotatsiya.html">Об учебнике</a>.	The book’s text is not copied: explanations are in our own words; the questions keep their numbers and units, and page numbers are given. More: <a href="annotatsiya.html">About this textbook</a>.
+Muallif	Автор	Author
+Elektron darslik muallifi va tuzuvçisi.	Автор и составитель электронного учебника.	Author and compiler of the e-textbook.
+Muallif surati	Фото автора	Photo of the author
+jamoat mulki	общественное достояние	public domain
+AQŞ harbiy xizmatçisi	военнослужащий США	U.S. service member

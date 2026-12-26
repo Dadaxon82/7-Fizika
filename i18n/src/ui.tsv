@@ -729,7 +729,7 @@ Yuklanish F	Нагрузка F	Load F
 Prujina uzunligi	Длина пружины	Length of the spring
 Cho‘zilish x	Удлинение x	Extension x
 Ko‘rsatkich chizg‘ichda yaqindan (bo‘lim qiymati {#} mm)	Указатель на линейке крупным планом (цена деления {#} мм)	Close-up of the pointer on the ruler (scale division {#} mm)
-Cho‘zilish yuklanishga to‘g‘ri proporsional: \(F = kx\).	Удлинение прямо пропорционально нагрузке: \(F = kx\).	Extension is directly proportional to load: \(F = kx\).
+Cho‘zilish yuklanishga to‘g‘ri proporsional: <i>F = kx</i>.	Удлинение прямо пропорционально нагрузке: <i>F = kx</i>.	Extension is directly proportional to load: <i>F = kx</i>.
 Prujina massasi hisobga olinmagan	Масса пружины не учитывается	The mass of the spring is ignored
 Chizg‘ich bo‘lim qiymati {#} mm	Цена деления линейки {#} мм	Ruler scale division {#} mm
 Bikrlik k	Жёсткость k	Spring constant k
@@ -825,3 +825,229 @@ Yo‘l s	Путь s	Distance s
 Qattiq jism: g‘isht qumda	Твёрдое тело: кирпич на песке	Solid: a brick on sand
 Suyuqlik: chuqurlik bo‘yicha bosim	Жидкость: давление на глубине	Liquid: pressure at depth
 Aravachalar bir-biriga yaqinlashmaydi: {#}-aravacha tezligi {#}-sidan katta bo‘lsin.	Тележки не сближаются: скорость тележки {#} должна быть больше скорости тележки {#}.	The trolleys are not approaching each other: trolley {#} must move faster than trolley {#}.
+# --- laboratoriya, natijalarim, masalalar filtri (js/darslik7.js) ---
+Zichlik	Плотность	Density
+Vaqtni o‘lchash	Измерение времени	Measuring time
+Masofa-vaqt grafiklari	Графики «расстояние — время»	Distance–time graphs
+Tezlanishni tushunish	Что такое ускорение	Understanding acceleration
+Tezlik va tezlanishni hisoblash	Вычисление скорости и ускорения	Calculating speed and acceleration
+Tortishish kuchini yengish	Преодоление силы притяжения	Overcoming gravity
+Massa, og‘irlik kuchi va gravitatsiya	Масса, сила тяжести и гравитация	Mass, weight and gravity
+Tushish va burilish	Падение и поворот	Falling and turning
+Kuch, massa va tezlanish	Сила, масса и ускорение	Force, mass and acceleration
+Impuls	Импульс	Momentum
+Skalyar va vektor kattaliklar haqida ma’lumot	О скалярных и векторных величинах	Scalar and vector quantities
+Kuch momenti	Момент силы	Moment of a force
+Momentlarni hisoblash	Расчёт моментов	Calculating moments
+Barqaror muvozanat va og‘irlik markazi	Устойчивое равновесие и центр тяжести	Stable equilibrium and centre of gravity
+Qattiq jismlarga ta’sir qiluvchi kuchlar	Силы, действующие на твёрдые тела	Forces on solids
+Prujinalarni cho‘zish	Растяжение пружин	Stretching springs
+Proporsionallik chegarasi va bikrlik	Предел пропорциональности и жёсткость	The limit of proportionality and the spring constant
+Bosimni hisoblash	Расчёт давления	Calculating pressure
+Energiyaning turlari	Виды энергии	Types of energy
+Energiyani uzatish	Передача энергии	Energy transfers
+Energiyaning saqlanish qonuni	Закон сохранения энергии	Conservation of energy
+Energiyani hisoblash	Расчёт энергии	Energy calculations
+Biz foydalanadigan energiya	Энергия, которую мы используем	The energy we use
+Quyosh energiyasi	Энергия Солнца	Energy from the Sun
+Ish bajarish	Совершение работы	Doing work
+Bajarilgan ishni hisoblash	Вычисление работы	Calculating work done
+Quvvat	Мощность	Power
+Quvvatni hisoblash	Вычисление мощности	Calculating power
+To‘g‘ri shakldagi jism zichligini aniqlash	Определение плотности тела правильной формы	Finding the density of a regular solid
+Modda (namuna)	Вещество (образец)	Material (sample)
+Elektron tarozi (0,1 g)	Электронные весы (0,1 г)	Electronic balance (0.1 g)
+massani o‘lchash uchun	для измерения массы	to measure mass
+Chizg‘ich (1 mm)	Линейка (1 мм)	Ruler (1 mm)
+Kub shaklidagi jismlar	Тела в форме куба	Cube-shaped objects
+Dinamometr	Динамометр	Newton meter
+Mayatnik tebranish davrining ip uzunligiga bog‘liqligi	Зависимость периода колебаний маятника от длины нити	How the period of a pendulum depends on its length
+Shtativ va qisqich	Штатив с зажимом	Stand and clamp
+Ip va yuk (shoqul)	Нить с грузом (отвес)	String and bob (plumb line)
+Metrli chizg‘ich	Метровая линейка	Metre rule
+Tarozi	Весы	Balance
+Nurli darchalar yordamida tezlikni o‘lchash	Измерение скорости с помощью световых ворот	Measuring speed with light gates
+Aravacha va yo‘naltiruvchi	Тележка и направляющая	Trolley and track
+Ikkita nurli darcha	Двое световых ворот	Two light gates
+Elektron taymer	Электронный таймер	Electronic timer
+Termometr	Термометр	Thermometer
+Kuch, massa va tezlanish orasidagi bog‘lanish	Связь между силой, массой и ускорением	The relationship between force, mass and acceleration
+m/s²	м/с²	m/s²
+Aravacha va ishqalanishsiz yo‘naltiruvchi	Тележка и направляющая без трения	Trolley and frictionless track
+Dinamometr yoki ip va yuklar	Динамометр или нить с грузами	Newton meter, or string and weights
+Nurli darchalar va taymer (yoki akselerometr)	Световые ворота и таймер (или акселерометр)	Light gates and timer (or accelerometer)
+To‘qnashuvda impulsning saqlanishi	Сохранение импульса при столкновении	Conservation of momentum in a collision
+kg·m/s	кг·м/с	kg·m/s
+Ikki aravacha (yopishqoq qismli)	Две тележки (с липкими сцепками)	Two trolleys (with sticky ends)
+Yo‘naltiruvchi	Направляющая	Track
+Nurli darchalar va taymer	Световые ворота и таймер	Light gates and timer
+Barometr	Барометр	Barometer
+Momentlar qoidasini tekshirish	Проверка правила моментов	Testing the principle of moments
+Metr tayoq (balka) va tayanch	Метровая рейка (балка) и опора	Metre rule (beam) and pivot
+richag	рычаг	a lever
+Ma’lum og‘irlikdagi yuklar	Грузы известного веса	Known weights
+Prujinaning cho‘zilishi va bikrligi (Guk qonuni)	Удлинение и жёсткость пружины (закон Гука)	Extension and stiffness of a spring (Hooke’s law)
+Po‘lat prujina va ilgich	Стальная пружина и крючок	Steel spring and hook
+100 g li tirqishli yuklar (≈ 1 N)	Грузы с прорезью по 100 г (≈ 1 Н)	100 g slotted masses (≈ 1 N)
+yuklanish	нагрузка	the load
+Vertikal chizg‘ich (1 mm)	Вертикальная линейка (1 мм)	Vertical ruler (1 mm)
+Himoya ko‘zoynagi	Защитные очки	Safety goggles
+Energiyaning saqlanishi: qiyalikdan tushgan sharcha	Сохранение энергии: шарик, скатившийся по склону	Conservation of energy: a ball rolling down a slope
+g.p.e. = mgh	г.п.э. = mgh	g.p.e. = mgh
+Egiluvchan trek (qiyalik)	Гибкий трек (горка)	Flexible track (slope)
+Po‘lat sharcha (tarozida tortilgan)	Стальной шарик (взвешенный)	Steel ball (weighed)
+Chizg‘ich yoki o‘lchov lentasi	Линейка или мерная лента	Ruler or tape measure
+vertikal balandlik h	высота по вертикали h	the vertical height h
+Nurli darcha va tezlik o‘lchagich	Световые ворота и измеритель скорости	Light gate and speed meter
+Quyosh paneli quvvatining nur tushish burchagiga bog‘liqligi	Зависимость мощности солнечной панели от угла падения света	How the power of a solar panel depends on the angle of the light
+Quyosh paneli (1,6 m²) va burchak o‘lchagich	Солнечная панель (1,6 м²) и угломер	Solar panel (1.6 m²) and angle gauge
+Piranometr (nurlanish o‘lchagich)	Пиранометр (измеритель излучения)	Pyranometer (radiation meter)
+Vattmetr (yoki voltmetr va ampermetr)	Ваттметр (или вольтметр и амперметр)	Wattmeter (or voltmeter and ammeter)
+Kompas	Компас	Compass
+Kran quvvatini aniqlash	Определение мощности крана	Finding the power of a crane
+Elektr motorli model-kran (lebedka)	Модель крана с электромотором (лебёдка)	Model crane with an electric motor (winch)
+Yuklar to‘plami (tortilgan)	Набор грузов (взвешенных)	Set of loads (weighed)
+O‘lchov lentasi	Мерная лента	Tape measure
+Mavzular	Темы	Topics
+Mavzu	Тема	Topic
+Test	Тест	Test
+3D laboratoriya	3D-лаборатория	3D laboratory
+Ish	Работа	Lab
+ha	да	yes
+Umumiy	Всего	Total
+qirrani o‘lchash uchun	для измерения ребра	to measure the edge
+o‘lchanadigan jismlar	измеряемые тела	the objects to be measured
+to‘g‘ri shakldagi jism hajmi o‘lchamlaridan hisoblanadi — menzurka shart emas	объём тела правильной формы вычисляют по его размерам — мензурка не нужна	the volume of a regular solid is calculated from its dimensions, so a measuring cylinder is not needed
+vaqt o‘lchanmaydi	время не измеряется	time is not measured
+kuch o‘lchanmaydi	сила не измеряется	force is not measured
+Jism — alyuminiy kub. Avval tarozini «nol»ga keltiramiz, keyin kubni pallaga qo‘yamiz: tarozi 72,9 g ni ko‘rsatadi.	Тело — алюминиевый кубик. Сначала обнуляем весы, затем ставим кубик на чашу: весы показывают 72,9 г.	The object is an aluminium cube. First we set the balance to zero, then put the cube on the pan: it reads 72.9 g.
+Qirrani chizg‘ich bilan o‘lchaymiz: kub cheti nol chizig‘ida, ikkinchi cheti 3,0 cm da — a = 3,0 cm.	Измеряем ребро линейкой: один край кубика на нулевой отметке, другой — на 3,0 см, значит a = 3,0 см.	We measure the edge with the ruler: one side of the cube is at the zero mark and the other is at 3.0 cm, so a = 3.0 cm.
+Hajm V = a³ = 27,0 cm³. Zichlik ρ = 72,9 : 27,0 = 2,70 g/cm³ — jadvalda bu alyuminiy.	Объём V = a³ = 27,0 см³. Плотность ρ = 72,9 : 27,0 = 2,70 г/см³ — по таблице это алюминий.	Volume V = a³ = 27.0 cm³. Density ρ = 72.9 ÷ 27.0 = 2.70 g/cm³, which the table shows is aluminium.
+Endi temir kub: m = 123,4 g, a = 2,5 cm, V = 15,6 cm³, ρ ≈ 7,9 g/cm³.	Теперь железный кубик: m = 123,4 г, a = 2,5 см, V = 15,6 см³, ρ ≈ 7,9 г/см³.	Now the iron cube: m = 123.4 g, a = 2.5 cm, V = 15.6 cm³, ρ ≈ 7.9 g/cm³.
+Mis kub: m = 71,2 g, a = 2,0 cm, ρ = 8,9 g/cm³. Xulosa: zichlik moddaga bog‘liq, o‘lchamga emas.	Медный кубик: m = 71,2 г, a = 2,0 см, ρ = 8,9 г/см³. Вывод: плотность зависит от вещества, а не от размера.	Copper cube: m = 71.2 g, a = 2.0 cm, ρ = 8.9 g/cm³. Conclusion: density depends on the material, not on the size.
+20 tebranish vaqti t	Время 20 колебаний t	Time for 20 swings t
+Davr T = t/20	Период T = t/20	Period T = t/20
+ipni mahkamlash uchun	для крепления нити	to hold the string
+vaqtni o‘lchash	измерение времени	to measure time
+ip uzunligini o‘lchash	измерение длины нити	to measure the string length
+mayatnik massasi bu tajribada kerak emas	масса маятника в этом опыте не нужна	the mass of the bob is not needed in this experiment
+hajm o‘lchanmaydi	объём не измеряется	volume is not measured
+Ip uzunligi 0,40 m. Yukni kichik burchakka og‘dirib qo‘yib yuboramiz va chetki holatdan qaytganda sekundomerni yoqamiz.	Длина нити 0,40 м. Отклоняем груз на небольшой угол, отпускаем и, когда он вернётся в крайнее положение, включаем секундомер.	The string is 0.40 m long. We pull the bob aside through a small angle, let go, and start the stopwatch when it comes back to the end of its swing.
+20 ta to‘liq tebranishni sanaymiz (0, 1, 2, …, 20) va sekundomerni to‘xtatamiz: t ≈ 25,4 s, T = t/20 ≈ 1,27 s.	Отсчитываем 20 полных колебаний (0, 1, 2, …, 20) и останавливаем секундомер: t ≈ 25,4 с, T = t/20 ≈ 1,27 с.	We count 20 complete swings (0, 1, 2, …, 20) and stop the stopwatch: t ≈ 25.4 s, T = t/20 ≈ 1.27 s.
+Ipni 1,00 m ga uzaytiramiz: 20 tebranish ≈ 40,1 s, T ≈ 2,01 s. Davr ortdi.	Удлиняем нить до 1,00 м: 20 колебаний ≈ 40,1 с, T ≈ 2,01 с. Период увеличился.	We lengthen the string to 1.00 m: 20 swings ≈ 40.1 s, T ≈ 2.01 s. The period has increased.
+1,60 m da T ≈ 2,54 s. Uzunlik 4 marta ortsa (0,40 → 1,60 m), davr 2 marta ortadi.	При 1,60 м T ≈ 2,54 с. Если длина увеличивается в 4 раза (0,40 → 1,60 м), период увеличивается в 2 раза.	At 1.60 m, T ≈ 2.54 s. When the length is 4 times greater (0.40 → 1.60 m), the period is 2 times greater.
+Og‘dirish burchagini ikki marta oshirsak ham davr deyarli o‘zgarmaydi — kichik burchaklarda davr amplitudaga bog‘liq emas.	Даже если удвоить угол отклонения, период почти не изменится — при малых углах он не зависит от амплитуды.	Even if we double the starting angle, the period hardly changes: for small angles it does not depend on the amplitude.
+Aravacha tezligi (sozlangan)	Скорость тележки (заданная)	Trolley speed (set)
+Taymer t	Таймер t	Timer t
+Tezlik v = d/t	Скорость v = d/t	Speed v = d/t
+harakatlanuvchi jism	движущееся тело	the moving object
+vaqtni avtomatik yoqib-o‘chirish uchun	для автоматического включения и выключения отсчёта времени	to start and stop the timing automatically
+darchalar orasidagi vaqtni o‘lchaydi	измеряет время между воротами	measures the time between the gates
+darchalar orasini o‘lchash uchun	для измерения расстояния между воротами	to measure the distance between the gates
+massa bu tajribada kerak emas	масса в этом опыте не нужна	mass is not needed in this experiment
+harorat o‘lchanmaydi	температура не измеряется	temperature is not measured
+Darchalarni 0,50 m oraliqda qo‘yamiz. Aravachani turtib yuboramiz — taymer 0,625 s ni ko‘rsatadi.	Ставим ворота на расстоянии 0,50 м. Толкаем тележку — таймер показывает 0,625 с.	We place the gates 0.50 m apart and push the trolley: the timer shows 0.625 s.
+Tezlik v = d/t = 0,50 : 0,625 = 0,80 m/s.	Скорость v = d/t = 0,50 : 0,625 = 0,80 м/с.	Speed v = d/t = 0.50 ÷ 0.625 = 0.80 m/s.
+Oraliqni 1,50 m qilamiz: t = 1,875 s, v = 0,80 m/s — tezlik o‘zgarmadi.	Увеличиваем расстояние до 1,50 м: t = 1,875 с, v = 0,80 м/с — скорость не изменилась.	We increase the distance to 1.50 m: t = 1.875 s, v = 0.80 m/s, so the speed has not changed.
+Agar yo‘naltiruvchi qiya bo‘lsa, aravacha tezlashadi va d/t faqat o‘rtacha tezlikni beradi.	Если направляющая наклонена, тележка ускоряется, и d/t даёт только среднюю скорость.	If the track slopes, the trolley speeds up and d/t gives only the average speed.
+Kuch F	Сила F	Force F
+o‘zgarmas kuch berish	создание постоянной силы	to apply a constant force
+tezlanishni o‘lchash	измерение ускорения	to measure acceleration
+aravacha massasini o‘lchash	измерение массы тележки	to measure the mass of the trolley
+harorat kerak emas	температура не нужна	temperature is not needed
+Massa 2 kg, kuch 2 N: tezlanish 1,0 m/s².	Масса 2 кг, сила 2 Н: ускорение 1,0 м/с².	Mass 2 kg, force 2 N: the acceleration is 1.0 m/s².
+Kuchni 2 marta oshirsak (4 N), tezlanish ham 2 marta ortadi: 2,0 m/s².	Увеличиваем силу в 2 раза (4 Н) — ускорение тоже растёт в 2 раза: 2,0 м/с².	If we double the force (4 N), the acceleration also doubles: 2.0 m/s².
+Endi massani 2 marta oshiramiz (4 kg): tezlanish 1,0 m/s² — 2 marta kamaydi.	Теперь увеличиваем массу в 2 раза (4 кг): ускорение 1,0 м/с² — уменьшилось в 2 раза.	Now we double the mass (4 kg): the acceleration is 1.0 m/s², half as much.
+Har bir o‘lchashda m · a kuchga teng chiqadi: F = ma.	В каждом измерении m · a равно силе: F = ma.	In every measurement m · a equals the force: F = ma.
+v₁ (oldin)	v₁ (до)	v₁ (before)
+Birgalikdagi tezlik u	Общая скорость u	Common speed u
+Oldingi impuls m₁v₁	Импульс до m₁v₁	Momentum before m₁v₁
+Keyingi impuls (m₁+m₂)u	Импульс после (m₁+m₂)u	Momentum after (m₁+m₂)u
+to‘qnashuvchi jismlar	сталкивающиеся тела	the colliding objects
+to‘g‘ri chiziqli harakat	движение по прямой	motion in a straight line
+tezliklarni o‘lchash	измерение скоростей	to measure the speeds
+massalarni o‘lchash	измерение масс	to measure the masses
+bosim o‘lchanmaydi	давление не измеряется	pressure is not measured
+kuch bevosita o‘lchanmaydi	сила напрямую не измеряется	force is not measured directly
+1 kg aravacha 2 m/s da turgan 1 kg aravachaga urilib yopishdi: birga 1,0 m/s da yuradi.	Тележка массой 1 кг со скоростью 2 м/с врезалась в неподвижную тележку массой 1 кг и сцепилась с ней: вместе они движутся со скоростью 1,0 м/с.	A 1 kg trolley moving at 2 m/s hits a stationary 1 kg trolley and sticks to it: together they move at 1.0 m/s.
+Impuls: oldin 1 × 2 = 2 kg·m/s; keyin 2 × 1,0 = 2 kg·m/s — saqlandi.	Импульс: до 1 × 2 = 2 кг·м/с; после 2 × 1,0 = 2 кг·м/с — сохранился.	Momentum: before 1 × 2 = 2 kg·m/s; after 2 × 1.0 = 2 kg·m/s, so it is conserved.
+Turgan aravacha og‘irroq (3 kg): keyingi tezlik 0,5 m/s, impuls yana 2 kg·m/s.	Неподвижная тележка тяжелее (3 кг): скорость после 0,5 м/с, импульс снова 2 кг·м/с.	The stationary trolley is heavier (3 kg): the speed afterwards is 0.5 m/s and the momentum is again 2 kg·m/s.
+Yelka d₁	Плечо d₁	Distance d₁
+Yelka d₂	Плечо d₂	Distance d₂
+kuchlar	силы	the forces
+yelkalarni o‘lchash (balkadagi shkala)	измерение плеч (шкала на балке)	to measure the distances (scale on the beam)
+Chapga 4 N yukni tayanchdan 0,30 m ga osamiz. O‘ngga 3 N yukni balka gorizontal bo‘lguncha suramiz: 0,40 m.	Слева подвешиваем груз 4 Н на 0,30 м от опоры. Справа двигаем груз 3 Н, пока балка не станет горизонтальной: 0,40 м.	We hang a 4 N weight 0.30 m to the left of the pivot. On the right we slide a 3 N weight until the beam is level: 0.40 m.
+Momentlar: 4 × 0,30 = 1,2 N·m va 3 × 0,40 = 1,2 N·m — teng.	Моменты: 4 × 0,30 = 1,2 Н·м и 3 × 0,40 = 1,2 Н·м — равны.	Moments: 4 × 0.30 = 1.2 N·m and 3 × 0.40 = 1.2 N·m, so they are equal.
+Boshqa yuklar bilan: 6 × 0,20 = 4 × 0,30 = 1,2 N·m. Qoida yana bajarildi.	С другими грузами: 6 × 0,20 = 4 × 0,30 = 1,2 Н·м. Правило снова выполняется.	With other weights: 6 × 0.20 = 4 × 0.30 = 1.2 N·m. The principle holds again.
+Uzunlik L	Длина L	Length L
+Cho‘zilish x = L − 25,0	Удлинение x = L − 25,0	Extension x = L − 25.0
+prujinani osish	подвес пружины	to hang the spring
+tadqiqot obyekti	объект исследования	the object being studied
+uzunlikni o‘lchash	измерение длины	to measure length
+prujina uzilsa ko‘zni himoya qilish	защита глаз, если пружина сорвётся	to protect your eyes if the spring snaps
+hajm kerak emas	объём не нужен	volume is not needed
+Yuksiz prujina: ko‘rsatkich 25,0 cm da. Bu — boshlang‘ich uzunlik L₀.	Пружина без груза: указатель на 25,0 см. Это начальная длина L₀.	The spring with no load: the pointer is at 25.0 cm. This is the original length L₀.
+2 N osamiz: ko‘rsatkich 30,0 cm. Cho‘zilish x = 5,0 cm.	Подвешиваем 2 Н: указатель на 30,0 см. Удлинение x = 5,0 см.	We hang 2 N: the pointer is at 30.0 cm. The extension is x = 5.0 cm.
+4 N: 35,0 cm, x = 10,0 cm — yuk 2 marta ortdi, cho‘zilish ham 2 marta ortdi.	4 Н: 35,0 см, x = 10,0 см — нагрузка выросла в 2 раза, удлинение тоже в 2 раза.	4 N: 35.0 cm, x = 10.0 cm. The load has doubled and so has the extension.
+Bikrlik k = F/x = 4 : 0,10 = 40 N/m.	Жёсткость k = F/x = 4 : 0,10 = 40 Н/м.	Spring constant k = F/x = 4 ÷ 0.10 = 40 N/m.
+Balandlik h	Высота h	Height h
+Pastdagi tezlik v	Скорость внизу v	Speed at the bottom v
+k.e. = ½mv²	к.э. = ½mv²	k.e. = ½mv²
+harakat yo‘li	путь движения	the path of the ball
+massa m	масса m	mass m
+pastdagi tezlik v	скорость внизу v	speed at the bottom v
+massani o‘lchash	измерение массы	to measure mass
+Sharcha 1,0 m balandlikda. g.p.e. = 1 × 9,8 × 1,0 = 9,8 J.	Шарик на высоте 1,0 м. г.п.э. = 1 × 9,8 × 1,0 = 9,8 Дж.	The ball is at a height of 1.0 m. g.p.e. = 1 × 9.8 × 1.0 = 9.8 J.
+Pastda tezlik o‘lchagich ≈ 4,43 m/s ko‘rsatadi. k.e. = ½ × 1 × 4,43² ≈ 9,8 J — g.p.e. bilan teng.	Внизу измеритель скорости показывает ≈ 4,43 м/с. к.э. = ½ × 1 × 4,43² ≈ 9,8 Дж — равна г.п.э.	At the bottom the speed meter shows ≈ 4.43 m/s. k.e. = ½ × 1 × 4.43² ≈ 9.8 J, equal to the g.p.e.
+h = 2,0 m: v ≈ 6,26 m/s. Balandlik 2 marta ortdi, tezlik √2 marta ortdi.	h = 2,0 м: v ≈ 6,26 м/с. Высота выросла в 2 раза, скорость — в √2 раза.	h = 2.0 m: v ≈ 6.26 m/s. The height is 2 times greater and the speed √2 times greater.
+Ishqalanish qo‘shildi (20 %): v ≈ 5,60 m/s, k.e. ≈ 15,7 J — 3,9 J issiqlikka o‘tdi.	Добавили трение (20 %): v ≈ 5,60 м/с, к.э. ≈ 15,7 Дж — 3,9 Дж перешло в тепло.	Friction added (20 %): v ≈ 5.60 m/s, k.e. ≈ 15.7 J, and 3.9 J has been transferred as heat.
+Tushayotgan quvvat	Падающая мощность	Incoming power
+Elektr quvvat	Электрическая мощность	Electrical power
+FIK = Pel/Pin × 100 %	КПД = Pэл/Pпад × 100 %	Efficiency = Pel/Pin × 100 %
+panel qiyaligini o‘rnatish	установка наклона панели	to set the panel tilt
+tushayotgan quvvat	падающая мощность	the incoming power
+elektr quvvat	электрическая мощность	the electrical power
+panelni janubga qaratish	чтобы направить панель на юг	to point the panel south
+Panel gorizontal (0°), Quyosh 50° balandlikda: nur normalga 40° burchak ostida tushadi.	Панель горизонтальна (0°), Солнце на высоте 50°: луч падает под углом 40° к нормали.	The panel is horizontal (0°) and the Sun is at a height of 50°: the rays arrive at 40° to the normal.
+Qiyalik 20°: burchak 20° ga kamaydi, tushayotgan quvvat oshdi.	Наклон 20°: угол уменьшился до 20°, падающая мощность выросла.	Tilt 20°: the angle has gone down to 20° and the incoming power has increased.
+Qiyalik 40°: 50° + 40° = 90°, nur tik tushadi — quvvat eng katta (1600 W).	Наклон 40°: 50° + 40° = 90°, луч падает перпендикулярно — мощность наибольшая (1600 Вт).	Tilt 40°: 50° + 40° = 90°, the rays hit the panel at right angles and the power is greatest (1600 W).
+Qiyalik 70°: panel «ortiqcha» qiyshaydi, quvvat yana kamaydi.	Наклон 70°: панель наклонена слишком сильно, мощность снова уменьшилась.	Tilt 70°: the panel is tilted too far and the power has gone down again.
+Ko‘tarish vaqti t	Время подъёма t	Lifting time t
+Ish W = mgh	Работа W = mgh	Work W = mgh
+Quvvat P = W/t	Мощность P = W/t	Power P = W/t
+yukni ko‘tarish	подъём груза	to lift the load
+balandlik h	высота h	height h
+ko‘tarish vaqti t	время подъёма t	lifting time t
+200 kg yuk 6 m ga ko‘tariladi. Kuch F = mg = 1960 N.	Груз 200 кг поднимают на 6 м. Сила F = mg = 1960 Н.	A 200 kg load is lifted 6 m. Force F = mg = 1960 N.
+Vaqt t = 12 s. Ish W = 1960 × 6 = 11 760 J; quvvat P = 11 760 : 12 = 980 W.	Время t = 12 с. Работа W = 1960 × 6 = 11 760 Дж; мощность P = 11 760 : 12 = 980 Вт.	Time t = 12 s. Work W = 1960 × 6 = 11 760 J; power P = 11 760 ÷ 12 = 980 W.
+Tezlikni 2 marta oshirdik: t = 6 s, ish o‘sha 11 760 J, quvvat 1960 W — 2 marta katta.	Увеличили скорость в 2 раза: t = 6 с, работа та же, 11 760 Дж, мощность 1960 Вт — в 2 раза больше.	We doubled the speed: t = 6 s, the work is the same, 11 760 J, and the power is 1960 W, twice as much.
+O‘rnatish	Установить	Set up
+3D modeldagi asbobdan o‘qing	считайте с прибора в 3D-модели	read it from the instrument in the 3D model
+o‘z o‘lchashlaringizdan hisoblang	вычислите по своим измерениям	calculate it from your own measurements
+Saqlandi	Сохранено	Saved
+Ball	Баллы	Points
+Barcha urinishlar «Natijalarim» sahifasida.	Все попытки — на странице «Мои результаты».	All attempts are on the “My results” page.
+Bajarilgan qadamlar	Выполненные шаги	Steps completed
+Taxminlar	Предположения	Predictions
+Topshiriqlar	Задания	Problems
+Kuzatildi	Просмотрено	Watched
+Urinishlar	Попытки	Attempts
+Eng yaxshi ball	Лучший балл	Best score
+Oxirgi sana	Последняя дата	Last date
+qadamlar	шаги	steps
+to‘g‘ri bajarilgan topshiriq bandlari	верно выполненные пункты заданий	problem parts answered correctly
+{#}-qator	строка {#}	row {#}
+{#}-qadam	Шаг {#}	Step {#}
+kerak	нужно	needed
+kerak emas	не нужно	not needed
+Tanlovda xato bor:	В выборе есть ошибки:	There are mistakes in your choice:
+Jihozlar to‘g‘ri tanlandi. Endi jadval bo‘yicha o‘lchang.	Приборы выбраны верно. Теперь выполните измерения по таблице.	The apparatus is correct. Now take the measurements for the table.
+O‘z o‘lchashlaringiz bilan ≈ {#} chiqishi kerak.	По вашим измерениям должно получиться ≈ {#}.	With your own measurements you should get ≈ {#}.
+Ko‘rsatishni qayta o‘qing (ruxsat ±{#} {*}). «O‘rnatish»ni bosib, shkalaga yaqindan qarang.	Снимите показание ещё раз (допуск ±{#} {*}). Нажмите «Установить» и посмотрите на шкалу вблизи.	Read the value again (tolerance ±{#} {*}). Press “Set up” and look closely at the scale.
+Ko‘rsatishni qayta o‘qing (ruxsat ±{#} ). «O‘rnatish»ni bosib, shkalaga yaqindan qarang.	Снимите показание ещё раз (допуск ±{#}). Нажмите «Установить» и посмотрите на шкалу вблизи.	Read the value again (tolerance ±{#}). Press “Set up” and look closely at the scale.
+Birlikka qarang: son {#}, {#} yoki {#} marta farq qilyapti.	Проверьте единицы: число отличается в {#}, {#} или {#} раз.	Check the units: your number differs by a factor of {#}, {#} or {#}.
+Avval o‘lchash ustunlarini to‘ldiring.	Сначала заполните столбцы измерений.	Fill in the measurement columns first.
+Bo‘sh.	Пусто.	Empty.
+Son emas.	Это не число.	Not a number.
+Yangi variant: qatorlar shartlari o‘zgardi. Oldingi saqlangan natijalar o‘chmaydi.	Новый вариант: условия строк изменились. Ранее сохранённые результаты не удаляются.	New version: the conditions in the rows have changed. Results you saved earlier are not deleted.
+Topildi: {#} ta topshiriq (jami {#})	Найдено заданий: {#} (всего {#})	Problems found: {#} (out of {#})

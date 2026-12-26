@@ -144,6 +144,10 @@ QOLIP = [(re.compile("^" + "(.+?)".join(re.escape(norm(html_to_new(x))) for x in
     ("{}-band: {}", "Пункт {}: {}", "Step {}: {}"),
     ("{}-mashq. {} — Fizika 7", "Упражнение {}. {} — Физика 7", "Exercise {}. {} — Physics 7"), ("{}-mashq. {}", "Упражнение {}. {}", "Exercise {}. {}"),
     ("{} — Fizika 7", "{} — Физика 7", "{} — Physics 7"),
+    ("<b>Xavfsizlik</b>{}", "<b>Безопасность</b>{}", "<b>Safety</b>{}"), ("Mavzu: {}", "Тема: {}", "Topic: {}"), ("Mavzu {}", "Тема {}", "Topic {}"),
+    ("3D LABORATORIYA · {}-BOB", "3D-ЛАБОРАТОРИЯ · ГЛАВА {}", "3D LAB · CHAPTER {}"), ("{} ta topshiriq · {} ta 3D laboratoriya", "Заданий: {} · 3D-лабораторий: {}", "{} problems · 3D labs: {}"),
+    ("{}-BOB. {}", "ГЛАВА {}. {}", "CHAPTER {}. {}"), ("{}-bob. {}", "Глава {}. {}", "Chapter {}. {}"), ("darslik {}-betlar", "учебник, с. {}", "textbook pp. {}"), ("· {}-bet", "· с. {}", "· p. {}"),
+    ("{} ta reja bandi (3D)", "Пунктов плана (3D): {}", "{} lesson steps (3D)"), ("{} ta laboratoriya", "Лабораторных работ: {}", "{} labs"), ("{} ta band", "Подпунктов: {}", "{} parts"), ("{}-masalalar", "задачи {}", "{} problems"),
     ("«{}»", "«{}»", "“{}”"),
 ]]
 # boshidagi yorliq: «A) …», «<b>a)</b> …», «12. …», «3.4. …», «F7-…</span>1-band. …» va oxiridagi bezak
@@ -156,6 +160,23 @@ LV = {"biliş": ("знание", "knowledge"), "qöllaş": ("применени�
 ORAM = re.compile(r"^(<(a|b|strong|em|i|span|p|li)\b[^>]*>)((?:(?!</?\2\b).)+)(</\2>)$", re.S)  # butunlay bitta tegga o‘ralgan
 JUFTLIK = re.compile(r"^(<(b|s)>)((?:(?!</?\2>).)+)(</\2>(?: — |: | ))(.+)$", re.S)
 NUM = re.compile(r'^(<span class="(?:num|atag)">[^<]*</span>\s*)(.+)$', re.S)
+
+
+GLOS = re.compile(r'^(<b>.+</b> — .+?)( <span class="muted">\((?:<a [^>]*>[\d.]+</a>(?:, )?)+\)</span>)$', re.S)
+INDEKS = re.compile(r"^(.+?) — ((?:<a [^>]*>[\d.]+</a> \(\d+-bet\)(?:, )?)+)$", re.S)
+ATAMA = {}
+
+
+def atama(uz, til):
+    """Tayanch tushuncha nomi: mavzu sahifasidagi «<b>atama</b> — ta’rif» tarjimasidan."""
+    if not ATAMA:
+        juft = [(u, r) for u, r in REG.items()] + [(kalit(e["uz"]), (e["ru"], e["en"])) for e in TMX.d.values() if e.get("uz") and e.get("ru") and e.get("en")]
+        for u, r in juft:
+            t = [re.match(r"<b>([^<]+)</b> — ", x) for x in (u, *r)]
+            if all(t):
+                ATAMA.setdefault(t[0][1].lower(), (t[1][1], t[2][1]))
+    r = ATAMA.get(kalit(uz).lower())
+    return r and r[0 if til == "ru" else 1]
 
 
 def tarjima(uz, til, sahifa=None):
@@ -192,6 +213,13 @@ def tarjima(uz, til, sahifa=None):
             if None in p:
                 return None
             it = iter(p); return re.sub(r"\{\}", lambda _: next(it), (ru, en)[i])
+    m = GLOS.match(uz)
+    if m:  # glossariy: «<b>atama</b> — ta’rif (mavzular)»
+        a = tarjima(m[1], til, sahifa); return a and a + m[2]
+    m = INDEKS.match(uz)
+    if m:  # indeks: «atama — mavzu (bet)»
+        a = atama(m[1], til) or tarjima(m[1], til, sahifa)
+        return a and a + " — " + re.sub(r"(\d+)-bet", r"с. \1" if til == "ru" else r"p. \1", m[2])
     m = NUM.match(uz)
     if m:
         b = tarjima(m[1].strip(), til, sahifa); a = tarjima(m[2], til, sahifa); return a and b and b + m[1][len(m[1].rstrip()):] + a

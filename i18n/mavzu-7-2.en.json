@@ -170,7 +170,7 @@
 "cca16ca3": "Change the height of the Sun and choose the tilt of the panel that gives the greatest incident power.",
 "0d004af3": "Rotate the 3D model with the mouse or a finger; on the keyboard: arrow keys, +/−, 0. The sliders can also be operated from the keyboard.",
 "3b6cc869": "What is the sum “height of the Sun + tilt of the panel” at the greatest power?",
-"6de03b5a": "The power is greatest when the light is perpendicular to the panel (al + be = 90°): \\(P = 1000\\,\\text{W/m}^2 \\times S\\). In Tashkent the Sun is high in summer and low in winter, so it helps to change the tilt with the season.",
+"6c953c15": "The power is greatest when the light is perpendicular to the panel (al + be = 90°): \\(P = 1000\\,\\text{W/m}^2 \\times S\\). In Tashkent the Sun is high in summer and low in winter, so it helps to change the tilt with the season.",
 "c8ee769d": "<b>Statement:</b> “A solar panel turns all the light that falls on it into electricity.”",
 "b77e4fe2": "True",
 "f588b4ab": "False",

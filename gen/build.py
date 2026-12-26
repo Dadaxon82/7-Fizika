@@ -433,6 +433,15 @@ MASHQ_X = {"1.1": (mashq11, "SI birliklari, yuza va hajm birliklarini o‘tkazis
            "1.2": (mashq12, "zichlik birliklarini o‘tkazish, suzish va cho‘kish, massa va zichlikni hisoblash")}
 
 
+def masala_nom(t):
+    n = t["n"]
+    return TT(f"{n}. Mustaqil masalalar", f"{n}. Самостоятельные задачи", f"{n}. Independent problems")
+
+
+def keyingi(nxt):
+    return (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else ("qoshimcha.html", "Qo‘shimcha ma’lumotlar")
+
+
 def mashq11_page(t, nxt, m, probs, xato, hero_):
     """Boyitilgan mashq sahifasi (gen/mashq11.py, gen/mashq12.py) — har topshiriq oldidan tushuntirish va rasmlar, 3D model, mundarijada barcha bo‘limlar."""
     M3 = MODELS.get(t["n"])
@@ -447,21 +456,23 @@ def mashq11_page(t, nxt, m, probs, xato, hero_):
         S.append(("eslatma", "Eslatma", ul(m["es"]) + (f'<h3>Ko‘p uchraydigan xatolar</h3>' + ul([f"<s>{a}</s> — {b}" for a, _, b in xato]) if xato else "")))
     S_ = [sec(i, str(k), h, b) for k, (i, h, b) in enumerate(S, 1)]
     toc = [(i, h) for i, h, _ in S]
-    pg = pager((t["file"], f"{t['n']}. {t['title']}"), (nxt["file"], f"{nxt['n']}. {nxt['title']}") if nxt else ("qoshimcha.html", "Qo‘shimcha ma’lumotlar"))
+    # uch sahifali mavzuda: mavzu → mashq → masalalar → keyingi mavzu
+    keyin = (f"masala-{t['n'].replace('.', '-')}.html", masala_nom(t)) if t["n"] in YANGI else keyingi(nxt)
+    pg = pager((t["file"], f"{t['n']}. {t['title']}"), keyin)
     d = doc(toc, S_, pg).replace("<ol>", '<ol class="raqam">', 1)
     return page(f"{t['n']}-mashq. {t['title']}", f"{t['n']}-mashq: {desc}", "index.html#mavzular", hero_ + uch(t, "mashq") + d, three=True)
 
 
 # ---------------- Mustaqil masalalar (masala-N-N.html) ----------------
-def masala_page(t):
+def masala_page(t, nxt):
     n = t["n"]; x = n.replace(".", "-"); B = BOB_OF[t["bob"]]
     S = YANGI[n].bolimlar(yech.karta, yech.shart, YANGI[n].FOTO.get, lambda s: f"<p>{s}</p>")
     nk = sum(b.count('class="mcard"') for _, _, b in S)
-    nom = TT(f"{n}. Mustaqil masalalar", f"{n}. Самостоятельные задачи", f"{n}. Independent problems")
+    nom = masala_nom(t)
     izoh = TT(f"«{t['title']}» mavzusi bo‘yicha mualliflik masalalari: 3D sahna, ovozli shart va bosqichma-bosqich tekshiruv.", *YANGI[n].IZOH)
     h = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], n), (None, UCH[2][1])], f"{t['bob']}-BOB · {B['title']}", nom, izoh,
              [("g", TT(f"{nk} ta masala", f"Задач: {nk}", f"{nk} problems")), ("a", TT("4 daraja", "4 уровня", "4 levels"))], read=True)
-    pg = pager((t["mfile"], f"{n}-mashq"), (t["file"], f"{n}. {t['title']}"))
+    pg = pager((t["mfile"], f"{n}-mashq"), keyingi(nxt))
     d = doc([(i, b) for i, b, _ in S], [sec(i, str(k), b, c) for k, (i, b, c) in enumerate(S, 1)], pg).replace("<ol>", '<ol class="raqam">', 1)
     return page(nom, izoh, "index.html#mavzular", h + uch(t, "masala") + d, three=True)
 
@@ -572,17 +583,23 @@ FOTO_JOY = [(f, a, "jamoat mulki" if l == "public domain" else l) for f, a, _, l
 FOTO_JOY += [(q[0], q[1], "jamoat mulki" if q[3] in ("public domain", "CC0") else q[3]) for n, m in YANGI.items() if n != "2.1" for k, q in m.MANBA.items() if os.path.exists(f"img/{n.replace('.', '-')}/{k}.webp") and q[0] not in {f for f, *_ in FOTO_JOY}]
 
 
+def foto_qator(f, a, l):
+    """Commons fayli va muallif nomi asl yozuvida qoladi (yangi alifboga o‘tkazilmaydi, tarjima qilinmaydi)."""
+    return (f'<a href="https://commons.wikimedia.org/wiki/File:{f}" target="_blank" rel="noopener" lang="en" translate="no">{f.replace("_", " ")}</a> — '
+            + (f'<span>{a}</span>' if a.startswith("AQSh") else f'<span lang="en" translate="no">{a}</span>') + f", <span>{l}</span>;")
+
+
 def minnatdorlik_page():
     body = ("<p>Ushbu elektron darslik quyidagi nashrlar asosida tayyorlandi va ularning mualliflari, tarjimonlari hamda mutaxassislariga minnatdorlik bildiramiz:</p>"
-            + ul(["«Fizika. 7-sinf. Darslik» — David Sang, Mike Follows, Sheila Tarpey, Kusharbay Suyarov (Cambridge University Press &amp; Assessment, o‘zbekcha mahalliylashtirilgan nashr, «Yosh avlod matbaa», 2023).",
-                  "«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton (o‘zbekcha nashr, 2023); tarjimonlar, fan mutaxassislari, taqrizchilar va nashr jamoasi.",
+            + ul([TT('«Fizika. 7-sinf. Darslik» — David Sang, Mike Follows, <span lang="en">Sheila</span> Tarpey, Kusharbay Suyarov (Cambridge University Press &amp; Assessment, o‘zbekcha mahalliylashtirilgan nashr, «Yosh avlod matbaa», 2023).', "«Физика. 7 класс. Учебник» — Дэвид Санг, Майк Фоллоуз, Шейла Тарпи, Кушарбай Суяров (Cambridge University Press &amp; Assessment, узбекское адаптированное издание, «Yosh avlod matbaa», 2023).", "Physics. Grade 7. Textbook — David Sang, Mike Follows, Sheila Tarpey, Kusharbay Suyarov (Cambridge University Press &amp; Assessment, localised Uzbek edition, Yosh avlod matbaa, 2023)."),
+                  TT("«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton (o‘zbekcha nashr, 2023); tarjimonlar, fan mutaxassislari, taqrizchilar va nashr jamoasi.", "«Физика. 7 класс. Рабочая тетрадь» — Дэвид Санг, Даррелл Гамильтон (узбекское издание, 2023); переводчики, научные специалисты, рецензенты и редакция.", "Physics. Grade 7. Workbook — David Sang, Darrell Hamilton (Uzbek edition, 2023); the translators, subject experts, reviewers and publishing team."),
                   "Cambridge Assessment International Education — o‘quv dasturi va darslik majmuasi uchun."])
             + "<p>Saytda ochiq kodli vositalardan foydalanilgan:</p>"
             + ul(['<span lang="en">Three.js</span> (MIT litsenziyasi) — 3D modellar va Yer xaritasi teksturasi (NASA suratlari asosida);', '<span lang="en">KaTeX</span> (MIT litsenziyasi) — formulalar;', 'MakeHuman jamoasi va NAVER «Anny» asosidagi skeletli inson modeli (CC0, gamecraft misollaridan) — 3D sahnalardagi odamlar;', "ochiq litsenziyali shriftlar."])
             + "<p>Rasmlardagi odamlar — Wikimedia Commons’dagi erkin litsenziyali fotolar (foni olib tashlangan, kesilgan; o‘zgartirilgan nusxalar ham shu litsenziyada):</p>"
-            + ul([f'<a href="https://commons.wikimedia.org/wiki/File:{f}" target="_blank" rel="noopener">{f.replace("_", " ")}</a> — {a}, {l};' for f, a, l in FOTO_MUALLIF])
+            + ul([foto_qator(*x) for x in FOTO_MUALLIF])
             + "<p>" + TT("Hayotiy fotolar va sun’iy yo‘ldosh surati (o‘lchami o‘zgartirilgan, kesilgan, ustiga o‘lchov chiziqlari qo‘shilgan, 3D sahnadagi hayvonlarning foni olib tashlangan):", "Фотографии из жизни и спутниковый снимок (изменён размер, обрезаны, добавлены измерительные линии, у животных в 3D-сцене удалён фон):", "Real-life photos and the satellite image (resized, cropped, with measuring lines added; backgrounds removed for the animals in the 3D scene):") + "</p>"
-            + ul([f'<a href="https://commons.wikimedia.org/wiki/File:{f}" target="_blank" rel="noopener">{f.replace("_", " ")}</a> — <span translate="no">{a.replace("h", "&#104;")}</span>, {l};' for f, a, l in FOTO_JOY])
+            + ul([foto_qator(*x) for x in FOTO_JOY])
             + "<p>Kitoblardagi rasmlar saytda ishlatilmagan; barcha tushuntirishlar o‘z so‘zlarimiz bilan yozilgan.</p>")
     return end_page("minnatdorlik.html", "Minnatdorlik", "Manbalar va foydalanilgan vositalar mualliflariga rahmat.", body)
 
@@ -691,6 +708,13 @@ def masala_li(t):
     return f'<li><a href="masala-{t["n"].replace(".", "-")}.html">{TT(f"{t['n']}-masalalar", f"{t['n']}-задачи", f"{t['n']} problems")}</a></li>' if t["n"] in YANGI else ""
 
 
+INDEX_IZOH = TT('Bo‘limlar darslik mundarijasi bo‘yicha (8 bob). Har bir mavzuda: «Bugun nimani bilib olaman?», natijalar, tayanch tushunchalar, 3–5 reja bandi (3D), test, topshiriqlar va o‘qituvchi uchun 45 daqiqalik reja. Mavzudan keyingi «mashq» sahifasida — tayanch tushunchalar, asosiy formulalar, eslatma va mashq kitobi topshiriqlari. 2–8-boblarda har mavzuning uchinchi sahifasi — mustaqil masalalar.',
+                "Разделы следуют оглавлению учебника (8 глав). В каждой теме: «Что я сегодня узнаю?», результаты, основные понятия, 3–5 пунктов плана (3D), тест, задания и план урока на 45 минут для учителя. На следующей за темой странице «упражнение» — основные понятия, главные формулы, памятка и задания рабочей тетради. В главах 2–8 третья страница каждой темы — самостоятельные задачи.",
+                "The sections follow the textbook contents (8 chapters). Each topic has “What will I learn today?”, learning outcomes, key ideas, 3–5 lesson steps (3D), a test, problems and a 45-minute plan for the teacher. The “Exercise” page after each topic has key ideas, main formulas, reminders and workbook problems. In chapters 2–8 each topic has a third page of independent problems.")
+INDEX_MANBA = [TT('«Fizika. 7-sinf. Darslik» — David Sang, Mike Follows, <span lang="en">Sheila</span> Tarpey, Kusharbay Suyarov. Cambridge University Press &amp; Assessment, o‘zbekcha mahalliylashtirilgan nashr, «Yosh avlod matbaa», 2023 (208 bet).', "«Физика. 7 класс. Учебник» — Дэвид Санг, Майк Фоллоуз, Шейла Тарпи, Кушарбай Суяров. Cambridge University Press &amp; Assessment, узбекское адаптированное издание, «Yosh avlod matbaa», 2023 (208 с.).", "Physics. Grade 7. Textbook — David Sang, Mike Follows, Sheila Tarpey, Kusharbay Suyarov. Cambridge University Press &amp; Assessment, localised Uzbek edition, Yosh avlod matbaa, 2023 (208 pages)."),
+               TT("«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton. O‘zbekcha nashr, 2023 (96 bet).", "«Физика. 7 класс. Рабочая тетрадь» — Дэвид Санг, Даррелл Гамильтон. Узбекское издание, 2023 (96 с.).", "Physics. Grade 7. Workbook — David Sang, Darrell Hamilton. Uzbek edition, 2023 (96 pages).")]
+
+
 def index_page():
     bobs = []
     for B in BOBLAR:
@@ -707,10 +731,10 @@ def index_page():
 <div class="chips"><span class="chip c">{len(BOBLAR)} bob · {len(TOPICS)} mavzu</span><span class="chip g">{nb} ta reja bandi (3D)</span><span class="chip a">{len(LABS)} ta laboratoriya</span><span class="chip v">{len(PROBLEMS)} ta topshiriq</span></div></div>
 </div></section>
 <div class="container" style="padding:2rem 0 3rem">
-<section class="doc-sec" id="mavzular"><h2>Mavzular</h2><p class="muted">Bo‘limlar darslik mundarijasi bo‘yicha (8 bob). Har bir mavzuda: «Bugun nimani bilib olaman?», natijalar, tayanch tushunchalar, 3–5 reja bandi (3D), test, topshiriqlar va o‘qituvchi uchun 45 daqiqalik reja. Mavzudan keyingi «mashq» sahifasida — tayanch tushunchalar, asosiy formulalar, eslatma va mashq kitobi topshiriqlari.</p><div class="bobgrid">{''.join(bobs)}<div class="card" id="yakun"><span class="badge">darslik 192–205-betlar</span><h3>Qo‘shimcha ma’lumotlar</h3><ul>{''.join(f'<li><a href="{f}">{n}</a></li>' for f, n in END)}</ul></div></div></section>
+<section class="doc-sec" id="mavzular"><h2>Mavzular</h2><p class="muted">{INDEX_IZOH}</p><div class="bobgrid">{''.join(bobs)}<div class="card" id="yakun"><span class="badge">darslik 192–205-betlar</span><h3>Qo‘shimcha ma’lumotlar</h3><ul>{''.join(f'<li><a href="{f}">{n}</a></li>' for f, n in END)}</ul></div></div></section>
 <section class="doc-sec" id="sinab" style="margin-top:1.2rem"><h2>Sinab ko‘ring: energiyaning aylanishi</h2>{v3("energiya", {"h": 2, "m": 1, "loss": 0}, "h,loss")}</section>
-<section class="doc-sec" id="manba" style="margin-top:1.2rem"><h2>Manbalar</h2><p>Mazmun foydalanuvchi bergan nashrga asoslangan va boshqa nashr bilan aralashtirilmagan:</p>{ul(['«Fizika. 7-sinf. Darslik» — David Sang, Mike Follows, Sheila Tarpey, Kusharbay Suyarov. Cambridge University Press &amp; Assessment, o‘zbekcha mahalliylashtirilgan nashr, «Yosh avlod matbaa», 2023 (208 bet).', '«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton. O‘zbekcha nashr, 2023 (96 bet).'])}<p class="muted">Kitob matni ko‘chirilmagan: tushuntirishlar o‘z so‘zlarimiz bilan yozilgan; topshiriqlarning sharti, sonlari va birliklari saqlangan, beti ko‘rsatilgan. Batafsil: <a href="annotatsiya.html">Darslik haqida</a>.</p></section>
-<section class="doc-sec" id="muallif" style="margin-top:1.2rem"><h2>Muallif</h2><div class="author"><img src="img/muallif.webp" alt="Muallif surati" width="96" height="96" loading="lazy"><div><b>{AUTHOR_FULL}</b><p class="muted">Elektron darslik muallifi va tuzuvchisi.</p></div></div></section>
+<section class="doc-sec" id="manba" style="margin-top:1.2rem"><h2>Manbalar</h2><p>Mazmun foydalanuvchi bergan nashrga asoslangan va boshqa nashr bilan aralashtirilmagan:</p>{ul(INDEX_MANBA)}<p class="muted">Kitob matni ko‘chirilmagan: tushuntirishlar o‘z so‘zlarimiz bilan yozilgan; topshiriqlarning sharti, sonlari va birliklari saqlangan, beti ko‘rsatilgan. Batafsil: <a href="annotatsiya.html">Darslik haqida</a>.</p></section>
+<section class="doc-sec" id="muallif" style="margin-top:1.2rem"><h2>Muallif</h2><div class="author"><img src="img/muallif.webp" alt="Muallif surati" width="96" height="96" loading="lazy"><div><b translate="no">{AUTHOR_FULL}</b><p class="muted">Elektron darslik muallifi va tuzuvchisi.</p></div></div></section>
 </div>"""
     return page("Kuzat, o‘lcha, tushuntir", "Fizika 7: 7-sinf uchun interaktiv 3D elektron darslik", "index.html#mavzular", body, three=True).replace("<title>Kuzat, o‘lcha, tushuntir — Fizika 7</title>", "<title>Fizika 7. Kuzat, o‘lcha, tushuntir</title>")
 
@@ -778,9 +802,9 @@ def main():
     for i, t in enumerate(TOPICS):
         if t["mfile"]:
             write(t["mfile"], mashq_page(t, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
-    for t in TOPICS:
+    for i, t in enumerate(TOPICS):
         if t["n"] in YANGI:
-            write(f"masala-{t['n'].replace('.', '-')}.html", masala_page(t))
+            write(f"masala-{t['n'].replace('.', '-')}.html", masala_page(t, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
     for f, pg in zip([f for f, _ in END], [qoshimcha_page(), glossariy_page(), formulalar_page(), indeks_page(), minnatdorlik_page()]):
         write(f, pg)
     for n, (mf, mt, _, js) in MODELS.items():
