@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "8.2", ("Расчёт работы", "calculating work done")
-MANBA = {"panduis": ("", "", "", "")}
-FOTO = {"panduis": ""}
+MANBA = {"panduis": ("Access_Ramp_1.JPG", "jsg1224", None, "CC BY-SA 3.0")}
+FOTO = {"panduis": rasm(N, MANBA, "panduis", korsat(740, 80, 400, ("uzun yo‘l, kichik kuch", "длинный путь, малая сила", "long distance, small force"), 545, 440),
+        "Binoga kiraverishdagi pandus. Yo‘l zinadan uzunroq, lekin aravachani chiqarish uchun kuch ancha kichik.",
+        "Пандус у входа в здание. Путь длиннее, чем по лестнице, зато сила для подъёма коляски намного меньше.",
+        "An access ramp at the entrance to a building. The path is longer than the steps, but the force needed to push a wheelchair up is much smaller.")}
 WD = ("Ish = kuch × kuch yo‘nalishidagi masofa.", "Работа = сила × путь в направлении силы.", "Work done = force × distance in the direction of the force.")
 WE = ("Bajarilgan ish uzatilgan energiyaga teng.", "Работа равна переданной энергии.", "Work done equals energy transferred.")
 MH = ("Foydali ish = og‘irlik × balandlik.", "Полезная работа = вес × высота.", "Useful work = weight × height.")

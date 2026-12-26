@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "6.1", ("Виды энергии", "energy stores")
-MANBA = {"kometa": ("", "", "", "")}
-FOTO = {"kometa": ""}
+MANBA = {"kometa": ("Comet-Hale-Bopp-29-03-1997_hires_adj.jpg", "Philipp Salzgeber", 1997, "CC BY-SA 2.0 AT")}
+FOTO = {"kometa": rasm(N, MANBA, "kometa", korsat(300, 330, 300, ("Xeyl–Bopp kometasi", "комета Хейла — Боппа", "comet Hale–Bopp"), 612, 462),
+        "1997-yilgi Xeyl–Bopp kometasi. U Quyoshga yaqinlashganda gravitatsiya potensial energiyasi kinetik energiyaga o‘tadi va tezligi ortadi.",
+        "Комета Хейла — Боппа, 1997 год. При сближении с Солнцем её потенциальная энергия переходит в кинетическую, и скорость растёт.",
+        "Comet Hale–Bopp in 1997. As it approaches the Sun its gravitational potential energy becomes kinetic energy and it speeds up.")}
 JM = ("Umumiy energiya o‘zgarmaydi: bir tur qancha kamaysa, boshqasi shuncha ortadi.", "Общая энергия не меняется: на сколько уменьшился один вид, на столько вырос другой.", "The total energy does not change: what one store loses the other gains.")
 BAND = {}
 SAHNA = {"T01": S("zaxira", "E", i=3), "T02": S("raketa", "E", f="6-2", F=4.4, m=300), "T03": S("rogatka", "E", x=.2, m=80)}

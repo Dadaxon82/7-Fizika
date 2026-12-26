@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "6.2", ("Превращения энергии", "energy transfers")
-MANBA = {"raketa": ("", "", "", "")}
-FOTO = {"raketa": ""}
+MANBA = {"raketa": ("Apollo_11_Launch_-_GPN-2000-000630.jpg", "NASA", 1969, "public domain")}
+FOTO = {"raketa": rasm(N, MANBA, "raketa", korsat(215, 700, 400, ("issiqlik, yorug‘lik, tovush", "тепло, свет, звук", "heat, light, sound"), 400, 905),
+        "«Apollon-11» raketasining uchirilishi, 1969-yil 16-iyul. Yoqilg‘i energiyasining ko‘p qismini qizigan gazlar olib ketadi.",
+        "Старт ракеты «Аполлон-11» 16 июля 1969 года. Большую часть энергии топлива уносят раскалённые газы.",
+        "The launch of Apollo 11 on 16 July 1969. Hot gases carry away most of the fuel’s energy.")}
 JM = ("Kirgan energiya chiqqan energiyalar yig‘indisiga teng.", "Поступившая энергия равна сумме всех вышедших.", "The energy that goes in equals the sum of all the energy that comes out.")
 FO = ("Foizni o‘nli kasrga aylantiring: 60 % = 0,60.", "Переведите проценты в десятичную дробь: 60 % = 0,60.", "Change the percentage to a decimal: 60% = 0.60.")
 BAND = {

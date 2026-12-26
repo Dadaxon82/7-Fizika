@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "7.1", ("Источники энергии", "energy resources")
-MANBA = {"shamol": ("", "", "", "")}
-FOTO = {"shamol": ""}
+MANBA = {"shamol": ("Aerogeneradores_en_parque_eólico.jpg", "SusoRedondo", 2013, "CC BY-SA 4.0")}
+FOTO = {"shamol": rasm(N, MANBA, "shamol", korsat(430, 70, 430, ("parraklar aylanmoqda", "лопасти вращаются", "the blades are spinning"), 668, 285),
+        "Shamol elektr stansiyasi. Uzoq ekspozitsiyada parraklar xira chiqqan: ular aylanib, havoning kinetik energiyasini elektrga aylantirmoqda.",
+        "Ветровая электростанция. На длинной выдержке лопасти размыты: они вращаются и превращают кинетическую энергию воздуха в электрическую.",
+        "A wind farm. The long exposure blurs the blades: they are turning and changing the kinetic energy of the air into electrical energy.")}
 MG = ("Suv yo‘qotgan energiya: E = mgh.", "Энергия, которую теряет вода: E = mgh.", "Energy lost by the water: E = mgh.")
 NP = ("Kerakli quvvatni bitta turbinaning haqiqiy quvvatiga bo‘ling.", "Разделите нужную мощность на реальную мощность одной турбины.", "Divide the power needed by the real power of one turbine.")
 BAND = {

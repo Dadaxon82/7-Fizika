@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "5.3", ("Закон Гука", "Hooke’s law")
-MANBA = {"prujina": ("", "", "", "")}
-FOTO = {"prujina": ""}
+MANBA = {"prujina": ("Coil_springs_1_2014-12-14.JPG", "FASTILY", 2014, "CC BY-SA 4.0")}
+FOTO = {"prujina": rasm(N, MANBA, "prujina", korsat(760, 330, 330, ("po‘lat prujina", "стальная пружина", "steel spring"), 532, 350),
+        "Po‘lat prujina. Uning bikrligi simning qalinligiga, o‘ramlar soni va diametriga bog‘liq.",
+        "Стальная пружина. Её жёсткость зависит от толщины проволоки, числа и диаметра витков.",
+        "A steel spring. Its stiffness depends on the thickness of the wire and on the number and diameter of the coils.")}
 AY = ("Cho‘zilish — ikki uzunlikning ayirmasi: hozirgi uzunlikdan dastlabkisini ayiring.", "Удлинение — разность двух длин: из нынешней вычтите исходную.", "Extension is the difference of two lengths: subtract the original length from the present one.")
 SM = ("Bikrlik N/m da bo‘lsa, cho‘zilishni metrga o‘tkazing.", "Если жёсткость в Н/м, переведите удлинение в метры.", "If the stiffness is in N/m, convert the extension to metres.")
 T1 = [25, 25.4, 25.8, 26.2, 26.6, 27, 27.4, 27.8, 28.5, 29.2, 29.9, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, .4, .7, 2.8]

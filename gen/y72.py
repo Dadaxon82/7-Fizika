@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "7.2", ("Энергия Солнца", "energy from the Sun")
-MANBA = {"panel": ("", "", "", "")}
-FOTO = {"panel": ""}
+MANBA = {"panel": ("SolarPowerPlantSerpa.jpg", "Ceinturion", 2006, "CC BY-SA 3.0")}
+FOTO = {"panel": rasm(N, MANBA, "panel", korsat(270, 60, 470, ("panellar Quyoshga qaratilgan", "панели повёрнуты к Солнцу", "the panels face the Sun"), 540, 330),
+        "Portugaliyadagi Serpa quyosh stansiyasi. Panellar nur tikroq tushishi uchun qiya o‘rnatilgan.",
+        "Солнечная электростанция Серпа в Португалии. Панели наклонены, чтобы лучи падали на них более отвесно.",
+        "The Serpa solar power station in Portugal. The panels are tilted so that the rays strike them more directly.")}
 PN = ("Avval panelga tushgan nur quvvatini toping, keyin FIKga ko‘paytiring.", "Сначала найдите мощность света на панели, потом умножьте на КПД.", "Find the power of the light on the panel first, then multiply by the efficiency.")
 VT = ("Vaqt = yo‘l : tezlik.", "Время = путь : скорость.", "Time = distance ÷ speed.")
 BAND = {

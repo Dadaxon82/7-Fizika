@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "3.3", ("Падающие и вращающиеся тела", "falling and turning objects")
-MANBA = {}
-FOTO = {"bosqon": ""}
+MANBA = {"bosqon": ("Hammer_throw_4695.jpg", "Chris Light", 2023, "CC BY-SA 4.0")}
+FOTO = {"bosqon": rasm(N, MANBA, "bosqon", korsat(420, 80, 330, ("tosh shu yerda", "ядро здесь", "the weight is here"), 636, 326),
+        "Shotland o‘yinlarida bosqon uloqtirish. Qo‘l bosqonni aylana bo‘ylab ushlab turadi; qo‘yib yuborilganda u urinma bo‘ylab to‘g‘ri uchadi.",
+        "Метание молота на шотландских играх. Руки удерживают молот на окружности; когда его отпускают, он летит по касательной.",
+        "Hammer throwing at Highland Games. The arms keep the hammer moving in a circle; when it is released it flies off along the tangent.")}
 MF = ("Terminal tezlikda kuchlar muvozanatda: qarshilik og‘irlikka teng.", "При установившейся скорости силы уравновешены: сопротивление равно силе тяжести.", "At terminal velocity the forces are balanced: drag equals weight.")
 BAND = {}
 SAHNA = {"T01": S("strob", "t = 0; 1; 2; 3 · 0,1 s", f="3-2", p=0), "T02": S("ip", "m · v · r", m=.5, v=3, r=1)}

@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf
 
 N, NOM = "6.4", ("Расчёт потенциальной и кинетической энергии", "calculating g.p.e. and k.e.")
-MANBA = {"attraksion": ("", "", "", "")}
-FOTO = {"attraksion": ""}
+MANBA = {"attraksion": ("Hyperion,_Energylandia_-_2018_Aug_06.jpg", "Tom a", 2018, "CC BY-SA 4.0")}
+FOTO = {"attraksion": rasm(N, MANBA, "attraksion", korsat(400, 170, 480, ("eng katta g.p.e.", "наибольшая п.э.", "the greatest g.p.e."), 430, 385),
+        "Polshadagi «Hyperion» attraksioni. Vagon eng baland nuqtada eng katta g.p.e.ga ega, pastga tushganda u kinetik energiyaga o‘tadi.",
+        "Аттракцион «Hyperion» в Польше. В верхней точке у вагона наибольшая потенциальная энергия, при спуске она переходит в кинетическую.",
+        "The Hyperion roller coaster in Poland. At the highest point the car has the greatest g.p.e., which becomes kinetic energy on the way down.")}
 KV = ("Tezlikni kvadratga ko‘tarishni unutmang: Eₖ = ½mv².", "Не забудьте возвести скорость в квадрат: Eₖ = ½mv².", "Remember to square the speed: Eₖ = ½mv².")
 TE = ("Eₖ va Eₚ ni tenglashtiring: massa qisqaradi.", "Приравняйте Eₖ и Eₚ: масса сокращается.", "Set Eₖ equal to Eₚ: the mass cancels.")
 BAND = {

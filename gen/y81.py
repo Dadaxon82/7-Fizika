@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf
 
 N, NOM = "8.1", ("Работа", "work done")
-MANBA = {"disk": ("", "", "", "")}
-FOTO = {"disk": ""}
+MANBA = {"disk": ("Rio_2016_-_Weightlifting_-_Flickr_-_ElleFlorio.jpg", "Luca Florio", 2016, "CC BY-SA 2.0")}
+FOTO = {"disk": rasm(N, MANBA, "disk", korsat(745, 560, 330, ("massasi: 0,5 kg", "масса: 0,5 кг", "mass: 0.5 kg"), 560, 390),
+        "Gantel diski. Unda massasi yozilgan, og‘irligini esa mg formulasi bilan topamiz.",
+        "Диск гантели. На нём указана масса, а вес находим по формуле mg.",
+        "A dumbbell plate. Its mass is marked on it; we find its weight from mg.")}
 WD = ("Ish = kuch × kuch yo‘nalishidagi masofa.", "Работа = сила × путь в направлении силы.", "Work done = force × distance in the direction of the force.")
 BAND = {"T01": {2: Q("Ek=2 J", "W=Ek", "W", 2, "J", g_=("Bajarilgan ish uzatilgan energiyaga teng.", "Работа равна переданной энергии.", "Work done equals energy transferred."))}}
 SAHNA = {"T01": S("olma", "2,0 J", m=100, d=2), "T02": S("blok", "W = ΔE", m=30, d=3), "T03": S("muz", "10 N · 20 N", a=10, b=20, d=2, e=3), "T04": S("muz", "W = F · d", a=20, b=20, d=2, e=2)}

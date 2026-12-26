@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "5.5", ("Расчёт давления", "calculating pressure")
-MANBA = {"govvos": ("", "", "", "")}
-FOTO = {"govvos": ""}
+MANBA = {"govvos": ("Bubble_of_exhaled_gas_from_scuba_diver_P8040884.jpg", "Peter Southwood", 2018, "CC BY-SA 4.0")}
+FOTO = {"govvos": rasm(N, MANBA, "govvos", korsat(330, 170, 560, ("yuqorida bosim kichik, pufak katta", "выше давление меньше, пузырь больше", "less pressure above, a larger bubble"), 470, 340),
+        "G‘avvos chiqargan havo pufagi. U ko‘tarilgan sari suv bosimi kamayadi va pufak kengayadi.",
+        "Пузырь воздуха, выдохнутого аквалангистом. По мере подъёма давление воды падает, и пузырь расширяется.",
+        "A bubble of air breathed out by a diver. As it rises the water pressure falls and the bubble expands.")}
 MK = ("Yuzani kvadrat metrga o‘tkazing: 1 cm² = 0,0001 m².", "Переведите площадь в квадратные метры: 1 см² = 0,0001 м².", "Convert the area to square metres: 1 cm² = 0.0001 m².")
 MM = ("1 mm² = 0,000001 m²: yuzani kvadrat metrga o‘tkazing.", "1 мм² = 0,000001 м²: переведите площадь в квадратные метры.", "1 mm² = 0.000001 m²: convert the area to square metres.")
 RH = ("Suyuqlik bosimi faqat zichlik, g va chuqurlikka bog‘liq: p = ρgh.", "Давление жидкости зависит только от плотности, g и глубины: p = ρgh.", "The pressure in a liquid depends only on density, g and depth: p = ρgh.")

@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "5.2", ("Растяжение пружин", "stretching springs")
-MANBA = {"tarozi": ("", "", "", "")}
-FOTO = {"tarozi": ""}
+MANBA = {"tarozi": ("A_Mint_green_spring_scale.jpg", "Peachyeung316", 2021, "CC BY-SA 4.0")}
+FOTO = {"tarozi": rasm(N, MANBA, "tarozi", korsat(655, 470, 400, ("strelka cho‘zilishni ko‘rsatadi", "стрелка показывает растяжение", "the pointer shows the stretch"), 424, 600),
+        "Bozordagi prujinali tarozi. Ichidagi prujina yuk og‘irligiga proporsional cho‘ziladi, shuning uchun shkala bir tekis bo‘lingan.",
+        "Пружинные рыночные весы. Пружина внутри растягивается пропорционально весу, поэтому деления шкалы одинаковые.",
+        "Spring scales at a market. The spring inside stretches in proportion to the weight, so the scale divisions are equal.")}
 AY = ("Cho‘zilish — ikki uzunlikning ayirmasi: hozirgi uzunlikdan dastlabkisini ayiring.", "Удлинение — разность двух длин: из нынешней вычтите исходную.", "Extension is the difference of two lengths: subtract the original length from the present one.")
 PR = ("Proporsionallik chegarasigacha cho‘zilish kuchga to‘g‘ri proporsional: avval 1 N ga qancha to‘g‘ri kelishini toping.", "До предела пропорциональности удлинение прямо пропорционально силе: сначала найдите, сколько приходится на 1 Н.", "Below the limit of proportionality extension is directly proportional to force: first find the extension for 1 N.")
 T1 = [25, 25.4, 25.8, 26.2, 26.6, 27, 27.4, 27.8, 28.5, 29.2, 29.9, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, .4]

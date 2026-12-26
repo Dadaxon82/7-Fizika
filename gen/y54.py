@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "5.4", ("Давление", "pressure")
-MANBA = {"qor": ("", "", "", "")}
-FOTO = {"qor": ""}
+MANBA = {"qor": ("Classic_snowshoes_(5419617664).jpg", "USFWSmidwest", 2011, "CC BY 2.0")}
+FOTO = {"qor": rasm(N, MANBA, "qor", korsat(300, 50, 470, ("katta yuza, kichik bosim", "большая площадь, малое давление", "large area, low pressure"), 330, 215),
+        "An’anaviy qor poyafzallari. Keng to‘r og‘irlikni katta yuzaga taqsimlaydi va odam qorga botmaydi.",
+        "Традиционные снегоступы. Широкая сетка распределяет вес на большую площадь, и человек не проваливается в снег.",
+        "Traditional snowshoes. The wide netting spreads the weight over a large area, so a person does not sink into the snow.")}
 MK = ("Yuzani kvadrat metrga o‘tkazing: 1 cm² = 0,0001 m².", "Переведите площадь в квадратные метры: 1 см² = 0,0001 м².", "Convert the area to square metres: 1 cm² = 0.0001 m².")
 BAND = {"T03": {0: Q("p0=100 kPa; n=61", "p=p0*n", "p", 6100, "kPa", gt="p₀ = 100 kPa; 61"), 1: Q("p=6100 kPa; p0=100 kPa", "p1=p-p0", "p1", 6000, "kPa", g_=("Umumiy bosimdan atmosfera bosimini ayiring.", "Вычтите из полного давления атмосферное.", "Subtract atmospheric pressure from the total pressure."), erk=[100, 61, 6100])}}
 SAHNA = {"T01": S("qor", "p = F/A", t=0, m=70, r=0), "T02": S("stakan", "p₀", a=1, h=12), "T03": S("govvos", "600 m · 61 × 100 kPa", f="5-5", h=40, w=1)}
