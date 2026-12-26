@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "3.5", ("Импульс", "momentum")
-MANBA = {"yostiq": ("", "", "", "")}
-FOTO = {"yostiq": ""}
+MANBA = {"yostiq": ("Airbag_SEAT_Ibiza.jpg", "Lupin, Arpingstone", "", "public domain")}
+FOTO = {"yostiq": rasm(N, MANBA, "yostiq", korsat(700, 700, 330, ("ochilgan yostiqcha", "сработавшая подушка", "deployed airbag"), 560, 520),
+        "To‘qnashuvdan keyin ochilgan xavfsizlik yostiqchasi. U yo‘lovchini uzoqroq vaqt davomida to‘xtatadi, shuning uchun kuch kamayadi.",
+        "Подушка безопасности, раскрывшаяся при столкновении. Она останавливает человека дольше, поэтому сила меньше.",
+        "An airbag that opened in a crash. It stops the person over a longer time, so the force is smaller.")}
 SAQ = ("To‘qnashuvdan oldingi va keyingi umumiy impuls teng.", "Общий импульс до и после столкновения одинаков.", "The total momentum before and after the collision is the same.")
 DP = ("Impuls qanchaga o‘zgardi? Uni ta’sir vaqtiga bo‘ling.", "На сколько изменился импульс? Разделите это на время действия.", "By how much did the momentum change? Divide this by the time.")
 BAND = {

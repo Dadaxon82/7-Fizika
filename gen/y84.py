@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf
 
 N, NOM = "8.4", ("Расчёт мощности", "calculating power")
-MANBA = {"metro": ("", "", "", "")}
-FOTO = {"metro": ""}
+MANBA = {"metro": ("Toshkent_metropoliteni.jpg", "Mrshaxas", 2026, "CC0")}
+FOTO = {"metro": rasm(N, MANBA, "metro", korsat(480, 250, 220, ("tutqich", "поручень", "hand strap"), 690, 140),
+        "Toshkent metrosi vagoni ichida. Poyezd tezlashganda yo‘lovchilar tutqichni ushlaydi, motorlar esa ularning ham kinetik energiyasini oshiradi (surat kesib olingan).",
+        "В вагоне ташкентского метро. При разгоне пассажиры держатся за поручни, а моторы увеличивают и их кинетическую энергию (снимок обрезан).",
+        "Inside a Tashkent Metro car. As the train speeds up, passengers hold the straps while the motors increase their kinetic energy too (photo cropped).")}
 PT = ("Quvvat = energiya : vaqt.", "Мощность = энергия : время.", "Power = energy ÷ time.")
 PV = ("O‘zgarmas tezlikda P = F·v.", "При постоянной скорости P = F·v.", "At a steady speed P = F·v.")
 KV = ("Tezlikni kvadratga ko‘tarishni unutmang: Eₖ = ½mv².", "Не забудьте возвести скорость в квадрат: Eₖ = ½mv².", "Remember to square the speed: Eₖ = ½mv².")
