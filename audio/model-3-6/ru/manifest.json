@@ -71,6 +71,11 @@
 "h": "ee4b00dcbbf4",
 "d": 8.69
 },
+"v46be3c23": {
+"f": "audio/model-3-6/ru/v46be3c23.mp3",
+"h": "647fdf87ca47",
+"d": 10.75
+},
 "vcf39475a": {
 "f": "audio/model-3-6/ru/vcf39475a.mp3",
 "h": "fa0eb4792922",
@@ -126,10 +131,20 @@
 "h": "9be9238dae01",
 "d": 3.48
 },
+"v25d7486b": {
+"f": "audio/model-3-6/ru/v25d7486b.mp3",
+"h": "a5f7b22a1296",
+"d": 10.25
+},
 "ve94814e3": {
 "f": "audio/model-3-6/ru/ve94814e3.mp3",
 "h": "8a2a3892c090",
 "d": 10.58
+},
+"v4ab32ff0": {
+"f": "audio/model-3-6/ru/v4ab32ff0.mp3",
+"h": "66788deb839a",
+"d": 10.37
 },
 "v131b851b": {
 "f": "audio/model-3-6/ru/v131b851b.mp3",
@@ -145,6 +160,11 @@
 "f": "audio/model-3-6/ru/v065abe3f.mp3",
 "h": "588fcd0b626e",
 "d": 6.02
+},
+"vad6018ec": {
+"f": "audio/model-3-6/ru/vad6018ec.mp3",
+"h": "c7d2308f4476",
+"d": 12.36
 },
 "ve6b586af": {
 "f": "audio/model-3-6/ru/ve6b586af.mp3",
