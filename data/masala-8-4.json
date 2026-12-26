@@ -1,0 +1,1216 @@
+{
+"F7-B08-M04-T04": {
+"s": "start",
+"P": {
+"m": 800,
+"a": 30,
+"b": 50
+},
+"h": "800 kg · 25 m/s · 10 s;  1000 J · 10 s;  100 J · 8,0 s · 6,0 s",
+"giv": {
+"m": [
+800,
+"kg"
+],
+"v": [
+25,
+"m/s"
+],
+"t": [
+6,
+"s"
+],
+"E": [
+100,
+"J"
+]
+},
+"say": [
+[
+"800 kg avtomobil tinch holatdan 10 s da 25 m/s ga yetdi. 10: lampa 10 s da 1000 J. 11: dvigatel 100 J ni avval 8,0 s, keyin 6,0 s da uzatdi.",
+"Автомобиль 800 кг разогнался с места до 25 м/с за 10 с. 10: лампа за 10 с — 1000 Дж. 11: двигатель передал 100 Дж сначала за 8,0 с, потом за 6,0 с.",
+"An 800 kg car reached 25 m/s from rest in 10 s. 10: a lamp transfers 1000 J in 10 s. 11: a motor transferred 100 J first in 8.0 s, then in 6.0 s."
+],
+[
+"Avtomobil quvvati. Lampa quvvati. Ikkinchi holdagi quvvat.",
+"Мощность автомобиля. Мощность лампы. Мощность во втором случае.",
+"The power of the car. The power of the lamp. The power the second time."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T05": {
+"s": "uatt",
+"P": {
+"n": 12,
+"m": 100,
+"d": 30
+},
+"h": "14 968,6 kg · 0,3048 m · 60 s · g = 10 N/kg",
+"f": "8-3",
+"giv": {
+"m": [
+14968.6,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"F": [
+149686,
+"N"
+],
+"h": [
+0.3048,
+"m"
+],
+"W": [
+45624,
+"J"
+],
+"t": [
+60,
+"s"
+]
+},
+"say": [
+[
+"Bir ot kuchi — 33 000 funt (14 968,6 kg) suvni 1 minutda 1 fut (0,3048 m) ko‘tarish quvvati (g = 10 N/kg).",
+"Одна лошадиная сила — это мощность подъёма 33 000 фунтов (14 968,6 кг) воды на 1 фут (0,3048 м) за 1 минуту (g = 10 Н/кг).",
+"One horsepower is the power needed to raise 33 000 pounds (14 968.6 kg) of water by 1 foot (0.3048 m) in 1 minute (g = 10 N/kg)."
+],
+[
+"Suvning og‘irligi. 1 minutda bajarilgan ish. Otning quvvati.",
+"Вес воды. Работа за 1 минуту. Мощность лошади.",
+"The weight of the water. The work done in 1 minute. The power of the horse."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T06": {
+"s": "yugurish",
+"P": {
+"m": 85,
+"v": 10
+},
+"h": "100 m · 9,58 s · 86 kg;  40 W;  2500 · 4,18 kJ",
+"f": "6-1",
+"giv": {
+"s": [
+100,
+"m"
+],
+"t": [
+24,
+"h"
+],
+"m": [
+86,
+"kg"
+],
+"v": [
+10.44,
+"m/s"
+],
+"P": [
+40,
+"W"
+],
+"n": [
+2500,
+""
+],
+"q": [
+4.18,
+"kJ"
+],
+"E": [
+10.45,
+"MJ"
+]
+},
+"say": [
+[
+"100 m — 9,58 s; sprinter massasi 86 kg. Miya ~40 W. Odam kuniga 2500 kkal ovqat iste’mol qiladi (1 kkal = 4,18 kJ).",
+"100 м — 9,58 с; масса спринтера 86 кг. Мозг ~40 Вт. Человек получает с пищей 2500 ккал в день (1 ккал = 4,18 кДж).",
+"100 m in 9.58 s; the sprinter’s mass is 86 kg. The brain uses ~40 W. A person eats 2500 kcal of food per day (1 kcal = 4.18 kJ)."
+],
+[
+"Sprinterning o‘rtacha tezligi. O‘rtacha tezlikdagi k.e. Miya 1 soatda sarflaydigan energiya. 2500 kkal joulda. O‘rtacha odam quvvati.",
+"Средняя скорость спринтера. К. э. при средней скорости. Энергия, которую мозг расходует за 1 час. 2500 ккал в джоулях. Средняя мощность человека.",
+"The average speed of the sprinter. The k.e. at the average speed. The energy the brain uses in 1 hour. 2500 kcal in joules. The average power of a person."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T07": {
+"s": "tormoz",
+"P": {
+"v": 15,
+"m": 1600
+},
+"h": "1500 kg · 26,8 m/s · 10 000 N · 5000 N",
+"f": "6-4",
+"giv": {
+"m": [
+1500,
+"kg"
+],
+"v": [
+26.8,
+"m/s"
+],
+"F": [
+5000,
+"N"
+]
+},
+"say": [
+[
+"Avtomobil 1500 kg, tormozlanish kuchi 10 000 N. Tormoz bajargan ish k.e.ni issiqlikka aylantiradi: ½mv² = F·d.",
+"Автомобиль 1500 кг, тормозящая сила 10 000 Н. Работа тормозов превращает к. э. в тепло: ½mv² = F·d.",
+"A 1500 kg car, braking force 10 000 N. The work done by the brakes changes k.e. into heat: ½mv² = F·d."
+],
+[
+"26,8 m/s tezlikdagi tormozlanish masofasi. Tormoz kuchi 2 marta kamaysa, 26,8 m/s da masofa. Tormozlanish kuchini nima kamaytiradi?",
+"Тормозной путь при скорости 26,8 м/с. Путь при 26,8 м/с, если сила торможения в 2 раза меньше. Что уменьшает силу торможения?",
+"The braking distance at 26.8 m/s. The distance at 26.8 m/s if the braking force is halved. What reduces the braking force?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T08": {
+"s": "qiya",
+"P": {
+"w": 250,
+"L": 4,
+"u": 1
+},
+"h": "25 kg · 20 m · 150 N · 10 m · g = 10 N/kg",
+"f": "8-2",
+"giv": {
+"F": [
+150,
+"N"
+],
+"d": [
+20,
+"m"
+],
+"m": [
+25,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+10,
+"m"
+]
+},
+"say": [
+[
+"3: ayol 25 kg aravachani 20 m qiyalik bo‘ylab 150 N kuch bilan 10 m balandlikka chiqardi (g = 10).",
+"3: женщина подняла тележку 25 кг на высоту 10 м по склону 20 м силой 150 Н (g = 10).",
+"3: a woman pushed a 25 kg trolley up a 20 m slope with a 150 N force to a height of 10 m (g = 10)."
+],
+[
+"Ish birligi: A) nyuton; B) vatt; D) kilogramm; E) joul. Quvvat birligi. Issiqlikka aylangan energiya. Bo‘sh joylarni to‘ldiring: a) kichikroq kuch … ish; b) uzoqroq ko‘chsa … ish; d) quvvat — … ni uzatish tezligi; e) quvvat — … ning bajarilish tezligi.",
+"Единица работы: A) ньютон; B) ватт; D) килограмм; E) джоуль. Единица мощности. Энергия, превратившаяся в тепло. Заполните пропуски: a) меньшая сила … работы; b) перемещение дальше … работы; d) мощность — быстрота передачи …; e) мощность — быстрота совершения … .",
+"The unit of work: A) newton; B) watt; D) kilogram; E) joule. The unit of power. The energy that became heat. Fill in the gaps: a) a smaller force does … work; b) moving further means … work; d) power is the rate of transferring …; e) power is the rate of doing … ."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T09": {
+"s": "zina",
+"P": {
+"m": 65,
+"T": 8
+},
+"h": "320 m · 9 min 33 s · 62,5 kg · g = 9,8 N/kg",
+"giv": {
+"m": [
+62.5,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"F": [
+612.5,
+"N"
+],
+"h": [
+320,
+"m"
+],
+"W": [
+196,
+"kJ"
+],
+"t": [
+573,
+"s"
+]
+},
+"say": [
+[
+"Osmono‘par binoga yugurish: 320 m balandlik, rekord 9 min 33 s, sportchi massasi 62,5 kg (g = 9,8 N/kg).",
+"Забег на небоскрёб: высота 320 м, рекорд 9 мин 33 с, масса спортсмена 62,5 кг (g = 9,8 Н/кг).",
+"A race up a skyscraper: height 320 m, record 9 min 33 s, athlete’s mass 62.5 kg (g = 9.8 N/kg)."
+],
+[
+"Sportchining og‘irligi. Bajarilgan ish (kJ). O‘rtacha quvvat.",
+"Вес спортсмена. Совершённая работа (кДж). Средняя мощность.",
+"The weight of the athlete. The work done (kJ). The average power."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T10": {
+"s": "metro",
+"P": {
+"v": 18,
+"h": 3
+},
+"h": "270 000 kg · 81,7 MJ",
+"giv": {
+"Ek": [
+81.7,
+"MJ"
+],
+"m": [
+270000,
+"kg"
+]
+},
+"say": [
+[
+"Metro: platforma tunneldan balandroq. Poyezd massasi 270 000 kg, maksimal k.e. 81,7 MJ.",
+"Метро: платформа выше тоннеля. Масса поезда 270 000 кг, наибольшая к. э. 81,7 МДж.",
+"Metro: the platform is higher than the tunnel. The mass of the train is 270 000 kg and its maximum k.e. is 81.7 MJ."
+],
+[
+"Baland platformaning afzalligi? Poyezdning maksimal tezligi.",
+"Чем хороша высокая платформа? Наибольшая скорость поезда.",
+"What is the advantage of a raised platform? The maximum speed of the train."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T11": {
+"s": "olma",
+"P": {
+"m": 200,
+"d": 2
+},
+"h": "V · g",
+"f": "8-1",
+"giv": {},
+"say": [
+[
+"1: notekis tosh suvli o‘lchov silindriga tushirildi. 2: turli og‘irlikdagi ikki tosh stoldan bir vaqtda tushdi (havo qarshiligisiz).",
+"1: неровный камень опустили в мензурку с водой. 2: два камня разного веса одновременно упали со стола (без сопротивления воздуха).",
+"1: an uneven stone was lowered into a measuring cylinder of water. 2: two stones of different weights fell from a table at the same time (no air resistance)."
+],
+[
+"Silindr yordamida toshning qaysi xususiyati aniqlanadi? Toshlar qanday tushadi va nega?",
+"Какое свойство камня определяют с помощью мензурки? Как падают камни и почему?",
+"Which property of the stone is found with the cylinder? How do the stones fall, and why?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T12": {
+"s": "choynak",
+"P": {
+"p": 1000,
+"V": 0.5
+},
+"h": "2,0 kg · g = 3,7 N/kg;  34 g · 50 g · 20 cm³",
+"f": "8-3",
+"giv": {
+"m": [
+2,
+"kg"
+],
+"g": [
+3.7,
+"N/kg"
+],
+"m1": [
+34,
+"g"
+],
+"m2": [
+50,
+"g"
+],
+"V": [
+20,
+"cm³"
+]
+},
+"say": [
+[
+"5: Marsda g = 3,7 m/s², jism 2,0 kg. 6: bo‘sh kolba 34 g, 20 cm³ suyuqlik bilan 50 g.",
+"5: на Марсе g = 3,7 м/с², тело 2,0 кг. 6: пустая колба 34 г, с 20 см³ жидкости — 50 г.",
+"5: on Mars g = 3.7 m/s², the object is 2.0 kg. 6: an empty flask is 34 g; with 20 cm³ of liquid it is 50 g."
+],
+[
+"Jismning Marsdagi og‘irligi. Suyuqlik zichligi.",
+"Вес тела на Марсе. Плотность жидкости.",
+"The weight of the object on Mars. The density of the liquid."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T13": {
+"s": "kran",
+"P": {
+"F": 5,
+"d": 10
+},
+"h": "W = F · d",
+"f": "8-2",
+"giv": {},
+"say": [
+[
+"Ish bajarilmaydigan holat; temir jismga energiya uzatish yo‘llari.",
+"Случай, когда работа не совершается; способы передать энергию железному телу.",
+"A case where no work is done; ways to transfer energy to an iron object."
+],
+[
+"Qaysi holda ish bajarilmaydi: A) sirpanib to‘xtayotgan avtomobil; B) yuk ko‘tarayotgan kran; D) sterjenga osilgan yuk; E) qutini sudrayotgan o‘quvchi? Isitish, yorug‘lik tushirish, tok o‘tkazish — qaysilari energiya uzatadi?",
+"Где работа не совершается: A) автомобиль, который тормозит юзом; B) кран, поднимающий груз; D) груз, висящий на стержне; E) ученик, тянущий коробку? Нагревание, освещение, пропускание тока — что из этого передаёт энергию?",
+"Where is no work done: A) a car skidding to a stop; B) a crane lifting a load; D) a load hanging from a rod; E) a student dragging a box? Heating, shining light, passing a current: which of these transfer energy?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T14": {
+"s": "gisht",
+"P": {
+"y": 0,
+"n": 1
+},
+"h": "400 g · 0,10 m · 0,20 m · g = 10 N/kg;  2,0 kg · 1,6 N/kg",
+"f": "5-4",
+"giv": {
+"m": [
+2,
+"kg"
+],
+"g": [
+1.6,
+"N/kg"
+],
+"a": [
+0.1,
+"m"
+],
+"b": [
+0.2,
+"m"
+]
+},
+"say": [
+[
+"Kitob 400 g, stolga tegib turgan yuzasi 0,10 m × 0,20 m (g = 10 N/kg). 2,0 kg jism Yerdan (10 N/kg) Oyga (1,6 N/kg) olib chiqildi.",
+"Книга 400 г, площадь соприкосновения со столом 0,10 м × 0,20 м (g = 10 Н/кг). Тело 2,0 кг перенесли с Земли (10 Н/кг) на Луну (1,6 Н/кг).",
+"A 400 g book touches the table over an area of 0.10 m × 0.20 m (g = 10 N/kg). A 2.0 kg object was taken from the Earth (10 N/kg) to the Moon (1.6 N/kg)."
+],
+[
+"Kitobning stolga bosimi. Jismning Oydagi og‘irligi.",
+"Давление книги на стол. Вес тела на Луне.",
+"The pressure of the book on the table. The weight of the object on the Moon."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T15": {
+"s": "devor",
+"P": {
+"i": 2,
+"F": 50
+},
+"h": "10 kg · 50 N · 0,50 m/s²;  240 kJ · 2,0 min;  2,0 kg · 3,0 m/s · 1,0 m/s",
+"f": "8-1",
+"giv": {
+"F": [
+50,
+"N"
+],
+"m": [
+2,
+"kg"
+],
+"a": [
+0.5,
+"m/s²"
+],
+"E": [
+240,
+"kJ"
+],
+"t": [
+2,
+"min"
+],
+"v1": [
+3,
+"m/s"
+],
+"v2": [
+1,
+"m/s"
+]
+},
+"say": [
+[
+"Aravacha 10 kg, 50 N kuch bilan itariladi, tezlanishi 0,50 m/s². Dvigatel 2,0 minutda 240 kJ uzatadi. 2,0 kg shar devorga 3,0 m/s bilan urilib, 1,0 m/s bilan qaytadi.",
+"Тележку 10 кг толкают силой 50 Н, её ускорение 0,50 м/с². Двигатель передаёт 240 кДж за 2,0 минуты. Шар 2,0 кг ударяется о стену со скоростью 3,0 м/с и отскакивает со скоростью 1,0 м/с.",
+"A 10 kg trolley is pushed with 50 N and accelerates at 0.50 m/s². An engine transfers 240 kJ in 2.0 minutes. A 2.0 kg ball hits a wall at 3.0 m/s and bounces back at 1.0 m/s."
+],
+[
+"Ishqalanish kuchi. Dvigatel quvvati. Devorga ta’sir qilgan kuch impulsi.",
+"Сила трения. Мощность двигателя. Импульс силы, действовавшей на стену.",
+"The force of friction. The power of the engine. The impulse of the force on the wall."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T16": {
+"s": "argimchoq",
+"P": {
+"a": 30,
+"b": 30,
+"d": 1.6
+},
+"h": "480 N·m · 1,6 m",
+"f": "4-1",
+"giv": {
+"M": [
+480,
+"N·m"
+],
+"d": [
+1.6,
+"m"
+]
+},
+"say": [
+[
+"Taxta g‘olada muvozanatda. Qizchaning og‘irlik momenti ≈ 480 N·m; akasi o‘qdan 1,6 m masofada F kuch bilan bosadi.",
+"Доска на бревне в равновесии. Момент веса девочки ≈ 480 Н·м; брат давит силой F на расстоянии 1,6 м от оси.",
+"A plank is balanced on a log. The moment of the girl’s weight is ≈ 480 N·m; her brother pushes down with a force F 1.6 m from the pivot."
+],
+[
+"F kuchni toping.",
+"Найдите силу F.",
+"Find the force F."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T01": {
+"s": "zina",
+"P": {
+"m": 50,
+"T": 10
+},
+"h": "10 MJ",
+"giv": {
+"E": [
+10,
+"MJ"
+],
+"t": [
+24,
+"h"
+]
+},
+"say": [
+[
+"O‘smir ovqatdan kuniga 10 MJ energiya oladi va shuncha energiya sarflaydi.",
+"Подросток получает с пищей 10 МДж энергии в день и столько же расходует.",
+"A teenager gets 10 MJ of energy from food each day and uses the same amount."
+],
+[
+"Uning o‘rtacha quvvatini toping. Javobni 10 W gacha yaxlitlang.",
+"Найдите его среднюю мощность. Ответ округлите до 10 Вт.",
+"Find the teenager’s average power. Round your answer to the nearest 10 W."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T02": {
+"s": "shosse",
+"P": {
+"p": 50,
+"k": 0.6
+},
+"h": "30 m/s · 1600 N",
+"giv": {
+"F": [
+1600,
+"N"
+],
+"v": [
+30,
+"m/s"
+],
+"t": [
+1,
+"s"
+],
+"W": [
+48000,
+"J"
+]
+},
+"say": [
+[
+"Avtomobil gorizontal yo‘lda 30 m/s o‘zgarmas tezlik bilan ketmoqda. Motor uni oldinga 1600 N kuch bilan suradi.",
+"Автомобиль едет по горизонтальной дороге с постоянной скоростью 30 м/с. Двигатель толкает его вперёд с силой 1600 Н.",
+"A car travels along a level road at a constant speed of 30 m/s. The engine pushes it forward with a force of 1600 N."
+],
+[
+"Avtomobilga ta’sir qiluvchi to‘rtta kuchni ayting va ularni solishtiring. Avtomobil havo qarshiligiga qarshi har sekundda qancha ish bajaradi? Motorning foydali quvvati qancha?",
+"Назовите четыре силы, действующие на автомобиль, и сравните их. Какую работу против сопротивления воздуха совершает автомобиль каждую секунду? Какова полезная мощность двигателя?",
+"Name the four forces acting on the car and compare them. How much work does the car do against air resistance each second? What is the useful power of the engine?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-T03": {
+"s": "shosse",
+"P": {
+"p": 320,
+"k": 0.34
+},
+"h": "317 kW · k = 0,34 N·s²/m² · 78 m/s",
+"giv": {
+"P": [
+317000,
+"W"
+],
+"k": [
+0.34,
+""
+]
+},
+"say": [
+[
+"Sport avtomobilining eng katta quvvati 317 kW. Unga ta’sir qiluvchi havo qarshiligi F = kv², bu yerda k = 0,34 N·s²/m².",
+"Наибольшая мощность спортивного автомобиля 317 кВт. Сопротивление воздуха F = kv², где k = 0,34 Н·с²/м².",
+"The maximum power of a sports car is 317 kW. The air resistance on it is F = kv², where k = 0.34 N·s²/m²."
+],
+[
+"Avtomobilning nazariy eng katta tezligini hisoblang. Haqiqiy eng katta tezlik 78 m/s. Farqni tushuntiring.",
+"Вычислите теоретическую наибольшую скорость автомобиля. Настоящая наибольшая скорость 78 м/с. Объясните разницу.",
+"Calculate the theoretical top speed of the car. The real top speed is 78 m/s. Explain the difference."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O01": {
+"s": "shosse",
+"P": {
+"p": 100,
+"k": 0.6
+},
+"h": "P = F · v",
+"giv": {},
+"say": [
+[
+"Yuk mashinasi va yengil avtomobil dvigatellarining quvvati bir xil. Yuk mashinasi tepalikka sekin chiqadi.",
+"У грузовика и легкового автомобиля двигатели одинаковой мощности. Грузовик поднимается в гору медленно.",
+"A lorry and a car have engines of equal power. The lorry climbs a hill slowly."
+],
+[
+"Buni P = F·v formulasi bilan tushuntiring. Nega haydovchi past uzatmaga o‘tadi?",
+"Объясните это по формуле P = F·v. Зачем водитель включает низкую передачу?",
+"Explain this with P = F·v. Why does the driver change to a low gear?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O02": {
+"s": "arava",
+"P": {
+"F": 100,
+"m1": 20,
+"m2": 20
+},
+"h": "12 kN · 2,5 m/s",
+"f": "3-4",
+"giv": {
+"F": [
+12,
+"kN"
+],
+"v": [
+2.5,
+"m/s"
+]
+},
+"say": [
+[
+"Traktor plugni 12 kN kuch bilan 2,5 m/s tezlikda tortmoqda.",
+"Трактор тянет плуг с силой 12 кН и скоростью 2,5 м/с.",
+"A tractor pulls a plough with a force of 12 kN at 2.5 m/s."
+],
+[
+"Traktorning foydali quvvatini toping.",
+"Найдите полезную мощность трактора.",
+"Find the useful power of the tractor."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O03": {
+"s": "metro",
+"P": {
+"v": 18,
+"h": 2
+},
+"h": "200 t · 18 m/s · 10 s",
+"giv": {
+"m": [
+200,
+"t"
+],
+"v": [
+18,
+"m/s"
+],
+"Ek": [
+32.4,
+"MJ"
+],
+"t": [
+10,
+"s"
+]
+},
+"say": [
+[
+"Metro poyezdi bekatdan 10 s da 18 m/s tezlikka erishadi. Yo‘lovchilar bilan massasi 200 t.",
+"Поезд метро за 10 с разгоняется до 18 м/с. Масса с пассажирами 200 т.",
+"A metro train reaches 18 m/s in 10 s. Its mass with passengers is 200 t."
+],
+[
+"Poyezdning kinetik energiyasini toping. O‘rtacha foydali quvvatni toping.",
+"Найдите кинетическую энергию поезда. Найдите среднюю полезную мощность.",
+"Find the kinetic energy of the train. Find the average useful power."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O04": {
+"s": "uatt",
+"P": {
+"n": 12,
+"m": 50,
+"d": 10
+},
+"h": "50 kg · 12 m · 60 % · g = 10 N/kg",
+"f": "8-3",
+"giv": {
+"m": [
+50,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+12,
+"m"
+],
+"t": [
+1,
+"s"
+],
+"P1": [
+6,
+"kW"
+],
+"η": [
+60,
+"%"
+]
+},
+"say": [
+[
+"Suv nasosi har sekundda 50 kg suvni 12 m balandlikdagi idishga chiqaradi. Nasos FIKi 60 % (g = 10 N/kg).",
+"Насос каждую секунду поднимает 50 кг воды в бак на высоте 12 м. КПД насоса 60 % (g = 10 Н/кг).",
+"A water pump raises 50 kg of water every second to a tank 12 m up. The pump is 60% efficient (g = 10 N/kg)."
+],
+[
+"Foydali quvvatni toping. Motor quvvatini toping.",
+"Найдите полезную мощность. Найдите мощность мотора.",
+"Find the useful power. Find the power of the motor."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O05": {
+"s": "shosse",
+"P": {
+"p": 60,
+"k": 0.5
+},
+"h": "20 m/s · 40 m/s",
+"giv": {
+"F1": [
+200,
+"N"
+],
+"v1": [
+20,
+"m/s"
+],
+"F2": [
+800,
+"N"
+],
+"v2": [
+40,
+"m/s"
+]
+},
+"say": [
+[
+"Grafikda havo qarshiligi kuchining avtomobil tezligiga bog‘liqligi berilgan.",
+"На графике сила сопротивления воздуха в зависимости от скорости автомобиля.",
+"The graph shows the air resistance on a car against its speed."
+],
+[
+"20 m/s tezlikda qarshilikni yengish uchun qancha quvvat kerak? 40 m/s da-chi? Natijalarni solishtiring.",
+"Какая мощность нужна для преодоления сопротивления при 20 м/с? А при 40 м/с? Сравните результаты.",
+"What power is needed to overcome the resistance at 20 m/s? And at 40 m/s? Compare the results."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O06": {
+"s": "zina",
+"P": {
+"m": 45,
+"T": 5
+},
+"h": "20 · 15 cm · 45 kg · 5,0 s · g = 10 N/kg",
+"giv": {
+"n": [
+20,
+""
+],
+"a": [
+15,
+"cm"
+],
+"m": [
+45,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+3,
+"m"
+],
+"t": [
+5,
+"s"
+]
+},
+"say": [
+[
+"Sinf zinada o‘z quvvatini o‘lchadi. Zina 20 ta pog‘onadan iborat, har biri 15 cm. Laylo (45 kg) 5,0 s da chiqdi (g = 10 N/kg).",
+"Класс измерял свою мощность на лестнице. В ней 20 ступеней по 15 см. Лайло (45 кг) поднимается за 5,0 с (g = 10 Н/кг).",
+"A class measured its own power on the stairs. There are 20 steps of 15 cm each. Laylo (45 kg) goes up in 5.0 s (g = 10 N/kg)."
+],
+[
+"Laylo ko‘tarilgan balandlikni toping. Uning foydali quvvatini toping.",
+"Найдите высоту подъёма. Найдите полезную мощность Лайло.",
+"Find the height climbed. Find Laylo’s useful power."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O07": {
+"s": "start",
+"P": {
+"m": 1600,
+"a": 40,
+"b": 60
+},
+"h": "1600 kg · 20 m/s · 8,0 s · 80 %",
+"giv": {
+"m": [
+1600,
+"kg"
+],
+"v": [
+20,
+"m/s"
+],
+"t": [
+8,
+"s"
+],
+"P1": [
+40,
+"kW"
+],
+"η": [
+80,
+"%"
+]
+},
+"say": [
+[
+"Elektromobil massasi 1600 kg. U tinch holatdan 20 m/s ga 8,0 s da yetdi. Motor FIKi 80 %.",
+"Масса электромобиля 1600 кг. Он разогнался с места до 20 м/с за 8,0 с. КПД мотора 80 %.",
+"An electric car of mass 1600 kg goes from rest to 20 m/s in 8.0 s. The motor is 80% efficient."
+],
+[
+"O‘rtacha foydali quvvatni toping. Batareya qancha quvvat beradi?",
+"Найдите среднюю полезную мощность. Какую мощность отдаёт батарея?",
+"Find the average useful power. What power does the battery supply?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O08": {
+"s": "metro",
+"P": {
+"v": 16,
+"h": 4
+},
+"h": "½mv² = mgh",
+"giv": {},
+"say": [
+[
+"Metro bekatlari ko‘pincha tunneldan bir necha metr balandroq quriladi.",
+"Станции метро часто строят на несколько метров выше тоннеля.",
+"Metro stations are often built a few metres higher than the tunnel."
+],
+[
+"Bu poyezd tormozlanganda va jo‘naganda energiyani qanday tejaydi?",
+"Как это экономит энергию при торможении и отправлении?",
+"How does this save energy when trains brake and depart?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O09": {
+"s": "yol",
+"P": {
+"L": 100,
+"r": 10,
+"mv": [
+{
+"k": "bike",
+"v": 6,
+"z": 1,
+"n": [
+"velosipedchi",
+"велосипедист",
+"cyclist"
+]
+}
+]
+},
+"h": "6,0 m/s · 20 N · 25 % · 30 min",
+"f": "2-1",
+"giv": {
+"F": [
+20,
+"N"
+],
+"v": [
+6,
+"m/s"
+],
+"P": [
+120,
+"W"
+],
+"t": [
+30,
+"min"
+],
+"η": [
+25,
+"%"
+]
+},
+"say": [
+[
+"Velosipedchi tekis yo‘lda 6,0 m/s tezlikda 20 N qarshilikni yengadi. Mushaklarning FIKi 25 %. U 30 minut yurdi.",
+"Велосипедист на ровной дороге едет со скоростью 6,0 м/с и преодолевает сопротивление 20 Н. КПД мышц 25 %. Он ехал 30 минут.",
+"A cyclist rides on the level at 6.0 m/s against a resistance of 20 N. Muscles are 25% efficient. The ride lasts 30 minutes."
+],
+[
+"Foydali quvvatni toping. Ovqatdan qancha energiya sarflanadi?",
+"Найдите полезную мощность. Сколько энергии пищи израсходовано?",
+"Find the useful power. How much food energy is used?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O10": {
+"s": "samolyot",
+"P": {
+"F": 300,
+"m": 100
+},
+"h": "200 kN · 250 m/s · 125 MJ",
+"f": "3-4",
+"giv": {
+"F": [
+200,
+"kN"
+],
+"v": [
+250,
+"m/s"
+],
+"P": [
+50,
+"MW"
+],
+"E": [
+125,
+"MJ"
+],
+"t": [
+1,
+"s"
+]
+},
+"say": [
+[
+"Reaktiv samolyot dvigatellari 200 kN kuch bilan 250 m/s tezlikda ishlaydi. Yoqilg‘i yonganda har sekundda 125 MJ energiya ajraladi.",
+"Двигатели самолёта развивают силу 200 кН при скорости 250 м/с. Топливо каждую секунду выделяет 125 МДж.",
+"The engines of a jet give a force of 200 kN at 250 m/s. Burning fuel releases 125 MJ every second."
+],
+[
+"Foydali quvvatni toping. Dvigatellarning FIKini toping.",
+"Найдите полезную мощность. Найдите КПД двигателей.",
+"Find the useful power. Find the efficiency of the engines."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O11": {
+"s": "shosse",
+"P": {
+"p": 60,
+"k": 0.5
+},
+"h": "30 m/s · 25 m/s · k = 0,50 N·s²/m²",
+"giv": {
+"k": [
+0.5,
+""
+],
+"v1": [
+30,
+"m/s"
+],
+"v2": [
+25,
+"m/s"
+]
+},
+"say": [
+[
+"Magistralda tezlik chegarasini 30 m/s dan 25 m/s ga tushirish taklif qilinmoqda. Avtomobilda havo qarshiligi F = kv², k = 0,50 N·s²/m².",
+"На трассе предлагают снизить предел скорости с 30 м/с до 25 м/с. Сопротивление воздуха F = kv², k = 0,50 Н·с²/м².",
+"It is proposed to lower a motorway speed limit from 30 m/s to 25 m/s. Air resistance on a car is F = kv² with k = 0.50 N·s²/m²."
+],
+[
+"30 m/s da qarshilikka sarflanadigan quvvatni toping. Yoqilg‘i sarfi 100 km da qarshilik kuchiga proporsional. U necha foizga kamayadi? Taklifga munosabatingizni bildiring: foyda va zararni yozing.",
+"Найдите мощность на преодоление сопротивления при 30 м/с. Расход топлива на 100 км пропорционален силе сопротивления. На сколько процентов он снизится? Выскажите своё мнение: назовите пользу и минусы.",
+"Find the power used against air resistance at 30 m/s. Fuel use per 100 km is proportional to the resistance. By what percentage does it fall? Give your view of the proposal: benefits and drawbacks."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M04-O12": {
+"s": "eskalator",
+"P": {
+"n": 15,
+"e": 50
+},
+"h": "720 · 80 kg · 300 m · 50 % · g = 10 N/kg",
+"f": "8-3",
+"giv": {
+"n": [
+720,
+""
+],
+"m": [
+80,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+300,
+"m"
+],
+"W": [
+172.8,
+"MJ"
+],
+"t": [
+1,
+"h"
+],
+"η": [
+50,
+"%"
+]
+},
+"say": [
+[
+"Tog‘ chang‘i markazida teleferik loyihalanmoqda: soatiga 720 kishini 300 m balandlikka chiqarishi kerak. Bir kishi anjomi bilan 80 kg, FIK 50 % (g = 10 N/kg).",
+"Для горнолыжного центра проектируют канатную дорогу: 720 человек в час на высоту 300 м. Человек со снаряжением 80 кг, КПД 50 % (g = 10 Н/кг).",
+"A chairlift is being designed for a ski centre: 720 people an hour must rise 300 m. A person with equipment is 80 kg and the efficiency is 50% (g = 10 N/kg)."
+],
+[
+"Bir soatdagi foydali ishni toping. Motor quvvatini toping. Tog‘ shamolli. Motorni shamol turbinasidan ishlatish mumkinmi? Nimalarni tekshirasiz?",
+"Найдите полезную работу за час. Найдите мощность мотора. В горах ветрено. Можно ли питать мотор от ветрогенератора? Что вы проверите?",
+"Find the useful work done in an hour. Find the power of the motor. The mountain is windy. Could a wind turbine power the motor? What would you check?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

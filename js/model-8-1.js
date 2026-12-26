@@ -96,12 +96,27 @@
     q: () => ({ q: ['Shtangachi 1200 N og‘irlikdagi shtangani boshi ustida 3 s qimirlatmay ushlab turdi. Shu vaqtda u shtanga ustida qancha ish bajardi?', 'Штангист 3 с неподвижно держал над головой штангу весом 1200 Н. Какую работу он совершил над штангой за это время?', 'A weightlifter holds a barbell weighing 1200 N still above their head for 3 s. How much work is done on the barbell in this time?'], a: 0, tol: 0, u: U.J, why: () => eq('d = 0 ⇒ W = 1200 · 0 = 0 J') })
   };
 
+  /* ====== Mustaqil tajriba (js/tajriba.js) va qadamli namoyish ====== */
+  ice.exp = {
+    P: { a: 20, d: 2, b: 20, e: 2 }, bosh: { a: 20, d: 2, b: 20, e: 2 },
+    a: { k: 'a', lab: ['Itarish kuchi', 'Сила толчка', 'Pushing force'], o: [[20, ['20 N', '20 Н', '20 N']], [60, ['60 N', '60 Н', '60 N']]] },
+    x: { k: 'd', sym: 'd', u: U.m, d: 1, lab: ['Itarish masofasi d', 'Путь толчка d', 'Distance of the push d'], min: 1, max: 4, st: .5 },
+    y: { sym: 'v', u: U['m/s'], d: 2, read: s => Math.sqrt(2 * s.P.a * s.P.d / M3), lab: ['Yaqindagi qutining oxirgi tezligi v. Massasi 50 kg, Eₖ = ½mv²', 'Конечная скорость ближнего ящика v. Масса 50 кг, Eₖ = ½mv²', 'Final speed of the nearer crate v. Mass 50 kg, Eₖ = ½mv²'] },
+    z: { sym: 'Eₖ', u: U.J, d: 0, f: (d, v) => M3 * v * v / 2 }, plot: { h: 'x', v: 'z', fit: 1 },
+    faraz: { q: ['Kuch o‘zgarmadi, masofa 2 marta uzaydi. Qutining kinetik energiyasi qanday o‘zgaradi?', 'Сила та же, путь вдвое длиннее. Как изменится кинетическая энергия ящика?', 'The force is the same and the distance is doubled. How does the kinetic energy of the crate change?'], o: [['2 marta ortadi', 'Вырастет в 2 раза', 'It doubles'], ['4 marta ortadi', 'Вырастет в 4 раза', 'It becomes 4 times larger'], ['O‘zgarmaydi', 'Не изменится', 'It stays the same']], ok: 0 },
+    xato: { r: ['2,0', '1,26', '79'], q: ['Kuch 20 N edi. Sinfdoshingiz qaysi ustunda xato qilgan?', 'Сила была 20 Н. В каком столбце ошибся одноклассник?', 'The force was 20 N. In which column did your classmate make a mistake?'], ok: 2, why: ['To‘g‘ri: ½ · 50 · 1,26² = 40 J. U ½ ni unutgan.', 'Верно: ½ · 50 · 1,26² = 40 Дж. Он забыл ½.', 'Right: ½ × 50 × 1.26² = 40 J. Your classmate forgot the ½.'] },
+    dalil: ['Topilgan kinetik energiya har safar F·d ko‘paytmaga teng chiqdi. Kuch bajargan ish qutiga uzatilgan energiyaga teng: W = F·d = ΔE.', 'Найденная кинетическая энергия каждый раз равна произведению F·d. Работа силы равна энергии, переданной ящику: W = F·d = ΔE.', 'The kinetic energy found equals F × d each time. The work done by the force equals the energy given to the crate: W = F·d = ΔE.']
+  };
+
   M3D({
-    page: 'model-8-1', scenes: [blok, olma, ice, devor], tour: [
+    page: 'model-8-1', scenes: [blok, olma, ice, devor],
+    tour: [
       { s: 'blok', P: { m: 20, d: 3 }, say: ['Ishchi arqonni tortib yukni ko‘tarmoqda. Kuch yukni harakatlantirdi, demak ish bajarildi. Ishchining kimyoviy energiyasi yukning potensial energiyasiga o‘tdi.', 'Рабочий тянет верёвку и поднимает груз. Сила переместила груз, значит, работа совершена. Химическая энергия рабочего перешла в потенциальную энергию груза.', 'The worker pulls the rope and lifts the load. The force moved the load, so work was done. Chemical energy of the worker became potential energy of the load.'] },
       { s: 'olma', P: { m: 200, d: 2 }, say: ['Olma tushganda og‘irlik kuchi ish bajaradi. Potensial energiya kamayib, kinetik energiya shuncha ortadi.', 'Когда яблоко падает, работу совершает сила тяжести. Потенциальная энергия уменьшается, а кинетическая на столько же растёт.', 'When the apple falls, its weight does work. The potential energy decreases and the kinetic energy increases by the same amount.'] },
       { s: 'muz', P: { a: 10, b: 20, d: 2, e: 2 }, say: ['Bir xil masofada ikki marta katta kuch ikki marta ko‘p ish bajaradi. Grafik ostidagi yuza bajarilgan ishni ko‘rsatadi.', 'На одинаковом пути вдвое большая сила совершает вдвое большую работу. Площадь под графиком показывает работу.', 'Over the same distance, twice the force does twice the work. The area under the graph shows the work done.'] },
-      { s: 'devor', P: { i: 0, F: 300 }, say: ['Devor itarilganda siljimaydi. Masofa nolga teng, shuning uchun fizik ma’noda ish bajarilmaydi, garchi odam charchasa ham.', 'Стена не сдвигается, когда её толкают. Путь равен нулю, поэтому в физическом смысле работа не совершается, хотя человек и устаёт.', 'The wall does not move when it is pushed. The distance is zero, so in physics no work is done, even though the person gets tired.'] }
-    ]
+      { s: 'muz', P: { a: 20, b: 20, d: 1.5, e: 3 }, say: ['Endi kuch bir xil, lekin ikkinchi qutini ikki marta uzoqqa itardik. Bajarilgan ish ham ikki marta ko‘p.', 'Теперь силы одинаковы, но второй ящик толкали вдвое дальше. И работа вдвое больше.', 'Now the forces are equal, but the second crate is pushed twice as far. The work done is twice as much too.'] },
+      { s: 'devor', P: { i: 0, F: 300 }, say: ['Devor itarilganda siljimaydi. Masofa nolga teng, shuning uchun fizik ma’noda ish bajarilmaydi, garchi odam charchasa ham.', 'Стена не сдвигается, когда её толкают. Путь равен нулю, поэтому в физическом смысле работа не совершается, хотя человек и устаёт.', 'The wall does not move when it is pushed. The distance is zero, so in physics no work is done, even though the person gets tired.'] },
+      { s: 'devor', P: { i: 2, F: 100 }, say: ['Aravani itarsak, u siljiydi. Endi kuch ish bajaradi va masofa ortgan sari ish ham ortadi.', 'Если толкать тележку, она движется. Теперь сила совершает работу, и чем больше путь, тем больше работа.', 'When we push the trolley, it moves. Now the force does work, and the farther it goes, the more work is done.'] },
+      { s: 'muz', P: { a: 20, d: 2, b: 20, e: 2 }, go: 0, say: ['Endi navbat sizga. Kuchni tanlang, masofani o‘zgartiring, tezlikni o‘lchang va energiyani hisoblang.', 'Теперь ваша очередь. Выберите силу, меняйте путь, измеряйте скорость и вычисляйте энергию.', 'Now it is your turn. Choose the force, change the distance, measure the speed and work out the energy.'] }]
   });
 })();

@@ -210,7 +210,7 @@ def yangi_card(p):
     for i, s in enumerate(p["subs"]):
         y = B.get(i); assert i in B or not s["ans"], (p["id"], i)
         if y:
-            v, u = s["ans"][0]; assert u == y["ans"][1] and abs(v - y["ans"][0]) <= .01 * abs(y["ans"][0]), (p["id"], i, v, y["ans"])
+            v, u = s["ans"][0]; assert u == y["ans"][1] and (abs(v - y["ans"][0]) <= .01 * abs(y["ans"][0]) or v in y.get("alt", [])), (p["id"], i, v, y["ans"])
         subs.append((s["l"], s["q"], y, steps8(s) if s["ans"] else s["model"]))
     yech.shart(p["topic"], p["id"], sahna, p["cond"], [s["q"] for s in p["subs"]], [y for _, _, y, _ in subs])
     chips = f'<span class="chip c">{src_txt(p)}</span><span class="chip">{DARAJA[p["daraja"]]}</span><span class="chip v">{TUR[p["tur"]]}</span>'

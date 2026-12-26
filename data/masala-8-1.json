@@ -1,0 +1,609 @@
+{
+"F7-B08-M01-T01": {
+"s": "olma",
+"P": {
+"m": 100,
+"d": 2
+},
+"h": "2,0 J",
+"giv": {
+"Ek": [
+2,
+"J"
+]
+},
+"say": [
+[
+"Ish va energiya qanday bog‘langan? Olma daraxtdan tushib, tezligi ortib bormoqda.",
+"Как связаны работа и энергия? Яблоко падает с дерева, и его скорость растёт.",
+"How are work and energy related? An apple falls from a tree and gets faster and faster."
+],
+[
+"Bir gapda yozing: kuch bajargan ish va uzatilgan energiya qanday bog‘langan? Tushayotgan olma ustida qaysi kuch ish bajaradi? Olmaning kinetik energiyasi 2,0 J ga ortdi. Bu kuch qancha ish bajargan? Havo qarshiligi yo‘q deb oling.",
+"Напишите одним предложением: как связаны работа силы и переданная энергия? Какая сила совершает работу над падающим яблоком? Кинетическая энергия яблока выросла на 2,0 Дж. Какую работу совершила эта сила? Сопротивлением воздуха пренебречь.",
+"Write in one sentence how the work done by a force and the energy transferred are related. Which force does work on the falling apple? The kinetic energy of the apple increased by 2.0 J. How much work did this force do? Ignore air resistance."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-T02": {
+"s": "blok",
+"P": {
+"m": 30,
+"d": 3
+},
+"h": "W = ΔE",
+"giv": {},
+"say": [
+[
+"Odam arqonni tortib, blok orqali og‘ir yukni ko‘tarmoqda.",
+"Человек тянет верёвку и через блок поднимает тяжёлый груз.",
+"A person pulls a rope and lifts a heavy load over a pulley."
+],
+[
+"Yukning qaysi energiyasi ortadi? Bu energiya qayerdan keladi? Energiya yukka qanday uzatiladi?",
+"Какая энергия груза увеличивается? Откуда берётся эта энергия? Как энергия передаётся грузу?",
+"Which energy of the load increases? Where does this energy come from? How is the energy transferred to the load?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-T03": {
+"s": "muz",
+"P": {
+"a": 10,
+"b": 20,
+"d": 2,
+"e": 3
+},
+"h": "10 N · 20 N",
+"giv": {},
+"say": [
+[
+"Rasmda ikki quti bor: birini 10 N, ikkinchisini 20 N kuch itaradi. 20 N kuch qutini uzoqroq masofaga ko‘chirgan.",
+"На рисунке две коробки: одну толкает сила 10 Н, другую — 20 Н. Сила 20 Н переместила коробку на большее расстояние.",
+"The picture shows two boxes: one is pushed by a 10 N force and the other by a 20 N force. The 20 N force moved its box further."
+],
+[
+"20 N kuch nega ko‘proq ish bajarganini ikki sabab bilan tushuntiring.",
+"Назовите две причины, почему сила 20 Н совершила больше работы.",
+"Give two reasons why the 20 N force did more work."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-T04": {
+"s": "muz",
+"P": {
+"a": 20,
+"b": 20,
+"d": 2,
+"e": 2
+},
+"h": "W = F · d",
+"giv": {},
+"say": [
+[
+"Muz ustida yurish quruq yo‘lda yurishdan qiyin.",
+"По льду идти труднее, чем по сухой дороге.",
+"It is harder to walk on ice than on a dry road."
+],
+[
+"Buni «ish» so‘zidan foydalanib tushuntiring.",
+"Объясните это, используя слово «работа».",
+"Explain this using the word “work”."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O01": {
+"s": "devor",
+"P": {
+"i": 1,
+"F": 200
+},
+"h": "10 min",
+"giv": {},
+"say": [
+[
+"Olim ikkita og‘ir sumkani ko‘tarib, avtobusni 10 minut kutdi va charchadi.",
+"Олим 10 минут ждал автобус с двумя тяжёлыми сумками в руках и устал.",
+"Olim waited 10 minutes for a bus holding two heavy bags and got tired."
+],
+[
+"Bu vaqtda Olim sumkalar ustida ish bajardimi? Nega charchadi?",
+"Совершал ли он работу над сумками? Почему он устал?",
+"Did Olim do work on the bags? Why did Olim get tired?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O02": {
+"s": "devor",
+"P": {
+"i": 2,
+"F": 50
+},
+"h": "40 N · 25 m",
+"giv": {
+"F": [
+40,
+"N"
+],
+"d": [
+25,
+"m"
+]
+},
+"say": [
+[
+"Xaridor supermarket aravasini 40 N kuch bilan 25 m masofaga itardi.",
+"Покупатель толкал тележку в супермаркете с силой 40 Н на пути 25 м.",
+"A shopper pushes a trolley with a force of 40 N for 25 m."
+],
+[
+"Bajarilgan ishni toping.",
+"Найдите работу.",
+"Find the work done."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O03": {
+"s": "devor",
+"P": {
+"i": 1,
+"F": 50
+},
+"h": "0,5 kg · 1,2 m · 20 · g = 10 N/kg",
+"giv": {
+"m": [
+0.5,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+1.2,
+"m"
+],
+"W1": [
+6,
+"J"
+],
+"n": [
+20,
+""
+]
+},
+"say": [
+[
+"Gantel diskiga «0,5 KG» deb yozilgan. Uni poldan 1,2 m balandlikka ko‘tarishdi (g = 10 N/kg).",
+"На диске гантели написано «0,5 KG». Его подняли с пола на высоту 1,2 м (g = 10 Н/кг).",
+"A dumbbell plate is marked “0.5 KG”. It is lifted 1.2 m from the floor (g = 10 N/kg)."
+],
+[
+"Ko‘tarish kuchi qancha ish bajardi? 20 marta ko‘tarilsa-chi?",
+"Какую работу совершила поднимающая сила? А если поднять 20 раз?",
+"How much work did the lifting force do? And if it is lifted 20 times?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O04": {
+"s": "blok",
+"P": {
+"m": 25,
+"d": 3
+},
+"h": "25 kg · 3,0 m · g = 10 N/kg",
+"giv": {
+"m": [
+25,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"d": [
+3,
+"m"
+]
+},
+"say": [
+[
+"Ishchi blok yordamida 25 kg savatni 3,0 m ga ko‘tardi (g = 10 N/kg, ishqalanish yo‘q).",
+"Рабочий с помощью блока поднял корзину массой 25 кг на 3,0 м (g = 10 Н/кг, трения нет).",
+"A worker uses a pulley to lift a 25 kg basket by 3.0 m (g = 10 N/kg, no friction)."
+],
+[
+"U qancha ish bajardi? Bu energiyaning manbai nima va u nimaga o‘tdi?",
+"Какую работу он совершил? Откуда взялась эта энергия и во что перешла?",
+"How much work did the worker do? Where did this energy come from and where did it go?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O05": {
+"s": "devor",
+"P": {
+"i": 2,
+"F": 50
+},
+"h": "d: 0–4 m; 4–10 m",
+"giv": {
+"F1": [
+50,
+"N"
+],
+"d1": [
+4,
+"m"
+],
+"F2": [
+20,
+"N"
+],
+"d2": [
+6,
+"m"
+]
+},
+"say": [
+[
+"Grafikda arqonni tortish kuchining masofaga bog‘liqligi berilgan.",
+"На графике сила, с которой тянут канат, в зависимости от пути.",
+"The graph shows the force pulling a rope against distance."
+],
+[
+"Dastlabki 4 m da bajarilgan ishni toping. Butun 10 m dagi ishni toping.",
+"Найдите работу на первых 4 м. Найдите работу на всех 10 м.",
+"Find the work done over the first 4 m. Find the work done over the whole 10 m."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O06": {
+"s": "devor",
+"P": {
+"i": 2,
+"F": 50
+},
+"h": "2,3 N · 2,5 N · 2,4 N · 50 cm",
+"giv": {
+"a": [
+2.3,
+"N"
+],
+"b": [
+2.5,
+"N"
+],
+"c": [
+2.4,
+"N"
+],
+"d": [
+50,
+"cm"
+]
+},
+"say": [
+[
+"O‘quvchi yog‘och brusokni stol ustida tortdi. Dinamometr uch o‘lchovda 2,3 N, 2,5 N va 2,4 N ko‘rsatdi, masofa har safar 50 cm.",
+"Ученик тянул деревянный брусок по столу. Динамометр в трёх опытах показал 2,3 Н, 2,5 Н и 2,4 Н, путь каждый раз 50 см.",
+"A student pulls a wooden block along a table. In three runs the force meter shows 2.3 N, 2.5 N and 2.4 N; the distance is 50 cm each time."
+],
+[
+"O‘rtacha kuch bilan bajarilgan ishni toping. Brusokning tezligi deyarli o‘zgarmagan bo‘lsa, energiya qayerga ketdi?",
+"Найдите работу по средней силе. Скорость бруска почти не менялась. Куда ушла энергия?",
+"Find the work done using the mean force. The speed of the block hardly changed. Where did the energy go?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O07": {
+"s": "muz",
+"P": {
+"a": 40,
+"b": 40,
+"d": 4,
+"e": 4
+},
+"h": "50 kg · 40 N · 4,0 m",
+"giv": {
+"F": [
+40,
+"N"
+],
+"d": [
+4,
+"m"
+],
+"W": [
+160,
+"J"
+],
+"m": [
+50,
+"kg"
+]
+},
+"say": [
+[
+"Muzda turgan 50 kg qutini 40 N kuch bilan 4,0 m itarishdi (ishqalanish yo‘q).",
+"Ящик массой 50 кг, стоявший на льду, толкали с силой 40 Н на пути 4,0 м (трения нет).",
+"A 50 kg crate at rest on ice is pushed with a force of 40 N for 4.0 m (no friction)."
+],
+[
+"Bajarilgan ishni toping. Qutining oxirgi tezligini toping.",
+"Найдите работу. Найдите конечную скорость ящика.",
+"Find the work done. Find the final speed of the crate."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O08": {
+"s": "tormoz",
+"P": {
+"v": 10,
+"m": 1200
+},
+"h": "F·d = ½mv²",
+"f": "6-4",
+"giv": {},
+"say": [
+[
+"Haydovchi tezligini 2 marta oshirsa, tormoz yo‘li taxminan 4 marta uzayadi.",
+"Если водитель увеличит скорость вдвое, тормозной путь вырастет примерно в 4 раза.",
+"If a driver doubles the speed, the braking distance becomes about 4 times longer."
+],
+[
+"Buni bajarilgan ish va energiya orqali tushuntiring.",
+"Объясните это через работу и энергию.",
+"Explain this using work done and energy."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O09": {
+"s": "blok",
+"P": {
+"m": 40,
+"d": 1.5
+},
+"h": "60 kg · 120 N · 5,0 m · 1,5 m · g = 10 N/kg",
+"giv": {
+"F1": [
+120,
+"N"
+],
+"d": [
+5,
+"m"
+],
+"m": [
+60,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+1.5,
+"m"
+]
+},
+"say": [
+[
+"Ko‘chuvchi 60 kg shkafni polda 120 N kuch bilan 5,0 m surdi, keyin 1,5 m balandlikdagi yuk mashinasiga ko‘tardi (g = 10 N/kg).",
+"Грузчик передвинул шкаф массой 60 кг по полу на 5,0 м с силой 120 Н, а затем поднял его в кузов на высоту 1,5 м (g = 10 Н/кг).",
+"A mover pushes a 60 kg cupboard 5.0 m across the floor with 120 N, then lifts it 1.5 m onto a lorry (g = 10 N/kg)."
+],
+[
+"Jami bajarilgan ishni toping. Shkafga qancha energiya jamg‘arildi?",
+"Найдите полную работу. Сколько энергии запас шкаф?",
+"Find the total work done. How much energy is stored by the cupboard?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O10": {
+"s": "olma",
+"P": {
+"m": 300,
+"d": 2.8
+},
+"h": "4,0 cm · 0,50 kg · 8,0 m/s · 75 %",
+"giv": {
+"m": [
+0.5,
+"kg"
+],
+"v": [
+8,
+"m/s"
+],
+"η": [
+75,
+"%"
+],
+"W": [
+12,
+"J"
+],
+"d": [
+4,
+"cm"
+]
+},
+"say": [
+[
+"Mix taxtaga 4,0 cm kirdi. Massasi 0,50 kg bolg‘a zarba oldidan 8,0 m/s tezlikda edi, energiyasining 75 % i mixni kiritishga sarflandi.",
+"Гвоздь вошёл в доску на 4,0 см. Молоток массой 0,50 кг перед ударом имел скорость 8,0 м/с, 75 % его энергии пошло на забивание.",
+"A nail goes 4.0 cm into a board. The 0.50 kg hammer was moving at 8.0 m/s before it hit, and 75% of its energy drove the nail."
+],
+[
+"Mixni kiritishga qancha energiya sarflandi? Taxtaning o‘rtacha qarshilik kuchini toping.",
+"Сколько энергии пошло на забивание? Найдите среднюю силу сопротивления доски.",
+"How much energy drove the nail? Find the average resisting force of the board."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O11": {
+"s": "blok",
+"P": {
+"m": 20,
+"d": 3.5
+},
+"h": "58 kg · 12 kg · 600 m · 25 % · g = 10 N/kg",
+"giv": {
+"m1": [
+58,
+"kg"
+],
+"m2": [
+12,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+600,
+"m"
+],
+"W": [
+420,
+"kJ"
+],
+"η": [
+25,
+"%"
+]
+},
+"say": [
+[
+"Sayohatchilar 12 kg ryukzak bilan 600 m balandlikka chiqishadi. Mushaklarning FIKi 25 % (g = 10 N/kg). Sayohatchi massasi 58 kg.",
+"Туристы с рюкзаком 12 кг поднимаются на высоту 600 м. КПД мышц 25 % (g = 10 Н/кг). Масса туриста 58 кг.",
+"Hikers climb 600 m with a 12 kg rucksack. Muscles are 25% efficient (g = 10 N/kg). The hiker has a mass of 58 kg."
+],
+[
+"O‘zini va ryukzakni ko‘tarishda qancha foydali ish bajariladi? Ovqatdan qancha energiya kerak? Guruh uchun oziq rejasini qanday tuzasiz? Hisobda nimalar e’tiborga olinmagan?",
+"Какую полезную работу турист совершает, поднимая себя и рюкзак? Сколько энергии нужно получить с пищей? Как вы составите план питания группы? Что не учтено в расчёте?",
+"How much useful work is done lifting the hiker and the rucksack? How much food energy is needed? How would you plan the group’s food? What does the calculation leave out?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M01-O12": {
+"s": "tormoz",
+"P": {
+"v": 15,
+"m": 1200
+},
+"h": "1200 kg · 15 m/s · 0,60 m",
+"f": "6-4",
+"giv": {
+"m": [
+1200,
+"kg"
+],
+"v": [
+15,
+"m/s"
+],
+"Ek": [
+135,
+"kJ"
+],
+"d": [
+0.6,
+"m"
+]
+},
+"say": [
+[
+"Avtomobil oldidagi g‘ijimlanuvchi zona 0,60 m. Massasi 1200 kg avtomobil 15 m/s tezlikda to‘siqqa urildi.",
+"Зона деформации перед автомобилем 0,60 м. Автомобиль массой 1200 кг врезался в препятствие на скорости 15 м/с.",
+"The crumple zone at the front of a car is 0.60 m long. A 1200 kg car hits a barrier at 15 m/s."
+],
+[
+"Avtomobilning kinetik energiyasi qancha edi? O‘rtacha to‘xtatuvchi kuchni toping. G‘ijimlanuvchi zona bo‘lmasa, kuch qanday o‘zgaradi? Nega salon g‘ijimlanmasligi kerak?",
+"Какой была кинетическая энергия автомобиля? Найдите среднюю останавливающую силу. Как изменится сила без зоны деформации? Почему салон не должен сминаться?",
+"What was the car’s kinetic energy? Find the average stopping force. How would the force change without a crumple zone? Why must the cabin not crumple?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

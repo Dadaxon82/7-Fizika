@@ -95,12 +95,26 @@
     q: () => ({ q: ['Eskalator bir daqiqada 20 kishini ko‘taradi, har biri uchun 4200 J ish kerak. Foydali quvvat necha vatt?', 'Эскалатор поднимает 20 человек в минуту, на каждого нужна работа 4200 Дж. Какова полезная мощность в ваттах?', 'An escalator lifts 20 people a minute and each one needs 4200 J of work. What is the useful power in watts?'], a: 1400, tol: 0, u: U.W, why: () => eq('20 · 4200 : 60 = 1400 W') })
   };
 
+  /* ====== Mustaqil tajriba (js/tajriba.js) va qadamli namoyish ====== */
+  kettle.exp = {
+    P: { p: 2000, V: 1 }, bosh: { p: 1600, V: 1 }, stop: s => s.t >= 60,
+    a: { k: 'V', lab: ['Suv hajmi', 'Объём воды', 'Volume of water'], o: [[.5, ['0,5 l', '0,5 л', '0.5 l']], [1, ['1 l', '1 л', '1 l']]] },
+    x: { k: 'p', sym: 'P', u: U.W, d: 0, lab: ['Choynak quvvati P', 'Мощность чайника P', 'Power of the kettle P'], min: 1000, max: 3000, st: 200 },
+    y: { sym: 't', u: U.s, d: 0, read: s => s.tb(s), lab: ['Sekundomer: suv 20 °C dan qaynaguncha ketgan vaqt t (kutish qisqartirilgan)', 'Секундомер: время нагрева от 20 °C до кипения t (ожидание сокращено)', 'Stopwatch: time from 20 °C to boiling t (the wait is shortened)'] },
+    z: { sym: 'E', u: U.kJ, d: 0, f: (p, t) => p * t / 1000 }, plot: { h: 'x', v: 'y' },
+    faraz: { q: ['Quvvati 2 marta katta choynak bir xil suvni qaynatdi. U qancha energiya oldi?', 'Чайник вдвое большей мощности вскипятил ту же воду. Сколько энергии он взял?', 'A kettle with twice the power boils the same water. How much energy does it take?'], o: [['2 marta ko‘p', 'Вдвое больше', 'Twice as much'], ['Bir xil', 'Столько же', 'The same'], ['2 marta kam', 'Вдвое меньше', 'Half as much']], ok: 1 },
+    xato: { r: ['2000', '198', '10'], q: ['Suv 1 litr edi. Sinfdoshingiz qaysi ustunda xato qilgan?', 'Воды был 1 литр. В каком столбце ошибся одноклассник?', 'There was 1 litre of water. In which column did your classmate make a mistake?'], ok: 2, why: ['To‘g‘ri: 2000 · 198 = 396 000 J = 396 kJ. U ko‘paytirish o‘rniga bo‘lgan.', 'Верно: 2000 · 198 = 396 000 Дж = 396 кДж. Он разделил вместо умножения.', 'Right: 2000 × 198 = 396 000 J = 396 kJ. Your classmate divided instead of multiplying.'] },
+    dalil: ['Quvvat 2 marta ortsa, vaqt 2 marta kamayadi, energiya esa o‘zgarmaydi. Energiyani suv miqdori belgilaydi, quvvat esa uni qanchalik tez berishni bildiradi.', 'Если мощность вдвое больше, время вдвое меньше, а энергия та же. Энергию определяет количество воды, а мощность показывает, как быстро она передаётся.', 'If the power doubles, the time halves and the energy stays the same. The amount of water sets the energy; the power tells how fast it is supplied.']
+  };
+
   M3D({
-    page: 'model-8-3', scenes: [lifts, kettle, watt, esc], tour: [
+    page: 'model-8-3', scenes: [lifts, kettle, watt, esc],
+    tour: [
       { s: 'lift', P: { m: 300, a: 10, b: 20 }, say: ['Ikkala lift bir xil yukni bir xil balandlikka ko‘taradi. Chapdagi lift ikki marta tez, demak uning quvvati ikki marta katta.', 'Оба лифта поднимают одинаковый груз на одинаковую высоту. Левый лифт делает это вдвое быстрее, значит, его мощность вдвое больше.', 'Both lifts raise the same load to the same height. The left lift takes half the time, so its power is twice as great.'] },
       { s: 'choynak', P: { p: 2000, V: 1 }, say: ['Ikki ming vatt har sekundda ikki ming joul degani. Hisoblagich energiyaning qanday to‘planib borishini ko‘rsatadi.', 'Две тысячи ватт означает две тысячи джоулей каждую секунду. Счётчик показывает, как накапливается энергия.', 'Two thousand watts means two thousand joules every second. The meter shows how the energy adds up.'] },
+      { s: 'choynak', P: { p: 1000, V: 1 }, say: ['Quvvat ikki marta kichik. Suv ham isiydi, lekin ikki marta sekinroq. Kerakli energiya esa o‘sha-o‘sha.', 'Мощность вдвое меньше. Вода тоже нагреется, но вдвое медленнее. А энергии нужно столько же.', 'The power is halved. The water still heats up, but half as fast. The energy needed is the same.'] },
       { s: 'uatt', P: { n: 12, m: 100, d: 30 }, say: ['Uattning bug‘ mashinasi shaxtadan suv tortadi. Uning quvvatini ot kuchi bilan solishtiring: bir ot kuchi taxminan yetti yuz ellik vatt.', 'Паровая машина Уатта качает воду из шахты. Сравните её мощность с лошадиной силой: одна лошадиная сила — примерно семьсот пятьдесят ватт.', 'Watt’s steam engine pumps water from a mine. Compare its power with horsepower: one horsepower is about seven hundred and fifty watts.'] },
-      { s: 'eskalator', P: { n: 30, e: 60 }, say: ['Eskalator har daqiqada o‘ttiz kishini olti metrga ko‘taradi. Odamlar ko‘paysa, motor shuncha katta quvvat berishi kerak.', 'Эскалатор каждую минуту поднимает тридцать человек на шесть метров. Чем больше людей, тем большую мощность должен развивать мотор.', 'The escalator lifts thirty people through six metres every minute. The more people there are, the more power the motor must supply.'] }
-    ]
+      { s: 'eskalator', P: { n: 30, e: 60 }, say: ['Eskalator har daqiqada o‘ttiz kishini olti metrga ko‘taradi. Odamlar ko‘paysa, motor shuncha katta quvvat berishi kerak.', 'Эскалатор каждую минуту поднимает тридцать человек на шесть метров. Чем больше людей, тем большую мощность должен развивать мотор.', 'The escalator lifts thirty people through six metres every minute. The more people there are, the more power the motor must supply.'] },
+      { s: 'choynak', P: { p: 1600, V: 1 }, go: 0, say: ['Endi navbat sizga. Suv hajmini tanlang, quvvatni o‘zgartiring, vaqtni yozing va energiyani hisoblang.', 'Теперь ваша очередь. Выберите объём воды, меняйте мощность, записывайте время и вычисляйте энергию.', 'Now it is your turn. Choose the volume of water, change the power, note the time and work out the energy.'] }]
   });
 })();

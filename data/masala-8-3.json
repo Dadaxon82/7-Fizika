@@ -1,0 +1,698 @@
+{
+"F7-B08-M03-T01": {
+"s": "lampa",
+"P": {
+"L": 12
+},
+"h": "60 W · 1 min",
+"f": "6-3",
+"giv": {
+"P": [
+60,
+"W"
+],
+"t": [
+1,
+"min"
+]
+},
+"say": [
+[
+"Lampaga 60 W deb yozilgan.",
+"На лампе написано 60 Вт.",
+"A lamp is marked 60 W."
+],
+[
+"Lampa har sekundda qancha elektr energiyasini aylantiradi? 1 minutda-chi? Nega lampa har sekundda 60 J yorug‘lik bermaydi?",
+"Сколько электроэнергии лампа преобразует каждую секунду? А за 1 минуту? Почему лампа не даёт 60 Дж света каждую секунду?",
+"How much electrical energy does the lamp transfer each second? And in 1 minute? Why does the lamp not give 60 J of light every second?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-T02": {
+"s": "devor",
+"P": {
+"i": 1,
+"F": 200
+},
+"h": "200 N · 2,0 m · 1,0 s · 2,0 s",
+"f": "8-1",
+"giv": {
+"F": [
+200,
+"N"
+],
+"d": [
+2,
+"m"
+],
+"W": [
+400,
+"J"
+],
+"t": [
+2,
+"s"
+]
+},
+"say": [
+[
+"Ikki sportchi og‘irligi 200 N bo‘lgan shtangani 2,0 m balandlikka ko‘tardi. Birinchisi 1,0 s, ikkinchisi 2,0 s sarfladi.",
+"Два спортсмена подняли штангу весом 200 Н на высоту 2,0 м. Первый затратил 1,0 с, второй — 2,0 с.",
+"Two athletes lifted a 200 N barbell to a height of 2.0 m. The first took 1.0 s and the second took 2.0 s."
+],
+[
+"Har biri shtanga ustida qancha ish bajardi? Birinchi sportchining foydali quvvati qancha? Ikkinchi sportchining foydali quvvati qancha?",
+"Какую работу совершил каждый над штангой? Какова полезная мощность первого спортсмена? Какова полезная мощность второго спортсмена?",
+"How much work did each one do on the barbell? What was the useful power of the first athlete? What was the useful power of the second athlete?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-T03": {
+"s": "choynak",
+"P": {
+"p": 2400,
+"V": 1
+},
+"h": "2,4 kW · 150 s · 85 %",
+"giv": {
+"P": [
+2.4,
+"kW"
+],
+"t": [
+150,
+"s"
+],
+"E": [
+360,
+"kJ"
+],
+"η": [
+85,
+"%"
+]
+},
+"say": [
+[
+"2,4 kW li choynak suvni 150 s da qaynatdi. Energiyaning 85 % qismi suvga o‘tdi.",
+"Чайник мощностью 2,4 кВт вскипятил воду за 150 с. Воде передано 85 % энергии.",
+"A 2.4 kW kettle boiled water in 150 s. 85% of the energy went into the water."
+],
+[
+"Choynak qancha elektr energiyasi oldi? Suv qancha energiya oldi?",
+"Сколько электроэнергии получил чайник? Сколько энергии получила вода?",
+"How much electrical energy did the kettle take in? How much energy did the water gain?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-T04": {
+"s": "lift",
+"P": {
+"m": 300,
+"a": 8,
+"b": 16
+},
+"h": "6 kW · 3 kW · 8 s",
+"giv": {
+"P1": [
+6,
+"kW"
+],
+"t1": [
+8,
+"s"
+],
+"P2": [
+3,
+"kW"
+]
+},
+"say": [
+[
+"Ikki lift bir xil yukni bir xil balandlikka ko‘taradi. Birinchi liftning foydali quvvati 6 kW, ikkinchisiniki 3 kW.",
+"Два лифта поднимают одинаковый груз на одинаковую высоту. Полезная мощность первого лифта 6 кВт, второго — 3 кВт.",
+"Two lifts raise the same load to the same height. The useful power of the first lift is 6 kW and of the second 3 kW."
+],
+[
+"Qaysi lift ko‘proq foydali ish bajaradi? Birinchi lift 8 s da chiqdi. Ikkinchisi necha sekundda chiqadi? Tez liftning motori nega qimmatroq va kattaroq?",
+"Какой лифт совершает больше полезной работы? Первый лифт поднялся за 8 с. За сколько секунд поднимется второй? Почему мотор быстрого лифта дороже и больше?",
+"Which lift does more useful work? The first lift took 8 s. How many seconds does the second one take? Why is the motor of a fast lift bigger and more expensive?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O01": {
+"s": "zina",
+"P": {
+"m": 60,
+"T": 6
+},
+"h": "P = W : t",
+"f": "8-4",
+"giv": {},
+"say": [
+[
+"Ikki do‘st bir xil massali va bir xil qavatga chiqdi: biri yugurib, ikkinchisi yurib.",
+"Два друга одинаковой массы поднялись на один этаж: один бегом, другой шагом.",
+"Two friends of equal mass go up to the same floor: one runs, the other walks."
+],
+[
+"Kimning ishi ko‘p? Kimning quvvati katta? Nega?",
+"Кто совершил больше работы? У кого больше мощность? Почему?",
+"Who did more work? Whose power was greater? Why?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O02": {
+"s": "uatt",
+"P": {
+"n": 12,
+"m": 100,
+"d": 30
+},
+"h": "180 kJ · 2,0 min",
+"giv": {
+"E": [
+180,
+"kJ"
+],
+"t": [
+2,
+"min"
+]
+},
+"say": [
+[
+"Changyutgich 2,0 minutda 180 kJ elektr energiya oldi.",
+"Пылесос за 2,0 минуты получил 180 кДж электрической энергии.",
+"A vacuum cleaner takes 180 kJ of electrical energy in 2.0 minutes."
+],
+[
+"Uning quvvatini toping.",
+"Найдите его мощность.",
+"Find its power."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O03": {
+"s": "eskalator",
+"P": {
+"n": 40,
+"e": 70
+},
+"h": "60 · 70 kg · 15 m · g = 10 N/kg",
+"giv": {
+"n": [
+60,
+""
+],
+"m": [
+70,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+15,
+"m"
+],
+"W": [
+630,
+"kJ"
+],
+"t": [
+60,
+"s"
+]
+},
+"say": [
+[
+"Metro eskalatori har minutda 60 kishini 15 m balandlikka chiqaradi. Bir kishining o‘rtacha massasi 70 kg (g = 10 N/kg).",
+"Эскалатор метро каждую минуту поднимает 60 человек на высоту 15 м. Средняя масса человека 70 кг (g = 10 Н/кг).",
+"A metro escalator raises 60 people by 15 m every minute. The average mass of a person is 70 kg (g = 10 N/kg)."
+],
+[
+"Bir minutda qancha foydali ish bajariladi? Foydali quvvatni toping.",
+"Какая полезная работа совершается за минуту? Найдите полезную мощность.",
+"How much useful work is done in a minute? Find the useful power."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O04": {
+"s": "uatt",
+"P": {
+"n": 12,
+"m": 100,
+"d": 10
+},
+"h": "5,0 m · 10 min · 6,0 t · 800 W · g = 10 N/kg",
+"giv": {
+"m": [
+6,
+"t"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+5,
+"m"
+],
+"t": [
+10,
+"min"
+],
+"P1": [
+500,
+"W"
+],
+"P": [
+800,
+"W"
+]
+},
+"say": [
+[
+"Nasos 5,0 m chuqur quduqdan 10 minutda 6,0 t suv chiqaradi (g = 10 N/kg). Motorning quvvati 800 W.",
+"Насос за 10 минут поднимает 6,0 т воды из колодца глубиной 5,0 м (g = 10 Н/кг). Мощность мотора 800 Вт.",
+"A pump raises 6.0 t of water from a 5.0 m deep well in 10 minutes (g = 10 N/kg). The motor has a power of 800 W."
+],
+[
+"Nasosning foydali quvvatini toping. Qurilmaning FIKini toping.",
+"Найдите полезную мощность насоса. Найдите КПД установки.",
+"Find the useful power of the pump. Find the efficiency of the system."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O05": {
+"s": "lift",
+"P": {
+"m": 300,
+"a": 10,
+"b": 20
+},
+"h": "A · B",
+"giv": {
+"W": [
+30,
+"kJ"
+],
+"t": [
+20,
+"s"
+]
+},
+"say": [
+[
+"Grafikda ikki motor bajargan ish vaqtga bog‘liq holda berilgan.",
+"На графике работа двух моторов в зависимости от времени.",
+"The graph shows the work done by two motors against time."
+],
+[
+"A motor (sariq) quvvatini toping. B motor (ko‘k) quvvatini toping.",
+"Найдите мощность мотора A (жёлтый). Найдите мощность мотора B (синий).",
+"Find the power of motor A (yellow). Find the power of motor B (blue)."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O06": {
+"s": "lift",
+"P": {
+"m": 75,
+"a": 10,
+"b": 10
+},
+"h": "200 g · 0,90 m · 2,9 s · 3,1 s · 3,0 s · g = 10 N/kg",
+"giv": {
+"m": [
+200,
+"g"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+0.9,
+"m"
+],
+"a": [
+2.9,
+"s"
+],
+"b": [
+3.1,
+"s"
+],
+"c": [
+3,
+"s"
+]
+},
+"say": [
+[
+"O‘quvchi o‘yinchoq motor bilan 200 g yukni 0,90 m ko‘tardi. Uch o‘lchovda vaqt 2,9 s, 3,1 s va 3,0 s bo‘ldi (g = 10 N/kg).",
+"Ученик поднял игрушечным мотором груз 200 г на 0,90 м. Время в трёх опытах 2,9 с, 3,1 с и 3,0 с (g = 10 Н/кг).",
+"A student uses a toy motor to raise a 200 g load by 0.90 m. The times in three runs are 2.9 s, 3.1 s and 3.0 s (g = 10 N/kg)."
+],
+[
+"Motorning foydali quvvatini toping. Vaqtni aniqroq o‘lchash uchun nima qilasiz?",
+"Найдите полезную мощность мотора. Как измерить время точнее?",
+"Find the useful power of the motor. How would you measure the time more accurately?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O07": {
+"s": "choynak",
+"P": {
+"p": 2000,
+"V": 1.25
+},
+"h": "2,0 kW · 1,2 kg · 80 °C · 4200 J · 84 %",
+"giv": {
+"c": [
+4200,
+"J"
+],
+"m": [
+1.2,
+""
+],
+"a": [
+80,
+""
+],
+"E1": [
+403.2,
+"kJ"
+],
+"η": [
+84,
+"%"
+],
+"P": [
+2,
+"kW"
+]
+},
+"say": [
+[
+"Choynak quvvati 2,0 kW. U 1,2 kg suvni 80 °C ga isitishi kerak. 1 kg suvni 1 °C ga isitishga 4200 J ketadi, FIK 84 %.",
+"Мощность чайника 2,0 кВт. Нужно нагреть 1,2 кг воды на 80 °C. На нагрев 1 кг воды на 1 °C идёт 4200 Дж, КПД 84 %.",
+"A kettle has a power of 2.0 kW. It must heat 1.2 kg of water by 80 °C. Heating 1 kg of water by 1 °C takes 4200 J and the kettle is 84% efficient."
+],
+[
+"Suvga kerakli energiyani toping. Suv necha sekundda qaynaydi?",
+"Найдите энергию, нужную воде. За сколько секунд закипит вода?",
+"Find the energy the water needs. How many seconds does it take to boil?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O08": {
+"s": "choynak",
+"P": {
+"p": 3000,
+"V": 1
+},
+"h": "E = P · t",
+"giv": {},
+"say": [
+[
+"Sotuvchi: «Quvvati katta choynak ko‘p elektr yeydi, shuning uchun qimmatga tushadi», dedi.",
+"Продавец говорит: «Мощный чайник тратит больше электричества, поэтому обходится дороже».",
+"A shop assistant says: “A more powerful kettle uses more electricity, so it costs more to run.”"
+],
+[
+"Bu to‘g‘rimi? Quvvat va energiya farqidan foydalaning.",
+"Верно ли это? Используйте разницу мощности и энергии.",
+"Is this true? Use the difference between power and energy."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O09": {
+"s": "kir",
+"P": {
+"E": 1500,
+"n": 80
+},
+"h": "2,0 kW · 30 min · 0,30 kW · 1,5 h",
+"f": "6-3",
+"giv": {
+"P1": [
+2,
+"kW"
+],
+"t1": [
+0.5,
+"h"
+],
+"P2": [
+0.3,
+"kW"
+],
+"t2": [
+1.5,
+"h"
+]
+},
+"say": [
+[
+"Kir yuvish mashinasi 2,0 kW li isitgichni 30 minut, 0,30 kW li motorni 1,5 soat ishlatadi.",
+"Стиральная машина использует нагреватель 2,0 кВт в течение 30 минут и мотор 0,30 кВт в течение 1,5 часа.",
+"A washing machine runs a 2.0 kW heater for 30 minutes and a 0.30 kW motor for 1.5 hours."
+],
+[
+"Bir yuvishda jami qancha energiya sarflanadi (kW·h)? Energiyani eng ko‘p nima yeydi? Uni qanday tejaysiz?",
+"Сколько всего энергии уходит на стирку (кВт·ч)? На что уходит больше всего энергии? Как её сберечь?",
+"How much energy does one wash use (kW·h)? What uses the most energy? How would you save it?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O10": {
+"s": "lampa",
+"P": {
+"L": 9
+},
+"h": "E = P · t",
+"f": "6-3",
+"giv": {
+"P": [
+0.1,
+"kW"
+],
+"t": [
+10,
+"h"
+],
+"P1": [
+0.1,
+"kW"
+],
+"t1": [
+10,
+"h"
+],
+"P2": [
+1.5,
+"kW"
+],
+"t2": [
+1,
+"h"
+],
+"P3": [
+0.05,
+"kW"
+],
+"t3": [
+6,
+"h"
+]
+},
+"say": [
+[
+"Jadvalda uy asboblarining quvvati va bir kunlik ishlash vaqti berilgan.",
+"В таблице мощность бытовых приборов и время работы за день.",
+"The table shows the power of home appliances and how long they run in a day."
+],
+[
+"Muzlatkich bir kunda qancha energiya sarflaydi? Uch asbob bir kunda jami qancha sarflaydi?",
+"Сколько энергии тратит за день холодильник? Сколько всего тратят три прибора за день?",
+"How much energy does the fridge use in a day? How much do the three appliances use in a day altogether?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O11": {
+"s": "lift",
+"P": {
+"m": 450,
+"a": 20,
+"b": 20
+},
+"h": "8 · 75 kg · 30 m · 20 s · 75 % · g = 10 N/kg",
+"giv": {
+"n": [
+8,
+""
+],
+"m": [
+75,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+30,
+"m"
+],
+"t": [
+20,
+"s"
+],
+"P1": [
+9,
+"kW"
+],
+"η": [
+75,
+"%"
+]
+},
+"say": [
+[
+"Yangi turar joyga lift tanlanmoqda: 8 kishi (75 kg dan) 30 m balandlikka 20 s da chiqishi kerak. Kabina posangi bilan muvozanatlangan (g = 10 N/kg). FIK 75 %.",
+"Для нового дома выбирают лифт: 8 человек (по 75 кг) нужно поднять на 30 м за 20 с. Кабина уравновешена противовесом (g = 10 Н/кг). КПД 75 %.",
+"A lift is being chosen for a new block: 8 people (75 kg each) must rise 30 m in 20 s. The car is balanced by a counterweight (g = 10 N/kg). The efficiency is 75%."
+],
+[
+"Foydali quvvatni toping. Motorning quvvati kamida qancha bo‘lishi kerak? Bozorda 10, 13 va 30 kW li motorlar bor. Qaysi birini tanlaysiz va nega?",
+"Найдите полезную мощность. Какой должна быть мощность мотора, не меньше? В продаже моторы 10, 13 и 30 кВт. Какой вы выберете и почему?",
+"Find the useful power. What is the minimum power of the motor? Motors of 10, 13 and 30 kW are for sale. Which would you choose and why?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M03-O12": {
+"s": "uatt",
+"P": {
+"n": 20,
+"m": 50,
+"d": 10
+},
+"h": "80 W · 60 % · 43 kJ",
+"giv": {
+"P": [
+80,
+"W"
+],
+"η": [
+60,
+"%"
+],
+"E": [
+43,
+"kJ"
+],
+"P1": [
+48,
+"W"
+]
+},
+"say": [
+[
+"Sinfingiz «velosipedda telefon quvvatlash» ko‘rgazmasini tayyorlamoqda. O‘quvchi pedalda uzoq vaqt 80 W foydali quvvat beradi, generator FIKi 60 %. Bitta telefonga 43 kJ kerak.",
+"Ваш класс готовит выставку «заряди телефон велосипедом». Ученик долго развивает на педалях 80 Вт, КПД генератора 60 %. Одному телефону нужно 43 кДж.",
+"Your class is preparing a “charge a phone by bike” exhibit. A student can keep up 80 W on the pedals and the generator is 60% efficient. One phone needs 43 kJ."
+],
+[
+"Generatorning elektr quvvatini toping. Bitta telefon uchun necha minut pedal aylantirish kerak? Butun songacha yaxlitlang. Amalda telefon bunchalik tez quvvatlanmaydi. Nega? Ko‘rgazmani qanday yaxshilaysiz?",
+"Найдите электрическую мощность генератора. Сколько минут нужно крутить педали для одного телефона? Округлите до целого. На деле телефон так быстро не зарядится. Почему? Как улучшить выставку?",
+"Find the electrical power of the generator. How many minutes of pedalling does one phone need? Round to a whole number. In practice the phone will not charge that fast. Why? How would you improve the exhibit?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}
