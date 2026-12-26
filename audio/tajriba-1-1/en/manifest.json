@@ -1,0 +1,25 @@
+{
+"voice": "en-GB-RyanNeural",
+"items": {
+"vbea14253": {
+"f": "audio/tajriba-1-1/en/vbea14253.mp3",
+"h": "797468dbf268",
+"d": 8.26
+},
+"v9b2253e5": {
+"f": "audio/tajriba-1-1/en/v9b2253e5.mp3",
+"h": "e5d3e82c732d",
+"d": 9.34
+},
+"vd99730b9": {
+"f": "audio/tajriba-1-1/en/vd99730b9.mp3",
+"h": "ac05bc2556ff",
+"d": 9.84
+},
+"vfa2e1bc3": {
+"f": "audio/tajriba-1-1/en/vfa2e1bc3.mp3",
+"h": "46675e9e9252",
+"d": 7.39
+}
+}
+}

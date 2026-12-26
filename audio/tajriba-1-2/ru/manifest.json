@@ -1,0 +1,25 @@
+{
+"voice": "ru-RU-DmitryNeural",
+"items": {
+"v37259863": {
+"f": "audio/tajriba-1-2/ru/v37259863.mp3",
+"h": "cef055c8905d",
+"d": 9.34
+},
+"v137ebaff": {
+"f": "audio/tajriba-1-2/ru/v137ebaff.mp3",
+"h": "23f2a1fcb67f",
+"d": 6.24
+},
+"vdd99cbbf": {
+"f": "audio/tajriba-1-2/ru/vdd99cbbf.mp3",
+"h": "21db50875040",
+"d": 10.1
+},
+"vfa2e1bc3": {
+"f": "audio/tajriba-1-2/ru/vfa2e1bc3.mp3",
+"h": "0d8fd38a4663",
+"d": 8.93
+}
+}
+}
