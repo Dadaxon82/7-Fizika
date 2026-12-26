@@ -1,0 +1,225 @@
+{
+"voice": "uz-UZ-SardorNeural",
+"items": {
+"v3967c7c2": {
+"f": "audio/model-7-2/uz/v3967c7c2.mp3",
+"h": "8e227e4f0f0b",
+"d": 6.53
+},
+"va2f3ccb7": {
+"f": "audio/model-7-2/uz/va2f3ccb7.mp3",
+"h": "36f3b51936e7",
+"d": 9.1
+},
+"v108d92b4": {
+"f": "audio/model-7-2/uz/v108d92b4.mp3",
+"h": "f2640f8df4ee",
+"d": 8.62
+},
+"v80ad153a": {
+"f": "audio/model-7-2/uz/v80ad153a.mp3",
+"h": "afe187b08197",
+"d": 6.31
+},
+"v04672dbd": {
+"f": "audio/model-7-2/uz/v04672dbd.mp3",
+"h": "593dc113cb1e",
+"d": 9.24
+},
+"v646b9e91": {
+"f": "audio/model-7-2/uz/v646b9e91.mp3",
+"h": "59b402ec7546",
+"d": 8.14
+},
+"v78efb944": {
+"f": "audio/model-7-2/uz/v78efb944.mp3",
+"h": "d5437488ffb8",
+"d": 7.54
+},
+"vd432cc35": {
+"f": "audio/model-7-2/uz/vd432cc35.mp3",
+"h": "ac40a87c7395",
+"d": 11.33
+},
+"v9c9210a3": {
+"f": "audio/model-7-2/uz/v9c9210a3.mp3",
+"h": "4625daebfead",
+"d": 8.16
+},
+"v827f8bec": {
+"f": "audio/model-7-2/uz/v827f8bec.mp3",
+"h": "6bee5e6febf3",
+"d": 5.23
+},
+"vfc53a252": {
+"f": "audio/model-7-2/uz/vfc53a252.mp3",
+"h": "9d5193c5a57b",
+"d": 4.25
+},
+"v4a421705": {
+"f": "audio/model-7-2/uz/v4a421705.mp3",
+"h": "ca40cd4d8330",
+"d": 7.13
+},
+"v02e50555": {
+"f": "audio/model-7-2/uz/v02e50555.mp3",
+"h": "ce309811ec35",
+"d": 4.06
+},
+"ve6d740a1": {
+"f": "audio/model-7-2/uz/ve6d740a1.mp3",
+"h": "5bcfdad696d6",
+"d": 13.66
+},
+"v7dc3dc2a": {
+"f": "audio/model-7-2/uz/v7dc3dc2a.mp3",
+"h": "1ede4890a0ae",
+"d": 3.29
+},
+"v9ce2ff39": {
+"f": "audio/model-7-2/uz/v9ce2ff39.mp3",
+"h": "7f9bc07eafed",
+"d": 17.98
+},
+"v52de34b5": {
+"f": "audio/model-7-2/uz/v52de34b5.mp3",
+"h": "30093cf7e4cd",
+"d": 10.37
+},
+"v770b354d": {
+"f": "audio/model-7-2/uz/v770b354d.mp3",
+"h": "f3fbd66de2dd",
+"d": 7.58
+},
+"v9d07016c": {
+"f": "audio/model-7-2/uz/v9d07016c.mp3",
+"h": "7c825ae3bf37",
+"d": 11.66
+},
+"v73647a8c": {
+"f": "audio/model-7-2/uz/v73647a8c.mp3",
+"h": "806e90ca34f2",
+"d": 16.49
+},
+"v019803e4": {
+"f": "audio/model-7-2/uz/v019803e4.mp3",
+"h": "ec9e5de330b6",
+"d": 5.54
+},
+"veb3ad439": {
+"f": "audio/model-7-2/uz/veb3ad439.mp3",
+"h": "adf2e3343b8a",
+"d": 4.25
+},
+"vc6401b20": {
+"f": "audio/model-7-2/uz/vc6401b20.mp3",
+"h": "2d06d003c473",
+"d": 9.79
+},
+"v8e3fe0d8": {
+"f": "audio/model-7-2/uz/v8e3fe0d8.mp3",
+"h": "28c939bc1aa9",
+"d": 3.05
+},
+"veaffb912": {
+"f": "audio/model-7-2/uz/veaffb912.mp3",
+"h": "655bfc30cbaf",
+"d": 8.11
+},
+"vdb10c360": {
+"f": "audio/model-7-2/uz/vdb10c360.mp3",
+"h": "0862ccbdd8d3",
+"d": 7.85
+},
+"v6220683f": {
+"f": "audio/model-7-2/uz/v6220683f.mp3",
+"h": "3bd68dbc0db9",
+"d": 14.66
+},
+"v29a463b4": {
+"f": "audio/model-7-2/uz/v29a463b4.mp3",
+"h": "9bf783720885",
+"d": 5.18
+},
+"v33ce781f": {
+"f": "audio/model-7-2/uz/v33ce781f.mp3",
+"h": "336316cc9405",
+"d": 6.41
+},
+"v53f195b1": {
+"f": "audio/model-7-2/uz/v53f195b1.mp3",
+"h": "55527048c8d6",
+"d": 5.98
+},
+"v540ed7cc": {
+"f": "audio/model-7-2/uz/v540ed7cc.mp3",
+"h": "52a9edbf3359",
+"d": 13.44
+},
+"vad5a7ce8": {
+"f": "audio/model-7-2/uz/vad5a7ce8.mp3",
+"h": "7d229390c70f",
+"d": 11.76
+},
+"v12654135": {
+"f": "audio/model-7-2/uz/v12654135.mp3",
+"h": "9523a7fe9335",
+"d": 11.93
+},
+"v0eca169a": {
+"f": "audio/model-7-2/uz/v0eca169a.mp3",
+"h": "c4167783ffa7",
+"d": 8.18
+},
+"v09a52150": {
+"f": "audio/model-7-2/uz/v09a52150.mp3",
+"h": "53d7bd7cdd06",
+"d": 8.02
+},
+"v397c885b": {
+"f": "audio/model-7-2/uz/v397c885b.mp3",
+"h": "4d98802ce4de",
+"d": 5.95
+},
+"v971ad17b": {
+"f": "audio/model-7-2/uz/v971ad17b.mp3",
+"h": "99631317c1db",
+"d": 15.65
+},
+"v8943bbc4": {
+"f": "audio/model-7-2/uz/v8943bbc4.mp3",
+"h": "dcd443496e8b",
+"d": 6.84
+},
+"v410bea51": {
+"f": "audio/model-7-2/uz/v410bea51.mp3",
+"h": "96d4f98a3236",
+"d": 9.67
+},
+"vfff3b7bb": {
+"f": "audio/model-7-2/uz/vfff3b7bb.mp3",
+"h": "d14166cb8a82",
+"d": 9.6
+},
+"v1be58cff": {
+"f": "audio/model-7-2/uz/v1be58cff.mp3",
+"h": "42f7c774f665",
+"d": 17.18
+},
+"v3be84c7d": {
+"f": "audio/model-7-2/uz/v3be84c7d.mp3",
+"h": "e0b53388f85b",
+"d": 18.19
+},
+"v5d56e455": {
+"f": "audio/model-7-2/uz/v5d56e455.mp3",
+"h": "4075cf7bd868",
+"d": 17.5
+},
+"v89430ad3": {
+"f": "audio/model-7-2/uz/v89430ad3.mp3",
+"h": "ca2f475964c0",
+"d": 14.69
+}
+}
+}
