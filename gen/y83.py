@@ -3,8 +3,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "8.3", ("Мощность", "power")
-MANBA = {"eskalator": ("", "", "", "")}
-FOTO = {"eskalator": ""}
+MANBA = {"eskalator": ("Copenhagen_Metro_escalators.jpg", "Stig Nygaard", 2007, "CC BY 2.0")}
+FOTO = {"eskalator": rasm(N, MANBA, "eskalator", korsat(170, 90, 280, ("zinapoya tasmasi", "лента ступеней", "moving steps"), 350, 200),
+        "Kopengagen metrosidagi eskalatorlar. Motor quvvati qancha odam va qancha tez ko‘tarilishiga qarab tanlanadi.",
+        "Эскалаторы метро Копенгагена. Мощность мотора выбирают по числу людей и скорости подъёма.",
+        "Escalators in the Copenhagen Metro. The motor power is chosen from how many people are lifted and how fast.")}
 PT = ("Quvvat = energiya : vaqt.", "Мощность = энергия : время.", "Power = energy ÷ time.")
 EP = ("Energiya = quvvat × vaqt (vaqt sekundda).", "Энергия = мощность × время (в секундах).", "Energy = power × time (time in seconds).")
 BAND = {

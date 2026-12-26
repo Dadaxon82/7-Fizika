@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "6.3", ("КПД", "efficiency")
-MANBA = {"led": ("", "", "", "")}
-FOTO = {"led": ""}
+MANBA = {"led": ("Blokker_LED_light_bulbs,_Hillegersberg,_Rotterdam_(2020)_01.jpg", "Donald Trung Quoc Don", 2020, "CC BY-SA 4.0")}
+FOTO = {"led": rasm(N, MANBA, "led", korsat(700, 335, 300, ("LED lampa", "светодиодная лампа", "LED lamp"), 500, 285),
+        "Rotterdamdagi do‘konda LED lampalar. Qadoqdagi vatt lampa har sekundda oladigan energiyani bildiradi (surat kesib olingan).",
+        "LED-лампы в магазине Роттердама. Ватты на упаковке показывают энергию, которую лампа берёт за секунду (снимок обрезан).",
+        "LED lamps in a shop in Rotterdam. The watts on the pack tell how much energy the lamp takes each second (photo cropped).")}
 FK = ("FIK — foydali energiyaning kirgan energiyaga nisbati.", "КПД — отношение полезной энергии к поступившей.", "Efficiency is the useful energy divided by the energy put in.")
 KP = ("Ketma-ket qurilmalarning FIKlari ko‘paytiriladi, qo‘shilmaydi.", "КПД последовательных устройств перемножают, а не складывают.", "Multiply the efficiencies of devices in a chain; do not add them.")
 JM = ("Kirgan energiya chiqqan energiyalar yig‘indisiga teng.", "Поступившая энергия равна сумме всех вышедших.", "The energy that goes in equals the sum of all the energy that comes out.")

@@ -4,8 +4,11 @@ from yangi import *
 from boyit import graf, jad
 
 N, NOM = "3.6", ("Векторные и скалярные величины", "vectors and scalars")
-MANBA = {"shatak": ("", "", "", "")}
-FOTO = {"shatak": ""}
+MANBA = {"shatak": ("Arctic_Corsair_Under_Tow_Down_River_Hull,_Kingston_upon_Hull_Aug26.jpg", "Hullian111", 2026, "CC BY-SA 4.0")}
+FOTO = {"shatak": rasm(N, MANBA, "shatak", korsat(190, 590, 230, ("shatakchi", "буксир", "tug"), 400, 470) + korsat(720, 170, 190, ("kema", "судно", "ship"), 660, 385),
+        "Xall shahrida shatakchi muzey kemasini daryo bo‘ylab olib bormoqda. Katta kemalarni odatda ikki shatakchi turli tomondan tortadi (surat kesib olingan).",
+        "Буксир ведёт судно-музей по реке в Халле. Большие суда обычно тянут два буксира с разных сторон (снимок обрезан).",
+        "A tug takes a museum ship down the river in Hull. Large ships are usually pulled by two tugs from different sides (photo cropped).")}
 PIF = ("Kuchlar to‘g‘ri burchak ostida: Pifagor teoremasidan foydalaning.", "Силы под прямым углом: используйте теорему Пифагора.", "The forces are at right angles: use Pythagoras’ theorem.")
 PIV = ("Tezliklar to‘g‘ri burchak ostida: Pifagor teoremasidan foydalaning.", "Скорости под прямым углом: используйте теорему Пифагора.", "The velocities are at right angles: use Pythagoras’ theorem.")
 QAR = ("Yo‘nalishlar qarama-qarshi: kattasidan kichigini ayiring.", "Направления противоположны: из большей величины вычтите меньшую.", "The directions are opposite: subtract the smaller from the larger.")
