@@ -154,3 +154,5 @@ a.btn.primary { background:linear-gradient(135deg,#2563eb,#06b6d4); color:#fff; 
 @media (max-width:640px){ .y-row { grid-template-columns:1fr; } .y-pv { grid-column:1; } .y-keys { flex-wrap:nowrap; overflow-x:auto; } .y-keys button { flex:none; } }
 .manba { font-size:.8em; color:var(--muted,inherit); } .foto svg image { image-rendering:auto; }
 .y-row input, .y-row textarea { scroll-margin-top:9rem; }
+/* BSB: variantlar va bosqich izohlari topshirilgandan keyin */
+.quiz .q label.tg { outline:2px solid #10b981; } .y-izoh { grid-column:1 / -1; margin:.1rem 0 .3rem; font-size:.88rem; } .bsb-mz { display:flex; gap:.6rem; align-items:flex-start; padding:.45rem 0; } .bsb-mz input { margin-top:.3rem; }

@@ -558,6 +558,54 @@
 "en": 202,
 "voice": 81
 },
+"bsb-1.html": {
+"n": 108,
+"ru": 108,
+"en": 108,
+"voice": 70
+},
+"bsb-2.html": {
+"n": 108,
+"ru": 108,
+"en": 108,
+"voice": 70
+},
+"bsb-3.html": {
+"n": 108,
+"ru": 108,
+"en": 108,
+"voice": 70
+},
+"bsb-4.html": {
+"n": 108,
+"ru": 108,
+"en": 108,
+"voice": 70
+},
+"bsb-5.html": {
+"n": 108,
+"ru": 108,
+"en": 108,
+"voice": 70
+},
+"bsb-6.html": {
+"n": 108,
+"ru": 108,
+"en": 108,
+"voice": 70
+},
+"bsb-7.html": {
+"n": 108,
+"ru": 108,
+"en": 108,
+"voice": 70
+},
+"bsb-8.html": {
+"n": 108,
+"ru": 108,
+"en": 108,
+"voice": 70
+},
 "qoshimcha.html": {
 "n": 123,
 "ru": 123,
@@ -776,8 +824,8 @@
 },
 "model-1-m.html": {
 "n": 8,
-"ru": 6,
-"en": 6,
+"ru": 8,
+"en": 8,
 "voice": 0
 },
 "lab-01.html": {
@@ -859,10 +907,10 @@
 "voice": 3
 },
 "index.html": {
-"n": 198,
-"ru": 198,
-"en": 198,
-"voice": 166
+"n": 206,
+"ru": 206,
+"en": 206,
+"voice": 174
 },
 "annotatsiya.html": {
 "n": 41,

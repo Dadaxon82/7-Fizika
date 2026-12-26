@@ -12,6 +12,7 @@ import mashq11
 import mashq12
 import boyit
 import yech
+import bsb
 import m21
 import metod21
 from foto21 import MANBA as FOTO21
@@ -192,7 +193,7 @@ def tol_note(s):
 YANGI = {"2.1": m21, **{f"{f[1]}.{f[2]}": importlib.import_module(f[:-3]) for f in sorted(os.listdir(os.path.dirname(os.path.abspath(__file__)))) if re.fullmatch(r"y\d\d\.py", f)}}  # gen/yNN.py qo‘shilishi bilan mavzu yoqiladi
 METOD = {**YANGI, "2.1": metod21}
 MASALALI = {**{f"1.{i}": importlib.import_module(f"m1{i}") for i in (1, 2, 3)}, **YANGI}  # masalalar sahifasi bor mavzular; 1-bobda faqat shu sahifa yangi
-FULL |= {f"masala-{n.replace('.', '-')}.html" for n in MASALALI}
+FULL |= {f"masala-{n.replace('.', '-')}.html" for n in MASALALI} | {f"bsb-{b}.html" for b in bsb.BSB}
 UCH = [("mavzu", TT("Mavzu bayoni", "Объяснение темы", "Lesson")), ("mashq", TT("Mashq daftari", "Рабочая тетрадь", "Workbook")), ("masala", TT("Mustaqil masalalar", "Самостоятельные задачи", "Independent problems"))]
 
 
@@ -473,7 +474,7 @@ def masala_page(t, nxt):
     izoh = TT(f"«{t['title']}» mavzusi bo‘yicha mualliflik masalalari: 3D sahna, ovozli shart va bosqichma-bosqich tekshiruv.", *MASALALI[n].IZOH)
     h = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], n), (None, UCH[2][1])], f"{t['bob']}-BOB · {B['title']}", nom, izoh,
              [("g", TT(f"{nk} ta masala", f"Задач: {nk}", f"{nk} problems")), ("a", TT("4 daraja", "4 уровня", "4 levels"))], read=True)
-    pg = pager((t["mfile"], f"{n}-mashq"), keyingi(nxt))
+    pg = pager((t["mfile"], f"{n}-mashq"), keyingi(nxt) if nxt and nxt["bob"] == t["bob"] else (f"bsb-{t['bob']}.html", bsb.nom(t["bob"])))
     d = doc([(i, b) for i, b, _ in S], [sec(i, str(k), b, c) for k, (i, b, c) in enumerate(S, 1)], pg).replace("<ol>", '<ol class="raqam">', 1)
     return page(nom, izoh, "index.html#mavzular", h + uch(t, "masala") + d, three=True)
 
@@ -482,6 +483,17 @@ def masala_page(t, nxt):
 END = [("qoshimcha.html", "Qo‘shimcha ma’lumotlar"), ("glossariy.html", "Glossariy"), ("formulalar.html", "Asosiy formulalar"),
        ("indeks.html", "Indeks"), ("minnatdorlik.html", "Minnatdorlik")]
 ALIF = ["a", "b", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "x", "y", "z", "o‘", "g‘", "sh", "ch", "ng"]
+
+
+def bsb_page(b):
+    B = BOB_OF[b]; ts = [t for t in TOPICS if t["bob"] == b]; oxiri = ts[-1]["n"]; nxt = next((t for t in TOPICS if t["bob"] == b + 1), None)
+    S = bsb.bolimlar(b, [t["n"] for t in ts]); nom = bsb.nom(b)
+    izoh = TT("Bo‘lim bo‘yicha summativ baholash (BSB): bobni qanchalik o‘zlashtirganingizni o‘zingiz tekshiring.", "Суммативное оценивание за раздел: проверьте, насколько вы усвоили главу.", "Summative assessment: check how well you have learned the chapter.")
+    h = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(b), f"{b}-bob"), (None, nom)], f"{b}-BOB · {B['title']}", nom, izoh,
+             [("g", TT("20 ball", "20 баллов", "20 marks")), ("a", TT("40 daqiqa", "40 минут", "40 minutes"))], read=True)
+    pg = pager((f"masala-{oxiri.replace('.', '-')}.html", TT(f"{oxiri}-masalalar", f"{oxiri}-задачи", f"{oxiri} problems")), keyingi(nxt))
+    d = doc([(i, s) for i, s, _ in S], [sec(i, str(k), s, c) for k, (i, s, c) in enumerate(S, 1)], pg)
+    return page(nom, izoh, "index.html#mavzular", h + d).replace("</body>", f'<script src="js/bsb.js?v={V}" defer></script></body>')
 
 
 def alif_key(w):
@@ -723,7 +735,7 @@ def index_page():
         np_ = sum(1 for p in PROBLEMS if p["bob"] == b["n"]); nl = sum(1 for L in LABS if L["bob"] == b["n"])
         lis = "".join(f'<li><a href="{t["file"]}"><b>{t["n"]}</b> {t["title"]}</a> <span class="muted">· {t["bet"]}-bet</span>'
                       + (f'<ul class="mashq-li"><li><a href="{t["mfile"]}">{t["n"]}-mashq</a></li>{masala_li(t)}</ul>' if t["mfile"] else "") + '</li>' for t in ts)
-        bobs.append(f'<div class="card" id="bob{b["n"]}"><span class="badge">darslik {b["bet"][0]}–{b["bet"][1]}-betlar</span><h3>{b["n"]}-BOB. {b["title"]}</h3><p class="muted">{b["intro"]}</p><ul>{lis}</ul><p class="muted" style="font-size:.8rem">{np_} ta topshiriq · {nl} ta 3D laboratoriya</p></div>')
+        bobs.append(f'<div class="card" id="bob{b["n"]}"><span class="badge">darslik {b["bet"][0]}–{b["bet"][1]}-betlar</span><h3>{b["n"]}-BOB. {b["title"]}</h3><p class="muted">{b["intro"]}</p><ul>{lis}<li><a href="bsb-{b["n"]}.html"><b>{bsb.nom(b["n"])}</b></a></li></ul><p class="muted" style="font-size:.8rem">{np_} ta topshiriq · {nl} ta 3D laboratoriya</p></div>')
     nb = sum(len(t["reja"]) for t in TOPICS)
     body = f"""<section class="hero7"><div class="container"><div><span class="eyebrow">7-SINF · FIZIKA · INTERAKTIV 3D DARSLIK</span>
 <h1>Fizika 7. <span class="grad">Kuzat, o‘lcha, tushuntir</span></h1>
@@ -806,11 +818,13 @@ def main():
     for i, t in enumerate(TOPICS):
         if t["n"] in MASALALI:
             write(f"masala-{t['n'].replace('.', '-')}.html", masala_page(t, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
+    for b in bsb.BSB:
+        write(f"bsb-{b}.html", bsb_page(b))
     for f, pg in zip([f for f, _ in END], [qoshimcha_page(), glossariy_page(), formulalar_page(), indeks_page(), minnatdorlik_page()]):
         write(f, pg)
     for n, (mf, mt, _, js) in MODELS.items():
         write(mf, model_page(mf, mt, js))
-    write("model-1-m.html", model_page("model-1-m.html", "1-bob masalalari uchun sahnalar", "model-1-m.js"))
+    write("model-1-m.html", model_page("model-1-m.html", TT("1-bob masalalari uchun sahnalar", "Сцены к задачам главы 1", "Scenes for the chapter 1 problems"), "model-1-m.js"))
     for L in LABS:
         write(L["file"], lab_page(L))
     write("laboratoriya.html", lab_index())
