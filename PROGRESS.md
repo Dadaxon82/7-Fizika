@@ -40,7 +40,7 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | mavzu-8-1 … 8-4, mashq-8-1 … 8-4 | ✓ 2-1 dagi tuzilma va tartib, grafik, richag va Sankey sxemalari, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
 | model-8-1 … 8-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
 | masala-2-1 … 8-4 | ✓ har mavzuda 12 ta mualliflik masalasi, har birida 3D sahna, bosqichli tekshiruv | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
-| lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
+| lab-*, bosh sahifa va yordamchi sahifalar | ✓ | ✓ 143 sahifaning hammasi 100 % | qurilma ovozi | qurilma ovozi | ✓ (2026-12-26) |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
 ## Pilotda tekshirilgan (Playwright, Chromium)

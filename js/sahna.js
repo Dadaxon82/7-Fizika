@@ -554,7 +554,7 @@
     meas: v => ({ x: S.prujina.x(v.p) * 10, L: (v.p.L0 + S.prujina.x(v.p)) * 10, F: v.p.F }),
     truth: p => { p = Object.assign({}, S.prujina.def, p); const x = S.prujina.x(p); return { x, L: p.L0 + x, F: p.F }; },
     read(v) { const p = v.p, x = S.prujina.x(p); const r = [['F', 'Yuklanish F', p.F, 'N', 1]]; if (p.ochiq) r.push(['L', 'Prujina uzunligi', p.L0 + x, 'cm', 1], ['x', 'Cho‘zilish x', x, 'cm', 1], ['kk', 'F/x', x > 0 ? p.F / (x / 100) : null, 'N/m', 1]); return r; },
-    status: v => v.p.F > v.p.Fc ? '<b>Proporsionallik chegarasidan o‘tildi:</b> cho‘zilish yuklanishga proporsional emas, prujina asl holiga to‘liq qaytmasligi mumkin.' : 'Cho‘zilish yuklanishga to‘g‘ri proporsional: \\(F = kx\\).',
+    status: v => v.p.F > v.p.Fc ? '<b>Proporsionallik chegarasidan o‘tildi:</b> cho‘zilish yuklanishga proporsional emas, prujina asl holiga to‘liq qaytmasligi mumkin.' : 'Cho‘zilish yuklanishga to‘g‘ri proporsional: <i>F = kx</i>.',
     graph: { title: 'F(x)', xl: 'x, cm', y: ['F, N'], xmax: v => Math.max(S.prujina.x(Object.assign({}, v.p, { F: 10 })), 1), ymax: () => 10, extra(v, c, X, Y) {
       const p = v.p; c.strokeStyle = '#22d3ee'; c.lineWidth = 2.2; c.beginPath();
       for (let F = 0; F <= 10.001; F += .25) { const x = S.prujina.x(Object.assign({}, p, { F })); F ? c.lineTo(X(x), Y(F)) : c.moveTo(X(x), Y(F)); } c.stroke();

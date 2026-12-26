@@ -417,7 +417,7 @@
     } catch (e) { console.warn(e); }
     if (id === tid) endTour();
   }
-  function endTour() { const list = TR && TR.list; tid++; TR = null; caption(null); CFG.scenes.forEach(z => { z.until = null; }); if (MAS) restart(); else if (list) { CFG.scenes.forEach((z, i) => Object.assign(z.P, P0[i])); setScene(Math.max(0, CFG.scenes.findIndex(z => z.key === list[0].s))); if (K3.ex) K3.ex.start(); } post({ m3d: 'tourend' }); } // boshlang‘ich holat: o‘quvchi o‘zi bajaradi
+  function endTour() { const list = TR && TR.list; tid++; TR = null; caption(null); CFG.scenes.forEach(z => { z.until = null; }); if (MAS) restart(); else if (list) { CFG.scenes.forEach((z, i) => Object.assign(z.P, P0[i])); const e = CFG.scenes.findIndex(z => z.exp); setScene(Math.max(0, e < 0 ? CFG.scenes.findIndex(z => z.key === list[0].s) : e)); if (K3.ex) K3.ex.start(); } post({ m3d: 'tourend' }); } // boshlang‘ich holat: o‘quvchi o‘zi bajaradi
   function pauseTour() { if (!TR) return; const c = $('#cap'); if (TR.paused) { TR.paused = false; paused = TR.was; if (window.F7V && F7V.resume) F7V.resume(); } else { TR.paused = true; TR.was = paused; paused = true; if (window.F7V) F7V.pause ? F7V.pause() : F7V.stop(); } caption(c._t, c._s); }
   function jump(d) { if (!TR) return; const l = TR.list, i = clamp(TR.i + d, 0, l.length - 1); if (window.F7V) F7V.stop(); tour(i, l); }
   function stopTour() { const on = !!TR; tid++; TR = null; caption(null); if (window.F7V) F7V.stop(); if (on) { CFG.scenes.forEach((z, i) => { z.until = null; if (!MAS) Object.assign(z.P, P0[i]); }); restart(); frame(); } }

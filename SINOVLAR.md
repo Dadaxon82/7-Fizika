@@ -18,3 +18,20 @@ Sana: 2026-12-15. Muhit: Chromium (Playwright, SwiftShader WebGL), lokal `python
 `404.html` sahifasi o‘zi 404 holat kodi bilan qaytadi — bu kutilgan holat.
 
 Sinovda tuzatilganlar: 3D sahna ostida qorong‘i bo‘shliq (sahna balandligi qo‘shni ustunga cho‘zilardi), kran grafigining shkalasi, birliksiz javoblarda «marta/ta» so‘zlari.
+
+## Yakuniy audit (2026-12-26)
+
+Muhit: Chromium (Playwright), 360 × 740, 320 px va 1280 px; haqiqiy telefonda sinalmagan.
+
+| Tekshiruv | Natija |
+|---|---|
+| 90 mavzu/mashq/masala sahifasi va yordamchi sahifalar × UZ/RU/EN × 320/360/1280 px (993 yozuv) | JS xatosi 0, KaTeX xatosi 0, buzilgan ichki havola 0; gorizontal siljish faqat bosh sahifada, 320 px (tuzatildi) |
+| Tarjima qamrovi | 143 sahifa, RU 100 %, EN 100 % |
+| Testlar: hammasi to‘g‘ri va bitta xato javob bilan, 90 sahifa × 3 til (963 savol) | o‘tdi |
+| Masala tekshiruvi brauzerda: 686 band × 3 til = 2058; to‘g‘ri yechim, xato formula, birliksiz, xato son, bo‘sh, yordam | xabarlar tanlangan tilda; topilgan 2 kamchilik (jadvalli masalada formula, burchakda ° belgisi) tuzatildi, 42 sahifadagi 471 band qayta o‘tdi |
+| `node tools/yechim.test.js` | 4203 / 4203 |
+| `python3 tools/ovoz.py test` | 75 / 75 |
+| Mustaqil tajriba, 28 model: faraz, 4 o‘lchov, noto‘g‘ri o‘qish rad etilishi, jadval, grafik, xatoni topish, xulosa | 28 / 28 |
+| 3D namoyish: qadam, subtitr va MP3 tili, 31 model × 3 til | 93 / 93; oxirida mustaqil tajriba ochiladi (2–8-boblar) |
+| MP3 fayllar: 9063 ta, ffprobe bilan ochish, matn bilan mosligi | buzilgan 0, eskirgan 0 |
+| Laboratoriyalar L01–L10, natijalarim, masalalar (RU, EN) | tarjimasiz matn 0 |

@@ -134,7 +134,7 @@
     if (cvBad) bad('bir', 'bir_xato', cvBad); else if (cv.length) ok('bir'); else set('bir', Y.conv ? 'skip!' : 'skip');
 
     const jav = () => { // javob: son va birlik
-      const r = F7.parseAnswer(sides(String(A.jav || '')).pop()); if (r.empty) return bad('jav', 'bosh'); if (r.bad) return bad('jav', 'parse', { t: A.jav }); if (!r.u && dims !== '0,0,0,0') return bad('jav', 'jav_birlik_yoq');
+      const r = F7.parseAnswer(sides(String(A.jav || '')).pop()); if (r.empty) return bad('jav', 'bosh'); if (r.bad) return bad('jav', 'parse', { t: A.jav }); if (!r.u && (dims !== '0,0,0,0' || Y.ans[1] === '°')) return bad('jav', 'jav_birlik_yoq');
       const U = PU(r.u); if (!U) return bad('jav', 'jav_birlik_tan', { t: r.u }); if (String(U.d) !== String(ansU.d)) return bad('jav', 'jav_birlik', { t: r.u });
       if (Y.strict && Math.abs(U.f / ansU.f - 1) > 1e-9) return bad('jav', 'jav_birlik_boshqa', { t: Y.ans[1] });
       const own = Y.ans[0] * ansU.f / U.f; if (near(r.v, own) || (Y.alt || []).some(a => near(r.v, a * ansU.f / U.f))) return ok('jav');
@@ -175,8 +175,10 @@
       if ('v1' in W.si && 'v2' in W.si && x[0] === 'v' && is(e => (e.v1 + e.v2) / 2)) return 'form_ort'; return 'form_xato';
     }
     const iso = l => l.some(({ L, R }) => (L.k === 'i' && L.v === Y.find && !ids(R).has(Y.find)) || (R.k === 'i' && R.v === Y.find && !ids(L).has(Y.find)));
+    // jadval masalasida o‘quvchi o‘z belgisini kiritishi mumkin; faqat masaladagi belgilar bilan yozilgan formula to‘liq tekshiriladi
+    const begona = t => { try { return lines(t).some(l => sides(l).some(x => [...ids(ren(parse(x, 'f')))].some(z => !(z in W.si)))); } catch (e) { return false; } };
     let fe = null, isoF = false;
-    if (!String(A.for || '').trim()) bad('for', 'bosh'); else if (Y.erk) { const L = lines(A.for).map(sides); L.some(p => p.length < 2) ? bad('for', 'form_teng', { t: A.for }) : L.every(p => p.every(x => tryP('for', x, 'f'))) && ok('for'); isoF = true; } else if ((fe = eqs('for', A.for)) && judge('for', fe)) { if (fe.every(({ L, R }) => holds(L, R, W, true))) bad('for', 'form_ayniyat'); else { ok('for'); isoF = iso(fe); } }
+    if (!String(A.for || '').trim()) bad('for', 'bosh'); else if (Y.erk && begona(A.for)) { const L = lines(A.for).map(sides); L.some(p => p.length < 2) ? bad('for', 'form_teng', { t: A.for }) : L.every(p => p.every(x => tryP('for', x, 'f'))) && ok('for'); isoF = true; } else if ((fe = eqs('for', A.for)) && judge('for', fe)) { if (fe.every(({ L, R }) => holds(L, R, W, true))) bad('for', 'form_ayniyat'); else { ok('for'); isoF = !!Y.erk || iso(fe); } }
     let ie = null; const it = String(A.ifo || '').trim();
     if (!it || Y.erk) { if (isoF) set('ifo', 'skip'); else F.for.st === 'ok' ? bad('ifo', 'ifo_bosh', { n: Y.find }) : set('ifo', 'dep'); }
     else if ((ie = eqs('ifo', it)) && judge('ifo', ie)) iso(ie) ? ok('ifo') : bad('ifo', 'ifo_xato', { n: Y.find });
