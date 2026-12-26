@@ -10,6 +10,7 @@ for (const f of fs.readdirSync(path.join(R, 'data')).filter(x => /^masala-.*\.js
   add(page, cfg.tour.map(q => q.say)); add(page, Object.values(JSON.parse(J('data/' + f))).flatMap(m => m.say));
 }
 const w = { console }; w.window = w; vm.createContext(w); const d7 = J('js/darslik7.js'); vm.runInContext(d7.slice(0, d7.indexOf('  // ================= Topshiriq bandlari')) + '})();', w); vm.runInContext(J('js/yechim.js'), w);
+{ const w1 = { K3: any, THREE: any, document: any, M3D: () => {} }; w1.window = w1; vm.runInNewContext(J('js/model-1-m.js'), w1); for (const [k, v] of Object.entries(w1.TJ1)) add('tajriba-' + k, v[1].map(q => q.say)); }
 add('yechim', Object.values(w.F7Y.MSG));
 fs.writeFileSync(path.join(R, 'i18n/src/ovoz.json'), JSON.stringify(out, null, 0).replace(/\],\[/g, '],\n[') + '\n');
 for (const [p, a] of Object.entries(out)) console.log(p, a.length, 'bo‘lak;', [0, 1, 2].map(i => a.reduce((s, t) => s + t[i].length, 0)).join(' / '), 'belgi (uz/ru/en)');

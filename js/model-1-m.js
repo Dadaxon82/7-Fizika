@@ -56,7 +56,7 @@
       else if (P.k === 'folga') { const c = dV / (PI * R * R); s.o.add(K.cyl(R, R, c, K.metal(0xdfe5ec, .18), 40)); s.hh = c / 2; }
       else if (P.k === 'quyma') { const w = R * 1.36, c = dV / w / w; s.o.add(box(w, c, w, K.metal(0xe6b422, .22))); s.hh = c / 2; }
       else if (P.k === 'kalit') { const m = K.metal(0xd4a24c, .28), l = .03; s.o.add(at(K.cast(new THREE.Mesh(new THREE.TorusGeometry(R * .6, R * .24, 12, 36), m)), 0, l * .72, 0), at(K.cyl(R * .24, R * .24, l * 1.5, m, 16), 0, -l * .22, 0), at(box(R * .6, .0035, R * .3, m), R * .3, -l * .8, 0), at(box(R * .5, .0035, R * .3, m), R * .28, -l * .58, 0)); s.hh = l; }
-      if (P.k === 'sharcha') { const q = Math.cbrt(dV / P.n * 3 / 4 / PI), m = K.metal(0xc4cad3, .2); for (let i = 0; i < P.n; i++) { const b = K.sph(q, m, 22), l = Math.floor(i / 2), a = l * PI / 2 + (i % 2) * PI, e = Math.max(0, r - q) * .98; b.userData = { x: e * Math.cos(a), z: e * Math.sin(a), y: y0 + q + l * q * 1.5 }; g.add(b); s.b.push(b); } s.qb = q; }
+      if (P.k === 'sharcha') { const q = Math.cbrt(dV / P.n * 3 / 4 / PI), m = K.metal(0xc4cad3, .2); for (let i = 0; i < P.n; i++) { const b = K.sph(q, m, 22), l = Math.floor(i / 2), e = Math.max(0, r - q) * .98, bir = e >= q /* juftlik bir qatlamda yotadi, aks holda sharchalar zinapoya bo‘lib turadi */, a = (bir ? l * PI / 2 : 0) + (i % 2) * PI, Y = !bir ? i * Math.sqrt(4 * q * q - 4 * e * e) : 2 * e * e >= 4 * q * q ? Math.floor(l / 2) * 2 * q : l * Math.sqrt(4 * q * q - 2 * e * e); b.userData = { x: e * Math.cos(a), z: e * Math.sin(a), y: y0 + q + Y }; g.add(b); s.b.push(b); } s.qb = q; }
       else if (P.k === 'quy') { s.j = K.cyl(.0022, .0016, 1, suv(0x7cc8ee, .8), 12); g.add(s.j); const st = K.lathe([[.001, 0], [.02, .001], [.022, .05], [.024, .052]], K.glass(.3), 36); at(st, .03, y0 + H + .075, 0); st.rotation.z = 1.1; g.add(st); }
       else if (s.hh) { g.add(s.o); s.S = K.rod([0, 0, 0], [0, 1, 0], .0006, K.std(0xf1f5f9), 6); g.add(s.S, K.stand(H + s.hh * 2 + .13)); s.top = H + s.hh * 2 + .13; }
       const M = H + (s.hh ? s.hh : .06); s.cam = [0, y0 + M * .48, 0, M * 1.55 + .05, .06, 1.42]; if (P.k === 'yoq') s.go = false; else delete s.go;
@@ -80,7 +80,7 @@
       s.o = grp(); g.add(s.o); s.Y = .044; s.lq = null;
       if (P.k === 'sovun') { const b = K.extr([[-.04, .004], [-.036, .022], [.036, .022], [.04, .004], [.036, 0], [-.036, 0]], .055, K.std(P.col, { roughness: .4 }), .004); s.o.add(b); s.Z = .026; }
       else if (P.k === 'kanistr') { s.o.add(K.lathe([[.001, 0], [.052, .002], [.056, .01], [.056, .2], [.045, .235], [.017, .262], [.017, .285]], K.glass(.28, 0xdfeaf2), 48), K.lathe([[.001, .003], [.05, .005], [.054, .012], [.054, .195], [.001, .196]], suv(0xe9b423, .72), 48), at(K.cyl(.02, .02, .022, K.std(0xdc2626), 28), 0, .292, 0)); s.Z = .3; }
-      else { const R = P.R || .042, H = P.H || .14; s.o.add(K.lathe([[.001, 0], [R, .001], [R + .002, .008], [R + .002, H], [R - .004, H + .012], [R, H + .024]], K.glass(.28), 48)); s.lq = K.cyl(R - .001, R - .001, 1, suv(P.col, P.op || .75), 44); s.lq.castShadow = false; s.o.add(s.lq); s.lH = H * .94; s.Z = H + .03; }
+      else { const R = P.R || .042, H = P.H || .14; s.o.add(K.lathe([[.001, 0], [R, .001], [R + .002, .008], [R + .002, H], [R - .004, H + .012], [R, H + .024]], K.glass(.28), 48)); s.lq = K.cyl(R - .001, R - .001, 1, suv(P.col, P.op || .75), 44); s.lq.castShadow = false; s.o.add(s.lq); s.lH = P.lh || H * .94; s.Z = H + .03; }
       s.cam = [0, s.Z / 2 + .035, 0, .42 + s.Z * 1.1, .35, 1.22];
     },
     reset(s) { s.view(s); }, step: (h, s) => s.t < 4,
@@ -121,12 +121,12 @@
         const w = K.std(0xffffff, { map: K.woodT(), roughness: .35 }), b = K.cast(new THREE.Mesh(new THREE.CylinderGeometry(.035, .075, .22, 4), w)); b.rotation.y = PI / 4; at(b, 0, .11, 0); g.add(b, at(box(.12, .012, .12, K.std(0x3b2414)), 0, .006, 0)); const p = at(box(.05, .15, .003, K.std(0xf8f1dc)), 0, .12, .0455); p.rotation.x = -.255 / 2; g.add(p);
         s.a = grp(K.rod([0, 0, 0], [0, .175, 0], .0016, K.metal(), 10), at(box(.018, .016, .008, K.metal(0xc99a3f, .3)), 0, .12, 0)); at(s.a, 0, .035, .062); s.a.rotation.order = 'ZXY'; g.add(s.a); s.cam = [0, .12, 0, .62, .25, 1.33]; return;
       }
-      const L = P.L, H = s.H = L + .12; g.add(K.stand(H, .36)); s.a = grp(K.rod([0, 0, 0], [0, -L + .018, 0], 0.0014, K.std(0x1f2937), 6), at(K.sph(.018, K.metal(0xc99a3f, .25), 32), 0, -L, 0)); at(s.a, 0, H, 0); g.add(s.a);
+      const L = P.L, H = s.H = P.H || L + .12, q = P.q || .018; g.add(K.stand(H, .36)); s.a = grp(K.rod([0, 0, 0], [0, -L + q, 0], 0.0014, K.std(0x1f2937), 6), at(K.sph(q, K.metal(0xc99a3f, .25), 32), 0, -L, 0)); at(s.a, 0, H, 0); g.add(s.a);
       if (P.sw) { s.tm = K.timer(.16); at(s.tm, .26, 0, .06); g.add(s.tm); } s.cam = [.05, H * .48, 0, H * 1.5 + .16, .15, 1.42];
     },
-    step(h, s) { const P = s.P; return P.k === 'met' ? true : !P.n || s.t < P.n * 2 * PI * Math.sqrt(P.L / G); },
+    step(h, s) { const P = s.P; return P.k === 'met' ? true : !P.n || s.t < P.n * 2 * PI * Math.sqrt(P.L / G) + (P.dt || 0); },
     reset(s) { s.view(s); },
-    view(s) { const P = s.P, t = s.t || 0, T = P.k === 'met' ? 2 * P.T : 2 * PI * Math.sqrt(P.L / G), e = P.k !== 'met' && P.n ? Math.min(t, P.n * T) : t; s.a.rotation.z = (P.k === 'met' ? .42 : .16) * Math.cos(2 * PI * e / T); s.N = Math.floor(e / T + 1e-3); if (s.tm) s.tm.userData.set(f(e, 1) + ' s'); },
+    view(s) { const P = s.P, t = s.t || 0, T = P.k === 'met' ? 2 * P.T : 2 * PI * Math.sqrt(P.L / G), e = P.k !== 'met' && P.n ? Math.min(t, P.n * T + (P.dt || 0)) : t; s.a.rotation.z = (P.k === 'met' ? .42 : .16) * Math.cos(2 * PI * e / T); s.e = e; s.N = Math.floor(e / T + 1e-3); if (s.tm) s.tm.userData.set(f(e, 1) + ' s'); },
     labels(s, L) { if (s.P.k === 'met') { L('m', ['metronom', 'метроном', 'metronome'], V3(0, .23, 0), '#fcd34d'); return; } L('p', ['mayatnik', 'маятник', 'pendulum'], V3(s.P.L * Math.sin(s.a.rotation.z), s.H - s.P.L, 0), '#fcd34d'); if (s.tm) L('t', ['sekundomer', 'секундомер', 'stopwatch'], V3(.26, .08, .06)); }
   });
 
@@ -149,5 +149,75 @@
     labels(s, L) { if (s.P.k === 'devor') return; L('t', ['sekundomer', 'секундомер', 'stopwatch'], V3(s.X, .12, .02)); if (s.dr) L('d', s.P.n1 || ['tomchilar', 'капли', 'drops'], V3(-.075, .1, 0), '#5fe8ff'); }
   });
 
-  M3D({ page: 'model-1-m', people: false, scenes: [olchov, menzurka, tarozi, suzish, mayatnik, soat], tour: [] });
+  /* ================= Mustaqil tajriba (tajriba-1-1 … 1-3.html, js/tajriba.js): o‘sha asboblar, o‘lchovni o‘quvchi bajaradi ================= */
+  const n = (((window.location || {}).pathname || '').match(/tajriba-(1-[1-3])/) || [])[1];
+  // har yangi shartda asbob qayta quriladi
+  const tajriba = (o, k) => ({ ...o, hid: 0, fresh: 0, ...k, P: { ...o.P, ...k.P }, reset(s) { const q = JSON.stringify(s.P); if (s.qr !== q) { s.qr = q; s.g.traverse(m => { if (m.geometry) m.geometry.dispose(); }); s.g.clear(); o.build(s, s.g); if (k.cam) s.cam = k.cam; } o.reset(s); } });
+  // shkalaning sath atrofidagi bo‘lagi: 1 cm³ = 6 px, bo‘linmasi 2 cm³
+  const shkala = V => { const y = v => 84 - (v - V) * 6; let o = `<rect x="4" y="84" width="152" height="80" fill="#3b9fd6" opacity=".55"/><path d="M4 0V164M156 0V164" stroke="#94a3b8" stroke-width="3"/>`; for (let v = Math.ceil((V - 13) / 2) * 2; v <= V + 13; v += 2) { const B = v % 10 === 0; o += `<path d="M22 ${y(v)}h${B ? 46 : 28}" stroke="#0f2a4a" stroke-width="${B ? 3 : 2}"/>` + (B ? `<text x="78" y="${y(v) + 7}" font-size="20" font-weight="700" fill="#0f2a4a">${v}</text>` : ''); } return `<svg viewBox="0 0 160 164" role="img" aria-label="${K.X('Menzurka shkalasi, eng kichik bo‘linma 2 cm³', 'Шкала мензурки, цена деления 2 см³', 'Scale of the measuring cylinder, smallest division 2 cm³')}">${o}</svg>`; };
+  const sharcha = tajriba(menzurka, {
+    kick: ['menzurka', 'мензурка', 'measuring cylinder'], title: ['Bitta sharchaning hajmi', 'Объём одного шарика', 'The volume of one ball'], text: ['Bir xil sharchalarni suvga tushiring. Sathlar ayirmasi hamma sharchalarning birgalikdagi hajmiga teng.', 'Опустите в воду одинаковые шарики. Разность уровней равна объёму всех шариков вместе.', 'Lower identical balls into the water. The difference in levels equals the volume of all the balls together.'], fml: ['V = (V₂ − V₁) : n'],
+    P: { k: 'sharcha', V1: 60, V2: 68, n: 4, r: 1.6, max: 100, d: 10 },
+    hud: s => `V<sub>1</sub> = <b>60 ${K.tr(U['cm³'])}</b> · n = <b>${s.P.n}</b>`
+  });
+  sharcha.exp = {
+    P: { V1: 60 }, set: (n, v) => ({ n, V2: 60 + n * v }),
+    a: { k: 'v', lab: ['Sharcha', 'Шарик', 'Ball'], o: [[1, ['Kichik', 'Маленький', 'Small']], [2, ['O‘rtacha', 'Средний', 'Medium']], [3, ['Katta', 'Большой', 'Large']]] },
+    x: { k: 'n', sym: 'n', lab: ['Sharchalar soni n', 'Число шариков n', 'Number of balls n'], min: 1, max: 8, st: 1, d: 0 },
+    y: { sym: 'V₂', u: U['cm³'], d: 0, tol: 1, oz: s => shkala(s.P.V2), read: s => s.P.V2, cam: [0, .108, 0, .2, 0, 1.55], lab: ['Avval sath V₁ = 60 edi, endi V₂ ni shkaladan o‘qing. Eng kichik bo‘linma 2 cm³', 'Сначала уровень был V₁ = 60, теперь считайте V₂ по шкале. Цена деления 2 см³', 'The level was V₁ = 60; now read V₂ from the scale. The smallest division is 2 cm³'] },
+    z: { sym: 'V', u: U['cm³'], d: 1, f: (n, V) => (V - 60) / n }, plot: { h: 'x', v: 'z' },
+    dalil: ['Sharchalar soni ortsa ham, bittasining hajmi deyarli o‘zgarmaydi. Sathni o‘qishdagi xato esa ko‘proq sharchaga bo‘linadi, shuning uchun natija aniqroq chiqadi.', 'Шариков стало больше, но объём одного почти не меняется. Зато ошибка считывания делится на большее число шариков, и результат точнее.', 'With more balls the volume of one hardly changes. The reading error is shared among more balls, so the result is more accurate.'],
+    faraz: { q: ['Sharchalar sonini 2 marta oshirsak, hisoblangan bitta sharcha hajmi qanday bo‘ladi?', 'Если взять в 2 раза больше шариков, каким получится вычисленный объём одного шарика?', 'If we use twice as many balls, what happens to the calculated volume of one ball?'], o: [['2 marta ortadi', 'Вырастет в 2 раза', 'It doubles'], ['Deyarli o‘zgarmaydi', 'Почти не изменится', 'It stays almost the same'], ['2 marta kamayadi', 'Уменьшится в 2 раза', 'It halves']], ok: 1 },
+    xato: { r: ['5', '70', '14,0'], q: ['Sinfdoshingiz shu qatorni yozdi. Qaysi ustunda xato bor?', 'Одноклассник записал такую строку. В каком столбце ошибка?', 'A classmate wrote this row. Which column is wrong?'], ok: 2, why: ['To‘g‘ri: V = (70 − 60) : 5 = 2,0 cm³. Sinfdoshingiz suvning boshlang‘ich hajmini ayirmagan.', 'Верно: V = (70 − 60) : 5 = 2,0 см³. Одноклассник не вычел начальный объём воды.', 'Right: V = (70 − 60) ÷ 5 = 2.0 cm³. Your classmate did not subtract the starting volume of water.'] }
+  };
+
+  const SU = { 1: 0x4aa8d8, .92: 0xe3b32a, 1.26: 0xe8eef2 }, R0 = .03;
+  const suyuqlik = tajriba(tarozi, {
+    kick: ['zichlik', 'плотность', 'density'], title: ['Suyuqlikning zichligi', 'Плотность жидкости', 'The density of a liquid'], text: ['Tarozi bo‘sh idish bilan nolga keltirilgan, shuning uchun u faqat suyuqlikning massasini ko‘rsatadi.', 'Весы обнулены вместе с пустым стаканом, поэтому показывают массу только жидкости.', 'The balance was set to zero with the empty beaker, so it shows the mass of the liquid only.'], fml: ['ρ = m : V'],
+    P: { k: 'idish', V: 100, m: 100, m0: 0, d: 1, R: R0, H: .085, col: SU[1], op: .75, lh: 1e-4 / PI / R0 / R0 },
+    hud: s => `V = <b>${f(s.P.V, 0)} ${K.tr(U['cm³'])}</b>`
+  });
+  suyuqlik.exp = {
+    P: {}, tarqoq: .006, set: (V, p, r) => ({ V, m: V * p * r, col: SU[p], lh: V * 1e-6 / PI / R0 / R0 }),
+    a: { k: 'ro', lab: ['Suyuqlik', 'Жидкость', 'Liquid'], o: [[1, ['Suv', 'Вода', 'Water']], [.92, ['O‘simlik moyi', 'Растительное масло', 'Vegetable oil']], [1.26, ['Glitserin', 'Глицерин', 'Glycerine']]] },
+    x: { k: 'V', sym: 'V', u: U['cm³'], lab: ['Menzurkada o‘lchangan hajm V', 'Объём V, отмеренный мензуркой', 'Volume V from the measuring cylinder'], min: 20, max: 200, st: 20, d: 0, v0: 60 },
+    y: { sym: 'm', u: U.g, d: 1, read: s => s.P.m, cam: [0, .035, .05, .34, 0, 1.4], lab: ['Tarozi tinchidi', 'Показание весов установилось', 'The balance has settled'] },
+    z: { sym: 'ρ', u: U['g/cm³'], d: 2, f: (V, m) => m / V }, plot: { h: 'x', v: 'y', fit: 1 },
+    dalil: ['Hajm necha marta ortsa, massa ham shuncha marta ortadi, ularning nisbati esa deyarli o‘zgarmaydi. Zichlik suyuqlikning miqdoriga emas, turiga bog‘liq.', 'Во сколько раз растёт объём, во столько же растёт масса, а их отношение почти не меняется. Плотность зависит от вида жидкости, а не от её количества.', 'The mass grows by the same factor as the volume, so their ratio hardly changes. Density depends on the kind of liquid, not on how much there is.'],
+    faraz: { q: ['Suvni 2 marta ko‘p quysak, uning zichligi qanday bo‘ladi?', 'Если налить воды в 2 раза больше, какой будет её плотность?', 'If we pour in twice as much water, what happens to its density?'], o: [['2 marta ortadi', 'Вырастет в 2 раза', 'It doubles'], ['Deyarli o‘zgarmaydi', 'Почти не изменится', 'It stays almost the same'], ['2 marta kamayadi', 'Уменьшится в 2 раза', 'It halves']], ok: 1 },
+    xato: { r: ['50', '46,0', '1,09'], q: ['Sinfdoshingiz shu qatorni yozdi. Qaysi ustunda xato bor?', 'Одноклассник записал такую строку. В каком столбце ошибка?', 'A classmate wrote this row. Which column is wrong?'], ok: 2, why: ['To‘g‘ri: ρ = 46,0 : 50 = 0,92 g/cm³. Sinfdoshingiz hajmni massaga bo‘lgan.', 'Верно: ρ = 46,0 : 50 = 0,92 г/см³. Одноклассник разделил объём на массу.', 'Right: ρ = 46.0 ÷ 50 = 0.92 g/cm³. Your classmate divided volume by mass.'] }
+  };
+
+  const davr = tajriba(mayatnik, {
+    kick: ['vaqt', 'время', 'time'], title: ['Mayatnikning davri', 'Период маятника', 'The period of a pendulum'], text: ['Davr qisqa vaqt, shuning uchun 10 ta tebranish vaqtini o‘lchab, uni 10 ga bo‘lamiz.', 'Период мал, поэтому измеряем время 10 колебаний и делим на 10.', 'One period is short, so we time 10 oscillations and divide by 10.'], fml: ['T = t : 10'], cam: [.09, .6, 0, 2.05, .12, 1.45],
+    P: { k: 'ip', L: .5, n: 10, sw: 1, H: 1.12, q: .014, dt: 0 }, hud: s => `L = <b>${f(s.P.L * 100, 0)} ${K.tr(U.cm)}</b> · N = <b>${s.N || 0}</b>`
+  });
+  davr.exp = {
+    // sekundomerni qo‘lda bosish har safar 0,15 s gacha farq beradi; sharchaning radiusi mis massasidan (8,5 g/cm³)
+    P: { n: 10, H: 1.12 }, tarqoq: .15, set: (L, m, r) => ({ L: L / 100, q: Math.cbrt(m / 8.5 * 3 / 4 / PI) / 100, dt: r - 1 }),
+    a: { k: 'm', lab: ['Yuk massasi', 'Масса груза', 'Mass of the bob'], o: [[50, ['50 g', '50 г', '50 g']], [100, ['100 g', '100 г', '100 g']], [200, ['200 g', '200 г', '200 g']]] },
+    x: { k: 'L', sym: 'L', u: U.cm, lab: ['Ip uzunligi L', 'Длина нити L', 'Length of the string L'], min: 20, max: 100, st: 5, d: 0, v0: 25 },
+    y: { sym: 't', u: U.s, d: 1, tol: .1, read: s => s.e, cam: [.26, .05, .06, .55, 0, 1.4], lab: ['10 ta tebranish tugadi, sekundomer to‘xtatildi', '10 колебаний завершены, секундомер остановлен', '10 oscillations are over and the stopwatch has stopped'] },
+    z: { sym: 'T', u: U.s, d: 2, f: (L, t) => t / 10 }, plot: { h: 'x', v: 'z' },
+    dalil: ['Ip 4 marta uzayganda davr taxminan 2 marta ortadi. Yukning massasi esa davrga deyarli ta’sir qilmaydi.', 'Когда нить становится в 4 раза длиннее, период растёт примерно в 2 раза. Масса груза на период почти не влияет.', 'When the string is 4 times longer, the period is about 2 times longer. The mass of the bob has almost no effect on the period.'],
+    faraz: { q: ['Ipni 25 cm dan 100 cm gacha, ya’ni 4 marta uzaytirsak, davr qanday o‘zgaradi?', 'Как изменится период, если удлинить нить с 25 до 100 см, то есть в 4 раза?', 'How will the period change if the string goes from 25 cm to 100 cm, that is, 4 times longer?'], o: [['4 marta ortadi', 'Вырастет в 4 раза', 'It becomes 4 times longer'], ['Taxminan 2 marta ortadi', 'Вырастет примерно в 2 раза', 'It becomes about 2 times longer'], ['O‘zgarmaydi', 'Не изменится', 'It does not change']], ok: 1 },
+    xato: { r: ['50', '14,2', '14,20'], q: ['Sinfdoshingiz shu qatorni yozdi. Qaysi ustunda xato bor?', 'Одноклассник записал такую строку. В каком столбце ошибка?', 'A classmate wrote this row. Which column is wrong?'], ok: 2, why: ['To‘g‘ri: T = 14,2 : 10 = 1,42 s. Sinfdoshingiz 10 ta tebranish vaqtini bitta tebranishniki deb yozgan.', 'Верно: T = 14,2 : 10 = 1,42 с. Одноклассник принял время 10 колебаний за время одного.', 'Right: T = 14.2 ÷ 10 = 1.42 s. Your classmate took the time of 10 oscillations as the time of one.'] }
+  };
+
+  const navbat = P => ({ s: P.s, P: P.P, go: 0, say: ['Endi navbat sizga. Faraz qiling, o‘lchang, jadvalni to‘ldiring va xulosa yozing.', 'Теперь ваша очередь. Выдвиньте гипотезу, проведите измерения, заполните таблицу и запишите вывод.', 'Now it is your turn. Make a prediction, take measurements, fill in the table and write a conclusion.'] }), yak = s => !!s.done;
+  const T1 = { s: 'menzurka', P: { n: 4, V2: 68 } }, T2 = { s: 'tarozi', P: { V: 100, m: 92, col: SU[.92], lh: 1e-4 / PI / R0 / R0 } }, T3 = { s: 'mayatnik', P: { L: .5, q: .014, dt: 0 } };
+  const TJ = {
+    '1-1': [sharcha, [{ ...T1, go: 0, cam: [0, .095, 0, .24, 0, 1.55], show: ['V₁ = 60 cm³'], say: ['Menzurkada oltmish kub santimetr suv bor. Sathni ko‘zimiz bilan bir balandlikda o‘qiymiz.', 'В мензурке шестьдесят кубических сантиметров воды. Уровень считываем, держа глаза на его высоте.', 'The measuring cylinder holds sixty cubic centimetres of water. We read the level with our eyes at the same height.'] },
+      { go: 1, until: yak, say: ['Suvga to‘rtta bir xil sharchani birma-bir tushiramiz. Har bir sharcha o‘z hajmicha suvni siqib chiqaradi va sath ko‘tariladi.', 'Опускаем в воду по одному четыре одинаковых шарика. Каждый вытесняет воду, равную своему объёму, и уровень поднимается.', 'We drop four identical balls into the water one by one. Each ball displaces its own volume of water, so the level rises.'] },
+      { cam: [0, .108, 0, .2, 0, 1.55], show: ['V = (68 − 60) : 4 = 2,0 cm³', 'V = (68 − 60) : 4 = 2,0 cm³', 'V = (68 − 60) : 4 = 2.0 cm³'], say: ['Yangi sath oltmish sakkiz. Ayirma sakkiz kub santimetr, uni to‘rtga bo‘lsak, bitta sharchaning hajmi ikki kub santimetr chiqadi.', 'Новый уровень шестьдесят восемь. Разность равна восьми кубическим сантиметрам, делим на четыре: объём одного шарика два кубических сантиметра.', 'The new level is sixty-eight. The difference is eight cubic centimetres; divided by four, it gives two cubic centimetres for one ball.'] }, navbat(T1)]],
+    '1-2': [suyuqlik, [{ ...T2, go: 0, say: ['Tarozida bo‘sh idish turibdi, ko‘rsatkich nolga keltirilgan. Menzurkada yuz kub santimetr moy o‘lchab oldik.', 'На весах стоит пустой стакан, показание обнулено. Мензуркой мы отмерили сто кубических сантиметров масла.', 'An empty beaker stands on the balance and the reading is set to zero. We have measured out one hundred cubic centimetres of oil.'] },
+      { go: 1, until: yak, say: ['Moyni idishga quyamiz. Tarozi faqat moyning massasini ko‘rsatadi.', 'Наливаем масло в стакан. Весы показывают массу только масла.', 'We pour the oil into the beaker. The balance shows the mass of the oil only.'] },
+      { cam: [0, .035, .05, .34, 0, 1.4], show: ['ρ = 92,0 : 100 = 0,92 g/cm³', 'ρ = 92,0 : 100 = 0,92 g/cm³', 'ρ = 92.0 : 100 = 0.92 g/cm³'], say: ['Massa to‘qson ikki gramm. Uni yuzga bo‘lamiz: har bir kub santimetr moyning massasi nol butun to‘qson ikki yuzdan gramm.', 'Масса девяносто два грамма. Делим на сто: масса каждого кубического сантиметра масла ноль целых девяносто две сотых грамма.', 'The mass is ninety-two grams. We divide by one hundred: each cubic centimetre of oil has a mass of zero point nine two grams.'] }, navbat(T2)]],
+    '1-3': [davr, [{ ...T3, go: 0, say: ['Ipning uzunligi ellik santimetr. Mayatnikni ozgina og‘diramiz va qo‘yib yuboramiz.', 'Длина нити пятьдесят сантиметров. Немного отклоняем маятник и отпускаем.', 'The string is fifty centimetres long. We pull the pendulum slightly to one side and let go.'] },
+      { go: 1, until: yak, say: ['Sekundomerni qo‘yib yuborish paytida yoqdik. Mayatnik borib, yana joyiga qaytganda bitta tebranish tugaydi. Shunday o‘nta tebranishni sanaymiz.', 'Секундомер включили в момент отпускания. Одно колебание — это путь маятника туда и обратно. Считаем десять таких колебаний.', 'We started the stopwatch at the moment of release. One oscillation is the swing there and back. We count ten of them.'] },
+      { cam: [.26, .05, .06, .55, 0, 1.4], show: ['T = 14,2 : 10 = 1,42 s', 'T = 14,2 : 10 = 1,42 s', 'T = 14.2 : 10 = 1.42 s'], say: ['O‘nta tebranishga o‘n to‘rt butun o‘ndan ikki sekund ketdi. Uni o‘nga bo‘lsak, davr bir butun qirq ikki yuzdan sekund chiqadi.', 'На десять колебаний ушло четырнадцать целых две десятых секунды. Делим на десять: период одна целая сорок две сотых секунды.', 'Ten oscillations took fourteen point two seconds. Divided by ten, that gives a period of one point four two seconds.'] }, navbat(T3)]]
+  };
+  if (n) M3D({ page: 'tajriba-' + n, people: false, scenes: [TJ[n][0]], tour: TJ[n][1] });
+  else M3D({ page: 'model-1-m', people: false, scenes: [olchov, menzurka, tarozi, suzish, mayatnik, soat], tour: [] });
+  window.TJ1 = TJ; // tools/ovoz-matn.js ovoz matnlarini shu yerdan yig‘adi
 })();

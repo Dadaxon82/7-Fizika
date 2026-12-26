@@ -193,7 +193,7 @@ def tol_note(s):
 YANGI = {"2.1": m21, **{f"{f[1]}.{f[2]}": importlib.import_module(f[:-3]) for f in sorted(os.listdir(os.path.dirname(os.path.abspath(__file__)))) if re.fullmatch(r"y\d\d\.py", f)}}  # gen/yNN.py qo‘shilishi bilan mavzu yoqiladi
 METOD = {**YANGI, "2.1": metod21}
 MASALALI = {**{f"1.{i}": importlib.import_module(f"m1{i}") for i in (1, 2, 3)}, **YANGI}  # masalalar sahifasi bor mavzular; 1-bobda faqat shu sahifa yangi
-FULL |= {f"masala-{n.replace('.', '-')}.html" for n in MASALALI} | {f"bsb-{b}.html" for b in bsb.BSB}
+FULL |= {f"masala-{n.replace('.', '-')}.html" for n in MASALALI} | {f"bsb-{b}.html" for b in bsb.BSB} | {f"tajriba-1-{i}.html" for i in (1, 2, 3)}
 UCH = [("mavzu", TT("Mavzu bayoni", "Объяснение темы", "Lesson")), ("mashq", TT("Mashq daftari", "Рабочая тетрадь", "Workbook")), ("masala", TT("Mustaqil masalalar", "Самостоятельные задачи", "Independent problems"))]
 
 
@@ -470,6 +470,8 @@ def masala_page(t, nxt):
     n = t["n"]; x = n.replace(".", "-"); B = BOB_OF[t["bob"]]
     S = MASALALI[n].bolimlar(yech.karta, yech.shart, MASALALI[n].FOTO.get, lambda s: f"<p>{s}</p>")
     nk = sum(b.count('class="mcard"') for _, _, b in S)
+    if n in TJ1:
+        S.insert(1, tajriba1(n))
     nom = masala_nom(t)
     izoh = TT(f"«{t['title']}» mavzusi bo‘yicha mualliflik masalalari: 3D sahna, ovozli shart va bosqichma-bosqich tekshiruv.", *MASALALI[n].IZOH)
     h = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], n), (None, UCH[2][1])], f"{t['bob']}-BOB · {B['title']}", nom, izoh,
@@ -630,6 +632,18 @@ GLTF = '<script src="vendor/three/GLTFLoader.js"></script><script src="vendor/th
 # 2.1 dan boshlab modellar: matnlar L() bilan modellar.py da, dvigatel — js/m3d.js
 from modellar import M as _M
 MODELS.update({n: (f"model-{n.replace('.', '-')}.html", a, b, f"model-{n.replace('.', '-')}.js") for n, (a, b) in _M.items()})
+
+
+# 1-bobning mustaqil tajribalari: tasdiqlangan modellar o‘zgarmaydi, tajriba masalalar sahifasida ochiladi (js/model-1-m.js oxiri)
+TJ1 = {"1.1": ("bitta sharchaning hajmi", "объём одного шарика", "the volume of one ball"), "1.2": ("suyuqlikning zichligi", "плотность жидкости", "the density of a liquid"), "1.3": ("mayatnikning davri", "период маятника", "the period of a pendulum")}
+
+
+def tajriba1(n):
+    f = f"tajriba-{n.replace('.', '-')}.html"; T = TT(*TJ1[n])
+    return ("model3d", TT("Mustaqil tajriba (3D)", "Самостоятельный опыт (3D)", "Independent experiment (3D)"),
+            f'<p>{TT("Avval ovozli namoyishni ko‘ring. Keyin «Mustaqil tajriba» tugmasini bosing: faraz qiling, asbobni o‘qing, jadval va grafikni to‘ldiring, xulosa yozing.", "Сначала посмотрите демонстрацию с озвучкой. Затем нажмите «Самостоятельный опыт»: выдвиньте гипотезу, считайте показания, заполните таблицу и график, запишите вывод.", "First watch the narrated demonstration. Then press “Independent experiment”: make a prediction, read the instrument, fill in the table and the graph, and write a conclusion.")}</p>'
+            f'<div class="m3d-wrap"><iframe class="m3d" src="{f}" title="Interaktiv model: {T} (3D)" loading="lazy" allow="autoplay; fullscreen"></iframe></div>'
+            f'<div class="m3d-bar"><button class="voice-btn" type="button" data-m3d-tour>{SPEAKER}<span>Ovozli namoyish</span></button><a class="secondary btn" href="{f}" target="_blank" rel="noopener">To‘liq oynada ochish ↗</a></div>')
 
 
 def TAJRIBA(js):  # modelda «Mustaqil tajriba» (scene.exp) bormi
@@ -824,6 +838,8 @@ def main():
         write(f, pg)
     for n, (mf, mt, _, js) in MODELS.items():
         write(mf, model_page(mf, mt, js))
+    for n in TJ1:
+        write(f"tajriba-{n.replace('.', '-')}.html", model_page("", TT(*TJ1[n]), "model-1-m.js"))
     write("model-1-m.html", model_page("model-1-m.html", TT("1-bob masalalari uchun sahnalar", "Сцены к задачам главы 1", "Scenes for the chapter 1 problems"), "model-1-m.js"))
     for L in LABS:
         write(L["file"], lab_page(L))

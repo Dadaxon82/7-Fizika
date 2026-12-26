@@ -47,3 +47,14 @@ Muhit o‘sha: Chromium (Playwright); haqiqiy telefonda sinalmagan.
 | Masala tekshiruvi brauzerda, 49 band × 3 til: to‘g‘ri yechim, xato formula, birliksiz, xato son, bo‘sh, yordam | 147 / 147 |
 | Navigatsiya va siljish: 1-bobning 9 sahifasi × 3 til × 320/360/1280 px | 81 / 81 |
 | 36 masala sahnasi, 640 va 330 px kenglikda ko‘zdan kechirildi | yozuvlar tarjima qilingan, tugmalar bir-birini yopmaydi (tor ekranda tuzatildi) |
+
+## 8 bob uchun BSB va 1-bob mustaqil tajribasi (2026-12-26)
+
+Muhit o‘sha: Chromium (Playwright), WebGL chizishi dasturiy; haqiqiy telefonda sinalmagan.
+
+| Tekshiruv | Natija |
+|---|---|
+| `node tools/yechim.test.js` (24 ta yangi BSB masalasi va ularning yangi sonli variantlari bilan) | 4701 / 4701 |
+| BSB, 8 bob × 3 til, 320/360/1280 px: javob oldindan ko‘rinmasligi, to‘liqsiz topshirishda ogohlantirish, xatoli ish 17/20 va izohlari, yangi sonlar bilan to‘g‘ri ish 20/20, havolalar, natija saqlanishi | 372 / 372 |
+| Tajriba 1.1–1.3 × 3 til: faraz, 6 o‘lchov, noto‘g‘ri o‘qish rad etilishi, jadval, grafik, xatoni topish, xulosa | o‘tdi |
+| Namoyish masalalar sahifasidan ishga tushirildi, 4 qadam, oxirida mustaqil tajriba ochildi (1.1 UZ, 1.2 RU, 1.3 EN) | 3 / 3 |
