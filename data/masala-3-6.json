@@ -1,0 +1,584 @@
+{
+"F7-B03-M06-T04": {
+"s": "daryo",
+"P": {
+"b": 4,
+"c": 3,
+"q": 0
+},
+"h": "4,0 N ⊥ 3,0 N;  1,5; 0,2 m/s;  4 ⊥ 3 m/s",
+"giv": {
+"F1": [
+4,
+"N"
+],
+"F2": [
+3,
+"N"
+],
+"v1": [
+4,
+"m/s"
+],
+"v2": [
+3,
+"m/s"
+]
+},
+"say": [
+[
+"Vektorlarni qo‘shish.",
+"Сложение векторов.",
+"Adding vectors."
+],
+[
+"Raketaga 4,0 N gorizontal va 3,0 N vertikal kuch ta’sir qiladi. Natijaviy kuch? 1,5 m/s da 0,2 m/s oqimga qarshi suzsangiz, natijaviy tezlik? Qayiq janubga 4 m/s, oqim sharqqa 3 m/s. Natijaviy tezlik?",
+"На ракету действуют силы 4,0 Н по горизонтали и 3,0 Н по вертикали. Равнодействующая? Вы плывёте со скоростью 1,5 м/с против течения 0,2 м/с. Результирующая скорость? Лодка плывёт на юг со скоростью 4 м/с, течение — на восток, 3 м/с. Результирующая скорость?",
+"Forces of 4.0 N horizontally and 3.0 N vertically act on a rocket. What is the resultant? You swim at 1.5 m/s against a current of 0.2 m/s. What is your resultant velocity? A boat heads south at 4 m/s and the current flows east at 3 m/s. What is the resultant velocity?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-T01": {
+"s": "chizma",
+"P": {
+"a": 5,
+"b": 4,
+"g": 60
+},
+"h": "→ F, v, W   |   m, t, E",
+"giv": {},
+"say": [
+[
+"Kattaliklar: kuch, yo‘l, harorat, massa, gravitatsion maydon kuchlanganligi, tezlik (vektor tezlik), og‘irlik, energiya, elektr maydon kuchlanganligi, vaqt.",
+"Величины: сила, путь, температура, масса, напряжённость гравитационного поля, скорость (вектор), сила тяжести, энергия, напряжённость электрического поля, время.",
+"Quantities: force, distance, temperature, mass, gravitational field strength, velocity, weight, energy, electric field strength, time."
+],
+[
+"Qaysilari vektor, qaysilari skalyar?",
+"Какие из них векторы, а какие скаляры?",
+"Which are vectors and which are scalars?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-T02": {
+"s": "chizma",
+"P": {
+"a": 8,
+"b": 6,
+"g": 180
+},
+"h": "F₁ = 10 N · F₂ = 7 N",
+"giv": {
+"F1": [
+10,
+"N"
+],
+"F2": [
+7,
+"N"
+]
+},
+"say": [
+[
+"3.10-rasm: brusokka 10 N chapga va 7 N o‘ngga kuch ta’sir qilmoqda.",
+"Рис. 3.10: на брусок действуют силы 10 Н влево и 7 Н вправо.",
+"Figure 3.10: forces of 10 N to the left and 7 N to the right act on a block."
+],
+[
+"Natijaviy kuchni toping.",
+"Найдите равнодействующую силу.",
+"Find the resultant force."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-T03": {
+"s": "shar",
+"P": {
+"L": 8.4,
+"w": 1.6
+},
+"h": "300 N ↑ · 200 N ↓ · 400 N →",
+"giv": {
+"F1": [
+400,
+"N"
+],
+"F2": [
+100,
+"N"
+]
+},
+"say": [
+[
+"3.11-rasm: jismga 300 N yuqoriga, 200 N pastga va 400 N o‘ngga kuch ta’sir qilmoqda.",
+"Рис. 3.11: на тело действуют силы 300 Н вверх, 200 Н вниз и 400 Н вправо.",
+"Figure 3.11: forces of 300 N up, 200 N down and 400 N to the right act on an object."
+],
+[
+"Vertikal natijaviy kuch. Umumiy natijaviy kuch kattaligi. Natijaviy kuchning gorizontal bilan burchagi.",
+"Вертикальная равнодействующая сила. Величина общей равнодействующей силы. Угол равнодействующей силы с горизонталью.",
+"The resultant vertical force. The size of the overall resultant force. The angle of the resultant force to the horizontal."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O01": {
+"s": "chizma",
+"P": {
+"a": 8,
+"b": 5,
+"g": 150
+},
+"h": "800 m · 500 m →",
+"giv": {},
+"say": [
+[
+"Ikki o‘quvchi: «Uydan maktabgacha 800 m» va «Maktab uydan 500 m sharqda» deb aytdi.",
+"Два ученика сказали: «От дома до школы 800 м» и «Школа в 500 м к востоку от дома».",
+"Two students say: “It is 800 m from home to school” and “The school is 500 m east of home”."
+],
+[
+"Qaysi gapda vektor kattalik aytilgan? Farqini tushuntiring.",
+"В какой фразе названа векторная величина? Объясните разницу.",
+"Which statement gives a vector? Explain the difference."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O02": {
+"s": "chizma",
+"P": {
+"a": 6,
+"b": 5,
+"g": 0
+},
+"h": "45 N · 35 N",
+"giv": {
+"F1": [
+45,
+"N"
+],
+"F2": [
+35,
+"N"
+]
+},
+"say": [
+[
+"Qutini ikki bola bir tomonga 45 N va 35 N kuch bilan itarmoqda.",
+"Двое ребят толкают ящик в одну сторону с силами 45 Н и 35 Н.",
+"Two children push a box in the same direction with 45 N and 35 N."
+],
+[
+"Natijaviy kuchni toping. Biri teskari tomondan itarsa-chi?",
+"Найдите равнодействующую силу. А если один толкает навстречу?",
+"Find the resultant force. What if one of them pushes the opposite way?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O03": {
+"s": "shatak",
+"P": {
+"a": 120,
+"b": 90,
+"g": 90
+},
+"h": "120 kN ⊥ 90 kN",
+"giv": {
+"F1": [
+120,
+"kN"
+],
+"F2": [
+90,
+"kN"
+]
+},
+"say": [
+[
+"Portda ikki shatakchi kemani to‘g‘ri burchak ostida tortmoqda: 120 kN va 90 kN.",
+"В порту два буксира тянут судно под прямым углом друг к другу: 120 кН и 90 кН.",
+"In a harbour two tugs pull a ship at right angles to each other with 120 kN and 90 kN."
+],
+[
+"Natijaviy kuchni toping.",
+"Найдите равнодействующую силу.",
+"Find the resultant force."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O04": {
+"s": "daryo",
+"P": {
+"b": 5,
+"c": 1.5,
+"q": 0
+},
+"h": "5,0 m/s · 1,5 m/s",
+"giv": {
+"v1": [
+5,
+"m/s"
+],
+"v2": [
+1.5,
+"m/s"
+],
+"s": [
+700,
+"m"
+]
+},
+"say": [
+[
+"Daryoda qayiq suvga nisbatan 5,0 m/s, oqim 1,5 m/s.",
+"Лодка движется относительно воды со скоростью 5,0 м/с, течение 1,5 м/с.",
+"A boat moves at 5.0 m/s relative to the water and the current is 1.5 m/s."
+],
+[
+"Oqim bo‘ylab tezligini toping. Oqimga qarshi 700 m ni qancha vaqtda bosib o‘tadi?",
+"Найдите скорость по течению. За какое время она пройдёт 700 м против течения?",
+"Find its speed downstream. How long does it take to go 700 m upstream?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O05": {
+"s": "samolyot",
+"P": {
+"v": 240
+},
+"h": "240 m/s ↑ · 32 m/s →",
+"f": "2-1",
+"giv": {
+"v1": [
+240,
+"m/s"
+],
+"v2": [
+32,
+"m/s"
+]
+},
+"say": [
+[
+"Samolyot shimolga 240 m/s da uchmoqda, shamol sharqqa 32 m/s.",
+"Самолёт летит на север со скоростью 240 м/с, ветер дует на восток со скоростью 32 м/с.",
+"An aircraft flies north at 240 m/s and the wind blows east at 32 m/s."
+],
+[
+"Shamol samolyotni qaysi burchakka og‘diradi?",
+"На какой угол ветер отклоняет самолёт?",
+"By what angle does the wind turn the aircraft off course?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O06": {
+"s": "chizma",
+"P": {
+"a": 6,
+"b": 8,
+"g": 90
+},
+"h": "F₁ = 6 □ · F₂ = 8 □ · 1 □ = 5 N",
+"giv": {
+"F1": [
+30,
+"N"
+],
+"F2": [
+40,
+"N"
+]
+},
+"say": [
+[
+"Katak daftarga masshtab bilan (1 katak = 5 N) kuchlar chizilgan: F₁ o‘ngga 6 katak, F₂ yuqoriga 8 katak.",
+"На клетчатой бумаге в масштабе (1 клетка = 5 Н) начерчены силы: F₁ вправо 6 клеток, F₂ вверх 8 клеток.",
+"Forces are drawn to scale on squared paper (1 square = 5 N): F₁ is 6 squares to the right and F₂ is 8 squares up."
+],
+[
+"Natijaviy kuchni nyutonda toping.",
+"Найдите равнодействующую в ньютонах.",
+"Find the resultant in newtons."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O07": {
+"s": "shar",
+"P": {
+"L": 8.6,
+"w": 0.8
+},
+"h": "26 N ↑ · 20 N ↓ · 8 N →",
+"giv": {
+"F1": [
+6,
+"N"
+],
+"W": [
+20,
+"N"
+],
+"F2": [
+8,
+"N"
+]
+},
+"say": [
+[
+"Dronni motorlari 26 N kuch bilan yuqoriga ko‘taradi. Og‘irligi 20 N, yon shamol kuchi 8 N.",
+"Моторы поднимают дрон с силой 26 Н. Его вес 20 Н, боковой ветер действует с силой 8 Н.",
+"The motors lift a drone with 26 N. Its weight is 20 N and a side wind pushes with 8 N."
+],
+[
+"Vertikal natijaviy kuchni toping. Umumiy natijaviy kuchni toping. Dron gorizontga nisbatan qaysi burchak ostida harakatlanadi?",
+"Найдите вертикальную равнодействующую. Найдите полную равнодействующую. Под каким углом к горизонту движется дрон?",
+"Find the vertical resultant force. Find the overall resultant force. At what angle to the horizontal does the drone move?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O08": {
+"s": "daryo",
+"P": {
+"b": 4,
+"c": 1.5,
+"q": 0
+},
+"h": "120 m · 4,0 m/s · 1,5 m/s",
+"giv": {
+"d": [
+120,
+"m"
+],
+"v1": [
+4,
+"m/s"
+],
+"v2": [
+1.5,
+"m/s"
+],
+"t": [
+30,
+"s"
+]
+},
+"say": [
+[
+"Kengligi 120 m daryoda qayiq qirg‘oqqa tik 4,0 m/s da suzmoqda, oqim 1,5 m/s.",
+"Лодка плывёт перпендикулярно берегу со скоростью 4,0 м/с через реку шириной 120 м, течение 1,5 м/с.",
+"A boat heads straight across a 120 m wide river at 4.0 m/s and the current is 1.5 m/s."
+],
+[
+"O‘tish vaqtini toping. Qayiq qancha pastga surilib tushadi?",
+"Найдите время переправы. На сколько лодку снесёт вниз по течению?",
+"Find the crossing time. How far downstream does the boat land?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O09": {
+"s": "chizma",
+"P": {
+"a": 4,
+"b": 3,
+"g": 120
+},
+"h": "3 N · 4 N",
+"giv": {},
+"say": [
+[
+"O‘quvchi: «3 N va 4 N kuchlarning yig‘indisi doim 7 N», dedi.",
+"Ученик сказал: «Сумма сил 3 Н и 4 Н всегда равна 7 Н».",
+"A student says: “Forces of 3 N and 4 N always add up to 7 N.”"
+],
+[
+"Yig‘indi qaysi oraliqda bo‘lishi mumkin? Misollar bilan rad eting.",
+"В каких пределах может быть сумма? Опровергните на примерах.",
+"Between what values can the sum be? Disprove it with examples."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O10": {
+"s": "chizma",
+"P": {
+"a": 8,
+"b": 6,
+"g": 90
+},
+"h": "2,4 N ⊥ 1,8 N",
+"giv": {
+"F1": [
+2.4,
+"N"
+],
+"F2": [
+1.8,
+"N"
+]
+},
+"say": [
+[
+"Halqaga uchta dinamometr ulangan va halqa tinch turibdi. Ikkitasi to‘g‘ri burchak ostida 2,4 N va 1,8 N ko‘rsatmoqda.",
+"К кольцу прикреплены три динамометра, кольцо неподвижно. Два под прямым углом показывают 2,4 Н и 1,8 Н.",
+"Three newton meters are attached to a ring that is at rest. Two at right angles read 2.4 N and 1.8 N."
+],
+[
+"Uchinchi dinamometr qancha ko‘rsatadi? Tajribada 2,9 N chiqdi. Xatolik qayerdan bo‘lishi mumkin?",
+"Что показывает третий динамометр? В опыте получилось 2,9 Н. Откуда может быть погрешность?",
+"What does the third newton meter read? The experiment gave 2.9 N. Where could the error come from?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O11": {
+"s": "daryo",
+"P": {
+"b": 5,
+"c": 3,
+"q": 35
+},
+"h": "60 m · 5,0 m/s · 3,0 m/s",
+"giv": {
+"v1": [
+5,
+"m/s"
+],
+"v2": [
+3,
+"m/s"
+],
+"d": [
+60,
+"m"
+],
+"v": [
+4,
+"m/s"
+]
+},
+"say": [
+[
+"Kengligi 60 m daryoda parom to‘g‘ri qarshidagi bekatga borishi kerak. Paromning suvdagi tezligi 5,0 m/s, oqim 3,0 m/s.",
+"Паром должен прийти на пристань точно напротив через реку шириной 60 м. Скорость парома в воде 5,0 м/с, течение 3,0 м/с.",
+"A ferry has to reach a landing directly opposite across a 60 m wide river. Its speed in the water is 5.0 m/s and the current is 3.0 m/s."
+],
+[
+"Burnini oqimga qarshi burgan paromning qirg‘oqqa tik tezligini toping. O‘tish vaqtini toping. Bahorda oqim 5,0 m/s dan oshsa, parom to‘g‘ri qarshiga bora oladimi? Qaror taklif qiling.",
+"Найдите скорость парома поперёк реки, если нос повёрнут против течения. Найдите время переправы. Весной течение быстрее 5,0 м/с. Сможет ли паром прийти точно напротив? Предложите решение.",
+"Find the speed straight across when the bow is turned upstream. Find the crossing time. In spring the current is faster than 5.0 m/s. Can the ferry still go straight across? Suggest a solution."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M06-O12": {
+"s": "chizma",
+"P": {
+"a": 8,
+"b": 6,
+"g": 90
+},
+"h": "1,2 km → · 0,9 km ↑ · 3,5 km",
+"giv": {
+"s1": [
+1.2,
+"km"
+],
+"s2": [
+0.9,
+"km"
+],
+"s3": [
+1.5,
+"km"
+]
+},
+"say": [
+[
+"Siz qutqaruvchilar uchun dron yo‘nalishini rejalashtirasiz. Dron avval sharqqa 1,2 km, so‘ng shimolga 0,9 km uchadi. Batareya 3,5 km ga yetadi.",
+"Вы планируете маршрут дрона для спасателей. Дрон летит на восток 1,2 км, затем на север 0,9 км. Батареи хватает на 3,5 км.",
+"You plan a drone route for a rescue team. The drone flies 1.2 km east and then 0.9 km north. The battery lasts for 3.5 km."
+],
+[
+"Dron bazadan qancha uzoqda (ko‘chish)? To‘g‘ri chiziq bo‘ylab qaytsa, jami yo‘lni toping. Batareya yetadimi? Yaxshiroq reja tuzing.",
+"На каком расстоянии от базы дрон (перемещение)? Найдите весь путь, если дрон вернётся по прямой. Хватит ли батареи? Составьте лучший план.",
+"How far is the drone from base (its displacement)? Find the total distance if it returns in a straight line. Is the battery enough? Make a better plan."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

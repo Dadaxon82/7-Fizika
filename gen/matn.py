@@ -44,7 +44,7 @@ _AT = re.compile(r"<(\w+)((?:\s+[\w-]+=\"[^\"]*\")+)\s*(/?)>")
 
 def kalit(s):
     """Solishtirish kaliti: yangi alifbo, teglar atributlari tartiblangan, chetdagi bo‘shliqlarsiz."""
-    s = norm(html_to_new(s) if "‘" in s or "sh" in s or "ch" in s else s)
+    s = norm(html_to_new(s) if re.search("‘|[sc]h", s, re.I) else s)
     return _AT.sub(lambda m: f"<{m[1]} " + " ".join(sorted(re.findall(r'[\w-]+="[^"]*"', m[2]))) + f"{m[3]}>", s)
 
 
@@ -99,7 +99,7 @@ def sof(s):
     t = _BT.sub(lambda m: " " + m[1] + " ", t)
     t = re.sub(r"\\[a-zA-Z]+", " ", t)
     t = re.sub(rf"(?<![^\W\d])(?:{_B})(?![^\W\d])", " ", t)
-    return not re.search(r"[^\W\d_]{2,}", re.sub(r"\b(?:Δ?[A-Za-zΔρ]|v₀|Δ[a-zA-Z]|SI|Ek|Ep|PISA|UDL|Core|Supplement|Mpc|vt|at|mg|mgh|mv|ma|Vρ|gh|ph|pV|pA|Fd|Fs|Fx|Ft|Pt|kx|ut|as|ρgh|ρV|lt|ln|sin|cos|tg)\b", " ", t)) or re.fullmatch(r"[\sA-Z0-9\-–.]*", t) is not None
+    return not re.search(r"[^\W\d_]{2,}", re.sub(r"\b(?:Δ?[A-Za-zΔρ]|v₀|Δ[a-zA-Z]|SI|Ek|Ep|PISA|UDL|Core|Supplement|Mpc|vt|at|mg|mgh|mv|ma|Vρ|gh|ph|pV|pA|Fd|Fs|Fx|Ft|Pt|kx|ut|as|ρgh|ρV|lt|ln|sin|cos|tg|arctg|tan)\b", " ", t)) or re.fullmatch(r"[\sA-Z0-9\-–.]*", t) is not None
 
 
 # (o‘zbekcha qolip — yangi alifboda, {} = ichki matn; ruscha; inglizcha)

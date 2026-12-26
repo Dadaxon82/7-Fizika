@@ -92,6 +92,14 @@ M = {
         "Kuch qancha katta bo‘lsa yoki qancha uzoq ta’sir etsa, tezlik shuncha ko‘p o‘zgaradi: \\(F\\Delta t = \\Delta(mv)\\).",
         "Impuls faqat tashqi kuchlar ta’sir etmaganda saqlanadi; masalalarda ishqalanish e’tiborga olinmaydi.",
         "To‘qnashuv vaqti uzaytirilsa (prujina, havo yostig‘i), xuddi shu impuls o‘zgarishi kichikroq kuch bilan yuz beradi."]),
+"3.6": dict(
+    maq=["vektor va skalyar kattaliklarni ajratasiz;",
+         "bir chiziqdagi va to‘g‘ri burchak ostidagi vektorlarni qo‘shasiz;",
+         "natijaviy vektor yo‘nalishini burchak bilan aytasiz."],
+    es=["Skalyar kattalikning faqat son qiymati bor, vektor kattalikning esa yo‘nalishi ham bor.",
+        "Bir tomonga yo‘nalgan vektorlar qo‘shiladi, qarama-qarshi yo‘nalganlari ayiriladi.",
+        "To‘g‘ri burchak ostidagi ikki vektor uchun: \\(R^2 = F_x^2 + F_y^2\\).",
+        "Natijaviy kuchning kattaligi bilan birga yo‘nalishini ham yozing."]),
 "4.1": dict(
     maq=["aylanish effekti (kuch momenti) va muvozanat haqidagi tushunchangizni tekshirasiz;",
          "kuch momentining kuchga va masofaga bog‘liqligini tushuntirasiz."],

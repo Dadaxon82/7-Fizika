@@ -43,40 +43,40 @@
 "voice": 386
 },
 "mavzu-3-1.html": {
-"n": 403,
-"ru": 403,
-"en": 403,
-"voice": 264
+"n": 471,
+"ru": 471,
+"en": 471,
+"voice": 275
 },
 "mavzu-3-2.html": {
-"n": 387,
-"ru": 387,
-"en": 387,
-"voice": 241
+"n": 480,
+"ru": 480,
+"en": 480,
+"voice": 275
 },
 "mavzu-3-3.html": {
-"n": 367,
-"ru": 367,
-"en": 367,
-"voice": 229
+"n": 464,
+"ru": 464,
+"en": 464,
+"voice": 266
 },
 "mavzu-3-4.html": {
-"n": 511,
-"ru": 511,
-"en": 511,
-"voice": 399
+"n": 555,
+"ru": 555,
+"en": 555,
+"voice": 371
 },
 "mavzu-3-5.html": {
-"n": 595,
-"ru": 595,
-"en": 595,
-"voice": 509
+"n": 587,
+"ru": 587,
+"en": 587,
+"voice": 410
 },
 "mavzu-3-6.html": {
-"n": 438,
-"ru": 438,
-"en": 438,
-"voice": 306
+"n": 492,
+"ru": 492,
+"en": 492,
+"voice": 299
 },
 "mavzu-4-1.html": {
 "n": 409,
@@ -229,34 +229,40 @@
 "voice": 148
 },
 "mashq-3-1.html": {
-"n": 155,
-"ru": 155,
-"en": 155,
-"voice": 87
+"n": 145,
+"ru": 145,
+"en": 145,
+"voice": 79
 },
 "mashq-3-2.html": {
-"n": 131,
-"ru": 131,
-"en": 131,
-"voice": 64
+"n": 125,
+"ru": 125,
+"en": 125,
+"voice": 61
 },
 "mashq-3-3.html": {
-"n": 112,
-"ru": 112,
-"en": 112,
-"voice": 51
+"n": 113,
+"ru": 113,
+"en": 113,
+"voice": 50
 },
 "mashq-3-4.html": {
-"n": 159,
-"ru": 159,
-"en": 159,
-"voice": 94
+"n": 140,
+"ru": 140,
+"en": 140,
+"voice": 82
 },
 "mashq-3-5.html": {
-"n": 206,
-"ru": 206,
-"en": 206,
-"voice": 157
+"n": 169,
+"ru": 169,
+"en": 169,
+"voice": 130
+},
+"mashq-3-6.html": {
+"n": 135,
+"ru": 135,
+"en": 135,
+"voice": 79
 },
 "mashq-4-1.html": {
 "n": 144,
@@ -390,6 +396,42 @@
 "en": 198,
 "voice": 77
 },
+"masala-3-1.html": {
+"n": 198,
+"ru": 198,
+"en": 198,
+"voice": 78
+},
+"masala-3-2.html": {
+"n": 196,
+"ru": 196,
+"en": 196,
+"voice": 77
+},
+"masala-3-3.html": {
+"n": 195,
+"ru": 195,
+"en": 195,
+"voice": 78
+},
+"masala-3-4.html": {
+"n": 189,
+"ru": 189,
+"en": 189,
+"voice": 75
+},
+"masala-3-5.html": {
+"n": 180,
+"ru": 180,
+"en": 180,
+"voice": 69
+},
+"masala-3-6.html": {
+"n": 196,
+"ru": 196,
+"en": 196,
+"voice": 78
+},
 "qoshimcha.html": {
 "n": 123,
 "ru": 57,
@@ -415,10 +457,10 @@
 "voice": 175
 },
 "minnatdorlik.html": {
-"n": 62,
+"n": 64,
 "ru": 21,
 "en": 21,
-"voice": 36
+"voice": 38
 },
 "model-1-1.html": {
 "n": 8,
@@ -685,10 +727,10 @@
 "voice": 3
 },
 "index.html": {
-"n": 171,
+"n": 178,
 "ru": 17,
 "en": 17,
-"voice": 139
+"voice": 146
 },
 "annotatsiya.html": {
 "n": 41,

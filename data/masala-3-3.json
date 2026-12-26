@@ -1,0 +1,462 @@
+{
+"F7-B03-M03-T01": {
+"s": "strob",
+"P": {
+"p": 0
+},
+"h": "t = 0; 1; 2; 3 · 0,1 s",
+"f": "3-2",
+"giv": {},
+"say": [
+[
+"Galiley Piza minorasidan jismlar tashlagan (3.6-rasm: teng vaqt oraliqlaridagi holatlar).",
+"Галилей бросал тела с Пизанской башни (рис. 3.6: положения через равные промежутки времени).",
+"Galileo dropped objects from the Tower of Pisa (figure 3.6: positions at equal time intervals)."
+],
+[
+"Nuqtalar orasidagi masofa ortib boradi. Bu nima haqida xabar beradi? Xuddi shunday yuzali, lekin og‘irroq jism uchun nuqtalar qanday bo‘ladi? Toshni parashyutga bog‘lab tashlansa-chi? O‘simlik moyida tushayotgan tosh uchun v(t) grafigi qanday bo‘ladi?",
+"Расстояния между точками растут. О чём это говорит? Какими будут точки для более тяжёлого тела с такой же площадью? А если камень привязать к парашюту? Каким будет график v(t) для камня, падающего в растительном масле?",
+"The distances between the dots increase. What does this tell you? What would the dots look like for a heavier object of the same area? What if the stone is tied to a parachute? What would the v(t) graph look like for a stone falling in vegetable oil?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-T02": {
+"s": "ip",
+"P": {
+"m": 0.5,
+"v": 3,
+"r": 1
+},
+"h": "m · v · r",
+"giv": {},
+"say": [
+[
+"Bosqon uloqtiruvchi bosqonni simda aylantiradi va maksimal tezlikda qo‘yib yuboradi.",
+"Метатель вращает молот на тросе и отпускает его при максимальной скорости.",
+"A hammer thrower whirls the hammer on a wire and lets go at maximum speed."
+],
+[
+"Bosqon tezligi ortgan sari simdagi taranglik kuchi qanday o‘zgaradi? Bosqon tezligi yo‘nalishi va aylanishni ta’minlovchi kuchni tavsiflang. Sim kaltaroq bo‘lsa (tezlik o‘sha-o‘sha), kuch qanday o‘zgaradi? Massa oshirilsa-chi?",
+"Как меняется сила натяжения троса с ростом скорости молота? Опишите направление скорости молота и силу, обеспечивающую вращение. Как изменится сила, если трос короче (скорость та же)? А если увеличить массу?",
+"How does the tension in the wire change as the hammer speeds up? Describe the direction of the hammer’s velocity and the force that keeps it moving in a circle. How does the force change if the wire is shorter (same speed)? What if the mass is increased?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O01": {
+"s": "parashyut",
+"P": {
+"to": 20,
+"m": 80
+},
+"h": "v = 8 m/s",
+"f": "2-4",
+"giv": {},
+"say": [
+[
+"Yomg‘ir tomchisi 2 km balandlikdan tushadi, lekin yerga atigi 8 m/s tezlikda yetib keladi.",
+"Капля дождя падает с высоты 2 км, но достигает земли со скоростью всего 8 м/с.",
+"A raindrop falls from 2 km, but reaches the ground at only 8 m/s."
+],
+[
+"Nega tomchi tezligi cheksiz ortmaydi? Havo bo‘lmaganda yomg‘ir xavfli bo‘larmidi?",
+"Почему скорость капли не растёт бесконечно? Был бы дождь опасен без воздуха?",
+"Why does the speed of the drop not grow for ever? Would rain be dangerous without air?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O02": {
+"s": "parashyut",
+"P": {
+"to": 12,
+"m": 85
+},
+"h": "m = 85 kg",
+"f": "2-4",
+"giv": {
+"m": [
+85,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+]
+},
+"say": [
+[
+"Parashyutchi jihozlari bilan 85 kg. U o‘zgarmas tezlikda tushmoqda.",
+"Парашютист со снаряжением имеет массу 85 кг. Он опускается с постоянной скоростью.",
+"A parachutist with equipment has a mass of 85 kg and is falling at constant speed."
+],
+[
+"Havo qarshiligi kuchini toping.",
+"Найдите силу сопротивления воздуха.",
+"Find the air resistance."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O03": {
+"s": "ip",
+"P": {
+"m": 0.3,
+"v": 4,
+"r": 0.5
+},
+"h": "F → O",
+"giv": {},
+"say": [
+[
+"Kir yuvish mashinasi barabani tez aylanganda kiyim devorga yopishadi, suv esa teshiklardan chiqib ketadi.",
+"Когда барабан стиральной машины быстро вращается, одежда прижимается к стенке, а вода выходит через отверстия.",
+"When a washing machine drum spins fast, the clothes press against the wall and the water leaves through the holes."
+],
+[
+"Kiyimni aylana bo‘ylab harakatlantiruvchi kuch qayerdan keladi va qayerga yo‘nalgan? Nega suv chiqib ketadi?",
+"Откуда берётся сила, удерживающая одежду на окружности, и куда она направлена? Почему вода уходит?",
+"Where does the force that keeps the clothes moving in a circle come from, and which way does it act? Why does the water leave?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O04": {
+"s": "ip",
+"P": {
+"m": 1,
+"v": 4,
+"r": 1
+},
+"h": "m = 7,3 kg · v = 28 m/s",
+"giv": {
+"m": [
+7.3,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+]
+},
+"say": [
+[
+"Bosqon uloqtiruvchi 7,3 kg li bosqonni aylantirib, 28 m/s tezlikda qo‘yib yubordi.",
+"Метатель раскрутил молот массой 7,3 кг и отпустил его со скоростью 28 м/с.",
+"An athlete swings a 7.3 kg hammer and lets it go at 28 m/s."
+],
+[
+"Bosqonning og‘irlik kuchini toping. Simdagi taranglik og‘irlikdan 37 marta katta. Uning kattaligini va yo‘nalishini ayting.",
+"Найдите силу тяжести, действующую на молот. Натяжение троса в 37 раз больше силы тяжести. Назовите его величину и направление.",
+"Find the weight of the hammer. The tension in the wire is 37 times the weight. Give its size and direction."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O05": {
+"s": "burilish",
+"P": {
+"v": 16,
+"r": 30,
+"w": 1
+},
+"h": "v ↑ · F(max) ↓",
+"giv": {},
+"say": [
+[
+"Mashina muzli burilishga yaqinlashmoqda. Yo‘lovchi: «Kattaroq tezlikda yer bizni yaxshiroq ushlaydi», dedi.",
+"Машина подъезжает к обледеневшему повороту. Пассажир сказал: «На большей скорости дорога держит нас лучше».",
+"A car approaches an icy bend. A passenger says: “At a higher speed the road holds us better.”"
+],
+[
+"Yo‘lovchi haqmi? Kuchlar bilan tushuntiring.",
+"Прав ли пассажир? Объясните с помощью сил.",
+"Is the passenger right? Explain using forces."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O06": {
+"s": "parashyut",
+"P": {
+"to": 30,
+"m": 80
+},
+"h": "0–20 s: 0–53 m/s",
+"f": "2-4",
+"giv": {
+"v": [
+33,
+"m/s"
+],
+"t": [
+4,
+"s"
+]
+},
+"say": [
+[
+"Skaydayver tezligi: 0 s — 0; 4 s — 33 m/s; 8 s — 47 m/s; 12 s — 52 m/s; 16 s — 53 m/s; 20 s — 53 m/s.",
+"Скорость парашютиста: 0 с — 0; 4 с — 33 м/с; 8 с — 47 м/с; 12 с — 52 м/с; 16 с — 53 м/с; 20 с — 53 м/с.",
+"A skydiver’s speed is 0 s: 0; 4 s: 33 m/s; 8 s: 47 m/s; 12 s: 52 m/s; 16 s: 53 m/s; 20 s: 53 m/s."
+],
+[
+"Dastlabki 4 s dagi o‘rtacha tezlanishni toping. Terminal tezlik qancha va uni qanday bildingiz?",
+"Найдите среднее ускорение за первые 4 с. Чему равна установившаяся скорость и как вы это узнали?",
+"Find the average acceleration in the first 4 s. What is the terminal velocity and how do you know?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O07": {
+"s": "parashyut",
+"P": {
+"to": 25,
+"m": 60
+},
+"h": "m = 50 kg · F = 290 N",
+"f": "2-4",
+"giv": {
+"m": [
+50,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"F1": [
+290,
+"N"
+]
+},
+"say": [
+[
+"50 kg li skaydayver tushayotganda bir lahzada havo qarshiligi 290 N edi.",
+"В некоторый момент на падающего парашютиста массой 50 кг действует сопротивление воздуха 290 Н.",
+"At one moment air resistance on a falling 50 kg skydiver is 290 N."
+],
+[
+"Natijaviy kuchni toping. Yana qancha qarshilik qo‘shilsa, tezlik o‘zgarmay qoladi?",
+"Найдите равнодействующую силу. На сколько ещё должно вырасти сопротивление, чтобы скорость перестала меняться?",
+"Find the resultant force. By how much more must the drag grow for the speed to stop changing?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O08": {
+"s": "orbita",
+"P": {
+"v": 7.6
+},
+"h": "v = 7,6 km/s",
+"giv": {
+"s": [
+43000,
+"km"
+],
+"v": [
+7.6,
+"km/s"
+]
+},
+"say": [
+[
+"Sun’iy yo‘ldosh Yer atrofida 7,6 km/s tezlikda aylanadi. Bir aylanishda 43 000 km yo‘l bosadi.",
+"Спутник обращается вокруг Земли со скоростью 7,6 км/с. За один оборот он проходит 43 000 км.",
+"A satellite orbits the Earth at 7.6 km/s. In one orbit it travels 43 000 km."
+],
+[
+"Bir aylanish necha minut davom etadi? Yo‘ldoshni qaysi kuch aylanaga «buradi» va nega u tushib ketmaydi?",
+"Сколько минут длится один оборот? Какая сила «заворачивает» спутник и почему он не падает?",
+"How many minutes does one orbit take? Which force “bends” the path of the satellite and why does it not fall down?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O09": {
+"s": "ip",
+"P": {
+"m": 0.4,
+"v": 3,
+"r": 0.9,
+"c": 1
+},
+"h": "c = 1",
+"giv": {},
+"say": [
+[
+"O‘qituvchi ipga bog‘langan yumshoq to‘pni boshi ustida gorizontal aylantirdi va ipni qo‘yib yubordi. O‘quvchilar uch xil yo‘l chizdi: aylana bo‘ylab, markazdan tashqariga, urinma bo‘ylab.",
+"Учитель вращал над головой мягкий мяч на нити и отпустил нить. Ученики нарисовали три пути: по окружности, наружу от центра, по касательной.",
+"A teacher swings a soft ball on a string in a horizontal circle and lets go. Students draw three paths: along the circle, straight out from the centre and along the tangent."
+],
+[
+"Qaysi chizma (yuqoridan qaraganda) to‘g‘ri? Asoslang.",
+"Какой рисунок (вид сверху) верен? Обоснуйте.",
+"Which drawing, seen from above, is right? Give reasons."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O10": {
+"s": "parashyut",
+"P": {
+"to": 15,
+"m": 60
+},
+"h": "s = 1,5 m · 1,25 s · 0,60 s",
+"f": "2-4",
+"giv": {
+"s": [
+1.5,
+"m"
+],
+"t": [
+0.6,
+"s"
+]
+},
+"say": [
+[
+"Qog‘oz kekslar qolipi (parashyutcha) 2,0 m balandlikdan tashlandi. Bitta qolip oxirgi 1,5 m ni 1,25 s da, ustma-ust qo‘yilgan to‘rttasi 0,60 s da o‘tdi.",
+"Бумажную формочку для кексов бросали с высоты 2,0 м. Одна формочка прошла последние 1,5 м за 1,25 с, четыре вложенные — за 0,60 с.",
+"Paper cake cases are dropped from 2.0 m. One case covers the last 1.5 m in 1.25 s and four stacked cases take 0.60 s."
+],
+[
+"Bitta qolipning terminal tezligini toping. To‘rttasining tezligini ham toping. Massa va terminal tezlik qanday bog‘langan?",
+"Найдите установившуюся скорость одной формочки. Найдите скорость и для четырёх. Как связаны масса и установившаяся скорость?",
+"Find the terminal velocity of one case. Find the speed for four cases too. How are mass and terminal velocity linked?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O11": {
+"s": "burilish",
+"P": {
+"v": 17,
+"r": 40,
+"w": 0
+},
+"h": "72 km/h · r = 60 m",
+"giv": {
+"m": [
+1200,
+"kg"
+],
+"v": [
+72,
+"km/h"
+],
+"r": [
+60,
+"m"
+]
+},
+"say": [
+[
+"Shahar halqa yo‘lida burilish radiusi 60 m. Avtomobil massasi 1200 kg, quruq yo‘lda ishqalanish ko‘pi bilan 9400 N, ho‘l yo‘lda 4700 N. Kerakli kuch F = m·v²/r.",
+"На кольцевой дороге радиус поворота 60 м. Масса автомобиля 1200 кг, наибольшее трение на сухой дороге 9400 Н, на мокрой 4700 Н. Нужная сила F = m·v²/r.",
+"A ring road has a bend of radius 60 m. A car has a mass of 1200 kg; friction is at most 9400 N on a dry road and 4700 N on a wet one. The force needed is F = m·v²/r."
+],
+[
+"72 km/h da kerakli kuchni toping. Bu yerga qanday tezlik belgisi qo‘yasiz? Yomg‘irni ham hisobga oling.",
+"Найдите нужную силу при 72 км/ч. Какой знак ограничения скорости вы поставите? Учтите дождь.",
+"Find the force needed at 72 km/h. Which speed limit sign would you put here? Consider rain too."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M03-O12": {
+"s": "parashyut",
+"P": {
+"to": 10,
+"m": 60
+},
+"h": "m = 1,2 kg · v = 4 m/s",
+"f": "2-4",
+"giv": {
+"m": [
+1.2,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"F1": [
+9.8,
+"N"
+]
+},
+"say": [
+[
+"Siz dron yetkazib beradigan dori qutisi uchun parashyut loyihalaysiz. Quti 1,2 kg, yerga 4 m/s dan sekin tushishi kerak. 1 m² matoga 4 m/s tezlikda taxminan 9,8 N qarshilik ta’sir qiladi.",
+"Вы проектируете парашют для коробки с лекарствами, которую доставляет дрон. Коробка 1,2 кг, она должна опускаться медленнее 4 м/с. На 1 м² ткани при 4 м/с действует сопротивление примерно 9,8 Н.",
+"You design a parachute for a medicine box delivered by drone. The box is 1.2 kg and must land at less than 4 m/s. At 4 m/s the drag on 1 m² of fabric is about 9.8 N."
+],
+[
+"4 m/s da o‘zgarmas tushish uchun necha m² mato kerak? Parashyut shakli, zaxirasi va sinov rejasini yozing.",
+"Сколько м² ткани нужно для равномерного спуска при 4 м/с? Опишите форму парашюта, запас и план испытаний.",
+"How many m² of fabric are needed to fall steadily at 4 m/s? Describe the shape of the parachute, the safety margin and your test plan."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

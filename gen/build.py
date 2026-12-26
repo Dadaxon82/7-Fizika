@@ -115,7 +115,7 @@ for t in TOPICS:
     t["x"] = XTRA.get(t["n"])
     t["mashq"] = MASHQ.get(t["n"])
     t["mfile"] = f"mashq-{t['n'].replace('.', '-')}.html" if t["mashq"] else None
-assert set(MASHQ) <= set(TBYN) and [t["n"] for t in TOPICS if not t["mashq"]] == ["3.6"], "mashq.py: har mavzuga (3.6 dan tashqari) mashq kerak"
+assert set(MASHQ) <= set(TBYN) and all(t["mashq"] for t in TOPICS), "mashq.py: har mavzuga mashq kerak"
 BOB_OF = {B.BOB["n"]: B.BOB for B in BOBLAR}
 
 # Ichki tekshiruvlar
@@ -569,7 +569,7 @@ FOTO_MUALLIF = [
     ("Christiaan-huygens4.jpg", "Bernard Vaillant (1686, pastel)", "jamoat mulki"),
 ]
 FOTO_JOY = [(f, a, "jamoat mulki" if l == "public domain" else l) for f, a, _, l in FOTO21.values()]  # hayotiy fotolar: ustiga o‘lchov chiziqlari qo‘shilgan
-FOTO_JOY += [(q[0], q[1], "jamoat mulki" if q[3] in ("public domain", "CC0") else q[3]) for n, m in YANGI.items() if n != "2.1" for q in m.MANBA.values() if q[0] not in {f for f, *_ in FOTO_JOY}]
+FOTO_JOY += [(q[0], q[1], "jamoat mulki" if q[3] in ("public domain", "CC0") else q[3]) for n, m in YANGI.items() if n != "2.1" for k, q in m.MANBA.items() if os.path.exists(f"img/{n.replace('.', '-')}/{k}.webp") and q[0] not in {f for f, *_ in FOTO_JOY}]
 
 
 def minnatdorlik_page():

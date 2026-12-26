@@ -17,7 +17,7 @@ SIU = {"km": "m", "cm": "m", "mm": "m", "min": "s", "h": "s", "ms": "s", "g": "k
        "km/h": "m/s", "km/s": "m/s", "cm/s": "m/s", "cm²": "m²", "mm²": "m²", "cm³": "m³", "g/cm³": "kg/m³", "%": "", "N/cm": "N/m", "kN/m": "N/m", "kW·h": "J", "kN·m": "N·m", "N·cm": "N·m", "N/cm²": "Pa", "MJ/kg": "J/kg", "kJ/kg": "J/kg", "km²": "m²"}
 SUB, SUP = "₀₁₂₃₄₅₆₇₈₉", "⁰¹²³⁴⁵⁶⁷⁸⁹"
 sup = lambda n: ("⁻" if n < 0 else "") + "".join(SUP[int(c)] for c in str(abs(n)))
-ID = re.compile(r"Δ[A-Za-z]\d*|E[kp]\d*|[A-Za-zρη]\d*")
+ID = re.compile(r"Δ[A-Za-z]\d*|E[kp]\d*|[A-Za-zρηθ]\d*")
 
 
 def son(v):
@@ -36,11 +36,11 @@ def _bel(k):
 
 
 def _hisob(e, env):
-    return eval(e.replace("^", "**").replace("sqrt", "math.sqrt"), {"math": math, "__builtins__": {}}, env)
+    return eval(e.replace("^", "**").replace("sqrt", "math.sqrt").replace("atan(", "57.29577951308232*math.atan("), {"math": math, "__builtins__": {}}, env)
 
 
 def _chiroy(e, fn):
-    q = re.sub(r"sqrt|" + ID.pattern, lambda m: "√" if m[0] == "sqrt" else fn(m[0]), e)
+    q = re.sub(r"sqrt|atan|" + ID.pattern, lambda m: {"sqrt": "√", "atan": "arctg"}.get(m[0]) or fn(m[0]), e)
     return re.sub(r"\^(\d)", lambda m: SUP[int(m[1])], q).replace("*", " · ").replace("/", " : ").replace("+", " + ").replace("-", " − ").replace("( − ", "(−")
 
 
@@ -57,7 +57,7 @@ def _yechim(giv, rel, find, ans, u):
     assert abs(env[find] * (1 if not si else 1 / fu) - ans) <= .013 * abs(ans or 1), ("javob mos emas", rel, env[find], ans, u)
     o = [f"{_bel(k)} = {son(v)} {w} = {son(v * FAK[w])} {SIU[w]}".rstrip() for k, (v, w) in giv.items() if si and w in FAK]
     for r in rel:
-        a, b = r.split("="); v = env[a]; q = (lambda k: f"({son(env[k])})" if env[k] < 0 else son(env[k])); so = _chiroy(b, q); ko = len(ID.findall(b.replace("sqrt", ""))) > 1 or re.search(r"\d", re.sub(ID, "", b))
+        a, b = r.split("="); v = env[a]; q = (lambda k: f"({son(env[k])})" if env[k] < 0 else son(env[k])); so = _chiroy(b, q); ko = len(ID.findall(b.replace("sqrt", "").replace("atan", ""))) > 1 or re.search(r"\d", re.sub(ID, "", b))
         t = f"{_bel(a)} = {_chiroy(b, _bel)}" + (f" = {so}" if ko else "")
         if a == find:
             bu = SIU.get(u, u) if si else u; t += f" {'=' if abs(float(f'{v:.4g}') - v) < 1e-9 * max(1, abs(v)) else '≈'} {son(v)} {bu}".rstrip()
@@ -87,6 +87,7 @@ def S(s, h, f=None, pm=None, **P_):
     """Sahna: s — kalit, h — ekrandagi berilganlar, f — boshqa mavzu modeli («3-4»), pm — variantda parametr qoidasi."""
     d = dict(s=s, P=P_, h=h)
     if f: d["f"] = f
+    if f and s == "lift": d["nl"] = 1  # begona mavzuda sahnaning o‘z sonlari ko‘rinmasin
     if pm: d["pm"] = pm
     return d
 
@@ -103,7 +104,13 @@ C = "https://commons.wikimedia.org/wiki/File:"
 
 def rasm(n, M, k, ust, uz, ru, en):
     """Haqiqiy surat: M[k] = (manba havolasi yoki Commons fayli, muallif, yil, litsenziya, eni, bo‘yi); ust — SVG chiziqlar (foto21.ch, uch_, yoz)."""
-    f, a, y, l, W, H = M[k]; url = f if f.startswith("http") else C + f
+    f, a, y, l, *o = M[k]; yol = os.path.join(ROOT, "img", n.replace(".", "-"), k + ".webp")
+    if not os.path.exists(yol): return ""  # surat hali yuklanmagan
+    if o: W, H = o
+    else:
+        from PIL import Image
+        with Image.open(yol) as im: W, H = im.size
+    url = f if f.startswith("http") else C + f
     lic = L("jamoat mulki", "общественное достояние", "public domain") if l in ("public domain", "CC0") else l
     man = L("Haqiqiy surat, chiziqlar bizniki. Manba:", "Настоящее фото, линии наши. Источник:", "Real photo, with our lines added. Source:") if ust else L("Haqiqiy surat. Manba:", "Настоящее фото. Источник:", "Real photo. Source:")
     sayt = "Wikimedia Commons" if "wikimedia" in url else "Flickr" if "flickr" in url else "NASA" if "nasa" in url else url.split("/")[2]

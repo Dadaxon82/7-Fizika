@@ -2944,3 +2944,10 @@ quvvat bilan boğliq hisoblaşlarni bajarasiz;	выполните расчёты
 Jism özgarmas tezlikda harakatlansa, tortiş kuçi qarşilik kuçiga teng; har sekundda bajarilgan iş \(Fv\) ga teng.	Если тело движется с постоянной скоростью, сила тяги равна силе сопротивления; работа за каждую секунду равна \(Fv\).	If an object moves at constant speed, the driving force equals the resistance; the work done each second is \(Fv\).
 Javobni şartdagi aniqlikka yaxlitlang (masalan, 10 W gaça).	Округляйте ответ до точности, указанной в условии (например, до 10 Вт).	Round your answer to the accuracy asked for (for example, to the nearest 10 W).
 Qöşimça ma’lumotlar	Дополнительные сведения	Extra information
+vektor va skalyar kattaliklarni ajratasiz;	научитесь различать векторные и скалярные величины;	tell vector and scalar quantities apart;
+bir çiziqdagi va töğri burçak ostidagi vektorlarni qöşasiz;	сложите векторы вдоль одной прямой и под прямым углом;	add vectors along one line and at right angles;
+natijaviy vektor yönalişini burçak bilan aytasiz.	укажете направление результирующего вектора с помощью угла.	give the direction of the resultant as an angle.
+Skalyar kattalikning faqat son qiymati bor, vektor kattalikning esa yönalişi ham bor.	У скалярной величины есть только числовое значение, а у векторной ещё и направление.	A scalar has only a size; a vector also has a direction.
+Bir tomonga yönalgan vektorlar qöşiladi, qarama-qarşi yönalganlari ayiriladi.	Векторы одного направления складываются, противоположные вычитаются.	Vectors in the same direction are added; opposite ones are subtracted.
+Töğri burçak ostidagi ikki vektor uçun: \(R^2 = F_x^2 + F_y^2\).	Для двух векторов под прямым углом: \(R^2 = F_x^2 + F_y^2\).	For two vectors at right angles: \(R^2 = F_x^2 + F_y^2\).
+Natijaviy kuçning kattaligi bilan birga yönalişini ham yozing.	Вместе с величиной равнодействующей записывайте и её направление.	Write the direction of the resultant as well as its size.

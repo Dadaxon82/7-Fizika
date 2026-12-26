@@ -1,4 +1,4 @@
-"""3.6 Skalyar va vektor kattaliklar — boyitma (darslik 78–79-betlar). Bu mavzuning alohida mashq sahifasi yo‘q."""
+"""3.6 Skalyar va vektor kattaliklar — boyitma (darslik 78–79-betlar). Mashq qismlari oxirida."""
 from matn import L
 from boyit import P, m3, bil, sina, misol, foto, juft, jad, toldir, graf, kuchlar
 
@@ -59,4 +59,10 @@ X = dict(
             f=r"\(\dfrac{\Delta l}{l} \times 100\,\%\)",
             task=(L("10 cm uzunlik 1 mm aniqlikda o‘lchandi. Nisbiy xato necha foiz?", "Длину 10 см измерили с точностью 1 мм. Какова относительная ошибка в процентах?", "A length of 10 cm is measured to 1 mm. What is the percentage error?"), 1, "%", "0,1 : 10 × 100 = 1 %")),
 )
-MX = {}
+MX = dict(
+  rasm=foto("3d/3-6-shatak.webp", "Ikki shatakchi kemani turli tomonga tortmoqda. Kema qaysi tomonga suzadi?", "Два буксира тянут судно в разные стороны. Куда поплывёт судно?", "Two tugs pull a ship in different directions. Which way does the ship move?"),
+  misol=misol("Jismga o‘ngga 6 N va yuqoriga 8 N kuch ta’sir qiladi. Kuchlar to‘g‘ri burchak ostida: R² = 6² + 8² = 100, R = 10 N. Yo‘nalishi: tan θ = 8 : 6, θ ≈ 53°, gorizontaldan yuqoriga.", "На тело действуют силы 6 Н вправо и 8 Н вверх. Силы под прямым углом: R² = 6² + 8² = 100, R = 10 Н. Направление: tan θ = 8 : 6, θ ≈ 53° вверх от горизонтали.", "Forces of 6 N to the right and 8 N upwards act on an object. They are at right angles: R² = 6² + 8² = 100, so R = 10 N. Direction: tan θ = 8 ÷ 6, θ ≈ 53° above the horizontal."),
+  amaliy=toldir([L("1-juft", "пара 1", "pair 1"), L("2-juft", "пара 2", "pair 2"), L("3-juft", "пара 3", "pair 3")], [L("Kuchlar", "Силы", "Forces"), L("Chizmadagi R, N", "R по чертежу, Н", "R from the drawing, N"), L("Hisoblangan R, N", "R по расчёту, Н", "Calculated R, N")], L("To‘g‘ri burchak ostidagi uch juft kuchni masshtab bilan chizing va jadvalni to‘ldiring", "Начертите в масштабе три пары сил под прямым углом и заполните таблицу", "Draw three pairs of forces at right angles to scale and complete the table")),
+  model=L("Birinchi topshiriqdan keyin «Masshtabli chizma» sahnasini oching: burchakni 0°, 90° va 180° ga qo‘yib, natijaviy kuch qanday o‘zgarishini kuzating.", "После первого задания откройте сцену «Чертёж в масштабе»: поставьте угол 0°, 90° и 180° и следите за равнодействующей.", "After the first task open “Scale drawing”: set the angle to 0°, 90° and 180° and watch the resultant."),
+  hayot=(L("Hayotda vektorlar", "Векторы в жизни", "Vectors in real life"), P("Uchuvchi shamol tezligini vektor sifatida hisobga oladi: yon shamol bo‘lsa, samolyot burnini shamolga qarshi biroz buradi. Shunda natijaviy tezlik aeroport tomonga yo‘naladi. Suzuvchi va qayiqchi ham daryo oqimini shunday qoplaydi.", "Пилот учитывает скорость ветра как вектор: при боковом ветре он немного поворачивает нос самолёта навстречу ветру. Тогда результирующая скорость направлена к аэропорту. Так же пловец и лодочник учитывают течение реки.", "A pilot treats wind velocity as a vector: in a side wind the nose is turned slightly into the wind, so the resultant velocity points to the airport. Swimmers and boaters allow for a river current in the same way."))
+)

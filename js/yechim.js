@@ -23,6 +23,7 @@
       let m;
       if ((m = s.match(/^\d+(?:\.\d+)?|^\.\d+/))) { o.push({ k: 'n', v: +m[0], t: m[0] }); numb = true; }
       else if ((m = s.match(/^√|^sqrt/i))) { o.push({ k: 'r' }); numb = false; }
+      else if ((m = s.match(/^(?:arctg|arctan|atan|tan\^-1|tg\^-1)/i))) { o.push({ k: 'r', f: 'a' }); numb = false; }
       else if (/^[-+*/^()]/.test(s)) { m = [s[0]]; o.push({ k: s[0] }); numb = s[0] === ')'; }
       else if (numb && mode === 'n' && (m = s.match(UNIT))) {
         let u = m[0], q = PU(u); if (!q && u.includes('/')) { u = u.split('/')[0]; q = PU(u); }
@@ -47,7 +48,7 @@
     const term = () => { let a = un(); for (;;) { const k = pk(); if (k === '*' || k === '/') { i++; a = { k, a, b: un() }; } else if (k === '(' || k === 'i' || k === 'r') a = { k: '*', a, b: un() }; else return a; } };
     const un = () => { if (pk() === '-') { i++; return { k: 'm', a: un() }; } if (pk() === '+') { i++; return un(); } let a = pow(); if (pk() === 'u') { const u = T[i++]; a = { k: 'u', a, f: u.f, d: u.d, t: u.t }; } return a; };
     const pow = () => { const a = atom(); if (pk() === '^') { i++; let sg = 1; if (pk() === '-') { i++; sg = -1; } const b = atom(); return { k: '^', a, b: sg < 0 ? { k: 'm', a: b } : b }; } return a; };
-    const atom = () => { const t = T[i++]; if (!t) throw { c: 'tugamagan' }; if (t.k === 'n') return { k: 'n', v: t.v, t: t.t }; if (t.k === 'i') return { k: 'i', v: t.v }; if (t.k === 'r') return { k: 'r', a: atom() }; if (t.k === '(') { const e = expr(); need(')'); return e; } throw { c: 'amal' }; };
+    const atom = () => { const t = T[i++]; if (!t) throw { c: 'tugamagan' }; if (t.k === 'n') return { k: 'n', v: t.v, t: t.t }; if (t.k === 'i') return { k: 'i', v: t.v }; if (t.k === 'r') return { k: 'r', f: t.f, a: atom() }; if (t.k === '(') { const e = expr(); need(')'); return e; } throw { c: 'amal' }; };
     const e = expr(); if (i < T.length) throw { c: pk() === ')' ? 'qavs' : 'amal' }; return e;
   }
   const walk = (e, fn) => { fn(e); if (e.a) walk(e.a, fn); if (e.b) walk(e.b, fn); };
@@ -56,7 +57,7 @@
   function ev(e, env = {}, u = false) {
     switch (e.k) {
       case 'n': return e.v; case 'i': if (!(e.v in env)) throw { c: 'noma', t: e.v }; return env[e.v];
-      case 'u': return ev(e.a, env, u) * (u ? e.f : 1); case 'm': return -ev(e.a, env, u); case 'r': return Math.sqrt(ev(e.a, env, u));
+      case 'u': return ev(e.a, env, u) * (u ? e.f : 1); case 'm': return -ev(e.a, env, u); case 'r': { const q = ev(e.a, env, u); return e.f ? Math.atan(q) * 180 / Math.PI : Math.sqrt(q); }
       case '+': return ev(e.a, env, u) + ev(e.b, env, u); case '-': return ev(e.a, env, u) - ev(e.b, env, u);
       case '*': return ev(e.a, env, u) * ev(e.b, env, u); case '/': return ev(e.a, env, u) / ev(e.b, env, u);
       case '^': return Math.pow(ev(e.a, env, u), ev(e.b, env, u));
@@ -65,7 +66,7 @@
   // o‘lchamlik: null — aniqlab bo‘lmaydi (qo‘shiluvchilar birligi har xil)
   function dim(e) {
     const Z = [0, 0, 0, 0];
-    if (e.k === 'n') return Z; if (e.k === 'u') return e.d.map((x, i) => x + (dim(e.a) || Z)[i]); if (e.k === 'm') return dim(e.a); if (e.k === 'r') { const a = dim(e.a); return a && a.map(x => x / 2); }
+    if (e.k === 'n') return Z; if (e.k === 'u') return e.d.map((x, i) => x + (dim(e.a) || Z)[i]); if (e.k === 'm') return dim(e.a); if (e.k === 'r') { const a = dim(e.a); if (e.f) return Z; return a && a.map(x => x / 2); }
     if (e.k === '^') { const a = dim(e.a); return a && a.map(x => x * ev(e.b)); }
     const a = dim(e.a), b = dim(e.b); if (!a || !b) return null;
     if (e.k === '*') return a.map((x, i) => x + b[i]); if (e.k === '/') return a.map((x, i) => x - b[i]); return a.every((x, i) => x === b[i]) ? a : null;
@@ -78,11 +79,11 @@
     const w = (x, q) => (PR[x.k] || 9) < q ? `\\left(${tex(x)}\\right)` : tex(x), dec = window.F7I && F7I.lang === 'en' ? '.' : '{,}';
     switch (e.k) {
       case 'n': return e.t.replace('.', dec); case 'i': { const d = e.v[0] === 'Δ' ? 2 : 1, a = (d > 1 ? '\\Delta ' + e.v[1] : e.v[0]), b = e.v.slice(d); return b ? `${a}_{\\text{${b}}}` : a; } case 'u': return `${tex(e.a)}\\,\\text{${e.t.replace(/\^(-?\d)/g, (m, d) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[Math.abs(d)]).replace(/\*/g, '·').replace('%', '\\%')}}`;
-      case 'm': return '-' + w(e.a, 2); case 'r': return `\\sqrt{${tex(e.a)}}`; case '+': return `${tex(e.a)}+${tex(e.b)}`; case '-': return `${tex(e.a)}-${w(e.b, 2)}`; case '*': return `${w(e.a, 2)}\\cdot ${w(e.b, 2)}`;
+      case 'm': return '-' + w(e.a, 2); case 'r': return e.f ? `\\operatorname{arctg}\\left(${tex(e.a)}\\right)` : `\\sqrt{${tex(e.a)}}`; case '+': return `${tex(e.a)}+${tex(e.b)}`; case '-': return `${tex(e.a)}-${w(e.b, 2)}`; case '*': return `${w(e.a, 2)}\\cdot ${w(e.b, 2)}`;
       case '/': return `\\dfrac{${tex(e.a)}}{${tex(e.b)}}`; case '^': return `${w(e.a, 4)}^{${tex(e.b)}}`;
     }
   }
-  const sides = s => String(s).split(/=|≈/).map(x => x.trim()), lines = s => String(s).split(/[;\n]+/).map(x => x.trim()).filter(Boolean);
+  const tanθ = s => String(s).replace(/^\s*(?:tan|tg)\s*\(?\s*θ\s*\)?\s*=(.+)$/i, (m, q) => 'θ=' + q.split(/=|≈/).map(x => `atan(${x})`).join('=')), sides = s => tanθ(s).split(/=|≈/).map(x => x.trim()), lines = s => String(s).split(/[;\n]+/).map(x => x.trim()).filter(Boolean);
 
   /* ================= Tekshiruv ================= */
   const rel = (a, b) => Math.abs(a - b) / Math.max(Math.abs(a), Math.abs(b), 1e-300);
@@ -121,7 +122,7 @@
       for (const g of giv) { const p = sides(g); if (p.length < 2) { wrong.push(g); continue; } let v; try { v = parse(p[1], 'n'); } catch (e) { wrong.push(g); continue; }
         let nm = null; try { const q = parse(p[0]); if (q.k === 'i') nm = q.v; } catch (e) { }
         if (nm === Y.find && !(nm in Y.giv)) continue; const x = ev(v, {}, true), d = hasU(v) ? dim(v) : null;
-        const key = [...left].sort((a, b) => (b === nm) - (a === nm)).find(k => { const [gv, gu] = Y.giv[k], U = PU(gu); return d ? U.d.every((z, i) => z === d[i]) && rel(x, gv * U.f) < .002 : false; });
+        const key = [...left].sort((a, b) => (b === nm) - (a === nm)).find(k => { const [gv, gu] = Y.giv[k], U = PU(gu); return d ? U.d.every((z, i) => z === d[i]) && rel(x, gv * U.f) < .002 : !gu && rel(x, gv) < 1e-9; });
         if (key) { left.delete(key); if (nm && nm !== key) map[nm] = key; } else if (nm && Object.keys(Y.giv).some(k => { const U = PU(Y.giv[k][1]); return k !== nm && !(nm in Y.giv) && d && U.d.every((z, i) => z === d[i]) && rel(x, Y.giv[k][0] * U.f) < .002 && (map[nm] = k); })) { /* bir xil qiymat ikki belgi bilan yozilgan: s₁ = s₂ */ } else { const n = [...left].find(k => rel(ev(v), Y.giv[k][0]) < 1e-9); wrong.push(n && !d ? { u: g } : g); } }
       if (wrong.length) bad('giv', wrong[0].u ? 'giv_birlik' : 'giv_xato', { t: wrong[0].u || wrong[0] }); else if ([...left].some(k => k !== 'g')) bad('giv', 'giv_kam', { n: [...left].filter(k => k !== 'g').length }); else ok('giv');
     }
@@ -261,7 +262,7 @@
   const un = u => window.F7U ? F7U.un(u) : u, nf = v => { const a = Math.abs(v); let s = a && (a >= 1e7 || a < 1e-3) ? v.toExponential(2).replace(/\.?0*e\+?(-?\d+)/, (m, p) => ' × 10' + [...p].map(c => c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]).join('')) : String(+v.toPrecision(4)); if (a >= 1e4 && a < 1e7) s = s.replace(/\B(?=(\d{3})+$)/g, ' '); return lang() === 'en' ? s : s.replace('.', ','); };
   const KEYS = [['a⁄b', '()/()', 1], ['+', ' + '], ['−', ' − '], ['×', ' · '], [':', ' : '], ['( )', '()', 1], ['=', ' = '], ['x²', '²'], ['x³', '³'], ['xⁿ', '^'], ['√', '√()', 2], ['×10ⁿ', ' × 10^'], ['₁', '₁'], ['₂', '₂'], ['Δ', 'Δ'], [';', '; ']];
   const UKH = ['m', 'km', 'cm', 's', 'min', 'h', 'm/s', 'km/h'], UK_ = Y => { const a = [...new Set([...Object.values(Y.giv).map(g => g[1]), Y.ans[1]].filter(Boolean))]; return a.every(u => UKH.includes(u)) ? UKH : [...new Set(a.flatMap(u => [u, ((CAND[PU(u).d.join(',')] || [u])[0])]))].filter(u => u && u !== '%').concat(a.includes('%') ? ['%'] : []); };
-  const bel = k => k.replace(/(\d)$/, d => SUB[d]).replace(/^Ek/, 'Eₖ').replace(/^Ep/, 'Eₚ'), relT = (Y, b) => Y.rel.map(r => r.replace(/sqrt/g, '√').replace(/\^2/g, '²').replace(/\*/g, ' · ').replace(/\//g, b).replace(/=/g, ' = ').replace(/([a-zA-Zρη])(\d)/g, (m, a, c) => a + SUB[c]).replace(/Ek/g, 'Eₖ').replace(/Ep/g, 'Eₚ')).join('; ');
+  const bel = k => k.replace(/(\d)$/, d => SUB[d]).replace(/^Ek/, 'Eₖ').replace(/^Ep/, 'Eₚ'), relT = (Y, b) => Y.rel.map(r => r.replace(/sqrt/g, '√').replace(/atan/g, 'arctg').replace(/\^2/g, '²').replace(/\*/g, ' · ').replace(/\//g, b).replace(/=/g, ' = ').replace(/([a-zA-Zρη])(\d)/g, (m, a, c) => a + SUB[c]).replace(/Ek/g, 'Eₖ').replace(/Ep/g, 'Eₚ')).join('; ');
   const val = (Y, k) => Y.giv[k];
   const givTxt = Y => Y.gt && !Y.isVar ? F7U.loc(Y.gt) : Object.entries(Y.giv).map(([k, [v, u]]) => `${bel(k)} = ${nf(v)} ${un(u)}`).join('; ');
   const speak = m => window.F7V && F7V.say(m[0], 'yechim', tr(m));
