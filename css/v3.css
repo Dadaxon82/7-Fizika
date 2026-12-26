@@ -111,7 +111,7 @@ table.lt td .why { display:block; font-size:.74rem; color:#fda4af; margin-top:.2
 .actions { display:flex; flex-wrap:wrap; gap:.5rem; margin:1rem 0; }
 a.btn { display:inline-flex; align-items:center; min-height:44px; padding:0 1.1rem; border-radius:12px; font-weight:700; text-decoration:none; }
 a.btn.primary { background:linear-gradient(135deg,#2563eb,#06b6d4); color:#fff; } a.btn.secondary { border:1px solid var(--line); color:inherit; }
-.bobgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(19rem,1fr)); gap:1rem; }
+.bobgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(19rem,100%),1fr)); gap:1rem; }
 .bobgrid .card ul { padding-left:1.1rem; margin:.5rem 0; } .bobgrid .card li { margin:.25rem 0; }
 .author { display:flex; gap:1rem; align-items:center; } .author img { border-radius:16px; object-fit:cover; }
 .mtext { width:100%; min-height:3.2rem; border-radius:10px; border:1px solid var(--line); background:#0b1424; color:#e2e8f0; padding:.5rem .7rem; font:inherit; margin:.4rem 0; }

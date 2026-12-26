@@ -233,7 +233,7 @@ def emit(root, pages, tm, full_pages=(), avto=None):
                 if lang == "uz":
                     out[k] = past(uz); continue
                 v = tm.get(k, uz, lang)
-                if v is None and avto and p.name in full_pages:  # matn.py: L() ro‘yxati va qoliplar
+                if v is None and avto:  # matn.py: L() ro‘yxati va qoliplar
                     v = avto(uz, lang, p.name)
                 if v is None and k in p.neutral:
                     v = re.sub(r"(?<=\d),(?=\d)", ".", uz) if lang == "en" else uz  # EN: o‘nli kasr nuqta bilan (14,2 → 14.2)

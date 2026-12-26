@@ -51,7 +51,8 @@
     const nums = []; const s2 = s.replace(NUM, m => { nums.push(m); return '{#}'; });
     if (nums.length) { const e2 = UI.exact.get(s2); if (e2 != null) { let i = 0; return e2.replace(/\{(\d+)\}|\{#\}/g, (m, n) => numFmt(nums[n ? +n - 1 : i++])); } }
     for (const p of UI.pats) { const m = s.match(p.re); if (m) return fill(p.tr, m.slice(1), p.kinds); }
-    if (!DONE.has(s.trim()) && /[^\W\d_]{3,}/.test(s.replace(/<[^>]+>/g, ''))) MISSING.add(s);
+    if (DONE.has(s.trim())) return s; // tayyor tarjima (masalan, {*} ichida) yangi alifboga o‘tkazilmasin: «relationship» → «relationşip»
+    if (/[^\W\d_]{3,}/.test(s.replace(/<[^>]+>/g, ''))) MISSING.add(s);
     return AL.toNew(s);
   }
   async function loadUI(lang) {
