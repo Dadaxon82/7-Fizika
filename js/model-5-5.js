@@ -87,12 +87,26 @@
     q: () => ({ q: ['Hovuz tubiga suv 15 000 Pa bosim beradi, g = 10 N/kg. Hovuz chuqurligi qancha?', 'Вода давит на дно бассейна с давлением 15 000 Па, g = 10 Н/кг. Какова глубина бассейна?', 'The water pressure at the bottom of a pool is 15 000 Pa and g = 10 N/kg. How deep is the pool?'], a: 1.5, tol: 0, u: U.m, why: () => eq(`h = 15 000 : (1000 · 10) = ${f(1.5, 1)} m`) })
   };
 
+  /* ====== Mustaqil tajriba (js/tajriba.js) va qadamli namoyish ====== */
+  diver.exp = {
+    P: { h: 20, w: 0 }, bosh: { h: 10, w: 0 },
+    a: { k: 'w', lab: ['Suv', 'Вода', 'Water'], o: [[0, ['chuchuk, 1000 kg/m³', 'пресная, 1000 кг/м³', 'fresh, 1000 kg/m³']], [1, ['dengiz, 1030 kg/m³', 'морская, 1030 кг/м³', 'sea, 1030 kg/m³']]] },
+    x: { k: 'h', sym: 'h', u: U.m, d: 0, lab: ['Chuqurlik h', 'Глубина h', 'Depth h'], min: 5, max: 40, st: 5 },
+    y: { sym: 'p', u: U.kPa, d: 0, read: s => 100 + s.pw(s), lab: ['Manometr: umumiy bosim p. Suv bosimi Δp = p − 100 kPa', 'Манометр: полное давление p. Давление воды Δp = p − 100 кПа', 'Gauge: total pressure p. Pressure of the water Δp = p − 100 kPa'] },
+    z: { sym: 'Δp', u: U.kPa, d: 0, f: (h, p) => p - 100 }, plot: { h: 'x', v: 'z', fit: 1 },
+    faraz: { q: ['G‘avvos 10 m dan 20 m ga tushdi. Suv hosil qilgan bosim qanday o‘zgaradi?', 'Водолаз опустился с 10 м на 20 м. Как изменится давление воды?', 'The diver goes from 10 m down to 20 m. How does the pressure of the water change?'], o: [['O‘zgarmaydi', 'Не изменится', 'It stays the same'], ['2 marta ortadi', 'Увеличится в 2 раза', 'It doubles'], ['4 marta ortadi', 'Увеличится в 4 раза', 'It becomes 4 times larger']], ok: 1 },
+    xato: { r: ['20', '296', '296'], q: ['Suv chuchuk edi. Sinfdoshingiz qaysi ustunda xato qilgan?', 'Вода была пресная. В каком столбце ошибся одноклассник?', 'It was fresh water. In which column did your classmate make a mistake?'], ok: 2, why: ['To‘g‘ri: Δp = 296 − 100 = 196 kPa. U atmosfera bosimini ayirmagan.', 'Верно: Δp = 296 − 100 = 196 кПа. Он не вычел атмосферное давление.', 'Right: Δp = 296 − 100 = 196 kPa. Your classmate did not subtract atmospheric pressure.'] },
+    dalil: ['Suv bosimi chuqurlikka proporsional: har 10 m da qariyb 98 kPa qo‘shiladi. Dengiz suvi zichroq, shuning uchun uning chizig‘i biroz tikroq.', 'Давление воды пропорционально глубине: каждые 10 м добавляют около 98 кПа. Морская вода плотнее, поэтому её линия чуть круче.', 'The pressure of the water is proportional to depth: every 10 m adds about 98 kPa. Sea water is denser, so its line is slightly steeper.']
+  };
+
   M3D({
     page: 'model-5-5', scenes: [heel, diver, hyd, dam],
     tour: [
       { s: 'poshna', P: { M: 5000, m: 60, a: 25 }, say: ['Fil oyog‘i ostidagi bosim 0,4 megapaskalga yaqin, poshna ostida esa 23 megapaskaldan ko‘p. Shuning uchun polda poshna izi qoladi.', 'Под ногой слона давление около 0,4 мегапаскаля, а под каблуком больше 23 мегапаскалей. Поэтому на полу остаётся след каблука.', 'The pressure under the elephant’s foot is about 0.4 megapascals, but under the heel it is more than 23 megapascals. So the heel marks the floor.'] },
+      { s: 'govvos', P: { h: 10, w: 0 }, say: ['G‘avvos o‘n metr chuqurlikda. Suv bosimi 98 kilopaskal, ya’ni deyarli yana bir atmosfera. Umumiy bosim ikki marta ortdi.', 'Водолаз на глубине десять метров. Давление воды 98 килопаскалей, это почти ещё одна атмосфера. Полное давление выросло вдвое.', 'The diver is ten metres down. The pressure of the water is 98 kilopascals, almost one more atmosphere. The total pressure has doubled.'] },
       { s: 'govvos', P: { h: 30, w: 0 }, say: ['O‘ttiz metr chuqurlikda umumiy bosim atmosfera bosimidan qariyb to‘rt marta katta.', 'На глубине тридцать метров полное давление почти в четыре раза больше атмосферного.', 'At a depth of thirty metres the total pressure is almost four times atmospheric pressure.'] },
       { s: 'kotargich', P: { F: 300, a: 10, A: 600 }, say: ['Uch yuz nyuton kuch bilan bosildi. Katta porshenda u o‘n sakkiz ming nyutonga aylandi va avtomobil ko‘tarildi.', 'На поршень нажали с силой триста ньютонов. На большом поршне она стала восемнадцать тысяч ньютонов, и автомобиль поднялся.', 'A force of three hundred newtons is applied. On the large piston it becomes eighteen thousand newtons and the car rises.'] },
-      { s: 'togon', P: { H: 30, h: 28 }, say: ['Pastga tushgan sari strelkalar uzayadi: bosim ortadi. Shuning uchun to‘g‘onning asosi eng qalin.', 'Чем ниже, тем длиннее стрелки: давление растёт. Поэтому основание плотины самое толстое.', 'The arrows get longer with depth: the pressure increases. That is why the base of the dam is the thickest part.'] }]
+      { s: 'togon', P: { H: 30, h: 28 }, say: ['Pastga tushgan sari strelkalar uzayadi: bosim ortadi. Shuning uchun to‘g‘onning asosi eng qalin.', 'Чем ниже, тем длиннее стрелки: давление растёт. Поэтому основание плотины самое толстое.', 'The arrows get longer with depth: the pressure increases. That is why the base of the dam is the thickest part.'] },
+      { s: 'govvos', P: { h: 15, w: 0 }, go: 0, say: ['Endi navbat sizga. Chuqurlikni o‘zgartiring, umumiy bosimni o‘qing va suv hosil qilgan qismini hisoblang.', 'Теперь ваша очередь. Меняйте глубину, считывайте полное давление и вычисляйте ту часть, которую создаёт вода.', 'Now it is your turn. Change the depth, read the total pressure and work out the part caused by the water.'] }]
   });
 })();

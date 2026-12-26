@@ -83,7 +83,7 @@ def Q(giv, rel, find, ans, u, **k):
 MODEL = {}
 
 
-def S(s, h, f=None, pm=None, **P_):
+def S(s, h, /, f=None, pm=None, **P_):
     """Sahna: s — kalit, h — ekrandagi berilganlar, f — boshqa mavzu modeli («3-4»), pm — variantda parametr qoidasi."""
     d = dict(s=s, P=P_, h=h)
     if f: d["f"] = f

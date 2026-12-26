@@ -1,0 +1,758 @@
+{
+"F7-B05-M05-T03": {
+"s": "poshna",
+"P": {
+"M": 5000,
+"m": 60,
+"a": 100
+},
+"h": "600 N · 1 cm²;  200 N · 1,0 m² · 2,0 m²;  50 000 N · 2,5 m²",
+"giv": {
+"F": [
+50000,
+"N"
+],
+"A": [
+2.5,
+"m²"
+]
+},
+"say": [
+[
+"Bosimni hisoblash.",
+"Расчёт давления.",
+"Calculating pressure."
+],
+[
+"600 N raqqosa 1 cm² poshnada. Bosim? 200 N kuch 1,0 m² yoki 2,0 m² ga — qaysi holda bosim katta? 50 000 N kuch 2,5 m² ga. Bosim?",
+"Танцовщица весом 600 Н на каблуке 1 см². Давление? Сила 200 Н на 1,0 м² или на 2,0 м²: когда давление больше? Сила 50 000 Н на 2,5 м². Давление?",
+"A 600 N dancer stands on a 1 cm² heel. What is the pressure? A 200 N force acts on 1.0 m² or on 2.0 m²: when is the pressure larger? A force of 50 000 N acts on 2.5 m². What is the pressure?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-T04": {
+"s": "poshna",
+"P": {
+"M": 5000,
+"m": 60,
+"a": 25
+},
+"h": "25,0 m × 5,0 m · 15 000 Pa;  5000 kg · 0,13 m² · 60 kg · 25 mm²",
+"giv": {
+"p": [
+15000,
+"Pa"
+],
+"a": [
+25,
+"m"
+],
+"b": [
+5,
+"m"
+],
+"m": [
+60,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"A": [
+25,
+"mm²"
+]
+},
+"say": [
+[
+"10: hovuz tubi 25,0 m × 5,0 m, tubdagi suv bosimi 15 000 Pa. 11: fil 5000 kg, oyoq tagi yuzasi 0,13 m²; ayol 60 kg, poshna 25 mm² (g = 9,8).",
+"10: дно бассейна 25,0 м × 5,0 м, давление воды у дна 15 000 Па. 11: слон 5000 кг, площадь ступни 0,13 м²; женщина 60 кг, каблук 25 мм² (g = 9,8).",
+"10: the bottom of a pool is 25.0 m × 5.0 m and the water pressure there is 15 000 Pa. 11: an elephant of 5000 kg with a foot area of 0.13 m²; a woman of 60 kg with a heel of 25 mm² (g = 9.8)."
+],
+[
+"Hovuz tubiga suvning umumiy kuchi (= suv og‘irligi). Fil beradigan bosim. Ayol beradigan bosim.",
+"Полная сила воды на дно бассейна (= вес воды). Давление слона. Давление женщины.",
+"The total force of the water on the bottom of the pool (= the weight of the water). The pressure from the elephant. The pressure from the woman."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-T05": {
+"s": "govvos",
+"P": {
+"h": 25,
+"w": 0
+},
+"h": "2,5 m · 25 m · 1000 kg/m³ · 920 kg/m³ · g = 10 N/kg",
+"giv": {
+"ρ": [
+1000,
+"kg/m³"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+1,
+"m"
+],
+"p": [
+15000,
+"Pa"
+],
+"A": [
+50,
+"m²"
+]
+},
+"say": [
+[
+"Suyuqlikdagi bosim (g = 10 N/kg, suv 1000 kg/m³).",
+"Давление в жидкости (g = 10 Н/кг, вода 1000 кг/м³).",
+"Pressure in a liquid (g = 10 N/kg, water 1000 kg/m³)."
+],
+[
+"2,5 m chuqur hovuz tubidagi bosim. G‘avvos 25 m chuqurlikda. Suv bosimi? Moy tankeri 2,0 m × 1,5 m × 1,0 m (balandligi 1,0 m), moy 920 kg/m³. Tubdagi bosim? Atmosfera 100 000 Pa, tom 50 m². Kuch? 10-savoldagi hovuz chuqurligi (p = 15 000 Pa).",
+"Давление на дне бассейна глубиной 2,5 м. Водолаз на глубине 25 м. Давление воды? Бак с маслом 2,0 м × 1,5 м × 1,0 м (высота 1,0 м), масло 920 кг/м³. Давление на дно? Атмосфера 100 000 Па, крыша 50 м². Сила? Глубина бассейна из вопроса 10 (p = 15 000 Па).",
+"The pressure at the bottom of a pool 2.5 m deep. A diver is at a depth of 25 m. What is the pressure of the water? An oil tank is 2.0 m × 1.5 m × 1.0 m (height 1.0 m); the oil has a density of 920 kg/m³. What is the pressure at the bottom? The atmosphere gives 100 000 Pa and the roof is 50 m². What is the force? The depth of the pool in question 10 (p = 15 000 Pa)."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-T06": {
+"s": "kotargich",
+"P": {
+"F": 50,
+"a": 5,
+"A": 200
+},
+"h": "1,3 kg/m³ · 80 cm · 2,0 cm² · 50 N · 40 cm²",
+"giv": {
+"p": [
+100000,
+"Pa"
+],
+"ρ": [
+1000,
+"kg/m³"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+80,
+"cm"
+],
+"F": [
+50,
+"N"
+],
+"A": [
+2,
+"cm²"
+],
+"F1": [
+50,
+"N"
+],
+"A1": [
+2,
+"cm²"
+],
+"A2": [
+40,
+"cm²"
+]
+},
+"say": [
+[
+"5: atmosfera bosimi 10⁵ Pa, havo zichligi 1,3 kg/m³. 6: bochka asosi 0,07 m², suv 80 cm chuqurlikda. 7: boshqaruv porsheni 2,0 cm², 50 N; bosuvchi porshenlar jami 40 cm².",
+"5: атмосферное давление 10⁵ Па, плотность воздуха 1,3 кг/м³. 6: дно бочки 0,07 м², глубина воды 80 см. 7: главный поршень 2,0 см², 50 Н; рабочие поршни всего 40 см².",
+"5: atmospheric pressure is 10⁵ Pa and the density of air is 1.3 kg/m³. 6: the base of a barrel is 0.07 m² and the water is 80 cm deep. 7: the control piston is 2.0 cm² with 50 N; the brake pistons have a total area of 40 cm²."
+],
+[
+"Atmosfera balandligi (g = 10). Bochka tubidagi bosim (g = 10). Tormoz suyuqligidagi bosim. Tormoz diskidagi kuch.",
+"Высота атмосферы (g = 10). Давление на дне бочки (g = 10). Давление в тормозной жидкости. Сила на тормозном диске.",
+"The height of the atmosphere (g = 10). The pressure at the bottom of the barrel (g = 10). The pressure in the brake fluid. The force on the brake disc."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-T01": {
+"s": "poshna",
+"P": {
+"M": 5000,
+"m": 60,
+"a": 400
+},
+"h": "0,40 m² · 200 N;  250 kPa · 0,64 m²",
+"giv": {
+"F": [
+200,
+"N"
+],
+"A": [
+0.64,
+"m²"
+],
+"p": [
+250,
+"kPa"
+]
+},
+"say": [
+[
+"Bosim, kuch va yuza.",
+"Давление, сила и площадь.",
+"Pressure, force and area."
+],
+[
+"0,40 m² yuzaga 200 N kuch. Bosim? Shina ichidagi bosim 250 kPa, ichki yuza 0,64 m². Umumiy kuch? 111 m balandlik, 3 100 000 kg raketani tashuvchi mashina qanday ko‘taradi?",
+"Сила 200 Н на площадь 0,40 м². Давление? Давление в шине 250 кПа, внутренняя площадь 0,64 м². Общая сила? Как транспортёр перевозит ракету высотой 111 м и массой 3 100 000 кг?",
+"A force of 200 N acts on 0.40 m². What is the pressure? The pressure in a tyre is 250 kPa and its inside area is 0.64 m². What is the total force? How can a transporter carry a rocket 111 m tall with a mass of 3 100 000 kg?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-T02": {
+"s": "govvos",
+"P": {
+"h": 6,
+"w": 0
+},
+"h": "980 kg/m³ · 2,50 m;  1,29 kg/m³ · 100 kPa;  2 m² · 1 m · 6 m",
+"giv": {
+"ρ": [
+1000,
+"kg/m³"
+],
+"h": [
+1,
+"m"
+],
+"g": [
+10,
+"N/kg"
+],
+"p": [
+100,
+"kPa"
+],
+"A": [
+2,
+"m²"
+]
+},
+"say": [
+[
+"Suyuqlikdagi bosim.",
+"Давление в жидкости.",
+"Pressure in a liquid."
+],
+[
+"Neft (980 kg/m³) 2,50 m chuqurlikda, g = 10 N/kg. Bosim? Atmosfera bosimi 100 kPa, havo zichligi 1,29 kg/m³. Atmosfera balandligi (g = 10)? Brusok (gorizontal yog‘lari 2 m², qirrasi 1 m) suvda, tubi 6 m chuqurlikda. Havodagi va suvdagi vazn farqi (g = 10)?",
+"Нефть (980 кг/м³) на глубине 2,50 м, g = 10 Н/кг. Давление? Атмосферное давление 100 кПа, плотность воздуха 1,29 кг/м³. Высота атмосферы (g = 10)? Брусок (горизонтальные грани 2 м², ребро 1 м) в воде, низ на глубине 6 м. Какова разница его веса в воздухе и в воде (g = 10)?",
+"Crude oil (980 kg/m³) at a depth of 2.50 m, g = 10 N/kg. What is the pressure? Atmospheric pressure is 100 kPa and the density of air is 1.29 kg/m³. What is the height of the atmosphere (g = 10)? A block (horizontal faces 2 m², height 1 m) is in water with its base at a depth of 6 m. What is the difference between its weight in air and in water (g = 10)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O01": {
+"s": "kotargich",
+"P": {
+"F": 200,
+"a": 10,
+"A": 400
+},
+"h": "p = F/A",
+"giv": {},
+"say": [
+[
+"Tormoz tizimiga havo pufagi kirib qolsa, tormoz tepkisi yumshab qoladi va mashina yomon to‘xtaydi.",
+"Если в тормозную систему попал воздух, педаль становится мягкой и машина плохо тормозит.",
+"If air gets into a brake system, the pedal feels soft and the car stops badly."
+],
+[
+"Buni zarrachalar yordamida tushuntiring.",
+"Объясните это с помощью частиц.",
+"Explain this using particles."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O02": {
+"s": "poshna",
+"P": {
+"M": 3000,
+"m": 45,
+"a": 400
+},
+"h": "150 N · 0,050 m²",
+"giv": {
+"F": [
+150,
+"N"
+],
+"A": [
+0.05,
+"m²"
+]
+},
+"say": [
+[
+"Kitoblar qutisi polni 150 N kuch bilan 0,050 m² yuzaga bosadi.",
+"Ящик с книгами давит на пол силой 150 Н на площадь 0,050 м².",
+"A box of books presses on the floor with 150 N over 0.050 m²."
+],
+[
+"Bosimni toping.",
+"Найдите давление.",
+"Find the pressure."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O03": {
+"s": "govvos",
+"P": {
+"h": 20,
+"w": 1
+},
+"h": "20 m · 1030 kg/m³ · g = 10 N/kg",
+"giv": {
+"ρ": [
+1030,
+"kg/m³"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+20,
+"m"
+]
+},
+"say": [
+[
+"G‘avvos dengizda 20 m chuqurlikda suzmoqda. Dengiz suvi zichligi 1030 kg/m³, g = 10 N/kg.",
+"Аквалангист плывёт в море на глубине 20 м. Плотность морской воды 1030 кг/м³, g = 10 Н/кг.",
+"A diver swims 20 m below the surface of the sea. Sea water has a density of 1030 kg/m³ and g = 10 N/kg."
+],
+[
+"Suv hosil qilgan bosimni kilopaskalda toping.",
+"Найдите давление воды в килопаскалях.",
+"Find the pressure due to the water in kilopascals."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O04": {
+"s": "kotargich",
+"P": {
+"F": 200,
+"a": 5,
+"A": 200
+},
+"h": "400 kPa · 50 cm² · 5 cm²",
+"giv": {
+"p": [
+400,
+"kPa"
+],
+"A": [
+50,
+"cm²"
+],
+"A1": [
+5,
+"cm²"
+]
+},
+"say": [
+[
+"Gidravlik pressda suyuqlik bosimi 400 kPa. Katta porshen yuzasi 50 cm².",
+"В гидравлическом прессе давление жидкости 400 кПа. Площадь большого поршня 50 см².",
+"In a hydraulic press the liquid is at 400 kPa. The large piston has an area of 50 cm²."
+],
+[
+"Katta porshen qanday kuch bilan bosadi? Kichik porshen yuzasi 5 cm² bo‘lsa, unga qancha kuch qo‘yilgan?",
+"С какой силой давит большой поршень? Какая сила приложена к малому поршню площадью 5 см²?",
+"What force does the large piston exert? What force acts on the small piston of area 5 cm²?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O05": {
+"s": "govvos",
+"P": {
+"h": 10,
+"w": 0
+},
+"h": "p = ρgh",
+"giv": {
+"p": [
+80,
+"kPa"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+10,
+"m"
+]
+},
+"say": [
+[
+"Grafikda ikki suyuqlikdagi bosim chuqurlikka bog‘liq holda ko‘rsatilgan (g = 10 N/kg).",
+"На графике давление в двух жидкостях в зависимости от глубины (g = 10 Н/кг).",
+"The graph shows pressure against depth in two liquids (g = 10 N/kg)."
+],
+[
+"Sariq chiziqqa mos suyuqlik zichligini toping. Qaysi biri suv? Chiziqlar nega noldan o‘tadi?",
+"Найдите плотность жидкости для жёлтой линии. Какая из них вода? Почему линии проходят через ноль?",
+"Find the density of the liquid shown by the yellow line. Which one is water? Why do the lines pass through zero?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O06": {
+"s": "govvos",
+"P": {
+"h": 1,
+"w": 1
+},
+"h": "g = 9,8 N/kg",
+"giv": {
+"p": [
+4704,
+"Pa"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"h": [
+40,
+"cm"
+]
+},
+"say": [
+[
+"O‘quvchi manometr bilan noma’lum suyuqlikdagi bosimni o‘lchadi (g = 9,8 N/kg).",
+"Ученик измерил манометром давление в неизвестной жидкости (g = 9,8 Н/кг).",
+"A student used a manometer to measure the pressure in an unknown liquid (g = 9.8 N/kg)."
+],
+[
+"40 cm chuqurlikdagi o‘lchovdan suyuqlik zichligini toping. Bu toza suvmi? Bitta o‘lchov yetarlimi?",
+"Найдите плотность жидкости по измерению на глубине 40 см. Это чистая вода? Достаточно ли одного измерения?",
+"Find the density from the measurement at 40 cm. Is it pure water? Is one measurement enough?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O07": {
+"s": "kotargich",
+"P": {
+"F": 300,
+"a": 10,
+"A": 500
+},
+"h": "300 N · 10 cm² · 500 cm² · 50 cm",
+"giv": {
+"F1": [
+300,
+"N"
+],
+"A1": [
+10,
+"cm²"
+],
+"A2": [
+500,
+"cm²"
+],
+"h1": [
+50,
+"cm"
+]
+},
+"say": [
+[
+"Gidravlik ko‘targichning kichik porsheni 10 cm², kattasi 500 cm². Kichik porshenga 300 N kuch qo‘yildi va u 50 cm pastga tushdi.",
+"Площадь малого поршня подъёмника 10 см², большого 500 см². На малый поршень давят силой 300 Н, и он опускается на 50 см.",
+"In a hydraulic lift the small piston has an area of 10 cm² and the large one 500 cm². The small piston is pushed with 300 N and moves down 50 cm."
+],
+[
+"Katta porshendagi kuchni toping. Katta porshen qancha ko‘tariladi?",
+"Найдите силу на большом поршне. На сколько поднимется большой поршень?",
+"Find the force on the large piston. How far does the large piston rise?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O08": {
+"s": "togon",
+"P": {
+"H": 30,
+"h": 28
+},
+"h": "30 m · 1 km · 50 km",
+"giv": {},
+"say": [
+[
+"Ikki to‘g‘on oldida suv chuqurligi bir xil: 30 m. Birida ko‘l uzunligi 1 km, ikkinchisida 50 km.",
+"Перед двумя плотинами глубина воды одинакова: 30 м. Длина одного озера 1 км, другого 50 км.",
+"The water in front of two dams is equally deep: 30 m. One lake is 1 km long, the other 50 km."
+],
+[
+"Qaysi to‘g‘on tubiga bosim katta? Suv miqdori-chi, ahamiyatlimi?",
+"У какой плотины давление у дна больше? Важно ли количество воды?",
+"At the base of which dam is the pressure larger? Does the amount of water matter?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O09": {
+"s": "togon",
+"P": {
+"H": 25,
+"h": 24
+},
+"h": "25 m · 13 m · 1000 kg/m³",
+"giv": {
+"ρ": [
+1000,
+"kg/m³"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+25,
+"m"
+],
+"H": [
+25,
+"m"
+],
+"h1": [
+13,
+"m"
+]
+},
+"say": [
+[
+"Suv minorasidagi suv sathi birinchi qavat jo‘mragidan 25 m baland. Beshinchi qavat jo‘mragi birinchisidan 13 m yuqorida (g = 10 N/kg).",
+"Уровень воды в башне на 25 м выше крана на первом этаже. Кран на пятом этаже на 13 м выше первого (g = 10 Н/кг).",
+"The water level in a tower is 25 m above a tap on the first floor. A tap on the fifth floor is 13 m above the first (g = 10 N/kg)."
+],
+[
+"Birinchi qavatda suv bosimi qancha? Beshinchi qavatda-chi?",
+"Каково давление воды на первом этаже? А на пятом?",
+"What is the water pressure on the first floor? And on the fifth?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O10": {
+"s": "togon",
+"P": {
+"H": 30,
+"h": 15
+},
+"h": "15 m · 100 kPa · 1000 kg/m³",
+"giv": {
+"p0": [
+100,
+"kPa"
+],
+"ρ": [
+1000,
+"kg/m³"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+15,
+"m"
+],
+"p": [
+250,
+"kPa"
+]
+},
+"say": [
+[
+"Chorvoq suv omborida 15 m chuqurlikdagi umumiy bosimni toping. Atmosfera bosimi 100 kPa, suv zichligi 1000 kg/m³, g = 10 N/kg.",
+"Найдите полное давление на глубине 15 м в Чарвакском водохранилище. Атмосферное давление 100 кПа, плотность воды 1000 кг/м³, g = 10 Н/кг.",
+"Find the total pressure at a depth of 15 m in the Charvak reservoir. Atmospheric pressure is 100 kPa, the density of water 1000 kg/m³ and g = 10 N/kg."
+],
+[
+"Umumiy bosim (kPa). Bu sirtdagi bosimdan necha marta katta?",
+"Полное давление (кПа). Во сколько раз это больше давления на поверхности?",
+"Total pressure (kPa). How many times larger is this than at the surface?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O11": {
+"s": "govvos",
+"P": {
+"h": 40,
+"w": 1
+},
+"h": "500 m · 0,030 m² · 1030 kg/m³",
+"giv": {
+"ρ": [
+1030,
+"kg/m³"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+500,
+"m"
+],
+"p": [
+5150,
+"kPa"
+],
+"A": [
+0.03,
+"m²"
+]
+},
+"say": [
+[
+"Tadqiqot batiskafi dengizda 500 m ga tushadi. Oyna yuzasi 0,030 m², dengiz suvi zichligi 1030 kg/m³, g = 10 N/kg. Ichkarida bosim atmosferaniki bilan teng.",
+"Исследовательский аппарат погружается в море на 500 м. Площадь иллюминатора 0,030 м², плотность морской воды 1030 кг/м³, g = 10 Н/кг. Внутри атмосферное давление.",
+"A research vessel dives to 500 m in the sea. Its window has an area of 0.030 m², sea water has a density of 1030 kg/m³ and g = 10 N/kg. Inside the pressure is atmospheric."
+],
+[
+"Suvning oynaga bosimini toping. Oynaga ta’sir qiluvchi natijaviy kuch qancha? Oynani qanday shaklda va qayerda joylashtirasiz? Asoslang.",
+"Найдите давление воды на иллюминатор. Какова равнодействующая сила на иллюминатор? Какой формы и где вы сделаете иллюминатор? Обоснуйте.",
+"Find the pressure of the water on the window. What is the resultant force on the window? What shape of window would you use and where would you put it? Justify."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M05-O12": {
+"s": "togon",
+"P": {
+"H": 20,
+"h": 2
+},
+"h": "2,0 m · 0,35 m · 1050 kg/m³",
+"giv": {
+"ρ": [
+1050,
+"kg/m³"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+0.35,
+"m"
+]
+},
+"say": [
+[
+"Jirafaning miyasi yuragidan 2,0 m baland, odamniki 0,35 m baland. Qon zichligi 1050 kg/m³, g = 10 N/kg.",
+"Мозг жирафа на 2,0 м выше сердца, у человека на 0,35 м. Плотность крови 1050 кг/м³, g = 10 Н/кг.",
+"A giraffe’s brain is 2.0 m above its heart, a person’s 0.35 m. Blood has a density of 1050 kg/m³ and g = 10 N/kg."
+],
+[
+"Jirafaning yuragi qonni miyaga ko‘tarish uchun qancha qo‘shimcha bosim hosil qilishi kerak? Odam yuragi uchun-chi? Jirafa suv ichish uchun boshini egsa, qanday xavf bor? Tabiat uni qanday hal qilgan bo‘lishi mumkin? Manbadan tekshiring.",
+"Какое дополнительное давление должно создать сердце жирафа, чтобы поднять кровь к мозгу? А сердце человека? Чем опасно для жирафа опустить голову, чтобы напиться? Как это могла решить природа? Проверьте по источнику.",
+"What extra pressure must the giraffe’s heart produce to lift blood to its brain? And a person’s heart? What danger does a giraffe face when it lowers its head to drink? How might nature solve it? Check a source."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

@@ -1,0 +1,528 @@
+{
+"F7-B05-M01-T02": {
+"s": "top",
+"P": {
+"H": 0.6,
+"k": 2500
+},
+"h": "50 g · 700 N · g = 9,8 N/kg",
+"giv": {
+"m": [
+50,
+"g"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"W": [
+700,
+"N"
+]
+},
+"say": [
+[
+"Massasi 50 g bo‘lgan mantis qisqichbaqasi o‘ljasiga 700 N kuch bilan zarba beradi (g = 9,8 N/kg).",
+"Рак-богомол массой 50 г бьёт добычу с силой 700 Н (g = 9,8 Н/кг).",
+"A mantis shrimp with a mass of 50 g strikes its prey with a force of 700 N (g = 9.8 N/kg)."
+],
+[
+"Qisqichbaqaning og‘irligi necha nyuton? 700 N — massasi necha kilogramm bo‘lgan odamning og‘irligi? Zarba beruvchi «qo‘l» qaysi turdagi deformatsiya energiyasidan foydalanadi?",
+"Сколько ньютонов весит рак-богомол? 700 Н — это вес человека какой массы (в килограммах)? Энергию какой деформации использует бьющая «клешня»?",
+"What is the weight of the mantis shrimp in newtons? A force of 700 N is the weight of a person of what mass in kilograms? Energy from which kind of deformation does the striking “arm” use?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-T03": {
+"s": "silindr",
+"P": {
+"m": 0,
+"F": 16
+},
+"h": "8,0 cm · 14,5 cm;  50,0 cm · 51,2 cm · 51,0 cm",
+"giv": {
+"L": [
+51,
+"cm"
+],
+"L0": [
+50,
+"cm"
+]
+},
+"say": [
+[
+"Jismlarga kuch ta’sir qildi: rezina tasma 8,0 cm dan 14,5 cm gacha cho‘zildi, yuk olingach yana 8,0 cm bo‘ldi; mis sim 50,0 cm dan 51,2 cm gacha cho‘zildi, yuk olingach 51,0 cm bo‘lib qoldi.",
+"На тела подействовала сила: резинка растянулась с 8,0 до 14,5 см, а после снятия груза снова стала 8,0 см; медная проволока растянулась с 50,0 до 51,2 см, а после снятия груза осталась 51,0 см.",
+"Forces acted on two objects: a rubber band stretched from 8.0 cm to 14.5 cm and was 8.0 cm again after unloading; a copper wire stretched from 50.0 cm to 51.2 cm and stayed 51.0 cm after unloading."
+],
+[
+"Rezina tasmaning cho‘zilishi. Mis simning qoldiq deformatsiyasi (mm). Qaysi biri elastik, qaysi biri plastik deformatsiyalandi?",
+"Удлинение резинки. Остаточная деформация медной проволоки (мм). Что деформировалось упруго, а что пластически?",
+"The extension of the rubber band. The permanent extension of the copper wire (mm). Which deformed elastically and which plastically?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-T01": {
+"s": "shtativ",
+"P": {
+"N": 6
+},
+"h": "F ↔ x = L − L₀",
+"f": "5-2",
+"giv": {},
+"say": [
+[
+"Prujinaga qo‘yilgan yuklanish bilan uning cho‘zilishi orasidagi bog‘liqlikni o‘rganmoqchisiz.",
+"Вы хотите изучить, как удлинение пружины зависит от нагрузки.",
+"You want to find out how the extension of a spring depends on the load."
+],
+[
+"Tajriba rejasini yozing va qurilma sxemasini chizing.",
+"Напишите план опыта и нарисуйте схему установки.",
+"Write a plan for the experiment and draw the apparatus."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O01": {
+"s": "silindr",
+"P": {
+"m": 3,
+"F": 14
+},
+"h": "F → x",
+"giv": {},
+"say": [
+[
+"To‘rtta holat: odam o‘tirgan stul oyog‘i, tortilgan arqon, kitob qo‘yilgan tokcha va siqib suvi chiqarilayotgan ho‘l sochiq.",
+"Четыре случая: ножка стула под человеком, натянутый канат, полка с книгами и мокрое полотенце, которое выжимают.",
+"Four cases: the leg of a chair someone sits on, a rope being pulled, a shelf with books and a wet towel being wrung out."
+],
+[
+"Har birida deformatsiya turini ayting.",
+"Назовите вид деформации в каждом случае.",
+"Name the kind of deformation in each case."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O02": {
+"s": "silindr",
+"P": {
+"m": 0,
+"F": 20
+},
+"h": "45 cm · 1,10 m",
+"giv": {
+"L": [
+1.1,
+"m"
+],
+"L0": [
+45,
+"cm"
+]
+},
+"say": [
+[
+"Espander uzunligi 45 cm. Sportchi uni 1,10 m gacha cho‘zdi.",
+"Длина эспандера 45 см. Спортсмен растянул его до 1,10 м.",
+"An exercise band is 45 cm long. An athlete stretches it to 1.10 m."
+],
+[
+"Espanderning cho‘zilishini toping.",
+"Найдите удлинение эспандера.",
+"Find the extension of the band."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O03": {
+"s": "banji",
+"P": {
+"m": 70,
+"l": 20,
+"k": 80
+},
+"h": "L₀ = 20 m · L = 34 m",
+"giv": {
+"L": [
+34,
+"m"
+],
+"L0": [
+20,
+"m"
+]
+},
+"say": [
+[
+"Banji arqonining uzunligi 20 m. Sakrovchi eng pastda bo‘lganda arqon 34 m ga cho‘zilgan edi.",
+"Длина каната для банджи 20 м. В самой нижней точке он растянулся до 34 м.",
+"A bungee cord is 20 m long. At the lowest point of the jump it has stretched to 34 m."
+],
+[
+"Arqonning eng katta cho‘zilishi qancha? Bu elastik deformatsiyami? Qanday bilasiz?",
+"Каково наибольшее удлинение каната? Упругая ли это деформация? Как это узнать?",
+"What is the greatest extension of the cord? Is this deformation elastic? How can you tell?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O04": {
+"s": "taxta",
+"P": {
+"e": 2,
+"m": 70,
+"b": 4
+},
+"h": "2,500 m · 2,504 m",
+"giv": {
+"L": [
+2.504,
+"m"
+],
+"L0": [
+2.5,
+"m"
+]
+},
+"say": [
+[
+"Uzunligi 2,500 m bo‘lgan po‘lat simga yuk osilganda u 2,504 m bo‘ldi. Yuk olingach, sim yana 2,500 m bo‘ldi.",
+"Стальная проволока длиной 2,500 м под грузом вытянулась до 2,504 м. Без груза её длина снова 2,500 м.",
+"A 2.500 m steel wire becomes 2.504 m long under a load. Without the load it is 2.500 m again."
+],
+[
+"Simning cho‘zilishini millimetrda toping. Qoldiq deformatsiya bormi?",
+"Найдите удлинение проволоки в миллиметрах. Есть ли остаточная деформация?",
+"Find the extension of the wire in millimetres. Is there any permanent deformation?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O05": {
+"s": "silindr",
+"P": {
+"m": 0,
+"F": 8
+},
+"h": "60,0 cm · 61,2 cm · 60,9 cm",
+"giv": {
+"L": [
+60.9,
+"cm"
+],
+"L0": [
+60,
+"cm"
+]
+},
+"say": [
+[
+"Alyuminiy sim 60,0 cm. Yuk ostida 61,2 cm, yuk olingach 60,9 cm.",
+"Алюминиевая проволока 60,0 см. Под грузом 61,2 см, без груза 60,9 см.",
+"An aluminium wire is 60.0 cm long. It is 61.2 cm under a load and 60.9 cm when the load is removed."
+],
+[
+"Yuk ostidagi cho‘zilish (mm). Qoldiq cho‘zilish (mm).",
+"Удлинение под грузом (мм). Остаточное удлинение (мм).",
+"Extension under the load (mm). Permanent extension (mm)."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O06": {
+"s": "silindr",
+"P": {
+"m": 1,
+"F": 10
+},
+"h": "0; 5; 10; 15 N",
+"giv": {
+"L0": [
+10,
+"cm"
+],
+"L": [
+8.8,
+"cm"
+],
+"a": [
+0.6,
+"cm"
+],
+"n": [
+4,
+""
+]
+},
+"say": [
+[
+"Gubka ustiga yuk qo‘yib, balandligi o‘lchandi.",
+"На губку ставили грузы и измеряли её высоту.",
+"Loads were placed on a sponge and its height was measured."
+],
+[
+"10 N yukda gubka qancha siqilgan? Shu qonuniyat davom etsa, 20 N da balandlik qancha bo‘ladi?",
+"На сколько сжата губка при нагрузке 10 Н? Какой будет высота при 20 Н, если закономерность сохранится?",
+"By how much is the sponge compressed with 10 N? What will the height be at 20 N if the pattern continues?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O07": {
+"s": "silindr",
+"P": {
+"m": 0,
+"F": 10
+},
+"h": "2,0 m · 3,0 mm;  20 cm · 5,0 cm",
+"giv": {
+"x": [
+5,
+"cm"
+],
+"L0": [
+20,
+"cm"
+]
+},
+"say": [
+[
+"Nisbiy cho‘zilish ε = x/L₀ jismning qancha qismga cho‘zilganini ko‘rsatadi. 2,0 m sim 3,0 mm, 20 cm rezina 5,0 cm cho‘zildi.",
+"Относительное удлинение ε = x/L₀ показывает, на какую долю растянулось тело. Проволока 2,0 м удлинилась на 3,0 мм, резинка 20 см — на 5,0 см.",
+"Strain ε = x/L₀ shows by what fraction an object has stretched. A 2.0 m wire stretched by 3.0 mm and a 20 cm rubber band by 5.0 cm."
+],
+[
+"Simning nisbiy cho‘zilishi necha foiz? Rezinaniki necha foiz?",
+"Каково относительное удлинение проволоки в процентах? А у резинки?",
+"What is the strain of the wire in per cent? And of the rubber band?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O08": {
+"s": "taxta",
+"P": {
+"e": 0,
+"m": 100,
+"b": 2.5
+},
+"h": "F ↓",
+"giv": {},
+"say": [
+[
+"Beton siqilishga chidamli, lekin cho‘zilganda oson yoriladi. Shu sababli to‘sin ichiga po‘lat armatura qo‘yiladi.",
+"Бетон хорошо выдерживает сжатие, но легко трескается при растяжении. Поэтому в балку закладывают стальную арматуру.",
+"Concrete is strong when compressed but cracks easily when stretched. So steel bars are put inside a beam."
+],
+[
+"Uchlariga tayangan to‘sinda armatura qaysi tomonga yaqin qo‘yiladi: ustkigami yoki ostkigami? Tushuntiring.",
+"К какой стороне балки, лежащей на концах, ближе кладут арматуру: к верхней или нижней? Объясните.",
+"In a beam supported at its ends, are the bars placed near the top or the bottom? Explain."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O09": {
+"s": "silindr",
+"P": {
+"m": 1,
+"F": 11
+},
+"h": "24 mm · 18 mm · 21 mm",
+"giv": {
+"L0": [
+24,
+"mm"
+],
+"L": [
+21,
+"mm"
+]
+},
+"say": [
+[
+"Krossovka tagidagi ko‘pik qalinligi 24 mm. Yugurganda u 18 mm gacha siqiladi. Bir yildan keyin yuksiz qalinligi 21 mm bo‘lib qoldi.",
+"Толщина пены в подошве кроссовок 24 мм. При беге она сжимается до 18 мм. Через год без нагрузки толщина стала 21 мм.",
+"The foam in a running shoe is 24 mm thick. When running it is squashed to 18 mm. After a year its thickness without a load is 21 mm."
+],
+[
+"Yangi ko‘pik yugurishda necha foizga siqilgan? Bir yillik qoldiq deformatsiya qancha?",
+"На сколько процентов сжималась новая пена? Какова остаточная деформация за год?",
+"By what percentage was the new foam compressed? What is the permanent deformation after a year?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O10": {
+"s": "silindr",
+"P": {
+"m": 2,
+"F": 16
+},
+"h": "d = 0,125 mm · R = 25 mm · 1 %",
+"giv": {
+"d": [
+0.125,
+"mm"
+],
+"R": [
+25,
+"mm"
+]
+},
+"say": [
+[
+"Shisha tola halqa qilib egilganda sirtining nisbiy cho‘zilishi ε = d/(2R). Tola diametri d = 0,125 mm, halqa radiusi R = 25 mm. Shisha 1 % dan ko‘p cho‘zilsa sinadi.",
+"При изгибе стекловолокна относительное удлинение поверхности ε = d/(2R). Диаметр волокна d = 0,125 мм, радиус петли R = 25 мм. Стекло ломается при удлинении больше 1 %.",
+"When a glass fibre is bent, the strain of its surface is ε = d/(2R). The fibre is d = 0.125 mm thick and the loop has radius R = 25 mm. Glass breaks above a strain of 1%."
+],
+[
+"Tola sirtining nisbiy cho‘zilishini foizda toping. Qalinligi 4 mm oyna xuddi shu radiusda egilsa-chi? Xulosa yozing.",
+"Найдите относительное удлинение поверхности в процентах. А если так же согнуть стекло толщиной 4 мм? Сделайте вывод.",
+"Find the strain of the surface in per cent. What if 4 mm window glass is bent to the same radius? Conclude."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O11": {
+"s": "banji",
+"P": {
+"m": 80,
+"l": 15,
+"k": 120
+},
+"h": "15 m · 60 % · 2 m · 5 m",
+"giv": {
+"L0": [
+15,
+"m"
+],
+"e": [
+60,
+"%"
+],
+"x": [
+9,
+"m"
+],
+"b": [
+2,
+"m"
+],
+"c": [
+5,
+"m"
+]
+},
+"say": [
+[
+"Ko‘prikdan banji sakrashni loyihalaysiz. Arqon 15 m, u ko‘pi bilan 60 % ga cho‘ziladi. Sakrovchi oyog‘idan bog‘lanadi, bo‘yi 2 m, suvgacha 5 m zaxira qolishi shart.",
+"Вы проектируете прыжок с моста. Канат 15 м растягивается не больше чем на 60 %. Прыгуна привязывают за ноги, рост 2 м, до воды нужен запас 5 м.",
+"You design a bungee jump from a bridge. The 15 m cord stretches by at most 60%. The jumper, 2 m tall, is tied by the ankles, and 5 m must remain above the water."
+],
+[
+"Arqonning eng katta cho‘zilishini toping. Ko‘prik kamida qancha baland bo‘lishi kerak? Og‘irroq odam uchun nimani o‘zgartirasiz? Dalil keltiring.",
+"Найдите наибольшее удлинение каната. Какой должна быть наименьшая высота моста? Что вы измените для более тяжёлого человека? Обоснуйте.",
+"Find the greatest extension of the cord. How high must the bridge be at least? What would you change for a heavier person? Give reasons."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M01-O12": {
+"s": "top",
+"P": {
+"H": 0.8,
+"k": 450
+},
+"h": "10 m/s · 0,50 m · 5 m/s",
+"giv": {
+"s": [
+0.5,
+"m"
+],
+"v": [
+5,
+"m/s"
+]
+},
+"say": [
+[
+"Avtomobilning old qismi to‘qnashuvda ataylab eziladi. Tezligi 10 m/s mashina devorga urilib, old qismi 0,50 m ezildi.",
+"Передняя часть автомобиля при столкновении сминается намеренно. Машина на скорости 10 м/с ударилась о стену, и её перёд смялся на 0,50 м.",
+"The front of a car is designed to crumple. A car at 10 m/s hits a wall and its front is crushed by 0.50 m."
+],
+[
+"To‘xtash vaqtini toping (o‘rtacha tezlik 5 m/s). Nega bu yerda elastik emas, plastik deformatsiya kerak?",
+"Найдите время остановки (средняя скорость 5 м/с). Почему здесь нужна пластическая, а не упругая деформация?",
+"Find the stopping time (average speed 5 m/s). Why is plastic, not elastic, deformation needed here?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

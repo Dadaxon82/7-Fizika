@@ -31,7 +31,7 @@ INTL = {k: f'<span lang="en">{v}</span>' for k, v in INTL.items()}
 
 HEAD_JS = r"""<script>(function(){var d=document.documentElement,l=null,m=null;try{d.dataset.theme=localStorage.getItem('yaf-theme')||'light';}catch(e){d.dataset.theme='light';}try{m=location.search.match(/[?&]lang=(uz|ru|en)\b/);l=m?m[1]:localStorage.getItem('f7-lang');if(m)localStorage.setItem('f7-lang',l);}catch(e){}if(l==='ru'||l==='en'){d.dataset.lang=l;d.lang=l;d.classList.add('i18n-wait');}else d.dataset.lang='uz';document.cookie='googtrans=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT';})();</script><style>html.i18n-wait body{visibility:hidden}</style>"""
 esc = _h.escape
-V = "62"  # kesh versiyasi
+V = "63"  # kesh versiyasi
 
 
 def head(title, desc, katex=True, extra_css=True, body_cls=""):

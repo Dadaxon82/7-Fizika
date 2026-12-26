@@ -1,0 +1,798 @@
+{
+"F7-B05-M03-T05": {
+"s": "chelak",
+"P": {
+"k": 200,
+"M": 5
+},
+"h": "20 N/cm · 2,5 cm",
+"giv": {
+"k": [
+20,
+"N/cm"
+],
+"x": [
+2.5,
+"cm"
+]
+},
+"say": [
+[
+"Bikrligi 20 N/cm bo‘lgan prujina.",
+"Пружина жёсткостью 20 Н/см.",
+"A spring with k = 20 N/cm."
+],
+[
+"Uni 2,5 cm cho‘zish uchun qancha kuch kerak?",
+"Какая сила растянет её на 2,5 см?",
+"What force stretches it by 2.5 cm?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-T06": {
+"s": "chelak",
+"P": {
+"k": 150,
+"M": 7
+},
+"h": "5,0 cm · 7,5 N · 12 cm;  13 cm · 7,0 N/cm · 18 cm",
+"giv": {
+"F1": [
+7.5,
+"N"
+],
+"x1": [
+5,
+"cm"
+],
+"x2": [
+12,
+"cm"
+],
+"L0": [
+13,
+"cm"
+],
+"L": [
+18,
+"cm"
+],
+"k": [
+7,
+"N/cm"
+]
+},
+"say": [
+[
+"F = kx.",
+"F = kx.",
+"F = kx."
+],
+[
+"5,0 cm uchun 7,5 N kerak. 12 cm uchun? Prujina 13 cm, k = 7,0 N/cm. 18 cm gacha cho‘zish uchun?",
+"Для 5,0 см нужно 7,5 Н. А для 12 см? Пружина 13 см, k = 7,0 Н/см. Какая сила нужна, чтобы растянуть её до 18 см?",
+"7.5 N is needed for 5.0 cm. What about 12 cm? A spring is 13 cm long and k = 7.0 N/cm. What force is needed to stretch it to 18 cm?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-T07": {
+"s": "chelak",
+"P": {
+"k": 100,
+"M": 12
+},
+"h": "0; 2,6; 5,3; … 15,9 N",
+"giv": {
+"L": [
+1.501,
+"m"
+],
+"L0": [
+1.396,
+"m"
+],
+"F": [
+10.6,
+"N"
+],
+"x": [
+105,
+"mm"
+]
+},
+"say": [
+[
+"5.3-jadval: yuklanish 0; 2,6; 5,3; 7,9; 10,6; 13,2; 15,9 N da prujina uzunligi 1,396; 1,422; 1,448; 1,475; 1,501; 1,536; 1,579 m.",
+"Таблица 5.3: при нагрузке 0; 2,6; 5,3; 7,9; 10,6; 13,2; 15,9 Н длина пружины 1,396; 1,422; 1,448; 1,475; 1,501; 1,536; 1,579 м.",
+"Table 5.3: with loads of 0; 2.6; 5.3; 7.9; 10.6; 13.2; 15.9 N the length of the spring is 1.396; 1.422; 1.448; 1.475; 1.501; 1.536; 1.579 m."
+],
+[
+"10,6 N dagi cho‘zilish (mm). Proporsionallik chegarasiga mos yuklanish. To‘g‘ri qismda bikrlik.",
+"Удлинение при 10,6 Н (мм). Нагрузка, соответствующая пределу пропорциональности. Жёсткость на прямом участке.",
+"The extension at 10.6 N (mm). The load at the limit of proportionality. The spring constant on the straight part."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-T08": {
+"s": "uchta",
+"P": {
+"F": 5
+},
+"h": "20 N · 8 cm · 18 cm · 30 N",
+"f": "5-2",
+"giv": {
+"F1": [
+20,
+"N"
+],
+"L0": [
+8,
+"cm"
+],
+"L1": [
+18,
+"cm"
+],
+"F2": [
+30,
+"N"
+]
+},
+"say": [
+[
+"Guk qonuniga bo‘ysunuvchi prujina 20 N ta’sirida 8 cm dan 18 cm gacha cho‘zildi.",
+"Пружина, подчиняющаяся закону Гука, под действием 20 Н растянулась с 8 до 18 см.",
+"A spring that obeys Hooke’s law stretches from 8 cm to 18 cm with a force of 20 N."
+],
+[
+"30 N da umumiy uzunligi necha cm?",
+"Сколько сантиметров будет её полная длина при 30 Н?",
+"What is its total length in centimetres with 30 N?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-T01": {
+"s": "osma",
+"P": {
+"n": 4,
+"k": 60
+},
+"h": "12 N/m · 10 cm;  10 N · 3 cm;  4 × 90 kg · 1,1 cm",
+"giv": {
+"k": [
+12,
+"N/m"
+],
+"x": [
+1.1,
+"cm"
+],
+"F": [
+10,
+"N"
+],
+"n": [
+4,
+""
+],
+"m": [
+90,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"b": [
+4,
+""
+]
+},
+"say": [
+[
+"F = kx bilan hisoblash.",
+"Расчёты по формуле F = kx.",
+"Calculations with F = kx."
+],
+[
+"Cho‘zilgan uzunlik, dastlabki uzunlik va cho‘zilish orasidagi ikki formula. k = 12 N/m, cho‘zilish 10 cm. Kuch? 10 N kuch prujinani 3 cm cho‘zdi. Bikrlik? 4 × 90 kg yo‘lovchi; kuzov 1,1 cm pastladi (4 ta amortizator). Bitta amortizator bikrligi (g = 9,8)?",
+"Две формулы, связывающие длину после растяжения, начальную длину и удлинение. k = 12 Н/м, удлинение 10 см. Сила? Сила 10 Н растянула пружину на 3 см. Жёсткость? 4 пассажира по 90 кг; кузов опустился на 1,1 см (4 амортизатора). Какова жёсткость одного (g = 9,8)?",
+"Two formulas linking stretched length, original length and extension. k = 12 N/m and the extension is 10 cm. What is the force? A force of 10 N stretches a spring by 3 cm. What is the spring constant? Four passengers of 90 kg each; the body sinks by 1.1 cm (4 springs). What is the stiffness of one spring (g = 9.8)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-T02": {
+"s": "ulash",
+"P": {
+"F": 3
+},
+"h": "k = 12 N/m",
+"giv": {
+"k1": [
+12,
+"N/m"
+],
+"n": [
+2,
+""
+]
+},
+"say": [
+[
+"k = 12 N/m li ikki prujina: a) ketma-ket; b) parallel ulandi.",
+"Две пружины с k = 12 Н/м соединили: а) последовательно; б) параллельно.",
+"Two springs with k = 12 N/m are joined: a) in series; b) in parallel."
+],
+[
+"Ketma-ket ulanganda umumiy bikrlik. Parallel ulanganda umumiy bikrlik.",
+"Общая жёсткость при последовательном соединении. Общая жёсткость при параллельном соединении.",
+"The combined stiffness in series. The combined stiffness in parallel."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-T03": {
+"s": "chelak",
+"P": {
+"k": 250,
+"M": 12
+},
+"h": "1,0 N → 0,4 cm · 7,0 N · 0,7 cm",
+"giv": {
+"F": [
+7,
+"N"
+],
+"x": [
+2.8,
+"cm"
+]
+},
+"say": [
+[
+"5.1-jadvaldagi prujina: 7,0 N gacha har 1,0 N da 0,4 cm, undan keyin har 1,0 N da 0,7 cm cho‘ziladi.",
+"Пружина из таблицы 5.1: до 7,0 Н она растягивается на 0,4 см на каждый 1,0 Н, затем на 0,7 см на каждый 1,0 Н.",
+"The spring in table 5.1 stretches by 0.4 cm for each 1.0 N up to 7.0 N, and then by 0.7 cm for each 1.0 N."
+],
+[
+"To‘g‘ri qism gradiyenti (bikrlik) N/m da. Proporsionallik chegarasiga mos yuklanish.",
+"Градиент прямого участка (жёсткость) в Н/м. Нагрузка, соответствующая пределу пропорциональности.",
+"The gradient of the straight part (spring constant) in N/m. The load at the limit of proportionality."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-T04": {
+"s": "lift",
+"P": {
+"n": 6,
+"L": 500
+},
+"h": "F = kx",
+"giv": {},
+"say": [
+[
+"Juda baland binolar liftlari po‘lat troslarga osilgan; troslar prujina kabi cho‘ziladi.",
+"Лифты очень высоких зданий висят на стальных тросах; тросы растягиваются, как пружины.",
+"The lifts in very tall buildings hang on steel cables, and the cables stretch like springs."
+],
+[
+"Qanday cheklovlar bo‘lishi mumkin va ularning yechimi?",
+"Какие здесь могут быть ограничения и как их преодолеть?",
+"What limits might there be and how can they be overcome?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O01": {
+"s": "uchta",
+"P": {
+"F": 4
+},
+"h": "20 N/m · 200 N/m",
+"f": "5-2",
+"giv": {},
+"say": [
+[
+"A prujinaning bikrligi 20 N/m, B prujinaniki 200 N/m.",
+"Жёсткость пружины A 20 Н/м, пружины B 200 Н/м.",
+"Spring A has a stiffness of 20 N/m and spring B 200 N/m."
+],
+[
+"Bu sonlar nimani bildiradi? Bir xil kuchda qaysi biri ko‘proq cho‘ziladi?",
+"Что означают эти числа? Какая растянется больше при одинаковой силе?",
+"What do these numbers mean? Which stretches more under the same force?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O02": {
+"s": "chelak",
+"P": {
+"k": 80,
+"M": 6
+},
+"h": "40 N/m · 15 cm",
+"giv": {
+"k": [
+40,
+"N/m"
+],
+"x": [
+15,
+"cm"
+]
+},
+"say": [
+[
+"Bikrligi 40 N/m bo‘lgan prujina 15 cm cho‘zildi.",
+"Пружина жёсткостью 40 Н/м растянута на 15 см.",
+"A spring of stiffness 40 N/m is stretched by 15 cm."
+],
+[
+"Uni qanday kuch cho‘zgan?",
+"Какая сила её растянула?",
+"What force stretched it?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O03": {
+"s": "ulash",
+"P": {
+"F": 3
+},
+"h": "90 N · 3,0 cm",
+"giv": {
+"F": [
+90,
+"N"
+],
+"x": [
+3,
+"cm"
+]
+},
+"say": [
+[
+"Batutda 90 N kuch bitta prujinani 3,0 cm cho‘zadi.",
+"На батуте сила 90 Н растягивает одну пружину на 3,0 см.",
+"On a trampoline a force of 90 N stretches one spring by 3.0 cm."
+],
+[
+"Prujina bikrligini toping.",
+"Найдите жёсткость пружины.",
+"Find the stiffness of the spring."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O04": {
+"s": "chelak",
+"P": {
+"k": 250,
+"M": 8
+},
+"h": "250 N/m · 12 cm · 10 N",
+"giv": {
+"F": [
+10,
+"N"
+],
+"k": [
+250,
+"N/m"
+],
+"L0": [
+12,
+"cm"
+],
+"x": [
+4,
+"cm"
+]
+},
+"say": [
+[
+"Bikrligi 250 N/m, uzunligi 12 cm bo‘lgan prujinaga 10 N yuk osildi.",
+"К пружине жёсткостью 250 Н/м и длиной 12 см подвесили груз 10 Н.",
+"A 10 N load hangs from a 12 cm spring of stiffness 250 N/m."
+],
+[
+"Cho‘zilishni toping. Prujinaning cho‘zilgan uzunligi qancha?",
+"Найдите удлинение. Какова длина растянутой пружины?",
+"Find the extension. How long is the stretched spring?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O05": {
+"s": "uchta",
+"P": {
+"F": 5
+},
+"h": "A · B",
+"f": "5-2",
+"giv": {
+"F": [
+5,
+"N"
+],
+"x": [
+10,
+"cm"
+],
+"F1": [
+2,
+"N"
+],
+"x1": [
+10,
+"cm"
+],
+"x2": [
+12,
+"cm"
+]
+},
+"say": [
+[
+"Grafikda A (ko‘k) va B (sariq) prujinalar uchun kuch va cho‘zilish ko‘rsatilgan.",
+"На графике сила и удлинение пружин A (голубая) и B (жёлтая).",
+"The graph shows force against extension for springs A (blue) and B (yellow)."
+],
+[
+"A prujina bikrligini toping. B prujinani 12 cm ga cho‘zish uchun qancha kuch kerak?",
+"Найдите жёсткость пружины A. Какая сила растянет B на 12 см?",
+"Find the stiffness of spring A. What force stretches B by 12 cm?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O06": {
+"s": "chelak",
+"P": {
+"k": 200,
+"M": 10
+},
+"h": "0; 2; 4; 6; 8 N",
+"giv": {
+"F": [
+6,
+"N"
+],
+"L": [
+8,
+"cm"
+],
+"L0": [
+5,
+"cm"
+]
+},
+"say": [
+[
+"O‘quvchi prujina uzunligini turli yuklarda o‘lchadi.",
+"Ученик измерил длину пружины при разных нагрузках.",
+"A student measured the length of a spring with different loads."
+],
+[
+"To‘g‘ri qism uchun bikrlikni toping. Qaysi yukda proporsionallik chegarasi o‘tilgan? Dalil keltiring.",
+"Найдите жёсткость на прямом участке. При какой нагрузке пройден предел пропорциональности? Докажите.",
+"Find the stiffness on the straight part. At which load has the limit of proportionality been passed? Give evidence."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O07": {
+"s": "ulash",
+"P": {
+"F": 4
+},
+"h": "30 N/m · 6 N",
+"giv": {
+"F": [
+6,
+"N"
+],
+"k1": [
+30,
+"N/m"
+],
+"n": [
+2,
+""
+]
+},
+"say": [
+[
+"Bikrligi 30 N/m li ikki prujinaga 6 N yuk osiladi: avval ketma-ket, keyin parallel.",
+"К двум пружинам по 30 Н/м подвешивают груз 6 Н: сначала последовательно, затем параллельно.",
+"A 6 N load hangs from two springs of 30 N/m, first in series, then in parallel."
+],
+[
+"Ketma-ket ulangandagi umumiy cho‘zilish. Parallel ulangandagi cho‘zilish.",
+"Общее удлинение при последовательном соединении. Удлинение при параллельном соединении.",
+"Total extension in series. Extension in parallel."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O08": {
+"s": "osma",
+"P": {
+"n": 4,
+"k": 25
+},
+"h": "4 × 75 kg · 25 kN/m · g = 10 N/kg",
+"giv": {
+"n": [
+4,
+""
+],
+"m": [
+75,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"b": [
+4,
+""
+],
+"F": [
+750,
+"N"
+],
+"k": [
+25,
+"kN/m"
+]
+},
+"say": [
+[
+"Mashinaga har biri 75 kg bo‘lgan to‘rt yo‘lovchi o‘tirdi. Kuzov to‘rtta prujinada turadi, har birining bikrligi 25 kN/m (g = 10 N/kg).",
+"В машину сели четыре пассажира по 75 кг. Кузов стоит на четырёх пружинах жёсткостью 25 кН/м (g = 10 Н/кг).",
+"Four 75 kg passengers get into a car. The body rests on four springs of 25 kN/m each (g = 10 N/kg)."
+],
+[
+"Bitta prujinaga qancha qo‘shimcha kuch tushadi? Kuzov qancha pasayadi?",
+"Какая дополнительная сила приходится на одну пружину? На сколько осядет кузов?",
+"What extra force acts on one spring? How far does the body sink?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O09": {
+"s": "ulash",
+"P": {
+"F": 4
+},
+"h": "k = F/x",
+"giv": {},
+"say": [
+[
+"Uzun prujina o‘rtasidan ikkiga kesildi.",
+"Длинную пружину разрезали пополам.",
+"A long spring is cut into two equal halves."
+],
+[
+"Yarmining bikrligi qanday bo‘ladi: kattami, kichikmi yoki o‘zgarmasmi? Isbotlang.",
+"Как изменится жёсткость половины: больше, меньше или та же? Докажите.",
+"Is the stiffness of one half larger, smaller or the same? Prove it."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O10": {
+"s": "lift",
+"P": {
+"n": 8,
+"L": 200
+},
+"h": "200 m · 300 kN/m · 6,0 kN · 400 m",
+"giv": {
+"F": [
+6,
+"kN"
+],
+"k": [
+300,
+"kN/m"
+],
+"k1": [
+300,
+"kN/m"
+],
+"n": [
+2,
+""
+]
+},
+"say": [
+[
+"Lift trosining uzunligi 200 m bo‘lganda bikrligi 300 kN/m. Kabinaga jami og‘irligi 6,0 kN bo‘lgan odamlar kirdi.",
+"Жёсткость троса лифта при длине 200 м равна 300 кН/м. В кабину вошли люди общим весом 6,0 кН.",
+"A 200 m lift cable has a stiffness of 300 kN/m. People with a total weight of 6.0 kN step in."
+],
+[
+"Kabina qancha pasayadi? Kabina 400 m trosda tursa, u qancha pasayadi?",
+"На сколько опустится кабина? А если кабина висит на 400 м троса?",
+"How far does the lift sink? And when the cable is 400 m long?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O11": {
+"s": "ulash",
+"P": {
+"F": 5
+},
+"h": "5 kg · 8,0 mm · g = 10 N/kg",
+"giv": {
+"m": [
+5,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"x": [
+8,
+"mm"
+],
+"k": [
+6250,
+"N/m"
+],
+"n": [
+4,
+""
+]
+},
+"say": [
+[
+"5 kg gacha o‘lchaydigan oshxona tarozisi loyihalanmoqda. Platforma to‘rtta parallel prujinada turadi va eng katta yukda 8,0 mm pasayishi kerak (g = 10 N/kg).",
+"Проектируют кухонные весы до 5 кг. Платформа стоит на четырёх параллельных пружинах и при наибольшей нагрузке должна опуститься на 8,0 мм (g = 10 Н/кг).",
+"Kitchen scales for up to 5 kg are being designed. The platform stands on four springs in parallel and must sink 8.0 mm at full load (g = 10 N/kg)."
+],
+[
+"To‘rt prujinaning umumiy bikrligi qancha bo‘lishi kerak? Bitta prujinaning bikrligi-chi? Xaridor taroziga 12 kg qo‘yib yubordi. Nima bo‘ladi va buning oldini qanday olasiz?",
+"Какой должна быть общая жёсткость пружин? А жёсткость одной пружины? Покупатель поставил 12 кг. Что произойдёт и как это предотвратить?",
+"What must the total stiffness be? And of one spring? A customer puts 12 kg on the scales. What happens and how do you prevent it?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M03-O12": {
+"s": "lift",
+"P": {
+"n": 8,
+"L": 100
+},
+"h": "8 × 75 kg · 4 × 50 kN/m",
+"giv": {
+"n": [
+8,
+""
+],
+"m": [
+75,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"b": [
+4,
+""
+],
+"k1": [
+50,
+"kN/m"
+]
+},
+"say": [
+[
+"Lift kabinasi poli to‘rtta parallel prujinada turadi, har birining bikrligi 50 kN/m. Pol belgilangan masofaga pasaysa, datchik «ortiqcha yuk» signalini beradi. Ruxsat etilgan yuk: 8 kishi, har biri 75 kg (g = 10 N/kg).",
+"Пол кабины лифта стоит на четырёх параллельных пружинах по 50 кН/м. Если пол опускается на заданное расстояние, датчик подаёт сигнал «перегрузка». Разрешено 8 человек по 75 кг (g = 10 Н/кг).",
+"The floor of a lift rests on four parallel springs of 50 kN/m each. When the floor sinks by a set distance, a sensor signals “overload”. The limit is 8 people of 75 kg (g = 10 N/kg)."
+],
+[
+"8 kishida pol qancha pasayadi? Datchikni necha millimetrga sozlaysiz? Qarorni asoslang.",
+"На сколько опустится пол при 8 людях? На сколько миллиметров вы настроите датчик? Обоснуйте.",
+"How far does the floor sink with 8 people? At what distance will you set the sensor? Justify it."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

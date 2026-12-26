@@ -78,12 +78,26 @@
     q: () => ({ q: ['Tarozi prujinasi 20 N da 2 cm cho‘ziladi. 50 N da necha santimetr cho‘ziladi?', 'Пружина весов при 20 Н растягивается на 2 см. На сколько сантиметров она растянется при 50 Н?', 'The spring in the scales extends 2 cm with 20 N. How many centimetres does it extend with 50 N?'], a: 5, tol: 0, u: U.cm, why: () => eq('2 · 50 : 20 = 5 cm') })
   };
 
+  /* ====== Mustaqil tajriba (js/tajriba.js) va qadamli namoyish ====== */
+  three.exp = {
+    P: { F: 6, q: 0 }, bosh: { F: 4 }, set: (F, q) => ({ F, q }),
+    a: { k: 'q', lab: ['Prujina', 'Пружина', 'Spring'], o: [[0, ['ingichka sim', 'тонкая проволока', 'thin wire']], [1, ['o‘rtacha sim', 'средняя проволока', 'medium wire']], [2, ['yo‘g‘on sim', 'толстая проволока', 'thick wire']]] },
+    x: { k: 'F', sym: 'F', u: U.N, d: 0, lab: ['Osilgan yuk F', 'Подвешенный груз F', 'Load F'], min: 1, max: 8, st: 1 },
+    y: { sym: 'x', u: U.cm, d: 1, read: s => +(s.P.F / KS[s.P.q || 0] * 100).toFixed(1), lab: ['Tanlangan prujinaning cho‘zilishi x', 'Удлинение x выбранной пружины', 'Extension x of the chosen spring'] },
+    z: { sym: 'x/F', u: ['cm/N', 'см/Н', 'cm/N'], d: 2, f: (F, x) => x / F }, plot: { h: 'x', v: 'y', fit: 1 },
+    faraz: { q: ['Yuk 2 N dan 6 N ga oshirildi. Cho‘zilish necha marta ortadi?', 'Груз увеличили с 2 Н до 6 Н. Во сколько раз вырастет удлинение?', 'The load is raised from 2 N to 6 N. By what factor does the extension grow?'], o: [['2 marta', 'В 2 раза', '2 times'], ['3 marta', 'В 3 раза', '3 times'], ['4 marta', 'В 4 раза', '4 times']], ok: 1 },
+    xato: { r: ['4', '10,0', '0,40'], q: ['Ingichka simli prujina edi. Sinfdoshingiz qaysi ustunda xato qilgan?', 'Это была пружина из тонкой проволоки. В каком столбце ошибся одноклассник?', 'It was the spring of thin wire. In which column did your classmate make a mistake?'], ok: 2, why: ['To‘g‘ri: x : F = 10,0 : 4 = 2,50 cm/N. U yukni cho‘zilishga bo‘lgan.', 'Верно: x : F = 10,0 : 4 = 2,50 см/Н. Он разделил нагрузку на удлинение.', 'Right: x ÷ F = 10.0 ÷ 4 = 2.50 cm/N. Your classmate divided the load by the extension.'] },
+    dalil: ['Bitta prujina uchun x : F o‘zgarmaydi: cho‘zilish yukka proporsional. Bu Guk qonuni. Sim yo‘g‘onlashsa, x : F kichrayadi, ya’ni prujina bikrroq bo‘ladi.', 'Для одной пружины x : F постоянно: удлинение пропорционально нагрузке. Это закон Гука. У более толстой проволоки x : F меньше, то есть пружина жёстче.', 'For one spring x ÷ F is constant: extension is proportional to load. This is Hooke’s law. With thicker wire x ÷ F is smaller, so the spring is stiffer.']
+  };
+
   M3D({
     page: 'model-5-2', scenes: [stand, band, three, market],
     tour: [
-      { s: 'shtativ', P: { N: 6 }, say: ['Har bir nyuton prujinani 0,6 santimetrga cho‘zadi. Yuklar olinganda prujina asl uzunligiga qaytadi.', 'Каждый ньютон растягивает пружину на 0,6 сантиметра. Когда грузы сняли, пружина вернулась к исходной длине.', 'Each newton stretches the spring by 0.6 centimetres. When the weights are removed the spring returns to its original length.'] },
+      { s: 'shtativ', P: { N: 6 }, say: ['Yuklarni bittadan osamiz. Har bir nyuton prujinani 0,6 santimetrga cho‘zadi. Yuklar olinganda prujina asl uzunligiga qaytadi.', 'Подвешиваем грузы по одному. Каждый ньютон растягивает пружину на 0,6 сантиметра. Без грузов пружина возвращается к исходной длине.', 'We hang the weights one at a time. Each newton stretches the spring by 0.6 centimetres. Without the weights the spring returns to its original length.'] },
+      { s: 'shtativ', P: { N: 8 }, say: ['Endi sakkiz nyutongacha boramiz. Olti nyutondan keyin cho‘zilish tezroq ortdi. Yuklar olingach prujina uzunroq bo‘lib qoldi: chegaradan o‘tildi.', 'Теперь дойдём до восьми ньютонов. После шести удлинение росло быстрее. Без грузов пружина осталась длиннее: предел пройден.', 'Now we go up to eight newtons. Above six the extension grew faster. Without the weights the spring stays longer: we have passed the limit.'] },
       { s: 'rezina', P: { N: 10 }, say: ['Rezina prujinadek bir tekis cho‘zilmaydi. Uning grafigi S shaklidagi egri chiziq.', 'Резина растягивается не так равномерно, как пружина. Её график — кривая в форме буквы S.', 'Rubber does not stretch as evenly as a spring. Its graph is an S-shaped curve.'] },
       { s: 'uchta', P: { F: 6 }, say: ['Uchala prujinaga bir xil yuk osilgan. Simi yo‘g‘on prujina eng kam cho‘zildi.', 'На все три пружины подвешен одинаковый груз. Пружина из толстой проволоки растянулась меньше всех.', 'The same load hangs from all three springs. The spring made of thick wire stretched the least.'] },
-      { s: 'bozor', P: { n: 10, w: 1 }, say: ['Mevalar og‘irligi prujinani cho‘zdi va mil 6 kilogrammni ko‘rsatdi.', 'Вес фруктов растянул пружину, и стрелка показала 6 килограммов.', 'The weight of the fruit stretched the spring and the pointer shows 6 kilograms.'] }]
+      { s: 'bozor', P: { n: 10, w: 1 }, say: ['Mevalar og‘irligi prujinani cho‘zdi va mil 6 kilogrammni ko‘rsatdi. Tarozi Guk qonuni asosida ishlaydi.', 'Вес фруктов растянул пружину, и стрелка показала 6 килограммов. Весы работают по закону Гука.', 'The weight of the fruit stretched the spring and the pointer shows 6 kilograms. The scales work by Hooke’s law.'] },
+      { s: 'uchta', P: { F: 4 }, go: 0, say: ['Endi navbat sizga. Prujinani tanlang, yukni o‘zgartiring va har bir nyutonga to‘g‘ri keladigan cho‘zilishni hisoblang.', 'Теперь ваша очередь. Выберите пружину, меняйте груз и вычисляйте удлинение на каждый ньютон.', 'Now it is your turn. Choose a spring, change the load and work out the extension for each newton.'] }]
   });
 })();

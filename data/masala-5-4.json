@@ -1,0 +1,574 @@
+{
+"F7-B05-M04-T02": {
+"s": "stakan",
+"P": {
+"a": 1,
+"h": 12
+},
+"h": "p₀",
+"giv": {},
+"say": [
+[
+"Somoncha, snorkel va fil xartumi.",
+"Соломинка, трубка и хобот слона.",
+"A straw, a snorkel and an elephant’s trunk."
+],
+[
+"Somoncha bilan ichganda suyuqlikni nima yuqoriga ko‘taradi? Ikkinchi somonchaning uchi suyuqlikdan tashqarida bo‘lsa, nega ichish qiyin? Nega juda uzun snorkel bilan chuqurda nafas olib bo‘lmaydi?",
+"Что поднимает жидкость, когда мы пьём через соломинку? Почему трудно пить, если конец второй соломинки снаружи? Почему нельзя дышать на глубине через очень длинную трубку?",
+"What lifts the liquid when you drink through a straw? Why is it hard to drink if the end of a second straw is outside the liquid? Why can you not breathe in deep water through a very long snorkel?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-T03": {
+"s": "govvos",
+"P": {
+"h": 40,
+"w": 1
+},
+"h": "600 m · 61 × 100 kPa",
+"f": "5-5",
+"giv": {
+"p0": [
+100,
+"kPa"
+],
+"n": [
+61,
+""
+],
+"p": [
+6100,
+"kPa"
+]
+},
+"say": [
+[
+"Suvosti kemasi 600 m chuqurlikda suv sirtidagidan 61 marta katta bosimga bardosh beradi. Sirtda bosim 100 kPa.",
+"Подводный аппарат на глубине 600 м выдерживает давление в 61 раз больше, чем у поверхности. У поверхности 100 кПа.",
+"A submersible at 600 m withstands a pressure 61 times that at the surface. The pressure at the surface is 100 kPa."
+],
+[
+"600 m chuqurlikdagi umumiy bosim (kPa). Uning suv hosil qilgan qismi (kPa). Nega kema korpusi sharsimon va qalin?",
+"Полное давление на глубине 600 м (кПа). Часть, которую создаёт вода (кПа). Почему корпус аппарата шарообразный и толстый?",
+"The total pressure at 600 m (kPa). The part produced by the water (kPa). Why is the hull spherical and thick?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-T01": {
+"s": "qor",
+"P": {
+"t": 0,
+"m": 70,
+"r": 0
+},
+"h": "p = F/A",
+"giv": {},
+"say": [
+[
+"p = F/A formulasi.",
+"Формула p = F/A.",
+"The formula p = F/A."
+],
+[
+"Kattaliklar va birliklarini yozing; F va A ni ifodalang. Muz ustida bir oyoqda turish nega xavfliroq? Hayvon qanday yuradi?",
+"Запишите величины и их единицы; выразите F и A. Почему на льду опаснее стоять на одной ноге? Как ходят животные?",
+"Write down the quantities and their units; rearrange for F and A. Why is it more dangerous to stand on one foot on ice? How do animals move?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O01": {
+"s": "gisht",
+"P": {
+"y": 2,
+"n": 1
+},
+"h": "p = F/A",
+"giv": {},
+"say": [
+[
+"Pichoq charxlansa, non osonroq kesiladi.",
+"Наточенный нож режет хлеб легче.",
+"A sharpened knife cuts bread more easily."
+],
+[
+"Buni bosim formulasi bilan tushuntiring.",
+"Объясните это с помощью формулы давления.",
+"Explain this with the formula for pressure."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O02": {
+"s": "qor",
+"P": {
+"t": 0,
+"m": 60,
+"r": 0
+},
+"h": "600 N · 0,040 m²",
+"giv": {
+"F": [
+600,
+"N"
+],
+"A": [
+0.04,
+"m²"
+]
+},
+"say": [
+[
+"Og‘irligi 600 N bo‘lgan bola etikda turibdi. Ikki etikning umumiy yuzasi 0,040 m².",
+"Ребёнок весом 600 Н стоит в ботинках. Общая площадь подошв 0,040 м².",
+"A child weighing 600 N stands in boots. The total area of the soles is 0.040 m²."
+],
+[
+"Qorga bosimni toping.",
+"Найдите давление на снег.",
+"Find the pressure on the snow."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O03": {
+"s": "qor",
+"P": {
+"t": 1,
+"m": 75,
+"r": 0
+},
+"h": "720 N · 0,24 m²",
+"giv": {
+"F": [
+720,
+"N"
+],
+"A": [
+0.24,
+"m²"
+]
+},
+"say": [
+[
+"Og‘irligi 720 N bo‘lgan sayyoh qor poyafzalini kiydi. Ikki poyafzalning umumiy yuzasi 0,24 m².",
+"Турист весом 720 Н надел снегоступы. Их общая площадь 0,24 м².",
+"A hiker weighing 720 N puts on snowshoes. Their total area is 0.24 m²."
+],
+[
+"Qorga bosim qancha?",
+"Каково давление на снег?",
+"What is the pressure on the snow?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O04": {
+"s": "gisht",
+"P": {
+"y": 2,
+"n": 1
+},
+"h": "24 N · 20 cm × 10 cm × 5 cm",
+"giv": {
+"F": [
+24,
+"N"
+],
+"a": [
+10,
+"cm"
+],
+"b": [
+5,
+"cm"
+]
+},
+"say": [
+[
+"Og‘irligi 24 N g‘isht 20 cm × 10 cm × 5 cm o‘lchamda. U avval katta, keyin eng kichik yog‘i bilan qumga qo‘yildi.",
+"Кирпич весом 24 Н имеет размеры 20 см × 10 см × 5 см. Его кладут на песок большой, а затем самой маленькой гранью.",
+"A 24 N brick measures 20 cm × 10 cm × 5 cm. It is put on sand on its largest face, then on its smallest."
+],
+[
+"Katta yog‘ida bosim qancha? Kichik yog‘ida-chi?",
+"Каково давление на большой грани? А на маленькой?",
+"What is the pressure on the largest face? And on the smallest?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O05": {
+"s": "qor",
+"P": {
+"t": 0,
+"m": 50,
+"r": 0
+},
+"h": "48 kg · 160 cm² · g = 10 N/kg",
+"giv": {
+"m": [
+48,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"n": [
+2,
+""
+],
+"A1": [
+160,
+"cm²"
+]
+},
+"say": [
+[
+"O‘quvchi katak qog‘ozda oyoq izini chizdi: bitta tovon ostida 160 ta 1 cm² li katak bor. Uning massasi 48 kg (g = 10 N/kg).",
+"Ученик обвёл ступню на клетчатой бумаге: 160 клеток по 1 см². Его масса 48 кг (g = 10 Н/кг).",
+"A student draws round a foot on squared paper: 160 squares of 1 cm² each. The student’s mass is 48 kg (g = 10 N/kg)."
+],
+[
+"Ikki oyoqda turganda polga bosim qancha? Bir oyoqda turganda-chi?",
+"Каково давление на пол на двух ногах? А на одной ноге?",
+"What is the pressure on the floor when standing on both feet? And on one foot?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O06": {
+"s": "qor",
+"P": {
+"t": 2,
+"m": 60,
+"r": 0
+},
+"h": "600 N · 5 cm",
+"giv": {
+"p1": [
+10,
+"kPa"
+],
+"h1": [
+20,
+"cm"
+],
+"h": [
+5,
+"cm"
+],
+"F": [
+600,
+"N"
+],
+"p": [
+2.5,
+"kPa"
+]
+},
+"say": [
+[
+"Grafikda yumshoq qorga botish chuqurligi bosimga bog‘liq holda ko‘rsatilgan.",
+"На графике глубина следа в рыхлом снегу в зависимости от давления.",
+"The graph shows how deep a person sinks into soft snow against pressure."
+],
+[
+"Ko‘pi bilan 5 cm botish uchun bosim qanchadan oshmasligi kerak? Og‘irligi 600 N odamga kamida qanday tayanch yuzasi kerak?",
+"Каким может быть давление, чтобы глубина была не больше 5 см? Какая наименьшая площадь опоры нужна человеку весом 600 Н?",
+"What is the largest pressure for sinking no more than 5 cm? What is the smallest area for a person weighing 600 N?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O07": {
+"s": "gisht",
+"P": {
+"y": 0,
+"n": 2
+},
+"h": "5000 N · 500 cm² · 125 cm²",
+"giv": {
+"F": [
+5000,
+"N"
+],
+"n": [
+4,
+""
+],
+"A1": [
+125,
+"cm²"
+]
+},
+"say": [
+[
+"Tuya va otning og‘irligi 5000 N dan. Tuyaning bitta tovoni 500 cm², otning bitta tuyog‘i 125 cm².",
+"Верблюд и лошадь весят по 5000 Н. Площадь одной ступни верблюда 500 см², одного копыта лошади 125 см².",
+"A camel and a horse each weigh 5000 N. One foot of the camel covers 500 cm² and one hoof of the horse 125 cm²."
+],
+[
+"To‘rt oyoqda turgan tuyaning qumga bosimi. Otniki-chi?",
+"Давление верблюда на песок (стоит на четырёх ногах). А давление лошади?",
+"Pressure of the camel standing on four feet. And of the horse?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O08": {
+"s": "stakan",
+"P": {
+"a": 1,
+"h": 10
+},
+"h": "p₀ = 100 kPa",
+"giv": {},
+"say": [
+[
+"Sharbatni somoncha bilan ichayotganda uning yon tomonida mayda teshik ochildi.",
+"Когда пьют сок через трубочку, в её стенке появилась маленькая дырочка.",
+"While juice is being drunk through a straw, a small hole opens in its side."
+],
+[
+"Nega endi ichish qiyinlashdi? «So‘rib tortish» so‘zi nega aniq emas?",
+"Почему пить стало труднее? Почему слово «втягивать» неточно?",
+"Why is it now hard to drink? Why is the word “suck” not accurate?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O09": {
+"s": "stakan",
+"P": {
+"a": 1,
+"h": 14
+},
+"h": "14 cm · 50 cm² · 100 kPa · 7,0 N",
+"giv": {
+"p": [
+100,
+"kPa"
+],
+"A": [
+50,
+"cm²"
+],
+"F": [
+500,
+"N"
+],
+"W": [
+7,
+"N"
+]
+},
+"say": [
+[
+"Balandligi 14 cm stakan suvga to‘ldirilib, karton bilan yopildi va to‘nkarildi. Karton yuzasi 50 cm², atmosfera bosimi 100 kPa. Suvning og‘irligi 7,0 N.",
+"Стакан высотой 14 см наполнили водой, накрыли картоном и перевернули. Площадь картона 50 см², атмосферное давление 100 кПа. Вес воды 7,0 Н.",
+"A 14 cm glass is filled with water, covered with card and turned over. The area of the card is 50 cm² and atmospheric pressure is 100 kPa. The water weighs 7.0 N."
+],
+[
+"Atmosfera kartonni pastdan qanday kuch bilan itaradi? Bu kuch suv og‘irligidan necha marta katta?",
+"С какой силой атмосфера давит на картон снизу? Во сколько раз эта сила больше веса воды?",
+"With what force does the atmosphere push the card up? How many times larger is this than the weight of the water?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O10": {
+"s": "govvos",
+"P": {
+"h": 40,
+"w": 1
+},
+"h": "4000 kPa · 100 kPa · 0,050 m²",
+"f": "5-5",
+"giv": {
+"p1": [
+4000,
+"kPa"
+],
+"p2": [
+100,
+"kPa"
+],
+"A": [
+0.05,
+"m²"
+],
+"F": [
+195,
+"kN"
+],
+"g": [
+10,
+"N/kg"
+]
+},
+"say": [
+[
+"Suvosti kemasi oynasining yuzasi 0,050 m². Tashqarida bosim 4000 kPa, ichkarida 100 kPa.",
+"Площадь иллюминатора подводной лодки 0,050 м². Снаружи давление 4000 кПа, внутри 100 кПа.",
+"The window of a submarine has an area of 0.050 m². The pressure is 4000 kPa outside and 100 kPa inside."
+],
+[
+"Oynaga ta’sir qiluvchi natijaviy kuchni toping. Bu necha tonna jismning og‘irligiga teng (g = 10 N/kg)?",
+"Найдите равнодействующую силу на иллюминатор. Вес тела какой массы в тоннах он равен (g = 10 Н/кг)?",
+"Find the resultant force on the window. The weight of how many tonnes is this (g = 10 N/kg)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O11": {
+"s": "gisht",
+"P": {
+"y": 0,
+"n": 3
+},
+"h": "60 kN · 40 kPa",
+"giv": {
+"F": [
+60,
+"kN"
+],
+"p": [
+40,
+"kPa"
+],
+"A": [
+1.5,
+"m²"
+],
+"n": [
+2,
+""
+],
+"b": [
+0.5,
+"m"
+]
+},
+"say": [
+[
+"Og‘irligi 60 kN traktor bahorda yumshoq dalaga chiqadi. Tuproq 40 kPa dan katta bosimda zichlashib, hosil kamayadi.",
+"Трактор весом 60 кН выезжает весной на мягкое поле. При давлении больше 40 кПа почва уплотняется и урожай падает.",
+"A 60 kN tractor goes onto a soft field in spring. Above 40 kPa the soil is compacted and the harvest falls."
+],
+[
+"Tayanch yuzasi kamida qancha bo‘lishi kerak? Eni 0,50 m bo‘lgan ikkita gusenitsa ishlatilsa, har birining yerga tegib turgan uzunligi qancha? G‘ildirakli traktorni yaroqli qilish uchun nima taklif qilasiz?",
+"Какой должна быть наименьшая площадь опоры? Если использовать две гусеницы шириной 0,50 м, какой длины должна быть опорная часть каждой? Что вы предложите для колёсного трактора?",
+"What is the smallest contact area allowed? With two tracks 0.50 m wide, how long must the part touching the ground be? What would you suggest for a tractor with wheels?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B05-M04-O12": {
+"s": "stakan",
+"P": {
+"a": 1,
+"h": 16
+},
+"h": "60 kPa · 20 cm² · 360 N",
+"giv": {
+"p": [
+60,
+"kPa"
+],
+"A": [
+20,
+"cm²"
+],
+"W": [
+360,
+"N"
+],
+"z": [
+2,
+""
+],
+"F": [
+120,
+"N"
+]
+},
+"say": [
+[
+"Quruvchi robot oynani vakuum so‘rg‘ichlar bilan ko‘taradi. Bitta so‘rg‘ich yuzasi 20 cm², undagi bosim tashqaridagidan 60 kPa kichik.",
+"Строительный робот поднимает стекло вакуумными присосками. Площадь одной 20 см², давление в ней на 60 кПа меньше наружного.",
+"A building robot lifts glass with vacuum cups. Each cup has an area of 20 cm² and the pressure inside is 60 kPa below that outside."
+],
+[
+"Bitta so‘rg‘ich qanday kuch bilan ushlaydi? Og‘irligi 360 N oyna uchun ikki karra xavfsizlik zaxirasi bilan nechta so‘rg‘ich kerak? Robotni Oyda ishlatib bo‘ladimi? Yechim taklif qiling.",
+"С какой силой держит одна присоска? Сколько присосок нужно для стекла весом 360 Н с двукратным запасом? Можно ли использовать робота на Луне? Предложите решение.",
+"What force does one cup provide? How many cups are needed for a 360 N sheet with a safety factor of two? Could the robot be used on the Moon? Suggest a solution."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}
