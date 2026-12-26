@@ -50,6 +50,8 @@ for (const f of fs.readdirSync(R).filter(x => /^(mavzu|mashq|masala)-\d-\d\.html
     const sub = e => e.replace(/sqrt|atan|Δ[a-zA-Z]\w*|[a-zA-Zρη]\w*/g, k => k === 'sqrt' || k === 'atan' ? k : '(' + W.si[k] + ')'), giv = Object.entries(Y.giv).map(([k, [v, u]]) => `${k} = ${v} ${u}`).join('; '), bir = Object.entries(Y.giv).filter(([, [, u]]) => U(u) !== 1 && !(Y.erk && Y.rel.length)).map(([k, [v, u]]) => `${v} ${u} = ${W.si[k]} ${SI_(u)}`).join('; ');
     const A = k => ({ giv, top: Y.find, bir, for: Y.rel.join('; '), ifo: Y.rel.join('; '), qoy: Y.rel.map(r => r.split('=')[0] + ' = ' + sub(r.split('=')[1])).join('; '), his: Y.rel.length ? String(si * k) : '', jav: `${Y.ans[0] * k || k - 1} ${Y.ans[1]}`, xul: X });
     c(nom, Y, A(1), 'ok'); n++; const r = grade(Y, A(1.1)); if (r.ok) { bad++; console.log('✗ xato javob o‘tib ketdi', nom); }
+    if (Y.ans[1] && Y.ans[1] !== '%') { n++; const q = grade(Y, { ...A(1), jav: String(Y.ans[0]) }); if (q.first !== 'jav') { bad++; console.log('✗ birliksiz javob o‘tib ketdi', nom); } }
+    if (Y.rel.length) { n++; const q = grade(Y, { ...A(1), for: `${Y.find} = 7*${Object.keys(Y.giv)[0]}`, ifo: '' }); if (q.first !== 'for') { bad++; console.log('✗ xato formula o‘tib ketdi', nom, q.first); } }
   }
 }
 if (!bet) { bad++; console.log('✗ sahifalarda masala topilmadi'); }
