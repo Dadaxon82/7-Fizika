@@ -1,0 +1,18 @@
+{
+"v722a9f2a": "About the textbook",
+"veaa655ea": "Structure, sources, use and limitations.",
+"v86f6a57e": "one Structure",
+"v37339594": "Topics — the textbook’s eight chapters and thirty-one sections. Each topic has its own identifier (for example, F7-B02-M01 is chapter two, topic one).",
+"v3e9b2336": "Lesson steps — three to five in each topic; each one loads its own three-D set-up and has seven stages: Engage, Predict, Do, Observe, Explain, Check the mistake, Apply to a new situation.",
+"v197f6360": "three-D laboratory — “Watch first” and “Do it myself” modes, marked out of ten (five criteria times zero to two).",
+"v522de684": "Problems — textbook and workbook problems, with search, answer checking, three-level hints and eight-step solutions.",
+"v72a8cedb": "My results — results are stored only on your device; print and CSV export.",
+"vf49ecc0d": "two About the three-D models",
+"v9af21231": "The models are built with Three.js (r128, MIT licence). In every scene a single physics function drives the picture, the numbers, the table, the graph and the checking. Model time does not depend on the frame rate (it uses a fixed time step), and pressing “Pause” also stops the stopwatch. Symbolic elements (force arrows, rays), changed scales and speeded-up time are labelled on the scene. If Web G L is not available, the model’s numbers and graph still work as text.",
+"v591ac11c": "three Sources and copyright",
+"v823d0705": "The main sources are the Uzbek editions of the Grade seven textbook and workbook published by Cambridge University Press & Assessment (two thousand and twenty-three). The books are protected by copyright, so their text and pictures are not copied here: the theory is summarised in our own words, only the question itself (with its numbers and units) is given, and each has its page number in the book. Where a question relies on a figure or graph in the book, the data you need are written into the question.",
+"ve34086f3": "four Limitations",
+"v9ff29ee1": "Virtual measurements do not replace real experiments; they are for preparation and revision.",
+"v2bde60a3": "Open-answer (explanation) questions are not marked automatically: pupils compare their answer with a sample answer.",
+"vd5997b26": "Results do not transfer to another device (there is no server)."
+}

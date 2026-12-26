@@ -1,0 +1,18 @@
+{
+"v722a9f2a": "Darslik haqida",
+"veaa655ea": "Tuzilma, manbalar, foydalanish va cheklovlar.",
+"v86f6a57e": "bir Tuzilma",
+"v37339594": "Mavzular — darslikning sakkiz bobi va oʻttiz bir boʻlimi. Har bir mavzu oʻz identifikatoriga ega (masalan, F7-B02-M01 — ikkinchi bob, birinchi mavzu).",
+"v3e9b2336": "Reja bandlari — har mavzuda uch–besh ta; har bir band oʻz uch-de holatini yuklaydi va yetti qadamdan iborat: Qiziqtir, Taxmin qil, Bajar, Kuzat, Tushuntir, Xatoni tekshir, Yangi vaziyatda qoʻlla.",
+"v197f6360": "uch-de laboratoriya — «Avval kuzataman» va «Oʻzim bajaraman» rejimlari, oʻn balli baholash (besh mezon koʻpaytirilgan nol–ikki).",
+"v522de684": "Masalalar — darslik va mashq kitobi topshiriqlari; qidiruv, javob tekshiruvi, uch pogʻonali yordam, sakkiz bosqichli yechim.",
+"v72a8cedb": "Natijalarim — natijalar faqat qurilmada saqlanadi; chop etish va CSV.",
+"vf49ecc0d": "ikki uch-de modellar haqida",
+"v9af21231": "Modellar Three.js (r128, MIT litsenziyasi) bilan chizilgan. Har bir sahnada bitta fizik funksiya koʻrinishni, sonlarni, jadvalni, grafikni va tekshiruvni boshqaradi. Model vaqti kadr tezligiga bogʻliq emas (qatʼiy qadam bilan hisoblanadi); «Pauza» bosilganda sekundomer ham toʻxtaydi. Shartli tasvirlar (kuch strelkalari, nurlar), oʻzgartirilgan masshtab yoki tezlashtirilgan vaqt sahna ustidagi yorliqlarda yozib qoʻyilgan. veb-ji-el ishlamasa, model sonlari va grafigi matn koʻrinishida ishlayveradi.",
+"v591ac11c": "uch Manbalar va mualliflik huquqi",
+"v823d0705": "Asosiy manbalar — Keymbrij University Press & Assessment tomonidan nashr etilgan yettinchi sinf darsligi va mashq kitobining oʻzbekcha nashrlari (ikki ming yigirma uch). Kitoblar mualliflik huquqi bilan himoyalangan, shuning uchun bu saytda ularning matni va rasmlari koʻchirilmagan: nazariya oʻz soʻzlarimiz bilan qisqa bayon qilingan, topshiriqlarning faqat sharti (sonlari va birliklari bilan) keltirilgan va har biriga kitob beti koʻrsatilgan. Kitobdagi rasm yoki grafikka tayangan topshiriqlarda kerakli maʼlumot shartga matn koʻrinishida yozilgan.",
+"ve34086f3": "toʻrt Cheklovlar",
+"v9ff29ee1": "Virtual oʻlchashlar real tajribaning oʻrnini bosmaydi — ular tayyorgarlik va takrorlash uchun.",
+"v2bde60a3": "Ochiq javobli (tushuntirish) topshiriqlar avtomatik baholanmaydi: oʻquvchi namuna javob bilan solishtiradi.",
+"vd5997b26": "Natijalar boshqa qurilmaga koʻchmaydi (server yoʻq)."
+}
