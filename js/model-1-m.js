@@ -7,7 +7,7 @@
   const sahna = (k, t, P, o) => ({ ...k, name: t, kick: t, title: t, text: t, fml: [''], env: 'lab', cam: [0, .1, 0, .7, .3, 1.3], sh: 1, fresh: 1, h: .005, P, ctl: [], hud: no, ...o });
   // mm bo‘linmali chizg‘ich (uzunligi L cm), noli x = 0, bo‘linmalari +z chetida
   const chizgich = L => {
-    const t = K.canvasTex(4096, Math.round(4096 * 3 / L), (x, W, H) => { x.fillStyle = '#f2dfae'; x.fillRect(0, 0, W, H); x.fillStyle = '#17171c'; const q = W / L; for (let i = 0; i <= L * 10; i++) { const l = i % 10 === 0 ? .42 : i % 5 === 0 ? .32 : .2; x.fillRect(i * q / 10 - 1.5, 0, 3, H * l); } x.font = `600 ${Math.round(q * .62)}px Inter,Arial`; for (let i = 0; i <= L; i++) { x.textAlign = i === 0 ? 'left' : i === L ? 'right' : 'center'; x.fillText(i, i * q + (i === 0 ? 5 : i === L ? -5 : 0), H * .78); } });
+    const t = K.canvasTex(4096, Math.round(4096 * 3 / L), (x, W, H) => { x.fillStyle = '#f2dfae'; x.fillRect(0, 0, W, H); x.fillStyle = '#17171c'; const q = W / L; for (let i = 0; i <= L * 10; i++) { const l = i % 10 === 0 ? .42 : i % 5 === 0 ? .32 : .2; x.fillRect(i * q / 10 - 1.5, 0, 3, H * l); } x.font = `600 ${Math.round(q * .5)}px Inter,Arial`; for (let i = 0; i <= L; i++) { x.textAlign = i === 0 ? 'left' : i === L ? 'right' : 'center'; x.fillText(i, i * q + (i === 0 ? 5 : i === L ? -5 : 0), H * .78); } });
     const s = K.std(0xd9c48e), m = K.cast(new THREE.Mesh(new THREE.BoxGeometry(L / 100, .003, .03), [s, s, K.std(0xffffff, { map: t }), s, s, s])); return grp(at(m, L / 200, .0015, 0));
   };
   // suyuqlik materiali
