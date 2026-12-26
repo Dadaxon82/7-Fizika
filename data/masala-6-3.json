@@ -1,0 +1,756 @@
+{
+"F7-B06-M03-T05": {
+"s": "tormoz",
+"P": {
+"v": 10,
+"m": 1000
+},
+"h": "3 × 10⁵ J · 1,3 × 10⁵ J · 0,7 × 10⁵ J;  60 J · 4 J",
+"f": "6-4",
+"giv": {
+"E": [
+60,
+"J"
+],
+"Ek": [
+130000,
+"J"
+],
+"Ep": [
+70000,
+"J"
+],
+"E1": [
+4,
+"J"
+]
+},
+"say": [
+[
+"Avtomobil har sekundda 3 × 10⁵ J yoqilg‘i energiyasi sarflaydi; 1,3 × 10⁵ J k.e. va 0,7 × 10⁵ J g.p.e. oladi. 8: lampa har sekundda 60 J oladi, 4 J yorug‘lik beradi.",
+"Автомобиль каждую секунду тратит 3 × 10⁵ Дж энергии топлива; он получает 1,3 × 10⁵ Дж к. э. и 0,7 × 10⁵ Дж п. э. 8: лампа каждую секунду получает 60 Дж и даёт 4 Дж света.",
+"A car uses 3 × 10⁵ J of fuel energy each second; it gains 1.3 × 10⁵ J of k.e. and 0.7 × 10⁵ J of g.p.e. 8: a lamp takes in 60 J each second and gives out 4 J of light."
+],
+[
+"Avtomobil har sekundda qancha issiqlik chiqaradi? Lampadan har sekundda qancha energiya chiqadi? Har sekundda qancha issiqlik?",
+"Сколько тепла выделяет автомобиль каждую секунду? Сколько энергии выходит из лампы каждую секунду? Сколько тепла каждую секунду?",
+"How much heat does the car give out each second? How much energy leaves the lamp each second? How much heat each second?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-T06": {
+"s": "lampa",
+"P": {
+"L": 15
+},
+"h": "25 J · 15 J;  100 TJ · 32 TJ;  4 % · 6 J",
+"giv": {
+"E1": [
+6,
+"J"
+],
+"E": [
+100,
+"TJ"
+],
+"η": [
+4,
+"%"
+]
+},
+"say": [
+[
+"12: tejamkor lampa 25 J dan 15 J yorug‘lik. 13: to‘lqin stansiyasi 100 TJ oladi, 32 TJ beradi. 14: volfram lampa FIKi 4 %, har sekundda 6 J yorug‘lik.",
+"12: экономная лампа даёт 15 Дж света из 25 Дж. 13: волновая станция получает 100 ТДж и отдаёт 32 ТДж. 14: КПД вольфрамовой лампы 4 %, каждую секунду 6 Дж света.",
+"12: a low-energy lamp gives 15 J of light from 25 J. 13: a wave power station takes in 100 TJ and supplies 32 TJ. 14: a tungsten lamp is 4 % efficient and gives 6 J of light each second."
+],
+[
+"Tejamkor lampa FIKi. To‘lqin stansiyasi FIKi. Har sekundda beriladigan elektr energiya.",
+"КПД экономной лампы. КПД волновой станции. Электроэнергия, подводимая каждую секунду.",
+"Efficiency of the low-energy lamp. Efficiency of the wave power station. The electrical energy supplied each second."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-T07": {
+"s": "skeyt",
+"P": {
+"h": 2.4,
+"m": 60,
+"u": 0.02
+},
+"h": "E",
+"giv": {},
+"say": [
+[
+"Saqlanish qonuni va FIK ta’riflari.",
+"Закон сохранения и определение КПД.",
+"Conservation of energy and the definition of efficiency."
+],
+[
+"Qaysi mulohaza saqlanish qonuniga yaqin: A) faqat to‘plash yoki uzatish mumkin; B) zaxiralar energiya yaratadi; D) uzatish bilan yo‘q qilish mumkin; E) faqat uzatish mumkin. isrof energiya = ?; FIK = ?",
+"Какое утверждение ближе к закону сохранения: A) энергию можно только запасать или передавать; B) запасы создают энергию; D) при передаче её можно уничтожить; E) её можно только передавать. потери энергии = ?; КПД = ?",
+"Which statement is closest to the conservation of energy: A) energy can only be stored or transferred; B) stores create energy; D) it can be destroyed by a transfer; E) it can only be transferred. wasted energy = ?; efficiency = ?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-T08": {
+"s": "lampa",
+"P": {
+"L": 12
+},
+"h": "208 J · 4 J · 100 J · 7 J · 93 J",
+"giv": {
+"E1": [
+7,
+"J"
+],
+"Q1": [
+4,
+"J"
+],
+"Q2": [
+208,
+"J"
+],
+"E": [
+100,
+"J"
+]
+},
+"say": [
+[
+"100 W lampa uchun Sankey diagrammasi (har sekundga): stansiya isrofi 208 J, uzatish liniyasi isrofi 4 J, lampaga 100 J yetadi, undan 7 J yorug‘lik, 93 J issiqlik.",
+"Диаграмма Санкей для лампы 100 Вт (за каждую секунду): потери на станции 208 Дж, в линии 4 Дж, до лампы доходит 100 Дж, из них 7 Дж свет и 93 Дж тепло.",
+"Sankey diagram for a 100 W lamp (each second): 208 J is wasted at the station and 4 J in the cables; 100 J reaches the lamp, giving 7 J of light and 93 J of heat."
+],
+[
+"Stansiyaga kirgan energiya. Stansiya FIKi. Lampa FIKi. Lampadagi isrof.",
+"Энергия, поступившая на станцию. КПД станции. КПД лампы накаливания (100 Вт). Потери в лампе.",
+"The energy that goes into the station. Efficiency of the station. Efficiency of the 100 W lamp. Waste in the lamp."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-T01": {
+"s": "kir",
+"P": {
+"E": 1200,
+"n": 75
+},
+"h": "1200 J · 900 J",
+"giv": {
+"E": [
+1200,
+"J"
+],
+"E1": [
+900,
+"J"
+]
+},
+"say": [
+[
+"Kir yuvish mashinasi motori har sekundda 1200 J oladi; 900 J barabanni aylantiradi.",
+"Двигатель стиральной машины каждую секунду получает 1200 Дж; 900 Дж вращают барабан.",
+"The motor of a washing machine takes in 1200 J each second; 900 J turns the drum."
+],
+[
+"Har sekunddagi issiqlik. FIK (%). Nega issiqlik «isrof» deyiladi?",
+"Тепло за каждую секунду. КПД (%). Почему тепло называют «потерями»?",
+"Heat produced each second. Efficiency (%). Why is the heat called “wasted”?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-T02": {
+"s": "lampa",
+"P": {
+"L": 12
+},
+"h": "1000 MJ · 450 MJ;  600 MJ · 150 MJ;  12,0 J · 8,4 J",
+"giv": {
+"E1": [
+150,
+"MJ"
+],
+"E": [
+12,
+"J"
+],
+"Q": [
+8.4,
+"J"
+]
+},
+"say": [
+[
+"Gaz stansiyasi har sekundda 1000 MJ oladi, 450 MJ elektr beradi; ko‘mir stansiyasi 600 MJ oladi, 150 MJ beradi. Chiroq: 12,0 J kiradi, 8,4 J issiqlik.",
+"Газовая станция каждую секунду получает 1000 МДж и отдаёт 450 МДж электроэнергии; угольная получает 600 МДж и отдаёт 150 МДж. Лампа: подведено 12,0 Дж, тепло 8,4 Дж.",
+"Each second a gas-fired station takes in 1000 MJ and supplies 450 MJ of electrical energy; a coal-fired station takes in 600 MJ and supplies 150 MJ. Lamp: 12.0 J in, 8.4 J heat."
+],
+[
+"Gaz stansiyasi FIKi. Ko‘mir stansiyasi FIKi. Chiroq FIKi.",
+"КПД газовой станции. КПД угольной станции. КПД лампы.",
+"Efficiency of the gas-fired station. Efficiency of the coal-fired station. Efficiency of the lamp."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-T03": {
+"s": "zanjir",
+"P": {
+"a": 20,
+"b": 95
+},
+"h": "1000 J · 20 % · 4 × 95 %",
+"giv": {
+"E": [
+1000,
+"J"
+],
+"η1": [
+20,
+"%"
+],
+"η2": [
+95,
+"%"
+]
+},
+"say": [
+[
+"Quyosh paneli 20 %; invertor, kuchaytiruvchi transformator, kabel, pasaytiruvchi transformator — har biri 95 %. Panelga 1000 J tushadi.",
+"Солнечная панель 20 %; инвертор, повышающий трансформатор, кабель, понижающий трансформатор — по 95 %. На панель падает 1000 Дж.",
+"A solar panel is 20 % efficient; the inverter, step-up transformer, cable and step-down transformer are 95 % each. 1000 J falls on the panel."
+],
+[
+"Iste’molchiga yetib borgan energiya. Tizimning umumiy FIKi.",
+"Энергия, дошедшая до потребителя. Общий КПД системы.",
+"The energy that reaches the user. The overall efficiency of the system."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-T04": {
+"s": "lampa",
+"P": {
+"L": 15
+},
+"h": "60 % · 92 % · 85 % · 10 %",
+"giv": {
+"η1": [
+60,
+"%"
+],
+"η2": [
+92,
+"%"
+],
+"η3": [
+10,
+"%"
+]
+},
+"say": [
+[
+"Elektr stansiyasining FIKi 60 %, tarmoqniki 92 %. Tejamkor chiroqning FIKi 85 %, cho‘g‘lanma chiroqniki 10 %.",
+"КПД электростанции 60 %, сети 92 %. КПД экономной лампы 85 %, лампы накаливания 10 %.",
+"A power station is 60 % efficient and the grid 92 %. A low-energy lamp is 85 % efficient and a filament lamp 10 %."
+],
+[
+"Tejamkor chiroq bilan butun tizim FIKi. Cho‘g‘lanma chiroq bilan butun tizim FIKi.",
+"КПД всей системы с экономной лампой. КПД всей системы с лампой накаливания.",
+"Efficiency of the whole system with the low-energy lamp. Efficiency of the whole system with the filament lamp."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O01": {
+"s": "kir",
+"P": {
+"E": 1000,
+"n": 90
+},
+"h": "120 %",
+"giv": {},
+"say": [
+[
+"Reklamada: «Dvigatelimizning FIKi 120 %!»",
+"В рекламе: «КПД нашего двигателя 120 %!»",
+"An advert says: “Our engine is 120% efficient!”"
+],
+[
+"Nega bunga ishonib bo‘lmaydi?",
+"Почему этому нельзя верить?",
+"Why can this not be true?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O02": {
+"s": "kir",
+"P": {
+"E": 1500,
+"n": 85
+},
+"h": "2000 J · 1700 J",
+"giv": {
+"E1": [
+1700,
+"J"
+],
+"E": [
+2000,
+"J"
+]
+},
+"say": [
+[
+"Elektr choynak 2000 J oladi, shundan 1700 J suvni isitadi.",
+"Электрочайник получает 2000 Дж, из них 1700 Дж нагревает воду.",
+"An electric kettle takes in 2000 J, of which 1700 J heats the water."
+],
+[
+"Choynakning FIKini toping.",
+"Найдите КПД чайника.",
+"Find the efficiency of the kettle."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O03": {
+"s": "lampa",
+"P": {
+"L": 12
+},
+"h": "10 J · 4,0 J · 80 J",
+"giv": {
+"E1": [
+4,
+"J"
+],
+"E": [
+80,
+"J"
+]
+},
+"say": [
+[
+"LED lampa har sekundda 10 J oladi va 4,0 J yorug‘lik beradi. Cho‘g‘lanma lampa shuncha yorug‘lik uchun 80 J oladi.",
+"Светодиодная лампа берёт 10 Дж в секунду и даёт 4,0 Дж света. Лампе накаливания для этого нужно 80 Дж.",
+"An LED lamp takes 10 J every second and gives 4.0 J of light. A filament lamp needs 80 J for the same light."
+],
+[
+"LED lampaning FIKi. Cho‘g‘lanma lampaniki.",
+"КПД светодиодной лампы. КПД лампы накаливания.",
+"Efficiency of the LED lamp. Efficiency of the filament lamp."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O04": {
+"s": "kir",
+"P": {
+"E": 600,
+"n": 70
+},
+"h": "70 % · 420 J",
+"giv": {
+"E1": [
+420,
+"J"
+],
+"η": [
+70,
+"%"
+],
+"E": [
+600,
+"J"
+]
+},
+"say": [
+[
+"Drel motorining FIKi 70 %. U burg‘iga har sekundda 420 J beradi.",
+"КПД мотора дрели 70 %. Каждую секунду он передаёт сверлу 420 Дж.",
+"A drill motor is 70% efficient. It gives the bit 420 J every second."
+],
+[
+"Motor har sekundda qancha energiya oladi? Qancha issiqlik ajraladi?",
+"Сколько энергии мотор берёт каждую секунду? Сколько выделяется тепла?",
+"How much energy does the motor take every second? How much heat is produced?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O05": {
+"s": "kir",
+"P": {
+"E": 800,
+"n": 65
+},
+"h": "A · B",
+"giv": {
+"E1": [
+520,
+"kJ"
+],
+"E": [
+800,
+"kJ"
+]
+},
+"say": [
+[
+"Ikki nasosning sinov natijalari jadvalda.",
+"Результаты испытания двух насосов даны в таблице.",
+"The table shows the test results of two pumps."
+],
+[
+"A nasosning FIKini toping. B nasosnikini toping. Qaysi birini tanlaysiz?",
+"Найдите КПД насоса A. Найдите КПД насоса B. Какой вы выберете?",
+"Find the efficiency of pump A. Find the efficiency of pump B. Which one would you choose?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O06": {
+"s": "kir",
+"P": {
+"E": 700,
+"n": 50
+},
+"h": "30 J · 75 J · 78 J · 72 J",
+"giv": {
+"E1": [
+30,
+"J"
+],
+"a": [
+75,
+"J"
+],
+"b": [
+78,
+"J"
+],
+"c": [
+72,
+"J"
+]
+},
+"say": [
+[
+"O‘yinchoq motor yukni ko‘tarib, unga 30 J beradi. Uch o‘lchovda motor 75 J, 78 J va 72 J elektr energiya oldi.",
+"Игрушечный мотор поднимает груз и передаёт ему 30 Дж. В трёх опытах он взял 75 Дж, 78 Дж и 72 Дж электрической энергии.",
+"A toy motor lifts a load and gives it 30 J. In three runs it took 75 J, 78 J and 72 J of electrical energy."
+],
+[
+"O‘rtacha sarf bo‘yicha FIKni toping. Nega bir necha marta o‘lchaymiz? FIKni qanday oshirish mumkin?",
+"Найдите КПД по среднему расходу. Зачем измеряют несколько раз? Как повысить КПД?",
+"Find the efficiency from the mean input. Why measure several times? How could the efficiency be raised?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O07": {
+"s": "zanjir",
+"P": {
+"a": 40,
+"b": 90
+},
+"h": "40 % · 90 % · 85 %",
+"giv": {
+"η1": [
+40,
+"%"
+],
+"η2": [
+90,
+"%"
+],
+"η3": [
+85,
+"%"
+],
+"E1": [
+6.12,
+"MJ"
+],
+"η": [
+30.6,
+"%"
+]
+},
+"say": [
+[
+"Elektropoyezd uchun: stansiya FIKi 40 %, tarmoqniki 90 %, poyezd motoriniki 85 %.",
+"Для электропоезда: КПД станции 40 %, сети 90 %, двигателя поезда 85 %.",
+"For an electric train the power station is 40% efficient, the grid 90% and the train’s motor 85%."
+],
+[
+"Butun zanjirning FIKini toping. Poyezdga 6,12 MJ foydali energiya uchun stansiyada qancha yoqilg‘i energiyasi kerak?",
+"Найдите КПД всей цепочки. Сколько энергии топлива нужно станции, чтобы поезд получил 6,12 МДж полезной энергии?",
+"Find the efficiency of the whole chain. How much fuel energy does the station need so that the train gets 6.12 MJ of useful energy?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O08": {
+"s": "kir",
+"P": {
+"E": 600,
+"n": 60
+},
+"h": "E",
+"giv": {},
+"say": [
+[
+"Issiq kunda bola oshxonani sovitish uchun muzlatkich eshigini ochib qo‘ydi. Derazalar yopiq.",
+"В жару ребёнок открыл дверцу холодильника, чтобы охладить кухню. Окна закрыты.",
+"On a hot day a child opens the fridge door to cool the kitchen. The windows are closed."
+],
+[
+"Xona harorati uzoq vaqtda qanday o‘zgaradi? Energiya hisobi bilan tushuntiring.",
+"Как со временем изменится температура комнаты? Объясните через баланс энергии.",
+"How does the room temperature change in the long run? Explain with an energy account."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O09": {
+"s": "lampa",
+"P": {
+"L": 15
+},
+"h": "100 J · 15 J · 540 000 s",
+"giv": {
+"E1": [
+100,
+"J"
+],
+"E2": [
+15,
+"J"
+],
+"n": [
+540000,
+""
+],
+"E": [
+45.9,
+"MJ"
+],
+"E0": [
+3.6,
+"MJ"
+]
+},
+"say": [
+[
+"Oila har sekundda 100 J oladigan lampani 15 J oladigan LED ga almashtirdi. Lampa bir oyda 540 000 s (150 soat) yonadi.",
+"Семья заменила лампу, берущую 100 Дж в секунду, на светодиодную (15 Дж в секунду). За месяц лампа горит 540 000 с (150 часов).",
+"A family replaces a lamp taking 100 J every second with an LED taking 15 J. The lamp is on for 540 000 s (150 hours) a month."
+],
+[
+"Bir oyda qancha energiya tejaladi? 1 kW·h = 3,6 MJ. Bu necha kilovatt-soat?",
+"Сколько энергии сэкономят за месяц? 1 кВт·ч = 3,6 МДж. Сколько это киловатт-часов?",
+"How much energy is saved in a month? 1 kW·h = 3.6 MJ. How many kilowatt-hours is this?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O10": {
+"s": "skeyt",
+"P": {
+"h": 2,
+"m": 60,
+"u": 0.02
+},
+"h": "1200 J · 10 %",
+"giv": {
+"E": [
+1200,
+"J"
+],
+"a": [
+90,
+"%"
+]
+},
+"say": [
+[
+"Skeytbordchi 1200 J energiya bilan boshlaydi. Rampaning har bir o‘tishida energiyaning 10 % i issiqlikka ketadi.",
+"Скейтбордист начинает с энергией 1200 Дж. За каждый проход рампы 10 % энергии уходит в тепло.",
+"A skateboarder starts with 1200 J. On every pass of the ramp 10% of the energy becomes heat."
+],
+[
+"Ikki o‘tishdan keyin qancha energiya qoladi?",
+"Сколько энергии останется после двух проходов?",
+"How much energy is left after two passes?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O11": {
+"s": "kir",
+"P": {
+"E": 1000,
+"n": 60
+},
+"h": "1000 J · 2500 J",
+"giv": {
+"E": [
+1000,
+"J"
+],
+"Q1": [
+2500,
+"J"
+],
+"Q": [
+3500,
+"J"
+]
+},
+"say": [
+[
+"Issiqlik nasosi har sekundda 1000 J elektr energiya olib, tashqi havodan yana 2500 J issiqlik «ko‘chirib» kiradi va uyni isitadi.",
+"Тепловой насос каждую секунду берёт 1000 Дж электрической энергии, «перекачивает» ещё 2500 Дж тепла из наружного воздуха и греет дом.",
+"Every second a heat pump takes 1000 J of electrical energy, moves another 2500 J of heat in from the outside air and heats a house."
+],
+[
+"Uyga har sekundda qancha issiqlik kiradi? Berilgan issiqlik elektr energiyadan necha marta katta? Bu FIK 350 % degani va saqlanish qonunini buzadimi? Dalil keltiring.",
+"Сколько тепла поступает в дом каждую секунду? Во сколько раз это тепло больше электрической энергии? Значит ли это, что КПД 350 % и закон сохранения нарушен? Обоснуйте.",
+"How much heat enters the house every second? How many times larger is the heat than the electrical energy? Does this mean 350% efficiency and break conservation of energy? Justify."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M03-O12": {
+"s": "zanjir",
+"P": {
+"a": 40,
+"b": 92
+},
+"h": "50 % · 92 % · 80 % · 25 % · 18,4 MJ",
+"giv": {
+"η1": [
+50,
+"%"
+],
+"η2": [
+92,
+"%"
+],
+"η3": [
+80,
+"%"
+],
+"E1": [
+18.4,
+"MJ"
+],
+"η": [
+36.8,
+"%"
+]
+},
+"say": [
+[
+"Elektromobil va benzinli avtomobilni solishtiring. Gaz stansiyasi FIKi 50 %, tarmoqniki 92 %, elektromobilniki 80 %. Benzinli avtomobilniki 25 %. Yo‘l uchun g‘ildiraklarga 18,4 MJ kerak.",
+"Сравните электромобиль и бензиновый автомобиль. КПД газовой станции 50 %, сети 92 %, электромобиля 80 %. КПД бензинового автомобиля 25 %. Для поездки колёсам нужно 18,4 МДж.",
+"Compare an electric and a petrol car. The gas power station is 50% efficient, the grid 92% and the electric car 80%. The petrol car is 25% efficient. The trip needs 18.4 MJ at the wheels."
+],
+[
+"Elektromobil zanjirining umumiy FIKi. Shu yo‘l uchun stansiyada qancha yoqilg‘i energiyasi sarflanadi? Benzinli mashina qancha sarflaydi? Xulosangizga yana qanday ma’lumot kerak?",
+"Общий КПД цепочки электромобиля. Сколько энергии топлива израсходует станция на эту поездку? Сколько израсходует бензиновый автомобиль? Какие ещё данные нужны для вывода?",
+"Overall efficiency of the electric chain. How much fuel energy does the station use for the trip? How much does the petrol car use? What else do you need to know for a conclusion?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

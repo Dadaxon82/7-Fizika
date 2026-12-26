@@ -172,6 +172,7 @@
     const g = grp(), L = x1 - x0, m = new THREE.Mesh(new THREE.PlaneGeometry(L, w), std(o.c || 0xffffff, { map: tex(asphaltT(), L / 4, w / 4), roughness: .95 })); m.rotation.x = -PI / 2; m.receiveShadow = true; at(m, (x0 + x1) / 2, .03, 0); g.add(m);
     if (!o.plain) { const n = Math.floor(L / 9), im = new THREE.InstancedMesh(new THREE.PlaneGeometry(3, .14), std(0xf5f5f0), n), d = new THREE.Object3D(); for (let i = 0; i < n; i++) { d.position.set(x0 + 4 + i * 9, .045, 0); d.rotation.x = -PI / 2; d.updateMatrix(); im.setMatrixAt(i, d.matrix); } im.receiveShadow = true; g.add(im); }
     [-1, 1].forEach(s => { const e = new THREE.Mesh(new THREE.PlaneGeometry(L, .14), std(0xf5f5f0)); e.rotation.x = -PI / 2; at(e, (x0 + x1) / 2, .045, s * (w / 2 - .3)); g.add(e); });
+    g.children.forEach((o, i) => { Object.assign(o.material, { polygonOffset: true, polygonOffsetFactor: i ? -4 : -2, polygonOffsetUnits: i ? -4 : -2 }); }); // uzoqdan maysa bilan miltillamasin
     return g;
   }
   function track(x0, x1, lanes = 6, o = {}) { // qizil tartan, oq chiziqlar

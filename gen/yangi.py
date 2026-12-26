@@ -11,9 +11,9 @@ from yech import Y, T3
 
 l3 = lambda t: L(*t) if isinstance(t, (tuple, list)) else t
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-FAK = dict(km=1e3, cm=.01, mm=1e-3, min=60, h=3600, ms=1e-3, g=1e-3, t=1e3, kN=1e3, MN=1e6, kJ=1e3, MJ=1e6, GJ=1e9, kW=1e3, MW=1e6, GW=1e9, kPa=1e3, MPa=1e6, l=1e-3, ml=1e-6,
+FAK = dict(km=1e3, cm=.01, mm=1e-3, min=60, h=3600, ms=1e-3, g=1e-3, t=1e3, kN=1e3, MN=1e6, kJ=1e3, MJ=1e6, GJ=1e9, TJ=1e12, kW=1e3, MW=1e6, GW=1e9, kPa=1e3, MPa=1e6, l=1e-3, ml=1e-6,
            **{"km/h": 1 / 3.6, "km/s": 1e3, "cm/s": .01, "cm²": 1e-4, "mm²": 1e-6, "cm³": 1e-6, "g/cm³": 1e3, "%": .01, "N/cm": 100, "kN/m": 1e3, "kW·h": 3.6e6, "kN·m": 1e3, "N·cm": .01, "N/cm²": 1e4, "MJ/kg": 1e6, "kJ/kg": 1e3, "km²": 1e6})
-SIU = {"km": "m", "cm": "m", "mm": "m", "min": "s", "h": "s", "ms": "s", "g": "kg", "t": "kg", "kN": "N", "MN": "N", "kJ": "J", "MJ": "J", "GJ": "J", "kW": "W", "MW": "W", "GW": "W", "kPa": "Pa", "MPa": "Pa", "l": "m³", "ml": "m³",
+SIU = {"km": "m", "cm": "m", "mm": "m", "min": "s", "h": "s", "ms": "s", "g": "kg", "t": "kg", "kN": "N", "MN": "N", "kJ": "J", "MJ": "J", "GJ": "J", "TJ": "J", "kW": "W", "MW": "W", "GW": "W", "kPa": "Pa", "MPa": "Pa", "l": "m³", "ml": "m³",
        "km/h": "m/s", "km/s": "m/s", "cm/s": "m/s", "cm²": "m²", "mm²": "m²", "cm³": "m³", "g/cm³": "kg/m³", "%": "", "N/cm": "N/m", "kN/m": "N/m", "kW·h": "J", "kN·m": "N·m", "N·cm": "N·m", "N/cm²": "Pa", "MJ/kg": "J/kg", "kJ/kg": "J/kg", "km²": "m²"}
 SUB, SUP = "₀₁₂₃₄₅₆₇₈₉", "⁰¹²³⁴⁵⁶⁷⁸⁹"
 sup = lambda n: ("⁻" if n < 0 else "") + "".join(SUP[int(c)] for c in str(abs(n)))

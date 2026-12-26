@@ -96,11 +96,26 @@
     q: () => ({ q: ['Blok zarbadan keyin 0,2 m ga ko‘tarildi, g = 10 N/kg. Zarbadan keyingi tezligi qancha?', 'После удара блок поднялся на 0,2 м, g = 10 Н/кг. Какова его скорость сразу после удара?', 'After the impact the block rises by 0.2 m and g = 10 N/kg. What was its speed just after the impact?'], a: 2, tol: 0, u: U['m/s'], why: () => eq(`v = √(2 · 10 · ${f(.2, 1)}) = √4 = 2 m/s`) })
   };
 
+  /* ====== Mustaqil tajriba (js/tajriba.js) va qadamli namoyish ====== */
+  ball.exp = {
+    P: { v: 8, m: .2 }, bosh: { v: 6, m: .2 }, stop: s => s.top,
+    a: { k: 'm', lab: ['To‘p massasi', 'Масса мяча', 'Mass of the ball'], o: [[.2, ['0,2 kg', '0,2 кг', '0.2 kg']], [.6, ['0,6 kg', '0,6 кг', '0.6 kg']]] },
+    x: { k: 'v', sym: 'v', u: U['m/s'], d: 0, lab: ['Otish tezligi v', 'Скорость броска v', 'Launch speed v'], min: 4, max: 12, st: 1 },
+    y: { sym: 'h', u: U.m, d: 2, read: s => s.P.v ** 2 / 2 / G0, lab: ['Eng katta balandlik h. G.p.e. ni Eₚ = mgh bilan toping (g = 9,8 N/kg)', 'Наибольшая высота h. Энергию найдите по Eₚ = mgh (g = 9,8 Н/кг)', 'Greatest height h. Work out the g.p.e. from Eₚ = mgh (g = 9.8 N/kg)'] },
+    z: { sym: 'Eₚ', u: U.J, d: 1, f: (v, h, m) => m * G0 * h }, plot: { h: 'x', v: 'z' },
+    faraz: { q: ['Otish tezligi 2 marta oshirildi. To‘p qancha balandga chiqadi?', 'Скорость броска увеличили вдвое. Как высоко поднимется мяч?', 'The launch speed is doubled. How high does the ball go?'], o: [['2 marta baland', 'Вдвое выше', 'Twice as high'], ['4 marta baland', 'В 4 раза выше', '4 times as high'], ['Massaga bog‘liq', 'Зависит от массы', 'It depends on the mass']], ok: 1 },
+    xato: { r: ['8', '3,27', '64,1'], q: ['To‘p massasi 0,2 kg edi. Sinfdoshingiz qaysi ustunda xato qilgan?', 'Масса мяча была 0,2 кг. В каком столбце ошибся одноклассник?', 'The mass of the ball was 0.2 kg. In which column did your classmate make a mistake?'], ok: 2, why: ['To‘g‘ri: 0,2 · 9,8 · 3,27 = 6,4 J. U vergulni bir xona surib yuborgan.', 'Верно: 0,2 · 9,8 · 3,27 = 6,4 Дж. Он ошибся на один разряд.', 'Right: 0.2 × 9.8 × 3.27 = 6.4 J. Your classmate put the decimal point in the wrong place.'] },
+    dalil: ['Balandlik massaga bog‘liq emas va tezlik kvadratiga proporsional. Hisoblangan Eₚ boshlang‘ich ½mv² ga teng: energiya saqlanadi.', 'Высота не зависит от массы и пропорциональна квадрату скорости. Найденная Eₚ равна начальной ½mv²: энергия сохраняется.', 'The height does not depend on the mass and is proportional to the square of the speed. The Eₚ you found equals the initial ½mv²: energy is conserved.']
+  };
+
   M3D({
-    page: 'model-6-4', scenes: [coaster, ball, brake, bal], tour: [
+    page: 'model-6-4', scenes: [coaster, ball, brake, bal],
+    tour: [
+      { s: 'top', P: { v: 5, m: .2 }, say: ['To‘pni sekundiga besh metr tezlik bilan otdik. U bir metrdan biroz ko‘proq ko‘tarildi va kinetik energiya to‘liq potensial energiyaga o‘tdi.', 'Мы бросили мяч со скоростью пять метров в секунду. Он поднялся чуть выше метра, и вся кинетическая энергия перешла в потенциальную.', 'We throw the ball at five metres per second. It rises a little more than a metre and all its kinetic energy becomes potential energy.'] },
+      { s: 'top', P: { v: 10, m: .2 }, say: ['Endi tezlik ikki marta katta: sekundiga o‘n metr. To‘p besh metrdan ortiq, ya’ni to‘rt marta balandroq chiqdi.', 'Теперь скорость вдвое больше: десять метров в секунду. Мяч поднялся больше чем на пять метров, то есть в четыре раза выше.', 'Now the speed is twice as large: ten metres per second. The ball rises more than five metres, four times as high.'] },
       { s: 'attraksion', P: { h: 30, m: 900, u: 0 }, say: ['Vagon ellik metrdan o‘ttiz metrgacha tushdi. Yigirma metr balandlik farqi unga sekundiga yigirma metrga yaqin tezlik berdi.', 'Вагон опустился с пятидесяти метров до тридцати. Разность высот двадцать метров дала ему скорость около двадцати метров в секунду.', 'The car went down from fifty metres to thirty. The twenty-metre difference gave it a speed of about twenty metres per second.'] },
-      { s: 'top', P: { v: 8, m: .2 }, say: ['To‘p sekundiga sakkiz metr tezlik bilan otildi va uch metrdan biroz ko‘proq ko‘tarildi.', 'Мяч бросили со скоростью восемь метров в секунду, и он поднялся чуть выше трёх метров.', 'The ball was thrown at eight metres per second and rose a little more than three metres.'] },
       { s: 'tormoz', P: { v: 10, m: 1000 }, say: ['Tezlik ikki marta katta, kinetik energiya esa to‘rt marta katta. Shuning uchun to‘xtash yo‘li ham to‘rt marta uzun.', 'Скорость вдвое больше, а кинетическая энергия вчетверо. Поэтому и тормозной путь вчетверо длиннее.', 'The speed is twice as large, but the kinetic energy is four times as large. So the braking distance is four times longer too.'] },
-      { s: 'ballistik', P: { v: 195, M: 4.7 }, say: ['Snaryad blokda qoldi, blok esa sakkiz santimetrga yaqin ko‘tarildi. Shu balandlikdan blokning tezligi topiladi.', 'Снаряд застрял в блоке, и блок поднялся почти на восемь сантиметров. По этой высоте находят скорость блока.', 'The projectile stayed in the block and the block rose by almost eight centimetres. From this height we find the speed of the block.'] }]
+      { s: 'ballistik', P: { v: 195, M: 4.7 }, say: ['Snaryad blokda qoldi, blok esa sakkiz santimetrga yaqin ko‘tarildi. Shu balandlikdan blokning tezligi topiladi.', 'Снаряд застрял в блоке, и блок поднялся почти на восемь сантиметров. По этой высоте находят скорость блока.', 'The projectile stayed in the block and the block rose by almost eight centimetres. From this height we find the speed of the block.'] },
+      { s: 'top', P: { v: 6, m: .2 }, go: 0, say: ['Endi navbat sizga. To‘pni tanlang, tezlikni o‘zgartiring, balandlikni o‘lchang va energiyani hisoblang.', 'Теперь ваша очередь. Выберите мяч, меняйте скорость, измеряйте высоту и вычисляйте энергию.', 'Now it is your turn. Choose a ball, change the speed, measure the height and work out the energy.'] }]
   });
 })();

@@ -1,0 +1,588 @@
+{
+"F7-B06-M02-T01": {
+"s": "raketa",
+"P": {
+"F": 4.4,
+"m": 300
+},
+"h": "E",
+"giv": {},
+"say": [
+[
+"Uchayotgan raketa uchun Sankey diagrammasi: kimyoviy energiyadan tovush, yorug‘lik, issiqlik, g.p.e. va k.e. strelkalari chiqadi.",
+"Диаграмма Санкей для взлетающей ракеты: из химической энергии выходят стрелки звука, света, тепла, п. э. и к. э.",
+"A Sankey diagram for a rocket in flight: from the chemical energy come arrows for sound, light, heat, g.p.e. and k.e."
+],
+[
+"Energiyaning saqlanish qonuni bu diagrammada qanday ko‘rinadi?",
+"Как на этой диаграмме виден закон сохранения энергии?",
+"How does this diagram show the conservation of energy?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-T02": {
+"s": "kir",
+"P": {
+"E": 1500,
+"n": 80
+},
+"h": "1500 J · 1200 J;  12,0 J · 8,4 J",
+"f": "6-3",
+"giv": {
+"E": [
+12,
+"J"
+],
+"E1": [
+1200,
+"J"
+],
+"Q": [
+8.4,
+"J"
+]
+},
+"say": [
+[
+"4: kir yuvish mashinasi har sekundda 1500 J iste’mol qiladi, kir yuvishga 1200 J ketadi. 5: chiroqqa har sekundda 12,0 J kimyoviy energiyadan elektr keladi, 8,4 J issiqlikka ketadi.",
+"4: стиральная машина потребляет 1500 Дж каждую секунду, на стирку идёт 1200 Дж. 5: фонарик каждую секунду получает от батарейки 12,0 Дж, в тепло уходит 8,4 Дж.",
+"4: a washing machine uses 1500 J each second and 1200 J goes into washing. 5: a lamp receives 12.0 J each second from chemical energy in a battery and 8.4 J becomes heat."
+],
+[
+"Har sekundda issiqlikka ketgan energiya. Har sekunddagi yorug‘lik energiyasi.",
+"Энергия, уходящая в тепло каждую секунду. Световая энергия за каждую секунду.",
+"The energy that becomes heat each second. The light energy given out each second."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-T03": {
+"s": "zanjir",
+"P": {
+"a": 40,
+"b": 92
+},
+"h": "100 J · 60 % · 92 % · 85 %",
+"f": "6-3",
+"giv": {
+"E": [
+100,
+"J"
+],
+"η": [
+60,
+"%"
+],
+"η1": [
+60,
+"%"
+],
+"η2": [
+92,
+"%"
+],
+"η3": [
+85,
+"%"
+]
+},
+"say": [
+[
+"7: elektr stansiyasining FIKi 60 %, tarmoqniki 92 %, tejamkor chiroqniki 85 %. Stansiyaga 100 J energiya kirdi, deb oling va Sankey diagrammasini chizing. Barcha isrof issiqlikka o‘tadi.",
+"7: КПД электростанции 60 %, сети 92 %, экономной лампы 85 %. Считайте, что на станцию поступило 100 Дж энергии, и постройте диаграмму Санкей. Все потери уходят в тепло.",
+"7: a power station is 60 % efficient, the grid 92 % and a low-energy lamp 85 %. Take 100 J of energy going into the station and draw a Sankey diagram. All the waste becomes heat."
+],
+[
+"O‘quvchi: «Benzinli mashina qishda samaraliroq», dedi. Nega bunday deyish mumkin? Stansiyadagi isrof. Tarmoqdagi isrof. Chiroqdan chiqqan yorug‘lik energiyasi.",
+"Ученик сказал: «Бензиновая машина зимой эффективнее». Почему так можно сказать? Потери на станции. Потери в сети. Световая энергия лампы.",
+"A student said, “A petrol car is more efficient in winter.” Why can this be true? Waste at the station. Waste in the grid. The light energy from the lamp."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O01": {
+"s": "fonar",
+"P": {
+"l": 1
+},
+"h": "E",
+"giv": {},
+"say": [
+[
+"Televizor yoqilgan.",
+"Телевизор включён.",
+"A television is switched on."
+],
+[
+"Energiya o‘tishlari sxemasini tuzing: qaysi biri foydali, qaysi biri isrof?",
+"Составьте схему превращений энергии: что полезно, а что потери?",
+"Draw the energy transfers: which are useful and which are wasted?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O02": {
+"s": "kir",
+"P": {
+"E": 1000,
+"n": 75
+},
+"h": "50 J · 38 J",
+"f": "6-3",
+"giv": {
+"E": [
+50,
+"J"
+],
+"E1": [
+38,
+"J"
+]
+},
+"say": [
+[
+"Ventilyator har sekundda 50 J elektr energiya oladi va havoga 38 J kinetik energiya beradi.",
+"Вентилятор каждую секунду берёт 50 Дж электрической энергии и передаёт воздуху 38 Дж кинетической.",
+"Every second a fan takes in 50 J of electrical energy and gives the air 38 J of kinetic energy."
+],
+[
+"Har sekundda qancha energiya isrof bo‘ladi?",
+"Сколько энергии теряется каждую секунду?",
+"How much energy is wasted every second?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O03": {
+"s": "raketa",
+"P": {
+"F": 4.4,
+"m": 300
+},
+"h": "10 MJ · 2,5 MJ · 0,6 MJ",
+"giv": {
+"E": [
+10,
+"MJ"
+],
+"Ek": [
+2.5,
+"MJ"
+],
+"Ep": [
+0.6,
+"MJ"
+]
+},
+"say": [
+[
+"Raketa yonilg‘isining har 10 MJ energiyasidan 2,5 MJ kinetik, 0,6 MJ gravitatsiya potensial energiyaga o‘tdi.",
+"Из каждых 10 МДж энергии топлива ракеты 2,5 МДж перешло в кинетическую и 0,6 МДж в потенциальную.",
+"Of every 10 MJ in the rocket fuel, 2.5 MJ became kinetic energy and 0.6 MJ gravitational potential energy."
+],
+[
+"Issiqlik, yorug‘lik va tovushga qancha energiya ketdi?",
+"Сколько энергии ушло в тепло, свет и звук?",
+"How much energy went into heat, light and sound?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O04": {
+"s": "kir",
+"P": {
+"E": 1200,
+"n": 50
+},
+"h": "500 MJ · 200 MJ · 240 MJ",
+"f": "6-3",
+"giv": {
+"E": [
+500,
+"MJ"
+],
+"E1": [
+200,
+"MJ"
+],
+"Q1": [
+240,
+"MJ"
+]
+},
+"say": [
+[
+"Issiqlik elektr stansiyasiga har sekundda 500 MJ yoqilg‘i energiyasi kiradi. 200 MJ elektrga aylanadi, 240 MJ ni sovitish suvi olib ketadi, qolgani mo‘ridan chiqadi.",
+"На тепловую станцию каждую секунду поступает 500 МДж энергии топлива. 200 МДж становится электрической, 240 МДж уносит охлаждающая вода, остальное уходит в трубу.",
+"Every second 500 MJ of fuel energy enters a power station. 200 MJ becomes electrical, 240 MJ is carried away by cooling water and the rest goes up the chimney."
+],
+[
+"Mo‘ridan qancha energiya chiqadi? Jami isrof qancha va uni qanday kamaytirish mumkin?",
+"Сколько энергии уходит в трубу? Каковы общие потери и как их уменьшить?",
+"How much energy goes up the chimney? What is the total waste and how could it be reduced?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O05": {
+"s": "kir",
+"P": {
+"E": 1500,
+"n": 85
+},
+"h": "2000 J",
+"f": "6-3",
+"giv": {
+"E": [
+2000,
+"J"
+],
+"E1": [
+1700,
+"J"
+],
+"Q1": [
+180,
+"J"
+],
+"Q2": [
+20,
+"J"
+],
+"b1": [
+34,
+"mm"
+],
+"Q3": [
+100,
+"J"
+]
+},
+"say": [
+[
+"Jadvalda choynakka har sekundda kirgan va undan chiqqan energiya berilgan, lekin bitta katak bo‘sh.",
+"В таблице энергия, которую чайник получает и отдаёт каждую секунду, но одна клетка пуста.",
+"The table shows the energy a kettle takes in and gives out every second, but one cell is empty."
+],
+[
+"Bug‘ bilan ketgan energiyani toping. Sankey diagrammasida suvni isitish strelkasi 34 mm keng bo‘lsa, bug‘niki necha millimetr?",
+"Найдите энергию, унесённую паром. Если на диаграмме Санкей стрелка нагрева воды шириной 34 мм, какой ширины стрелка пара?",
+"Find the energy carried away by steam. On a Sankey diagram the arrow for heating water is 34 mm wide. How wide is the arrow for steam?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O06": {
+"s": "top",
+"P": {
+"H": 0.8,
+"k": 900
+},
+"h": "100 cm · 64 cm",
+"f": "5-1",
+"giv": {
+"h1": [
+100,
+"cm"
+],
+"h2": [
+64,
+"cm"
+]
+},
+"say": [
+[
+"Koptok 100 cm balandlikdan tashlandi va poldan 64 cm gacha sakradi. G.p.e. balandlikka proporsional.",
+"Мяч бросили с высоты 100 см, и он подпрыгнул до 64 см. Потенциальная энергия пропорциональна высоте.",
+"A ball is dropped from 100 cm and bounces up to 64 cm. The g.p.e. is proportional to height."
+],
+[
+"Bitta sakrashda energiyaning necha foizi isrof bo‘ldi? Ikkinchi sakrash balandligini bashorat qiling. Tajribada qanday o‘lchaysiz?",
+"Сколько процентов энергии потеряно за один отскок? Предскажите высоту второго отскока. Как её измерить?",
+"What percentage of the energy was wasted in one bounce? Predict the height of the second bounce. How would you measure it?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O07": {
+"s": "zanjir",
+"P": {
+"a": 18,
+"b": 80
+},
+"h": "18 % · 80 % · 50 % · 1000 J",
+"f": "6-3",
+"giv": {
+"E": [
+1000,
+"J"
+],
+"η1": [
+18,
+"%"
+],
+"η2": [
+80,
+"%"
+],
+"E2": [
+144,
+"J"
+],
+"η3": [
+50,
+"%"
+]
+},
+"say": [
+[
+"Quyosh fonari: panel 18 %, akkumulyator 80 %, LED 50 % samarali. Panelga 1000 J yorug‘lik tushdi.",
+"Солнечный фонарь: КПД панели 18 %, аккумулятора 80 %, светодиода 50 %. На панель упало 1000 Дж света.",
+"A solar lamp: the panel is 18% efficient, the battery 80% and the LED 50%. 1000 J of light falls on the panel."
+],
+[
+"Akkumulyatordan qancha energiya olinadi? Kechasi qancha yorug‘lik energiyasi chiqadi?",
+"Сколько энергии отдаст аккумулятор? Сколько энергии света получится ночью?",
+"How much energy comes out of the battery? How much light energy comes out at night?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O08": {
+"s": "skeyt",
+"P": {
+"h": 2,
+"m": 60,
+"u": 0.02
+},
+"h": "E",
+"f": "6-3",
+"giv": {},
+"say": [
+[
+"Ixtirochi: «Mening g‘ildiragim bir marta turtilsa, abadiy aylanadi va lampani yoqib turadi», deydi.",
+"Изобретатель говорит: «Моё колесо, если его раз толкнуть, крутится вечно и зажигает лампу».",
+"An inventor says: “Push my wheel once and it will turn for ever and light a lamp.”"
+],
+[
+"Bu da’voni energiya hisobi bilan tekshiring.",
+"Проверьте это заявление с помощью баланса энергии.",
+"Check this claim with an energy account."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O09": {
+"s": "lampa",
+"P": {
+"L": 15
+},
+"h": "200 MJ · 25 % · 80 %",
+"f": "6-3",
+"giv": {
+"Q": [
+200,
+"MJ"
+],
+"a": [
+25,
+"%"
+],
+"Q1": [
+50,
+"MJ"
+],
+"b": [
+80,
+"%"
+]
+},
+"say": [
+[
+"Qishda uy sutkasiga 200 MJ issiqlik yo‘qotadi, uning 25 % i tomdan chiqadi. Tom izolyatsiyasi shu qismni 80 % ga kamaytiradi.",
+"Зимой дом теряет за сутки 200 МДж тепла, 25 % уходит через крышу. Утепление крыши сокращает эту часть на 80 %.",
+"In winter a house loses 200 MJ of heat a day, 25% of it through the roof. Insulating the roof cuts that part by 80%."
+],
+[
+"Tomdan sutkasiga qancha issiqlik chiqadi? Izolyatsiya sutkasiga qancha energiya tejaydi?",
+"Сколько тепла уходит через крышу за сутки? Сколько энергии в сутки сэкономит утепление?",
+"How much heat leaves through the roof each day? How much energy a day does the insulation save?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O10": {
+"s": "ehrom",
+"P": {
+"u": 2,
+"m": 800,
+"a": 8
+},
+"h": "14 kJ · 36 kJ · 11 kJ",
+"giv": {
+"Ep": [
+14,
+"kJ"
+],
+"Q": [
+36,
+"kJ"
+],
+"E": [
+50,
+"kJ"
+],
+"Q1": [
+11,
+"kJ"
+]
+},
+"say": [
+[
+"Quruvchilar blokni qiyalikdan tortib chiqarib, unga 14 kJ g.p.e. berdi. Quruq yo‘lda ishqalanish 36 kJ, moylangan yo‘lda 11 kJ issiqlik hosil qiladi.",
+"Строители втащили блок по склону, и он получил 14 кДж потенциальной энергии. На сухой дороге трение даёт 36 кДж тепла, на смазанной 11 кДж.",
+"Builders pulled a block up a slope and gave it 14 kJ of g.p.e. Friction makes 36 kJ of heat on a dry path and 11 kJ on an oiled one."
+],
+[
+"Quruq yo‘lda jami qancha energiya sarflanadi? Moylash umumiy sarfni necha marta kamaytiradi?",
+"Сколько всего энергии уходит на сухой дороге? Во сколько раз смазка уменьшает общий расход?",
+"How much energy is used in total on the dry path? By what factor does oiling cut the total?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O11": {
+"s": "marsoxod",
+"P": {
+"d": 400
+},
+"h": "110 J · 410 J · 3,6 MJ",
+"giv": {
+"E": [
+3.6,
+"MJ"
+],
+"E1": [
+110,
+"J"
+],
+"E2": [
+300,
+"J"
+]
+},
+"say": [
+[
+"Marsoxod generatori har sekundda 110 J elektr beradi. Yurish uchun har sekundda 410 J kerak, yetmagani batareyadan olinadi. To‘la batareyada 3,6 MJ bor.",
+"Генератор марсохода даёт 110 Дж электрической энергии в секунду. Для движения нужно 410 Дж в секунду, недостающее берут из батареи. В полной батарее 3,6 МДж.",
+"A Mars rover’s generator supplies 110 J of electrical energy every second. Driving needs 410 J every second and the battery supplies the difference. A full battery stores 3.6 MJ."
+],
+[
+"Batareya har sekundda qancha energiya beradi? Batareya necha sekundga yetadi? Marsoxodning bir sutkalik rejasini tuzing va asoslang.",
+"Сколько энергии каждую секунду даёт батарея? На сколько секунд хватит батареи? Составьте и обоснуйте суточный план марсохода.",
+"How much energy does the battery supply every second? For how many seconds will the battery last? Write and justify a one-day plan for the rover."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M02-O12": {
+"s": "lampa",
+"P": {
+"L": 9
+},
+"h": "20 · 60 J · 10 J · 18 000 s",
+"f": "6-3",
+"giv": {
+"E1": [
+60,
+"J"
+],
+"E2": [
+10,
+"J"
+],
+"n": [
+20,
+""
+],
+"k": [
+18000,
+""
+]
+},
+"say": [
+[
+"Maktabda 20 ta cho‘g‘lanma lampa bor, har biri sekundiga 60 J oladi. Ular sekundiga 10 J oladigan LED ga almashtiriladi. Lampalar kuniga 18 000 s (5 soat) yonadi.",
+"В школе 20 ламп накаливания по 60 Дж в секунду. Их меняют на светодиодные по 10 Дж в секунду. Лампы горят 18 000 с (5 часов) в день.",
+"A school has 20 filament lamps that each take 60 J every second. They are replaced by LEDs taking 10 J every second. The lamps are on for 18 000 s (5 hours) a day."
+],
+[
+"Kuniga qancha energiya tejaladi? Qishda maktab isitish tizimi biroz ko‘proq ishladi. Nega? Tejash baribir foydalimi?",
+"Сколько энергии экономится за день? Зимой отопление стало работать чуть больше. Почему? Есть ли всё же польза?",
+"How much energy is saved each day? In winter the heating had to work a little harder. Why? Is the change still worth it?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

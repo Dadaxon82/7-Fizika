@@ -1,0 +1,802 @@
+{
+"F7-B06-M04-T04": {
+"s": "ges",
+"P": {
+"h": 100,
+"Q": 20,
+"r": 0
+},
+"h": "50 kg · 400 m · 1200 m;  100 kg · 200 m;  1 × 10⁻³ N · 0,8 J",
+"f": "7-1",
+"giv": {
+"m": [
+100,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h1": [
+400,
+"m"
+],
+"h2": [
+1200,
+"m"
+],
+"h": [
+200,
+"m"
+],
+"W": [
+0.001,
+"N"
+],
+"Ep": [
+0.8,
+"J"
+]
+},
+"say": [
+[
+"Atlet 50 kg, tepalik etagi 400 m, cho‘qqisi 1200 m (g = 10). 16: 100 kg qahramon 200 m ga sakraydi. 17: tomchi og‘irligi 1 × 10⁻³ N, g.p.e. 0,8 J ga kamaydi.",
+"Атлет 50 кг, подножие холма 400 м, вершина 1200 м (g = 10). 16: герой массой 100 кг прыгает на высоту 200 м. 17: вес капли 1 × 10⁻³ Н, п. э. уменьшилась на 0,8 Дж.",
+"A 50 kg athlete; the foot of the hill is at 400 m and the top at 1200 m (g = 10). 16: a 100 kg superhero jumps 200 m high. 17: a raindrop weighs 1 × 10⁻³ N and loses 0.8 J of g.p.e."
+],
+[
+"Atletning g.p.e. ortishi. Qahramon g.p.e.si ortishi (g = 10). Bulut balandligi.",
+"Увеличение п. э. атлета. Увеличение п. э. героя (g = 10). Высота облака.",
+"The athlete’s gain in g.p.e. The superhero’s gain in g.p.e. (g = 10). The height of the cloud."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-T05": {
+"s": "top",
+"P": {
+"v": 10,
+"m": 0.3
+},
+"h": "Eₚ = mgh",
+"giv": {},
+"say": [
+[
+"G.p.e. ortadimi, kamayadimi yoki o‘zgarmaydimi?",
+"П. э. растёт, уменьшается или не меняется?",
+"Does the g.p.e. increase, decrease or stay the same?"
+],
+[
+"a) havo shari ko‘tarilmoqda; b) qush o‘zgarmas balandlikda uchmoqda; d) yomg‘ir tomchisi tushmoqda.",
+"a) воздушный шар поднимается; b) птица летит на постоянной высоте; d) капля дождя падает.",
+"a) a balloon is rising; b) a bird is flying at constant height; d) a raindrop is falling."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-T06": {
+"s": "tormoz",
+"P": {
+"v": 10,
+"m": 2000
+},
+"h": "2000 kg · 10 m/s · 20 m/s;  10,5 g · 553 m/s;  86 kg · 12 m/s",
+"giv": {
+"m": [
+86,
+"kg"
+],
+"v": [
+12,
+"m/s"
+],
+"v1": [
+10,
+"m/s"
+],
+"v2": [
+20,
+"m/s"
+]
+},
+"say": [
+[
+"2000 kg mashina 10 m/s tezlikda. 19: 10,5 g o‘q 553 m/s. 20: 86 kg yuguruvchi 12 m/s. 21: 2,0 g asalari 1,0 m/s va 1,0 g ari 2,0 m/s.",
+"Автомобиль 2000 кг едет со скоростью 10 м/с. 19: пуля 10,5 г, 553 м/с. 20: бегун 86 кг, 12 м/с. 21: пчела 2,0 г, 1,0 м/с и оса 1,0 г, 2,0 м/с.",
+"A 2000 kg car moves at 10 m/s. 19: a 10.5 g bullet at 553 m/s. 20: an 86 kg runner at 12 m/s. 21: a 2.0 g bee at 1.0 m/s and a 1.0 g wasp at 2.0 m/s."
+],
+[
+"Mashinaning k.e.si. 20 m/s gacha tezlashganda k.e. ortishi. O‘qning k.e.si. Yuguruvchining k.e.si. Qaysi hasharotning k.e.si katta?",
+"К. э. автомобиля. Рост к. э. при разгоне до 20 м/с. К. э. пули. К. э. бегуна. У какого насекомого к. э. больше?",
+"The k.e. of the car. The gain in k.e. when it speeds up to 20 m/s. The k.e. of the bullet. The k.e. of the runner. Which insect has more k.e.?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-T07": {
+"s": "attraksion",
+"P": {
+"h": 30,
+"m": 900,
+"u": 0
+},
+"h": "50 m · 20 m/s · g = 10 N/kg",
+"giv": {
+"h1": [
+50,
+"m"
+],
+"v": [
+20,
+"m/s"
+],
+"g": [
+10,
+"N/kg"
+]
+},
+"say": [
+[
+"Attraksion vagoni 50 m balandlikdagi P nuqtada to‘xtab, so‘ng pastga harakatlanadi va R nuqtadan 20 m/s tezlik bilan o‘tadi (g = 10, ishqalanishsiz).",
+"Вагончик горок останавливается в точке P на высоте 50 м, затем едет вниз и проходит точку R со скоростью 20 м/с (g = 10, без трения).",
+"A roller-coaster car stops at point P, 50 m high, then runs down and passes point R at 20 m/s (g = 10, no friction)."
+],
+[
+"R nuqtaning balandligi.",
+"Высота точки R.",
+"The height of point R."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-T08": {
+"s": "ballistik",
+"P": {
+"v": 195,
+"M": 4.7
+},
+"h": "4,7 kg · 1,24 m/s · g = 9,8 N/kg",
+"giv": {
+"m": [
+4.7,
+"kg"
+],
+"v": [
+1.24,
+"m/s"
+],
+"g": [
+9.8,
+"N/kg"
+]
+},
+"say": [
+[
+"Ballistik mayatnik: 4,7 kg blok snaryad urilgach 1,24 m/s tezlik oladi (g = 9,8).",
+"Баллистический маятник: брусок 4,7 кг после удара снаряда получает скорость 1,24 м/с (g = 9,8).",
+"Ballistic pendulum: a 4.7 kg block moves at 1.24 m/s after a projectile hits it (g = 9.8)."
+],
+[
+"Blokning k.e.si. Blokning eng katta ko‘tarilish balandligi. Blokka o‘tmagan k.e. qayerga ketadi?",
+"К. э. бруска. Наибольшая высота подъёма бруска. Куда уходит к. э., не переданная бруску?",
+"The k.e. of the block. The greatest height the block rises. Where does the k.e. that is not given to the block go?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-T01": {
+"s": "top",
+"P": {
+"v": 10,
+"m": 0.6
+},
+"h": "100 J · 10 m/s",
+"giv": {
+"Ek": [
+100,
+"J"
+],
+"v": [
+10,
+"m/s"
+]
+},
+"say": [
+[
+"Formulalardan massani ifodalang.",
+"Выразите массу из формул.",
+"Rearrange the formulas to give the mass."
+],
+[
+"Kinetik energiya formulasidan massa. G.p.e. o‘zgarishi formulasidan massa. 100 J kinetik energiyaga ega jism 10 m/s tezlikda harakatlanmoqda. Massasi qancha?",
+"Масса из формулы кинетической энергии. Масса из формулы изменения п. э. Тело с кинетической энергией 100 Дж движется со скоростью 10 м/с. Какова его масса?",
+"Mass from the kinetic energy formula. Mass from the formula for the change in g.p.e. An object with 100 J of kinetic energy moves at 10 m/s. What is its mass?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-T02": {
+"s": "tormoz",
+"P": {
+"v": 12,
+"m": 800
+},
+"h": "600 kg · 25 m/s · 12 m/s;  20 kg · 2500 m",
+"giv": {
+"m": [
+600,
+"kg"
+],
+"v": [
+25,
+"m/s"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+2500,
+"m"
+],
+"v1": [
+25,
+"m/s"
+],
+"v2": [
+12,
+"m/s"
+]
+},
+"say": [
+[
+"600 kg mashina 25 m/s tezlikda; ryukzak 20 kg, 2500 m cho‘qqi (g = 10).",
+"Автомобиль массой 600 кг едет со скоростью 25 м/с; рюкзак 20 кг, вершина 2500 м (g = 10).",
+"A 600 kg car moves at 25 m/s; a 20 kg rucksack is carried to a 2500 m summit (g = 10)."
+],
+[
+"Mashinaning k.e.si. Cho‘qqida ryukzakning g.p.e.si. Mashina 12 m/s gacha sekinlashdi. K.e. kamayishi.",
+"К. э. автомобиля. П. э. рюкзака на вершине. Автомобиль замедлился до 12 м/с. Уменьшение к. э.",
+"The k.e. of the car. The g.p.e. of the rucksack at the summit. The car slows to 12 m/s. Decrease in k.e."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-T03": {
+"s": "top",
+"P": {
+"v": 8,
+"m": 0.2
+},
+"h": "0,20 kg · 8,0 m/s · g = 10 N/kg;  2,0 m",
+"giv": {
+"v": [
+8,
+"m/s"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+2,
+"m"
+]
+},
+"say": [
+[
+"5: 0,20 kg to‘p 8,0 m/s bilan yuqoriga otildi (g = 10). 6: o‘yinchoq mashina 2,0 m balandlikdagi qiyalikdan tinch holatdan tushdi.",
+"5: мяч 0,20 кг бросили вверх со скоростью 8,0 м/с (g = 10). 6: игрушечная машинка скатилась из состояния покоя с горки высотой 2,0 м.",
+"5: a 0.20 kg ball is thrown upwards at 8.0 m/s (g = 10). 6: a toy car starts from rest and rolls down a slope 2.0 m high."
+],
+[
+"To‘pning ko‘tarilish balandligi. Mashinaning pastdagi tezligi (g = 10).",
+"Высота подъёма мяча. Скорость машинки внизу (g = 10).",
+"How high the ball rises. The speed of the car at the bottom (g = 10)."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O01": {
+"s": "tormoz",
+"P": {
+"v": 8,
+"m": 1000
+},
+"h": "Eₖ = ½mv²",
+"giv": {},
+"say": [
+[
+"Bir avtomobilning massasi 2 marta katta, ikkinchisining tezligi 2 marta katta. Qolgan kattaliklar bir xil.",
+"У одного автомобиля масса вдвое больше, у другого вдвое больше скорость. Остальное одинаково.",
+"One car has twice the mass, another has twice the speed. Everything else is the same."
+],
+[
+"Qaysi birining kinetik energiyasi katta? Yo‘l xavfsizligi uchun xulosa yozing.",
+"У какого кинетическая энергия больше? Сделайте вывод о безопасности движения.",
+"Which has more kinetic energy? What does this mean for road safety?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O02": {
+"s": "yol",
+"P": {
+"L": 100,
+"r": 10,
+"mv": [
+{
+"k": "bike",
+"v": 5,
+"z": 1,
+"n": [
+"velosipedchi",
+"велосипедист",
+"cyclist"
+]
+}
+]
+},
+"h": "80 kg · 5,0 m/s",
+"f": "2-1",
+"giv": {
+"m": [
+80,
+"kg"
+],
+"v": [
+5,
+"m/s"
+]
+},
+"say": [
+[
+"Velosipedchi va velosipedning umumiy massasi 80 kg, tezligi 5,0 m/s.",
+"Общая масса велосипедиста с велосипедом 80 кг, скорость 5,0 м/с.",
+"A cyclist and bicycle have a total mass of 80 kg and a speed of 5.0 m/s."
+],
+[
+"Kinetik energiyani toping.",
+"Найдите кинетическую энергию.",
+"Find the kinetic energy."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O03": {
+"s": "attraksion",
+"P": {
+"h": 15,
+"m": 900,
+"u": 0
+},
+"h": "45 m · g = 10 N/kg",
+"giv": {
+"g": [
+10,
+"N/kg"
+],
+"h": [
+45,
+"m"
+]
+},
+"say": [
+[
+"Attraksion vagoni 45 m balandlikdan tinch holatdan pastga tushadi (g = 10 N/kg, ishqalanishsiz).",
+"Вагон аттракциона из состояния покоя спускается с высоты 45 м (g = 10 Н/кг, без трения).",
+"A roller coaster car starts from rest and drops 45 m (g = 10 N/kg, no friction)."
+],
+[
+"Eng pastdagi tezligini toping. Vagon to‘la bo‘lsa, tezlik o‘zgaradimi?",
+"Найдите скорость в нижней точке. Изменится ли скорость, если вагон полный?",
+"Find its speed at the bottom. Does a full car go faster?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O04": {
+"s": "top",
+"P": {
+"v": 6,
+"m": 0.5
+},
+"h": "0,50 kg · 2,0 m · g = 10 N/kg",
+"giv": {
+"m": [
+0.5,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+2,
+"m"
+],
+"Ep": [
+10,
+"J"
+],
+"n": [
+2,
+""
+]
+},
+"say": [
+[
+"Massasi 0,50 kg kitob poldan 2,0 m balandlikdagi tokchadan tushib ketdi (g = 10 N/kg).",
+"Книга массой 0,50 кг упала с полки на высоте 2,0 м (g = 10 Н/кг).",
+"A 0.50 kg book falls from a shelf 2.0 m above the floor (g = 10 N/kg)."
+],
+[
+"Tokchada uning g.p.e.si qancha edi? Polga yarim yo‘l qolganda kinetik energiyasi qancha?",
+"Какой была её потенциальная энергия на полке? Какова кинетическая энергия на половине пути?",
+"What was its g.p.e. on the shelf? What is its kinetic energy halfway down?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O05": {
+"s": "tormoz",
+"P": {
+"v": 10,
+"m": 1000
+},
+"h": "1000 kg · 10 m/s · 20 m/s",
+"giv": {
+"E2": [
+200,
+"kJ"
+],
+"E1": [
+50,
+"kJ"
+]
+},
+"say": [
+[
+"Grafikda 1000 kg avtomobilning kinetik energiyasi tezlikka bog‘liq holda ko‘rsatilgan.",
+"На графике кинетическая энергия автомобиля массой 1000 кг в зависимости от скорости.",
+"The graph shows the kinetic energy of a 1000 kg car against its speed."
+],
+[
+"Tezlik 10 m/s dan 20 m/s ga ortsa, energiya qancha ortadi? Grafik nega to‘g‘ri chiziq emas?",
+"На сколько вырастет энергия при увеличении скорости с 10 м/с до 20 м/с? Почему график не прямая?",
+"By how much does the energy rise when the speed goes from 10 m/s to 20 m/s? Why is the graph not a straight line?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O06": {
+"s": "top",
+"P": {
+"v": 4,
+"m": 0.1
+},
+"h": "0,80 m · 3,9 m/s · g = 10 N/kg",
+"giv": {
+"g": [
+10,
+"N/kg"
+],
+"h": [
+0.8,
+"m"
+],
+"v": [
+3.9,
+"m/s"
+]
+},
+"say": [
+[
+"O‘quvchi po‘lat sharchani 0,80 m balandlikdan tashlab, pastdagi tezligini datchik bilan o‘lchadi: 3,9 m/s (g = 10 N/kg).",
+"Ученик уронил стальной шарик с высоты 0,80 м и измерил датчиком скорость внизу: 3,9 м/с (g = 10 Н/кг).",
+"A student drops a steel ball from 0.80 m and measures its speed at the bottom with a sensor: 3.9 m/s (g = 10 N/kg)."
+],
+[
+"Havo qarshiligisiz tezlik qancha bo‘lar edi? G.p.e.ning necha foizi kinetik energiyaga o‘tgan?",
+"Какой была бы скорость без сопротивления воздуха? Сколько процентов потенциальной энергии перешло в кинетическую?",
+"What would the speed be without air resistance? What percentage of the g.p.e. became kinetic energy?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O07": {
+"s": "top",
+"P": {
+"v": 10,
+"m": 0.5
+},
+"h": "10 m/s · 1,0 m · g = 10 N/kg",
+"giv": {
+"h1": [
+1,
+"m"
+],
+"v": [
+10,
+"m/s"
+],
+"g": [
+10,
+"N/kg"
+]
+},
+"say": [
+[
+"Langarcho‘p bilan sakrovchi 10 m/s tezlikda yugurdi. Yugurishda uning og‘irlik markazi yerdan 1,0 m balandda (g = 10 N/kg).",
+"Прыгун с шестом разбежался до 10 м/с. При беге его центр тяжести на высоте 1,0 м (g = 10 Н/кг).",
+"A pole vaulter runs at 10 m/s. While running the centre of gravity is 1.0 m above the ground (g = 10 N/kg)."
+],
+[
+"Og‘irlik markazi yerdan ko‘pi bilan qancha balandga chiqishi mumkin (energiya isrofisiz)?",
+"На какую наибольшую высоту может подняться центр тяжести (без потерь)?",
+"What is the greatest height the centre of gravity can reach (no energy lost)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O08": {
+"s": "tormoz",
+"P": {
+"v": 15,
+"m": 1200
+},
+"h": "54 km/h · g = 10 N/kg",
+"giv": {
+"v": [
+54,
+"km/h"
+],
+"g": [
+10,
+"N/kg"
+]
+},
+"say": [
+[
+"Shaharda avtomobil 54 km/h tezlikda devorga urildi (g = 10 N/kg).",
+"В городе автомобиль на скорости 54 км/ч ударился о стену (g = 10 Н/кг).",
+"In town a car hits a wall at 54 km/h (g = 10 N/kg)."
+],
+[
+"Bu zarba qancha balandlikdan tushishga teng? Kamar taqmagan yo‘lovchiga nima bo‘ladi? Sinfdoshingizga qisqa maslahat yozing.",
+"Падению с какой высоты равен этот удар? Что будет с непристёгнутым пассажиром? Напишите короткий совет однокласснику.",
+"A fall from what height would be equally hard? What happens to a passenger without a seat belt? Write a short piece of advice."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O09": {
+"s": "attraksion",
+"P": {
+"h": 25,
+"m": 700,
+"u": 0
+},
+"h": "v = √(2gh)",
+"giv": {},
+"say": [
+[
+"Suv parkida ikki sirpanchiq bir xil balandlikdan boshlanadi: biri tik va kalta, ikkinchisi qiya va uzun.",
+"В аквапарке две горки начинаются на одной высоте: одна крутая и короткая, другая пологая и длинная.",
+"Two water slides start at the same height: one is steep and short, the other gentle and long."
+],
+[
+"Ishqalanish bo‘lmasa, qaysi birida pastdagi tezlik katta? Ishqalanish bo‘lsa-chi?",
+"На какой скорость внизу больше без трения? А с трением?",
+"Without friction, which gives the higher speed at the bottom? And with friction?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O10": {
+"s": "attraksion",
+"P": {
+"h": 20,
+"m": 600,
+"u": 0.025
+},
+"h": "500 kg · 30 m · 22 m/s · g = 10 N/kg",
+"giv": {
+"m": [
+500,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+30,
+"m"
+],
+"v": [
+22,
+"m/s"
+],
+"Q": [
+29,
+"kJ"
+],
+"Ep": [
+150,
+"kJ"
+]
+},
+"say": [
+[
+"Massasi 500 kg vagon 30 m balandlikdan tushib, pastda 22 m/s tezlikka erishdi (g = 10 N/kg).",
+"Вагон массой 500 кг спустился с высоты 30 м и внизу имел скорость 22 м/с (g = 10 Н/кг).",
+"A 500 kg car goes down from 30 m and reaches 22 m/s at the bottom (g = 10 N/kg)."
+],
+[
+"Issiqlikka qancha energiya ketdi? Bu g.p.e.ning necha foizi?",
+"Сколько энергии ушло в тепло? Сколько это процентов потенциальной энергии?",
+"How much energy became heat? What percentage of the g.p.e. is this?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O11": {
+"s": "tormoz",
+"P": {
+"v": 15,
+"m": 2000
+},
+"h": "30 m/s · 60 % · g = 10 N/kg",
+"giv": {
+"v": [
+30,
+"m/s"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+45,
+"m"
+],
+"a": [
+60,
+"%"
+]
+},
+"say": [
+[
+"Tog‘ yo‘lida tormozi ishlamay qolgan yuk mashinalari uchun tepaga ko‘tariladigan «qutqaruv yo‘lagi» quriladi. Mashina tezligi 30 m/s (g = 10 N/kg).",
+"На горной дороге для грузовиков с отказавшими тормозами строят аварийный съезд, идущий вверх. Скорость грузовика 30 м/с (g = 10 Н/кг).",
+"On a mountain road an escape lane that climbs uphill is built for lorries whose brakes fail. The lorry’s speed is 30 m/s (g = 10 N/kg)."
+],
+[
+"Yo‘lak silliq bo‘lsa, mashina qancha balandlikda to‘xtaydi? Yo‘lakka shag‘al to‘shalsa, u energiyaning 60 % ini yutadi. Endi balandlik qancha? Mashina massasi javobga ta’sir qiladimi? Loyihangizga yana nima qo‘shasiz?",
+"На какой высоте остановится грузовик на гладком съезде? Слой гравия поглощает 60 % энергии. Какой будет высота теперь? Влияет ли масса грузовика? Что ещё вы добавите в проект?",
+"At what height does the lorry stop on a smooth lane? A layer of gravel absorbs 60% of the energy. What is the height now? Does the mass matter? What else would you add to the design?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B06-M04-O12": {
+"s": "top",
+"P": {
+"v": 12,
+"m": 0.6
+},
+"h": "1,6 kg · 45 m · 80 J · g = 10 N/kg",
+"giv": {
+"m": [
+1.6,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+45,
+"m"
+],
+"Ek": [
+80,
+"J"
+]
+},
+"say": [
+[
+"Yetkazib beruvchi dron massasi 1,6 kg, uchish balandligi 45 m (g = 10 N/kg). Odamlar ustida uchish qoidasiga ko‘ra, yerga urilganda energiya 80 J dan oshmasligi kerak, deb oling.",
+"Дрон-доставщик массой 1,6 кг летит на высоте 45 м (g = 10 Н/кг). Пусть по правилам полётов над людьми энергия при ударе о землю не должна превышать 80 Дж.",
+"A delivery drone of mass 1.6 kg flies at 45 m (g = 10 N/kg). Suppose the rule for flying above people is that it may hit the ground with no more than 80 J."
+],
+[
+"Parashyutsiz tushsa, energiyasi qancha bo‘ladi (havo qarshiligisiz)? Ruxsat etilgan eng katta tushish tezligini toping. Qoidani bajarish uchun ikkita texnik yechim taklif qiling.",
+"Какой будет энергия при падении без парашюта (без сопротивления воздуха)? Найдите наибольшую допустимую скорость приземления. Предложите два технических решения, чтобы выполнить правило.",
+"What energy would it have falling without a parachute (no air resistance)? Find the highest landing speed allowed. Suggest two technical ways to meet the rule."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}
