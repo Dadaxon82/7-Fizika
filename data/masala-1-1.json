@@ -1,0 +1,544 @@
+{
+"F7-B01-M01-O01": {
+"s": "olchov",
+"P": {
+"k": "qalam",
+"x0": 2,
+"L": 12.5
+},
+"h": "2,0 cm · 14,5 cm",
+"f": "1-m",
+"giv": {
+"x1": [
+2,
+"cm"
+],
+"x2": [
+14.5,
+"cm"
+]
+},
+"say": [
+[
+"Chizg‘ichning boshi singan. Dilshod qalamni shunday qo‘ydi: bir uchi 2,0 cm, ikkinchi uchi 14,5 cm belgisida turibdi.",
+"У линейки отломан край. Дильшод положил карандаш так: один конец у отметки 2,0 см, другой у отметки 14,5 см.",
+"The end of a ruler has broken off. Dilshod places a pencil so that one end is at the 2.0 cm mark and the other is at 14.5 cm."
+],
+[
+"Qalamning uzunligi qancha? Sinfdoshi «14,5 cm» deb yozdi. Uning xatosi nimada?",
+"Какова длина карандаша? Одноклассник записал «14,5 см». В чём его ошибка?",
+"How long is the pencil? A classmate wrote “14.5 cm”. What is the mistake?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O02": {
+"s": "olchov",
+"P": {
+"k": "tanga",
+"n": 6,
+"L": 1.1
+},
+"h": "1 mm",
+"f": "1-m",
+"giv": {},
+"say": [
+[
+"Uch narsani o‘lchash kerak: sinf xonasining uzunligi, bitta tanganing qalinligi, bir qoshiq suvning hajmi.",
+"Нужно измерить три величины: длину класса, толщину одной монеты и объём ложки воды.",
+"Three things must be measured: the length of a classroom, the thickness of one coin and the volume of a spoonful of water."
+],
+[
+"Har biri uchun mos asbobni tanlang va tanlovingizni asoslang.",
+"Подберите прибор для каждой величины и обоснуйте выбор.",
+"Choose a suitable instrument for each one and give your reason."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O03": {
+"s": "menzurka",
+"P": {
+"k": "quy",
+"V1": 0,
+"V2": 5,
+"max": 25,
+"r": 1.1,
+"d": 5
+},
+"h": "3 × 5 ml",
+"f": "1-m",
+"giv": {
+"V1": [
+15,
+"cm³"
+],
+"n": [
+3,
+""
+],
+"V": [
+120,
+"ml"
+]
+},
+"say": [
+[
+"Shifokor bemorga kuniga 3 mahal 5 ml dan sirop ichishni buyurdi.",
+"Врач назначил больному сироп: по 5 мл 3 раза в день.",
+"A doctor tells a patient to take 5 ml of syrup 3 times a day."
+],
+[
+"Bir kunda necha kub santimetr sirop ichiladi? 120 ml li idish necha kunga yetadi?",
+"Сколько кубических сантиметров сиропа нужно на день? На сколько дней хватит флакона 120 мл?",
+"How many cubic centimetres of syrup are taken in one day? How many days will a 120 ml bottle last?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O04": {
+"s": "olchov",
+"P": {
+"k": "tanga",
+"n": 20,
+"L": 3.6
+},
+"h": "n = 20 · 3,6 cm",
+"f": "1-m",
+"giv": {
+"H": [
+3.6,
+"cm"
+],
+"n": [
+20,
+""
+],
+"x": [
+1,
+"mm"
+]
+},
+"say": [
+[
+"Bir xil 20 ta tanga ustma-ust taxlandi. Ustun balandligi 3,6 cm chiqdi.",
+"20 одинаковых монет сложили столбиком. Высота столбика 3,6 см.",
+"Twenty identical coins are stacked. The stack is 3.6 cm high."
+],
+[
+"Bitta tanganing qalinligi necha millimetr? Chizg‘ich bilan o‘lchash xatosi 1 mm bo‘lsa, bitta tanga qalinligida xato qancha bo‘ladi?",
+"Какова толщина одной монеты в миллиметрах? Если ошибка измерения линейкой 1 мм, какова ошибка для толщины одной монеты?",
+"How thick is one coin, in millimetres? If the ruler reading is uncertain by 1 mm, what is the uncertainty for one coin?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O05": {
+"s": "olchov",
+"P": {
+"k": "quti",
+"a": 60,
+"b": 30,
+"c": 25,
+"suv": 1.35
+},
+"h": "60 cm × 30 cm × 25 cm · 9 l",
+"f": "1-m",
+"pm": {
+"c": "c"
+},
+"giv": {
+"a": [
+60,
+"cm"
+],
+"b": [
+30,
+"cm"
+],
+"c": [
+25,
+"cm"
+],
+"V": [
+9,
+"l"
+]
+},
+"say": [
+[
+"Akvarium tubining o‘lchamlari 60 cm × 30 cm. Unga 25 cm balandlikda suv quyilgan.",
+"Дно аквариума имеет размеры 60 см × 30 см. В него налили воду на высоту 25 см.",
+"The base of a fish tank measures 60 cm × 30 cm. The water in it is 25 cm deep."
+],
+[
+"Akvariumda necha litr suv bor? Haftada bir marta suvning 9 litri almashtiriladi. Buning uchun sath necha santimetr pasayadi?",
+"Сколько литров воды в аквариуме? Раз в неделю меняют 9 литров воды. На сколько сантиметров при этом опускается уровень?",
+"How many litres of water are in the tank? Once a week 9 litres of the water are replaced. By how many centimetres does the level drop?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O06": {
+"s": "menzurka",
+"P": {
+"k": "sharcha",
+"V1": 40,
+"V2": 58,
+"max": 100,
+"n": 15
+},
+"h": "40 cm³ · n = 15",
+"f": "1-m",
+"giv": {
+"V1": [
+40,
+"cm³"
+],
+"V2": [
+58,
+"cm³"
+],
+"n": [
+25,
+""
+],
+"V": [
+1.2,
+"cm³"
+]
+},
+"say": [
+[
+"Menzurkadagi suvga bir xil po‘lat sharchalar solindi va har 5 tadan keyin sath yozib borildi.",
+"В мензурку с водой опускали одинаковые стальные шарики и после каждых 5 записывали уровень.",
+"Identical steel balls are dropped into water in a measuring cylinder. The level is recorded after every 5 balls."
+],
+[
+"Bitta sharchaning hajmini toping. Yana sharcha solib, jami 25 taga yetkazilsa, sath qaysi belgida bo‘ladi?",
+"Найдите объём одного шарика. Какой будет уровень, если всего опустить 25 шариков?",
+"Find the volume of one ball. What will the level be when there are 25 balls in total?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O07": {
+"s": "menzurka",
+"P": {
+"k": "quy",
+"V1": 20,
+"V2": 164,
+"max": 200,
+"r": 1.8,
+"d": 20
+},
+"h": "20 cm³ · 164 cm³",
+"f": "1-m",
+"pm": {
+"V1": "V1",
+"V2": "V2"
+},
+"giv": {
+"V1": [
+20,
+"cm³"
+],
+"V2": [
+164,
+"cm³"
+]
+},
+"say": [
+[
+"Kartoshka menzurkaga sig‘madi. Uni to‘la chelakka botirishdi va toshib chiqqan suvni yig‘ib, ichida 20 cm³ suv bor menzurkaga quyishdi. Sath 164 cm³ ga ko‘tarildi.",
+"Картофелина не вошла в мензурку. Её погрузили в полное ведро, а перелившуюся воду собрали и вылили в мензурку, где уже было 20 см³ воды. Уровень поднялся до 164 см³.",
+"A potato does not fit into a measuring cylinder. It is lowered into a full bucket, and the water that overflows is poured into a cylinder that already holds 20 cm³. The level rises to 164 cm³."
+],
+[
+"Kartoshkaning hajmi qancha? Chelak boshida labigacha to‘la bo‘lmasa, natija qanday o‘zgaradi?",
+"Каков объём картофелины? Как изменится результат, если ведро вначале не было полным до краёв?",
+"What is the volume of the potato? How would the result change if the bucket was not full to the brim at the start?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O08": {
+"s": "menzurka",
+"P": {
+"k": "folga",
+"V1": 55,
+"V2": 100,
+"max": 120,
+"r": 1.5,
+"n1": [
+"folga o‘rami",
+"рулон фольги",
+"roll of foil"
+]
+},
+"h": "55 cm³ · 100 cm³ · 10 m · 30 cm",
+"f": "1-m",
+"pm": {
+"V1": "V1",
+"V2": "V2"
+},
+"giv": {
+"V1": [
+55,
+"cm³"
+],
+"V2": [
+100,
+"cm³"
+],
+"V": [
+45,
+"cm³"
+],
+"a": [
+10,
+"m"
+],
+"b": [
+30,
+"cm"
+]
+},
+"say": [
+[
+"Oshxona folgasining kichik o‘rami menzurkaga botirilganda sath 55 cm³ dan 100 cm³ ga ko‘tarildi. O‘ram yoyilsa, uzunligi 10 m, eni 30 cm.",
+"Когда небольшой рулон кухонной фольги погрузили в мензурку, уровень поднялся с 55 до 100 см³. Длина развёрнутой фольги 10 м, ширина 30 см.",
+"A small roll of kitchen foil is lowered into a measuring cylinder. The level rises from 55 cm³ to 100 cm³. Unrolled, the foil is 10 m long and 30 cm wide."
+],
+[
+"Folganing hajmini toping. Folga qalinligi necha millimetr? Folga qatlamlari orasida havo qolib ketsa, qalinlik katta chiqadimi yoki kichik?",
+"Найдите объём фольги. Какова толщина фольги в миллиметрах? Если между слоями фольги остался воздух, толщина получится больше или меньше?",
+"Find the volume of the foil. How thick is the foil, in millimetres? If air is trapped between the layers, will the thickness come out too large or too small?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O09": {
+"s": "olchov",
+"P": {
+"k": "quti",
+"a": 16.5,
+"b": 23.5,
+"c": 1.6,
+"col": 3108789
+},
+"h": "16,4; 16,6; 16,5; 18,5; 16,5 cm",
+"f": "1-m",
+"giv": {
+"a1": [
+16.4,
+"cm"
+],
+"a2": [
+16.6,
+"cm"
+],
+"a3": [
+16.5,
+"cm"
+],
+"a4": [
+16.5,
+"cm"
+]
+},
+"say": [
+[
+"Besh o‘quvchi bitta kitobning enini o‘lchadi: 16,4 cm; 16,6 cm; 16,5 cm; 18,5 cm; 16,5 cm.",
+"Пять учеников измерили ширину одной книги: 16,4 см; 16,6 см; 16,5 см; 18,5 см; 16,5 см.",
+"Five students measure the width of the same book: 16.4 cm, 16.6 cm, 16.5 cm, 18.5 cm and 16.5 cm."
+],
+[
+"Bitta natija qo‘pol xato. Uni chiqarib tashlab, o‘rtacha qiymatni toping. Xato natija nega yuz bergan bo‘lishi mumkin? Nega qolganlari ham aynan bir xil emas?",
+"Один результат — грубая ошибка. Отбросьте его и найдите среднее значение. Как могла возникнуть эта ошибка? Почему и остальные результаты не совпадают точно?",
+"One result is an obvious mistake. Leave it out and find the mean value. How could the wrong result have happened? Why are the others not exactly the same either?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O10": {
+"s": "olchov",
+"P": {
+"k": "quti",
+"a": 40,
+"b": 25,
+"c": 1.4,
+"suv": 2.2,
+"ms": 1
+},
+"h": "8 m × 5 m × 12 mm · 200 l",
+"f": "1-m",
+"giv": {
+"a": [
+8,
+"m"
+],
+"b": [
+5,
+"m"
+],
+"c": [
+12,
+"mm"
+],
+"V": [
+0.48,
+"m³"
+],
+"V1": [
+200,
+"l"
+]
+},
+"say": [
+[
+"Yozgi jalada 12 mm yomg‘ir yog‘di, ya’ni tekis yuzada 12 mm qalinlikda suv yig‘ildi. Uy tomi 8 m × 5 m, undagi suvning hammasi bochkalarga tushadi.",
+"За летний ливень выпало 12 мм осадков: на ровной поверхности слой воды 12 мм. Крыша дома 8 м × 5 м, вся вода с неё стекает в бочки.",
+"A summer storm brings 12 mm of rain: a layer of water 12 mm deep on a flat surface. A flat roof measures 8 m × 5 m, and all its water runs into barrels."
+],
+[
+"Tomga tushgan suv hajmi necha kub metr? Bitta bochkaga 200 l suv sig‘sa, suv necha bochka bo‘ladi?",
+"Каков объём воды с крыши в кубических метрах? В одну бочку входит 200 л. Сколько бочек наполнит эта вода?",
+"What volume of water falls on the roof, in cubic metres? One barrel holds 200 l. How many barrels of water is this?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O11": {
+"s": "soat",
+"P": {
+"k": "tomchi",
+"T": 1,
+"t": 30
+},
+"h": "4,0 cm³ · n = 100 · 24 h",
+"f": "1-m",
+"giv": {
+"V": [
+4,
+"cm³"
+],
+"n": [
+100,
+""
+],
+"V1": [
+0.04,
+"cm³"
+],
+"t": [
+24,
+"h"
+],
+"T": [
+1,
+"s"
+]
+},
+"say": [
+[
+"Kran yaxshi yopilmagan, undan har sekundda bir tomchi suv tomadi. O‘quvchi 100 ta tomchini yig‘ib, 4,0 cm³ suv oldi.",
+"Кран закрыт неплотно, каждую секунду падает одна капля. Ученик собрал 100 капель и получил 4,0 см³ воды.",
+"A tap does not close properly and drips once every second. A student collects 100 drops and gets 4.0 cm³ of water."
+],
+[
+"Bitta tomchining hajmi qancha? Bir sutkada (24 soat) necha litr suv isrof bo‘ladi? Uyingizdagi yoki maktabdagi kran uchun shu tekshiruvni qanday o‘tkazasiz? Reja tuzing.",
+"Каков объём одной капли? Сколько литров воды теряется за сутки (24 часа)? Как провести такую проверку для крана дома или в школе? Составьте план.",
+"What is the volume of one drop? How many litres are wasted in one day (24 hours)? How would you carry out this check for a tap at home or at school? Write a plan."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B01-M01-O12": {
+"s": "olchov",
+"P": {
+"k": "quti",
+"a": 7,
+"b": 7,
+"c": 20.4,
+"sut": 1
+},
+"h": "1 l · 7,0 cm × 7,0 cm",
+"f": "1-m",
+"giv": {
+"V": [
+1,
+"l"
+],
+"a": [
+10,
+"cm"
+],
+"b": [
+7,
+"cm"
+]
+},
+"say": [
+[
+"Siz 1 l sharbat uchun karton quti loyihalayapsiz. Birinchi variant: asosi 7,0 cm × 7,0 cm.",
+"Вы проектируете картонную коробку для 1 л сока. Первый вариант: дно 7,0 см × 7,0 см.",
+"You are designing a carton for 1 l of juice. In the first version the base is 7.0 cm × 7.0 cm."
+],
+[
+"Quti balandligi kamida necha santimetr bo‘lishi kerak? Ikkinchi variant — qirrasi 10 cm li kub. Unga necha kvadrat santimetr karton ketadi? Qaysi variantga kam karton ketadi? Nega do‘konlarda baribir baland quti ko‘p uchraydi? O‘z variantingizni taklif qiling.",
+"Какой должна быть высота коробки, не меньше скольких сантиметров? Второй вариант — куб с ребром 10 см. Сколько квадратных сантиметров картона на него пойдёт? На какой вариант уйдёт меньше картона? Почему в магазинах всё же чаще высокие коробки? Предложите свой вариант.",
+"What is the least height of the carton, in centimetres? The second version is a cube with 10 cm edges. How many square centimetres of card does it need? Which version needs less card? Why are tall cartons still more common in shops? Suggest your own version."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

@@ -191,12 +191,13 @@ def tol_note(s):
 # Uch sahifali yangi andoza (mavzu bayoni → mashq daftari → masalalar): namuna tasdiqlangach mavzular shu yerga qo‘shiladi
 YANGI = {"2.1": m21, **{f"{f[1]}.{f[2]}": importlib.import_module(f[:-3]) for f in sorted(os.listdir(os.path.dirname(os.path.abspath(__file__)))) if re.fullmatch(r"y\d\d\.py", f)}}  # gen/yNN.py qo‘shilishi bilan mavzu yoqiladi
 METOD = {**YANGI, "2.1": metod21}
-FULL |= {f"masala-{n.replace('.', '-')}.html" for n in YANGI}
+MASALALI = {**{f"1.{i}": importlib.import_module(f"m1{i}") for i in (1, 2, 3)}, **YANGI}  # masalalar sahifasi bor mavzular; 1-bobda faqat shu sahifa yangi
+FULL |= {f"masala-{n.replace('.', '-')}.html" for n in MASALALI}
 UCH = [("mavzu", TT("Mavzu bayoni", "Объяснение темы", "Lesson")), ("mashq", TT("Mashq daftari", "Рабочая тетрадь", "Workbook")), ("masala", TT("Mustaqil masalalar", "Самостоятельные задачи", "Independent problems"))]
 
 
 def uch(t, joriy):
-    if t["n"] not in YANGI:
+    if t["n"] not in MASALALI:
         return ""
     x = t["n"].replace(".", "-")
     return ('<nav class="uch" aria-label="' + TT("Mavzu sahifalari", "Страницы темы", "Topic pages") + '"><div class="container">' + "".join(
@@ -466,10 +467,10 @@ def mashq11_page(t, nxt, m, probs, xato, hero_):
 # ---------------- Mustaqil masalalar (masala-N-N.html) ----------------
 def masala_page(t, nxt):
     n = t["n"]; x = n.replace(".", "-"); B = BOB_OF[t["bob"]]
-    S = YANGI[n].bolimlar(yech.karta, yech.shart, YANGI[n].FOTO.get, lambda s: f"<p>{s}</p>")
+    S = MASALALI[n].bolimlar(yech.karta, yech.shart, MASALALI[n].FOTO.get, lambda s: f"<p>{s}</p>")
     nk = sum(b.count('class="mcard"') for _, _, b in S)
     nom = masala_nom(t)
-    izoh = TT(f"«{t['title']}» mavzusi bo‘yicha mualliflik masalalari: 3D sahna, ovozli shart va bosqichma-bosqich tekshiruv.", *YANGI[n].IZOH)
+    izoh = TT(f"«{t['title']}» mavzusi bo‘yicha mualliflik masalalari: 3D sahna, ovozli shart va bosqichma-bosqich tekshiruv.", *MASALALI[n].IZOH)
     h = hero([("index.html", "Bosh sahifa"), ("index.html#bob" + str(t["bob"]), f"{t['bob']}-bob"), (t["file"], n), (None, UCH[2][1])], f"{t['bob']}-BOB · {B['title']}", nom, izoh,
              [("g", TT(f"{nk} ta masala", f"Задач: {nk}", f"{nk} problems")), ("a", TT("4 daraja", "4 уровня", "4 levels"))], read=True)
     pg = pager((t["mfile"], f"{n}-mashq"), keyingi(nxt))
@@ -580,7 +581,7 @@ FOTO_MUALLIF = [
     ("Christiaan-huygens4.jpg", "Bernard Vaillant (1686, pastel)", "jamoat mulki"),
 ]
 FOTO_JOY = [(f, a, "jamoat mulki" if l == "public domain" else l) for f, a, _, l in FOTO21.values()]  # hayotiy fotolar: ustiga o‘lchov chiziqlari qo‘shilgan
-FOTO_JOY += [(q[0], q[1], "jamoat mulki" if q[3] in ("public domain", "CC0") else q[3]) for n, m in YANGI.items() if n != "2.1" for k, q in m.MANBA.items() if os.path.exists(f"img/{n.replace('.', '-')}/{k}.webp") and q[0] not in {f for f, *_ in FOTO_JOY}]
+FOTO_JOY += [(q[0], q[1], "jamoat mulki" if q[3] in ("public domain", "CC0") else q[3]) for n, m in MASALALI.items() if n != "2.1" for k, q in m.MANBA.items() if os.path.exists(f"img/{n.replace('.', '-')}/{k}.webp") and q[0] not in {f for f, *_ in FOTO_JOY}]
 
 
 def foto_qator(f, a, l):
@@ -705,12 +706,12 @@ def natijalar_page():
 
 
 def masala_li(t):
-    return f'<li><a href="masala-{t["n"].replace(".", "-")}.html">{TT(f"{t['n']}-masalalar", f"{t['n']}-задачи", f"{t['n']} problems")}</a></li>' if t["n"] in YANGI else ""
+    return f'<li><a href="masala-{t["n"].replace(".", "-")}.html">{TT(f"{t['n']}-masalalar", f"{t['n']}-задачи", f"{t['n']} problems")}</a></li>' if t["n"] in MASALALI else ""
 
 
-INDEX_IZOH = TT('Bo‘limlar darslik mundarijasi bo‘yicha (8 bob). Har bir mavzuda: «Bugun nimani bilib olaman?», natijalar, tayanch tushunchalar, 3–5 reja bandi (3D), test, topshiriqlar va o‘qituvchi uchun 45 daqiqalik reja. Mavzudan keyingi «mashq» sahifasida — tayanch tushunchalar, asosiy formulalar, eslatma va mashq kitobi topshiriqlari. 2–8-boblarda har mavzuning uchinchi sahifasi — mustaqil masalalar.',
-                "Разделы следуют оглавлению учебника (8 глав). В каждой теме: «Что я сегодня узнаю?», результаты, основные понятия, 3–5 пунктов плана (3D), тест, задания и план урока на 45 минут для учителя. На следующей за темой странице «упражнение» — основные понятия, главные формулы, памятка и задания рабочей тетради. В главах 2–8 третья страница каждой темы — самостоятельные задачи.",
-                "The sections follow the textbook contents (8 chapters). Each topic has “What will I learn today?”, learning outcomes, key ideas, 3–5 lesson steps (3D), a test, problems and a 45-minute plan for the teacher. The “Exercise” page after each topic has key ideas, main formulas, reminders and workbook problems. In chapters 2–8 each topic has a third page of independent problems.")
+INDEX_IZOH = TT('Bo‘limlar darslik mundarijasi bo‘yicha (8 bob). Har bir mavzuda: «Bugun nimani bilib olaman?», natijalar, tayanch tushunchalar, 3–5 reja bandi (3D), test, topshiriqlar va o‘qituvchi uchun 45 daqiqalik reja. Mavzudan keyingi «mashq» sahifasida — tayanch tushunchalar, asosiy formulalar, eslatma va mashq kitobi topshiriqlari. Har mavzuning uchinchi sahifasi — mustaqil masalalar.',
+                "Разделы следуют оглавлению учебника (8 глав). В каждой теме: «Что я сегодня узнаю?», результаты, основные понятия, 3–5 пунктов плана (3D), тест, задания и план урока на 45 минут для учителя. На следующей за темой странице «упражнение» — основные понятия, главные формулы, памятка и задания рабочей тетради. Третья страница каждой темы — самостоятельные задачи.",
+                "The sections follow the textbook contents (8 chapters). Each topic has “What will I learn today?”, learning outcomes, key ideas, 3–5 lesson steps (3D), a test, problems and a 45-minute plan for the teacher. The “Exercise” page after each topic has key ideas, main formulas, reminders and workbook problems. Each topic has a third page of independent problems.")
 INDEX_MANBA = [TT('«Fizika. 7-sinf. Darslik» — David Sang, Mike Follows, <span lang="en">Sheila</span> Tarpey, Kusharbay Suyarov. Cambridge University Press &amp; Assessment, o‘zbekcha mahalliylashtirilgan nashr, «Yosh avlod matbaa», 2023 (208 bet).', "«Физика. 7 класс. Учебник» — Дэвид Санг, Майк Фоллоуз, Шейла Тарпи, Кушарбай Суяров. Cambridge University Press &amp; Assessment, узбекское адаптированное издание, «Yosh avlod matbaa», 2023 (208 с.).", "Physics. Grade 7. Textbook — David Sang, Mike Follows, Sheila Tarpey, Kusharbay Suyarov. Cambridge University Press &amp; Assessment, localised Uzbek edition, Yosh avlod matbaa, 2023 (208 pages)."),
                TT("«Fizika. 7-sinf. Mashq kitobi» — David Sang, Darrell Hamilton. O‘zbekcha nashr, 2023 (96 bet).", "«Физика. 7 класс. Рабочая тетрадь» — Дэвид Санг, Даррелл Гамильтон. Узбекское издание, 2023 (96 с.).", "Physics. Grade 7. Workbook — David Sang, Darrell Hamilton. Uzbek edition, 2023 (96 pages).")]
 
@@ -803,12 +804,13 @@ def main():
         if t["mfile"]:
             write(t["mfile"], mashq_page(t, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
     for i, t in enumerate(TOPICS):
-        if t["n"] in YANGI:
+        if t["n"] in MASALALI:
             write(f"masala-{t['n'].replace('.', '-')}.html", masala_page(t, TOPICS[i + 1] if i + 1 < len(TOPICS) else None))
     for f, pg in zip([f for f, _ in END], [qoshimcha_page(), glossariy_page(), formulalar_page(), indeks_page(), minnatdorlik_page()]):
         write(f, pg)
     for n, (mf, mt, _, js) in MODELS.items():
         write(mf, model_page(mf, mt, js))
+    write("model-1-m.html", model_page("model-1-m.html", "1-bob masalalari uchun sahnalar", "model-1-m.js"))
     for L in LABS:
         write(L["file"], lab_page(L))
     write("laboratoriya.html", lab_index())
