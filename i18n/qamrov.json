@@ -433,28 +433,28 @@
 "voice": 78
 },
 "masala-4-1.html": {
-"n": 189,
-"ru": 189,
-"en": 189,
-"voice": 76
+"n": 193,
+"ru": 193,
+"en": 193,
+"voice": 77
 },
 "masala-4-2.html": {
-"n": 188,
-"ru": 188,
-"en": 188,
-"voice": 75
+"n": 192,
+"ru": 192,
+"en": 192,
+"voice": 76
 },
 "masala-4-3.html": {
-"n": 194,
-"ru": 194,
-"en": 194,
-"voice": 78
-},
-"masala-5-1.html": {
 "n": 198,
 "ru": 198,
 "en": 198,
 "voice": 79
+},
+"masala-5-1.html": {
+"n": 202,
+"ru": 202,
+"en": 202,
+"voice": 80
 },
 "masala-5-2.html": {
 "n": 197,
@@ -565,10 +565,10 @@
 "voice": 175
 },
 "minnatdorlik.html": {
-"n": 76,
+"n": 80,
 "ru": 21,
 "en": 21,
-"voice": 50
+"voice": 54
 },
 "model-1-1.html": {
 "n": 8,

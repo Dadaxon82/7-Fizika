@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "4.3", ("Равновесие и центр тяжести", "stability and the centre of gravity")
-MANBA = {"dorboz": ("", "", "", "")}
-FOTO = {"dorboz": ""}
+MANBA = {"dorboz": ("Balancing_act_on_the_mile_(28435051693).jpg", "marsupium photography", 2016, "CC BY-SA 2.0")}
+FOTO = {"dorboz": rasm(N, MANBA, "dorboz", korsat(660, 440, 330, ("yagona tayanch: arqon", "единственная опора: канат", "the only support: the rope"), 482, 546),
+        "Edinburgdagi ko‘cha dorbozi. Og‘irlik markazi arqon ustida turishi uchun u qo‘llarini to‘xtovsiz harakatlantiradi.",
+        "Уличный канатоходец в Эдинбурге. Чтобы центр тяжести оставался над канатом, он всё время двигает руками.",
+        "A street rope walker in Edinburgh. The performer keeps moving both arms so that the centre of gravity stays above the rope.")}
 TG = ("Chegarada og‘irlik chizig‘i asos chetidan o‘tadi: tan θ = asosning yarmi : markaz balandligi.", "На пределе линия веса проходит через край опоры: tan θ = половина основания : высота центра.", "At the limit the line of the weight passes through the edge of the base: tan θ = half the base ÷ height of the centre.")
 import math
 A = lambda a, b: math.degrees(math.atan(a / b))

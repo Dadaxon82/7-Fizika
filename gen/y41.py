@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "4.1", ("Момент силы", "the moment of a force")
-MANBA = {"kalit": ("", "", "", "")}
-FOTO = {"kalit": ""}
+MANBA = {"kalit": ("Blond_woman_changing_a_tire.jpg", "Beercha", 2009, "CC BY 2.0")}
+FOTO = {"kalit": rasm(N, MANBA, "kalit", olchov(270, 550, 580, 400, ("yelka d", "плечо d", "arm d"), 170),
+        "G‘ildirak gaykasini burash. Qo‘l gaykadan qancha uzoqda tursa, xuddi shu kuchning momenti shuncha katta (surat kesib olingan).",
+        "Отворачивание гайки колеса. Чем дальше рука от гайки, тем больше момент той же силы (снимок обрезан).",
+        "Loosening a wheel nut. The farther the hand is from the nut, the larger the moment of the same force (photo cropped).")}
 TEN = ("Muvozanatda ikki moment teng.", "В равновесии два момента равны.", "In balance the two moments are equal.")
 SM = ("Masofani metrga o‘tkazing.", "Переведите расстояние в метры.", "Convert the distance to metres.")
 BAND = {

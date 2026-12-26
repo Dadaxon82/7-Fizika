@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "4.2", ("Расчёт моментов сил", "calculating moments")
-MANBA = {"kran": ("", "", "", "")}
-FOTO = {"kran": ""}
+MANBA = {"kran": ("Arcomet_tower_crane.JPG", "Alf van Beem", 2009, "CC0")}
+FOTO = {"kran": rasm(N, MANBA, "kran", korsat(190, 190, 260, ("posangi", "противовес", "counterweight"), 402, 88),
+        "Shahardagi minora kran. Qisqa tomondagi og‘ir beton posangi uzun strela va yuk momentini muvozanatlaydi.",
+        "Башенный кран в городе. Тяжёлый бетонный противовес на коротком плече уравновешивает момент длинной стрелы и груза.",
+        "A tower crane in a city. The heavy concrete counterweight on the short side balances the moment of the long jib and the load.")}
 QOI = ("Soat mili bo‘yicha va unga teskari momentlarni alohida yig‘ib, tenglashtiring.", "Отдельно сложите моменты по часовой стрелке и против неё и приравняйте.", "Add the clockwise and anticlockwise moments separately and set them equal.")
 SM = ("Masofani metrga o‘tkazing.", "Переведите расстояние в метры.", "Convert the distance to metres.")
 BAND = {

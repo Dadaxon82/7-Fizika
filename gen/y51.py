@@ -3,8 +3,11 @@ from yangi import *
 from boyit import jad
 
 N, NOM = "5.1", ("Силы и деформация", "forces and deformation")
-MANBA = {"banji": ("", "", "", "")}
-FOTO = {"banji": ""}
+MANBA = {"banji": ("Bungee_jumping_in_Helsinki.jpg", "Timo Newton-Syms", 2011, "CC BY-SA 2.0")}
+FOTO = {"banji": rasm(N, MANBA, "banji", korsat(740, 270, 260, ("sakrovchi", "прыгун", "the jumper"), 590, 168),
+        "Xelsinkida krandan banji sakrash. Elastik arqon cho‘zilib, sakrovchini asta to‘xtatadi va yana yuqoriga tortadi.",
+        "Банджи-прыжок с крана в Хельсинки. Эластичный канат растягивается, плавно останавливает прыгуна и снова тянет вверх.",
+        "A bungee jump from a crane in Helsinki. The elastic cord stretches, stops the jumper gently and pulls them up again.")}
 AY = ("Cho‘zilish — ikki uzunlikning ayirmasi: hozirgi uzunlikdan dastlabkisini ayiring.", "Удлинение — разность двух длин: из нынешней вычтите исходную.", "Extension is the difference of two lengths: subtract the original length from the present one.")
 SI = ("Avval ikkala uzunlikni bir xil birlikka keltiring.", "Сначала приведите обе длины к одной единице.", "First put both lengths in the same unit.")
 BAND = {
