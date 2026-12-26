@@ -1,0 +1,772 @@
+{
+"F7-B03-M04-T04": {
+"s": "samolyot",
+"P": {
+"F": 1280,
+"m": 560
+},
+"h": "4 × 320 000 N · 560 000 kg",
+"giv": {
+"m": [
+560000,
+"kg"
+],
+"a": [
+500,
+"m/s²"
+],
+"F1": [
+320000,
+"N"
+]
+},
+"say": [
+[
+"F = ma ni qo‘llash.",
+"Применение F = ma.",
+"Using F = ma."
+],
+[
+"0,10 kg to‘pga 500 m/s² tezlanish berish uchun kuch. «Airbus A380»: 4 × 320 000 N, massa 560 000 kg. Eng katta tezlanish?",
+"Сила, сообщающая мячу массой 0,10 кг ускорение 500 м/с². «Airbus A380»: 4 × 320 000 Н, масса 560 000 кг. Наибольшее ускорение?",
+"The force that gives a 0.10 kg ball an acceleration of 500 m/s². Airbus A380: 4 × 320 000 N, mass 560 000 kg. What is its greatest acceleration?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-T05": {
+"s": "strob",
+"P": {
+"p": 0
+},
+"h": "m = 2,4 kg · g = 9,8 N/kg",
+"f": "3-2",
+"giv": {
+"m": [
+0.15,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"a": [
+9.8,
+"m/s²"
+],
+"F": [
+10,
+"N"
+]
+},
+"say": [
+[
+"Og‘irlik va F = ma.",
+"Сила тяжести и F = ma.",
+"Weight and F = ma."
+],
+[
+"2,4 kg g‘ishtga ta’sir qiluvchi og‘irlik kuchi. Shu g‘isht 9,8 m/s² bilan erkin tushmoqda. Unga ta’sir qiluvchi kuch? 0,15 kg jismga 10 N kuch qo‘yilsa, tezlanish?",
+"Сила тяжести, действующая на кирпич массой 2,4 кг. Этот кирпич свободно падает с ускорением 9,8 м/с². Какая сила на него действует? Ускорение тела массой 0,15 кг под действием силы 10 Н?",
+"The weight of a 2.4 kg brick. The same brick falls freely at 9.8 m/s². What force acts on it? A force of 10 N acts on a 0.15 kg object. What is its acceleration?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-T06": {
+"s": "quti",
+"P": {
+"F": 350,
+"mu": 0.3
+},
+"h": "m = 35 kg · a = 0,7 m/s²",
+"giv": {
+"m": [
+35,
+"kg"
+],
+"a": [
+0.7,
+"m/s²"
+]
+},
+"say": [
+[
+"35 kg jism o‘ngga 0,7 m/s² bilan tezlashmoqda. Rasmda vertikal bo‘ylab 320 N va X, gorizontal bo‘ylab 70 N (chapga) va Y (o‘ngga) kuchlar ko‘rsatilgan.",
+"Тело массой 35 кг ускоряется вправо на 0,7 м/с². На рисунке показаны силы: по вертикали 320 Н и X, по горизонтали 70 Н (влево) и Y (вправо).",
+"A 35 kg object accelerates to the right at 0.7 m/s². The diagram shows vertical forces of 320 N and X, and horizontal forces of 70 N (left) and Y (right)."
+],
+[
+"Natijaviy kuchni toping. X va Y qancha?",
+"Найдите равнодействующую силу. Чему равны X и Y?",
+"Find the resultant force. What are X and Y?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-T07": {
+"s": "arqon",
+"P": {
+"A": 1000,
+"B": 700
+},
+"h": "1000 N · 700 N · 800 kg · 700 kg",
+"f": "3-1",
+"giv": {
+"F1": [
+1000,
+"N"
+],
+"F2": [
+700,
+"N"
+],
+"m1": [
+800,
+"kg"
+],
+"m2": [
+700,
+"kg"
+]
+},
+"say": [
+[
+"Arqon tortish: A jamoa (800 kg) 1000 N chapga, B jamoa (700 kg) 700 N o‘ngga tortmoqda (arqon bilan bog‘langan, birga harakatlanadi).",
+"Перетягивание каната: команда A (800 кг) тянет влево с силой 1000 Н, команда B (700 кг) — вправо с силой 700 Н (они связаны канатом и движутся вместе).",
+"Tug of war: team A (800 kg) pulls left with 1000 N and team B (700 kg) pulls right with 700 N (joined by the rope, they move together)."
+],
+[
+"A jamoaning tezlanishi.",
+"Ускорение команды A.",
+"The acceleration of team A."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-T08": {
+"s": "samolyot",
+"P": {
+"F": 960,
+"m": 400
+},
+"h": "m = 4000 kg · F = 10 kN · v = 35 m/s",
+"giv": {
+"F": [
+10,
+"kN"
+],
+"m": [
+4000,
+"kg"
+],
+"v": [
+35,
+"m/s"
+],
+"a": [
+2.5,
+"m/s²"
+],
+"t": [
+14,
+"s"
+]
+},
+"say": [
+[
+"4000 kg samolyot 10 kN tortish kuchiga ega; ko‘tarilish uchun 35 m/s tezlik kerak.",
+"Самолёт массой 4000 кг имеет силу тяги 10 кН; для взлёта нужна скорость 35 м/с.",
+"An aircraft of mass 4000 kg has a thrust of 10 kN; it needs a speed of 35 m/s to take off."
+],
+[
+"Tezlanish. Tinch holatdan ko‘tarilishgacha vaqt. Uchish yo‘lagining eng kichik uzunligi. Qo‘ngandan keyin o‘zgarmas tezlikda yursa ham, tezlanish qanday bo‘lishi mumkin?",
+"Ускорение. Время от состояния покоя до взлёта. Наименьшая длина взлётной полосы. После посадки самолёт движется с постоянной по величине скоростью. Как у него может быть ускорение?",
+"Acceleration. The time from rest to take-off. The minimum length of the runway. After landing the aircraft moves at constant speed. How can it still be accelerating?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-T01": {
+"s": "arava",
+"P": {
+"F": 0.4,
+"m1": 0.5,
+"m2": 2
+},
+"h": "m = 20 kg · a = 0,72 m/s²",
+"giv": {
+"m": [
+20,
+"kg"
+],
+"a": [
+0.72,
+"m/s²"
+]
+},
+"say": [
+[
+"Kuch, massa va tezlanish.",
+"Сила, масса и ускорение.",
+"Force, mass and acceleration."
+],
+[
+"F = ma dan m va a ni ifodalang. 20 kg massaga 0,72 m/s² tezlanish berish uchun natijaviy kuch.",
+"Выразите m и a из F = ma. Равнодействующая сила, сообщающая массе 20 кг ускорение 0,72 м/с².",
+"Rearrange F = ma for m and for a. The resultant force that gives a mass of 20 kg an acceleration of 0.72 m/s²."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-T02": {
+"s": "fazogir",
+"P": {
+"F": 200,
+"m": 1667
+},
+"h": "F = 200 N · a = 0,12 m/s²",
+"giv": {
+"F": [
+200,
+"N"
+],
+"a": [
+0.12,
+"m/s²"
+]
+},
+"say": [
+[
+"Fazogir kosmik kemani 200 N kuch bilan itaradi, kema 0,12 m/s² tezlanish oladi.",
+"Астронавт толкает космический корабль с силой 200 Н, корабль получает ускорение 0,12 м/с².",
+"An astronaut pushes a spacecraft with a force of 200 N and it accelerates at 0.12 m/s²."
+],
+[
+"Kosmik kema massasini hisoblang.",
+"Вычислите массу космического корабля.",
+"Calculate the mass of the spacecraft."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-T03": {
+"s": "strob",
+"P": {
+"p": 0
+},
+"h": "W = 8,0 N · 2,4 N · m = 0,80 kg",
+"f": "3-2",
+"giv": {
+"F1": [
+8,
+"N"
+],
+"F2": [
+2.4,
+"N"
+],
+"m": [
+0.8,
+"kg"
+]
+},
+"say": [
+[
+"Tushayotgan toshga og‘irlik kuchi 8,0 N va havo qarshiligi 2,4 N ta’sir qilmoqda; massasi 0,80 kg.",
+"На падающий камень массой 0,80 кг действуют сила тяжести 8,0 Н и сопротивление воздуха 2,4 Н.",
+"A weight of 8.0 N and an air resistance of 2.4 N act on a falling stone of mass 0.80 kg."
+],
+[
+"Natijaviy kuch. Toshning tezlanishi.",
+"Равнодействующая. Ускорение камня.",
+"Resultant force. The acceleration of the stone."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O01": {
+"s": "arava",
+"P": {
+"F": 0.5,
+"m1": 0.5,
+"m2": 2
+},
+"h": "F₁ = F₂ · m₁ < m₂",
+"giv": {},
+"say": [
+[
+"Bo‘sh va to‘la aravacha bir xil kuch bilan itarildi.",
+"Пустую и полную тележку толкнули с одинаковой силой.",
+"An empty trolley and a full one are pushed with the same force."
+],
+[
+"Qaysi biri kattaroq tezlanish oladi va nega? Ikkalasini bir xil tezlantirish uchun nima qilish kerak?",
+"Какая получит большее ускорение и почему? Что нужно сделать, чтобы они разгонялись одинаково?",
+"Which one accelerates more and why? What must be done to accelerate them equally?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O02": {
+"s": "yol",
+"P": {
+"L": 120,
+"r": 8,
+"n": 6,
+"mv": [
+{
+"k": "bike",
+"v": 5,
+"z": 1,
+"n": [
+"velosipedchi",
+"велосипедист",
+"cyclist"
+]
+}
+]
+},
+"h": "m = 75 kg · F = 60 N",
+"f": "2-1",
+"giv": {
+"F": [
+60,
+"N"
+],
+"m": [
+75,
+"kg"
+]
+},
+"say": [
+[
+"Velosipedchi velosipedi bilan 75 kg. Natijaviy kuch 60 N.",
+"Масса велосипедиста с велосипедом 75 кг. Равнодействующая 60 Н.",
+"A cyclist and bicycle have a mass of 75 kg. The resultant force is 60 N."
+],
+[
+"Tezlanishni toping.",
+"Найдите ускорение.",
+"Find the acceleration."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O03": {
+"s": "arava",
+"P": {
+"F": 0.5,
+"m1": 1,
+"m2": 2
+},
+"h": "m = 24 kg · F = 12 N",
+"giv": {
+"F": [
+12,
+"N"
+],
+"m": [
+24,
+"kg"
+]
+},
+"say": [
+[
+"Do‘konda 24 kg mahsulotli aravachani 12 N natijaviy kuch bilan itarishdi.",
+"В магазине тележку с продуктами массой 24 кг толкают, равнодействующая 12 Н.",
+"In a shop a 24 kg loaded trolley is pushed with a resultant force of 12 N."
+],
+[
+"Aravacha tezlanishini toping.",
+"Найдите ускорение тележки.",
+"Find the acceleration of the trolley."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O04": {
+"s": "raketka",
+"P": {
+"m": 3,
+"v": 20
+},
+"h": "m = 0,43 kg · a = 600 m/s²",
+"f": "3-5",
+"giv": {
+"m": [
+0.43,
+"kg"
+],
+"a": [
+600,
+"m/s²"
+]
+},
+"say": [
+[
+"Futbolchi 0,43 kg to‘pni tepganda to‘p 600 m/s² tezlanish oldi.",
+"Футболист ударил по мячу массой 0,43 кг, и мяч получил ускорение 600 м/с².",
+"A footballer kicks a 0.43 kg ball and gives it an acceleration of 600 m/s²."
+],
+[
+"Tepish kuchini toping.",
+"Найдите силу удара.",
+"Find the force of the kick."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O05": {
+"s": "poyezd",
+"P": {
+"v1": 6,
+"v2": 20
+},
+"h": "m = 400 t · 260 kN · 60 kN",
+"f": "2-3",
+"giv": {
+"F1": [
+260,
+"kN"
+],
+"F2": [
+60,
+"kN"
+],
+"m": [
+400,
+"t"
+],
+"a": [
+0.5,
+"m/s²"
+],
+"t": [
+40,
+"s"
+]
+},
+"say": [
+[
+"Lokomotiv 400 t poyezdni tortmoqda. Tortish kuchi 260 kN, qarshilik 60 kN.",
+"Локомотив тянет поезд массой 400 т. Сила тяги 260 кН, сопротивление 60 кН.",
+"A locomotive pulls a 400 t train. The pull is 260 kN and the resistance 60 kN."
+],
+[
+"Poyezd tezlanishini toping. Tinch holatdan 40 s da qanday tezlikka erishadi?",
+"Найдите ускорение поезда. Какой скорости он достигнет за 40 с из состояния покоя?",
+"Find the acceleration of the train. What speed does it reach from rest in 40 s?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O06": {
+"s": "arava",
+"P": {
+"F": 0.6,
+"m1": 1,
+"m2": 2
+},
+"h": "2,0 N · 4,0 N · 6,0 N",
+"giv": {
+"F": [
+4,
+"N"
+],
+"a": [
+1.6,
+"m/s²"
+]
+},
+"say": [
+[
+"Aravachaga turli kuch qo‘yib, tezlanish o‘lchandi. Grafik koordinata boshidan o‘tuvchi to‘g‘ri chiziq: 2,0 N da 0,8 m/s², 4,0 N da 1,6 m/s², 6,0 N da 2,4 m/s².",
+"Ускорение тележки измерили при разных силах. График — прямая через начало координат: 0,8 м/с² при 2,0 Н, 1,6 м/с² при 4,0 Н, 2,4 м/с² при 6,0 Н.",
+"The acceleration of a trolley is measured for different forces. The graph is a straight line through the origin: 0.8 m/s² at 2.0 N, 1.6 m/s² at 4.0 N and 2.4 m/s² at 6.0 N."
+],
+[
+"Aravacha massasini toping.",
+"Найдите массу тележки.",
+"Find the mass of the trolley."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O07": {
+"s": "toxtash",
+"P": {
+"v": 25,
+"r": 0.5,
+"w": 0
+},
+"h": "m = 1200 kg · v = 25 m/s · t = 5,0 s",
+"f": "2-3",
+"giv": {
+"m": [
+1600,
+"kg"
+],
+"v": [
+25,
+"m/s"
+],
+"t": [
+5,
+"s"
+],
+"F": [
+6000,
+"N"
+]
+},
+"say": [
+[
+"1200 kg avtomobil 25 m/s tezlikda ketmoqda va 5,0 s da tekis tormozlanib to‘xtadi.",
+"Автомобиль массой 1200 кг едет со скоростью 25 м/с и равномерно тормозит до остановки за 5,0 с.",
+"A 1200 kg car moving at 25 m/s brakes steadily to a stop in 5.0 s."
+],
+[
+"Tormozlanish kuchi kattaligini toping. Avtomobil to‘la yuklansa (1600 kg), shu kuch bilan qancha vaqtda to‘xtaydi?",
+"Найдите величину тормозящей силы. За сколько остановится полностью гружёный автомобиль (1600 кг) при той же силе?",
+"Find the size of the braking force. How long does the fully loaded car (1600 kg) take to stop with the same force?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O08": {
+"s": "quti",
+"P": {
+"F": 450,
+"mu": 0.3
+},
+"h": "450 N · 290 N · 100 kg",
+"giv": {
+"F1": [
+450,
+"N"
+],
+"F2": [
+290,
+"N"
+],
+"m": [
+100,
+"kg"
+]
+},
+"say": [
+[
+"100 kg li sandiq gorizontal polda 450 N kuch bilan tortilmoqda. Ishqalanish 290 N.",
+"Сундук массой 100 кг тянут по горизонтальному полу с силой 450 Н. Трение 290 Н.",
+"A 100 kg chest is pulled along a level floor with 450 N. Friction is 290 N."
+],
+[
+"Tezlanishni toping. Sandiq bir tekis yurishi uchun qanday kuch kerak?",
+"Найдите ускорение. Какая сила нужна для равномерного движения сундука?",
+"Find the acceleration. What force keeps the chest moving at constant speed?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O09": {
+"s": "fazogir",
+"P": {
+"F": 50,
+"m": 800
+},
+"h": "F = 0 → a = 0",
+"giv": {},
+"say": [
+[
+"O‘quvchi: «Jismga kuch ta’sir qilmasa, u to‘xtab qoladi», dedi.",
+"Ученик сказал: «Если на тело не действует сила, оно остановится».",
+"A student says: “If no force acts on an object, it will stop.”"
+],
+[
+"Bu fikrni rad eting va hayotdan misol keltiring.",
+"Опровергните это и приведите пример из жизни.",
+"Show that this is wrong and give a real-life example."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O10": {
+"s": "arava",
+"P": {
+"F": 0.5,
+"m1": 1,
+"m2": 2
+},
+"h": "F = 0,50 N",
+"giv": {
+"F": [
+0.5,
+"N"
+],
+"m": [
+4,
+"kg"
+]
+},
+"say": [
+[
+"Tajribada bir xil 0,50 N kuch bilan turli massali aravachalar tortildi: 0,50 kg — 1,00 m/s²; 1,00 kg — 0,50 m/s²; 2,00 kg — 0,25 m/s².",
+"В опыте тележки разной массы тянули с одинаковой силой 0,50 Н: 0,50 кг — 1,00 м/с²; 1,00 кг — 0,50 м/с²; 2,00 кг — 0,25 м/с².",
+"In an experiment trolleys of different mass are pulled with the same 0.50 N: 0.50 kg gives 1.00 m/s²; 1.00 kg gives 0.50 m/s²; 2.00 kg gives 0.25 m/s²."
+],
+[
+"Massa va tezlanish qanday bog‘langan? Dalil keltiring. 4,0 kg aravacha tezlanishini bashorat qiling.",
+"Как связаны масса и ускорение? Приведите доказательство. Предскажите ускорение тележки массой 4,0 кг.",
+"How are mass and acceleration linked? Give evidence. Predict the acceleration of a 4.0 kg trolley."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O11": {
+"s": "mashina",
+"P": {
+"F": 1200
+},
+"h": "5700 N · 1500 kg · 1900 kg",
+"f": "3-1",
+"giv": {
+"F": [
+5700,
+"N"
+],
+"m": [
+1900,
+"kg"
+]
+},
+"say": [
+[
+"Elektromobil ikki xil batareya bilan chiqariladi. Yengil: massa 1500 kg; og‘ir (uzoq yuradi): 1900 kg. Ikkalasida tortish kuchi 5700 N, qarshilikni hisobga olmang.",
+"Электромобиль выпускают с двумя батареями. Лёгкая: масса машины 1500 кг; тяжёлая (больше пробег): 1900 кг. Сила тяги у обеих 5700 Н, сопротивление не учитывайте.",
+"An electric car is made with two batteries. With the light one the mass is 1500 kg; with the heavy, long-range one it is 1900 kg. Both have a driving force of 5700 N; ignore resistance."
+],
+[
+"Og‘ir variantning tezlanishini toping. Shaharda va shaharlararo yo‘lda qaysi biri yaxshiroq? Dalillang.",
+"Найдите ускорение тяжёлого варианта. Какой вариант лучше для города, а какой для трассы? Обоснуйте.",
+"Find the acceleration of the heavy version. Which version is better in town and which on long roads? Give reasons."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M04-O12": {
+"s": "quti",
+"P": {
+"F": 150,
+"mu": 0.05
+},
+"h": "m = 80 kg · a = 0,60 m/s² · 20 N",
+"giv": {
+"m": [
+80,
+"kg"
+],
+"a": [
+0.6,
+"m/s²"
+],
+"F2": [
+20,
+"N"
+]
+},
+"say": [
+[
+"Siz kasalxona uchun o‘zi yuradigan yuk robotini loyihalaysiz. Robot yuki bilan 80 kg. Dori shishalari ag‘darilmasligi uchun tezlanish 0,60 m/s² dan oshmasligi kerak. G‘ildiraklardagi qarshilik 20 N.",
+"Вы проектируете самоходного робота для больницы. Робот с грузом 80 кг. Чтобы флаконы не падали, ускорение не должно превышать 0,60 м/с². Сопротивление колёс 20 Н.",
+"You design a self-driving delivery robot for a hospital. With its load it is 80 kg. To keep bottles from tipping, the acceleration must not exceed 0.60 m/s². The wheels have a resistance of 20 N."
+],
+[
+"Motorning eng katta tortish kuchi qancha bo‘lishi kerak? Robotning tezligi, tormozi va xavfsizlik datchiklarini tavsiflang.",
+"Какой должна быть наибольшая сила тяги мотора? Опишите скорость, тормоза и датчики безопасности робота.",
+"What should the greatest driving force of the motor be? Describe the robot’s speed, brakes and safety sensors."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

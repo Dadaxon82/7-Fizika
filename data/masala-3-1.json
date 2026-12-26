@@ -1,0 +1,573 @@
+{
+"F7-B03-M01-T01": {
+"s": "mashina",
+"P": {
+"F": 600
+},
+"h": "F → v",
+"giv": {},
+"say": [
+[
+"Bo‘sh joyni to‘ldiring.",
+"Заполните пропуск.",
+"Fill in the gap."
+],
+[
+"Kuch jismning … ni o‘zgartira oladi.",
+"Сила может изменить … тела.",
+"A force can change the … of an object."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-T02": {
+"s": "strob",
+"P": {
+"p": 0
+},
+"h": "W = mg",
+"f": "3-2",
+"giv": {},
+"say": [
+[
+"3.1-rasmda harakatlanayotgan oltita jism (masalan, daraxtdan tushayotgan olma).",
+"На рис. 3.1 показаны шесть движущихся тел (например, яблоко, падающее с дерева).",
+"Figure 3.1 shows six moving objects (for example, an apple falling from a tree)."
+],
+[
+"Har bir jismga ta’sir qiluvchi kamida bitta kuchni strelka bilan chizing: turi, uni hosil qiluvchi va u ta’sir qiluvchi jismni yozing. Kuchlar haqidagi bilimga tayanib, nima uchun ba’zi vaziyatlar imkonsiz ekanini tushuntiring (3.2-rasm).",
+"Для каждого тела нарисуйте стрелкой хотя бы одну силу: укажите её вид, какое тело её создаёт и на какое она действует. Опираясь на знания о силах, объясните, почему некоторые ситуации невозможны (рис. 3.2).",
+"For each object draw at least one force as an arrow: name its type, the object that produces it and the object it acts on. Use what you know about forces to explain why some of the situations are impossible (figure 3.2)."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-T03": {
+"s": "shayba",
+"P": {
+"v": 3
+},
+"h": "F ↔ v",
+"giv": {},
+"say": [
+[
+"Bola qiya tekislik (tepalik) bo‘ylab pastga sirpanmoqda.",
+"Ребёнок съезжает вниз по склону (горке).",
+"A child slides down a slope (a hill)."
+],
+[
+"Bolaga ta’sir qiluvchi ishqalanish kuchi qayerga yo‘nalgan? Bu kuchning bola harakatiga ta’sirini baholang. Telefon past joydan tushsa sinmaydi, birinchi qavat derazasidan tushsa sinadi. Og‘irlik bir xil — nega?",
+"Куда направлена сила трения, действующая на ребёнка? Оцените, как эта сила влияет на движение ребёнка. Телефон, упавший с малой высоты, не разбивается, а упавший из окна первого этажа разбивается. Вес одинаков, почему же так?",
+"In which direction does friction act on the child? Describe how this force affects the child’s motion. A phone dropped from a small height does not break, but one dropped from a first-floor window does. The weight is the same, so why?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-T04": {
+"s": "arqon",
+"P": {
+"A": 400,
+"B": 800
+},
+"h": "80 N · 40 N;  50 N · 20 N · 20 N",
+"giv": {
+"F1": [
+50,
+"N"
+],
+"F2": [
+20,
+"N"
+],
+"F3": [
+20,
+"N"
+]
+},
+"say": [
+[
+"3.1-jadval: jismlarga bir chiziqda ta’sir qiluvchi kuchlar. Masalan: 80 N o‘ngga va 40 N chapga; 50 N o‘ngga va 20 N + 20 N chapga.",
+"Таблица 3.1: силы, действующие на тела вдоль одной прямой. Например: 80 Н вправо и 40 Н влево; 50 Н вправо и 20 Н + 20 Н влево.",
+"Table 3.1: forces acting on objects along one line. For example: 80 N right and 40 N left; 50 N right and 20 N + 20 N left."
+],
+[
+"80 N o‘ngga va 40 N chapga — natijaviy kuch. 50 N o‘ngga, 20 N va 20 N chapga — natijaviy kuch.",
+"80 Н вправо и 40 Н влево: равнодействующая сила. 50 Н вправо, 20 Н и 20 Н влево: равнодействующая сила.",
+"80 N right and 40 N left: the resultant force. 50 N right, 20 N and 20 N left: the resultant force."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-T05": {
+"s": "mashina",
+"P": {
+"F": 900
+},
+"h": "F = 4 N",
+"giv": {},
+"say": [
+[
+"Natijaviy kuch ta’siri.",
+"Действие равнодействующей силы.",
+"The effect of a resultant force."
+],
+[
+"Natijaviy kuch avtomobil harakatiga qanday ta’sir qiladi? Natijaviy kuchi 4 N, vertikal pastga bo‘lgan to‘rtta kuch diagrammasini chizing.",
+"Как равнодействующая сила влияет на движение автомобиля? Нарисуйте четыре схемы сил, в которых равнодействующая равна 4 Н и направлена вертикально вниз.",
+"How does a resultant force affect the motion of a car? Draw four force diagrams in which the resultant force is 4 N vertically downwards."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O01": {
+"s": "shayba",
+"P": {
+"v": 2
+},
+"h": "W · N · F",
+"giv": {},
+"say": [
+[
+"Stol ustida kitob yotibdi, shiftda qandil osilib turibdi, polda to‘p dumalab sekinlashmoqda.",
+"На столе лежит книга, на потолке висит люстра, по полу катится и замедляется мяч.",
+"A book lies on a table, a lamp hangs from the ceiling and a ball rolls along the floor and slows down."
+],
+[
+"Har bir jismga ta’sir qiluvchi kuchlarni nomlang. Qaysi jismda natijaviy kuch nolga teng emas?",
+"Назовите силы, действующие на каждое тело. Для какого тела равнодействующая не равна нулю?",
+"Name the forces acting on each object. For which object is the resultant force not zero?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O02": {
+"s": "mashina",
+"P": {
+"F": 950
+},
+"h": "950 N · 350 N",
+"giv": {
+"F1": [
+950,
+"N"
+],
+"F2": [
+350,
+"N"
+]
+},
+"say": [
+[
+"Avtomobilni dvigatel 950 N kuch bilan oldinga tortadi. Havo qarshiligi va ishqalanish birgalikda 350 N.",
+"Двигатель тянет автомобиль вперёд с силой 950 Н. Сопротивление воздуха и трение вместе равны 350 Н.",
+"An engine drives a car forwards with 950 N. Air resistance and friction total 350 N."
+],
+[
+"Natijaviy kuchni toping.",
+"Найдите равнодействующую силу.",
+"Find the resultant force."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O03": {
+"s": "arqon",
+"P": {
+"A": 720,
+"B": 720
+},
+"h": "260 N · 240 N · 220 N",
+"giv": {
+"F1": [
+260,
+"N"
+],
+"F2": [
+240,
+"N"
+],
+"F3": [
+220,
+"N"
+]
+},
+"say": [
+[
+"Arqon tortishda A jamoaning uch a’zosi 260 N, 240 N va 220 N kuch bilan tortmoqda.",
+"При перетягивании каната трое участников команды A тянут с силой 260 Н, 240 Н и 220 Н.",
+"In a tug of war three members of team A pull with 260 N, 240 N and 220 N."
+],
+[
+"Jamoaning umumiy tortish kuchini toping.",
+"Найдите общую силу тяги команды.",
+"Find the total pull of the team."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O04": {
+"s": "lift",
+"P": {},
+"h": "10 200 N · 9000 N",
+"f": "8-3",
+"nl": 1,
+"giv": {
+"F1": [
+10200,
+"N"
+],
+"F2": [
+9000,
+"N"
+]
+},
+"say": [
+[
+"Lift kabinasi va yo‘lovchilar og‘irligi 9000 N. Tros kabinani 10 200 N kuch bilan yuqoriga tortmoqda.",
+"Кабина лифта с пассажирами весит 9000 Н. Трос тянет её вверх с силой 10 200 Н.",
+"A lift car and its passengers weigh 9000 N. The cable pulls it upwards with 10 200 N."
+],
+[
+"Natijaviy kuchni toping. Lift qanday harakatlanayotgan bo‘lishi mumkin?",
+"Найдите равнодействующую силу. Как может двигаться лифт?",
+"Find the resultant force. How might the lift be moving?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O05": {
+"s": "shkaf",
+"P": {
+"F": 310,
+"m": 90
+},
+"h": "180 N · 140 N",
+"giv": {
+"F1": [
+180,
+"N"
+],
+"F2": [
+140,
+"N"
+]
+},
+"say": [
+[
+"Shkafni itarayotgan Karim 180 N, Olim esa shu tomonga 140 N kuch qo‘ydi. Shkaf qimirlamadi.",
+"Карим толкает шкаф с силой 180 Н, Олим в ту же сторону — 140 Н. Шкаф не сдвинулся.",
+"Karim pushes a wardrobe with 180 N and Olim pushes the same way with 140 N. The wardrobe does not move."
+],
+[
+"Tinchlikdagi ishqalanish kuchi qancha?",
+"Чему равна сила трения покоя?",
+"How large is the static friction?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O06": {
+"s": "arqon",
+"P": {
+"A": 700,
+"B": 700
+},
+"h": "A · B · D · E",
+"giv": {
+"F1": [
+45,
+"N"
+],
+"F2": [
+30,
+"N"
+],
+"F3": [
+40,
+"N"
+]
+},
+"say": [
+[
+"Jadvalda to‘rt jismga ta’sir qiluvchi gorizontal kuchlar berilgan (o‘ngga va chapga).",
+"В таблице даны горизонтальные силы, действующие на четыре тела (вправо и влево).",
+"The table shows the horizontal forces on four objects (right and left)."
+],
+[
+"D jismga ta’sir qiluvchi natijaviy kuchni toping. Qaysi jism o‘zgarmas tezlikda yurishi mumkin?",
+"Найдите равнодействующую для тела D. Какое тело может двигаться с постоянной скоростью?",
+"Find the resultant force on object D. Which object could be moving at constant speed?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O07": {
+"s": "parashyut",
+"P": {
+"to": 20,
+"m": 80
+},
+"h": "v = 5 m/s",
+"f": "2-4",
+"giv": {},
+"say": [
+[
+"Parashyutchi parashyut ochilgandan ancha keyin o‘zgarmas 5 m/s tezlikda tushmoqda. O‘quvchi: «U tushyapti, demak, og‘irlik havo qarshiligidan katta», dedi.",
+"Парашютист спустя долгое время после раскрытия парашюта опускается с постоянной скоростью 5 м/с. Ученик сказал: «Он падает, значит, сила тяжести больше сопротивления воздуха».",
+"Long after the parachute opens, a parachutist falls at a constant 5 m/s. A student says: “The parachutist is falling, so weight is greater than air resistance.”"
+],
+[
+"O‘quvchi haqmi? Dalil bilan yozing.",
+"Прав ли ученик? Обоснуйте.",
+"Is the student right? Give a reason."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O08": {
+"s": "yol",
+"P": {
+"L": 120,
+"r": 8,
+"n": 6,
+"mv": [
+{
+"k": "bike",
+"v": 6,
+"z": 1,
+"n": [
+"velosipedchi",
+"велосипедист",
+"cyclist"
+]
+}
+]
+},
+"h": "60 N · 15 N",
+"f": "2-1",
+"giv": {
+"F1": [
+60,
+"N"
+],
+"F": [
+0,
+"N"
+],
+"F2": [
+15,
+"N"
+],
+"F3": [
+60,
+"N"
+]
+},
+"say": [
+[
+"Velosipedchi pedal bosib 60 N kuch hosil qiladi va o‘zgarmas tezlikda ketmoqda. Orqadan esgan shamol 15 N kuch qo‘shdi.",
+"Велосипедист создаёт силу 60 Н и едет с постоянной скоростью. Попутный ветер добавил силу 15 Н.",
+"A cyclist produces a force of 60 N and rides at constant speed. A tailwind adds 15 N."
+],
+[
+"Shamolgacha qarshilik kuchi qancha edi? Shamol esgan zahoti natijaviy kuch qancha bo‘ldi?",
+"Чему было равно сопротивление до ветра? Какой стала равнодействующая сразу после порыва?",
+"How large was the resistance before the wind? What was the resultant as soon as the wind began?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O09": {
+"s": "daryo",
+"P": {
+"b": 6,
+"c": 0,
+"q": 0
+},
+"h": "1400 N · 800 N · 250 N",
+"f": "3-6",
+"giv": {
+"F1": [
+1400,
+"N"
+],
+"F2": [
+800,
+"N"
+],
+"F3": [
+250,
+"N"
+]
+},
+"say": [
+[
+"Katerni motor 1400 N kuch bilan oldinga itaradi, suv qarshiligi 800 N, qarshidan esgan shamol 250 N.",
+"Мотор толкает катер вперёд с силой 1400 Н, сопротивление воды 800 Н, встречный ветер 250 Н.",
+"A motor pushes a boat forwards with 1400 N, the water resists with 800 N and a headwind with 250 N."
+],
+[
+"Natijaviy kuchni toping. Tezlik o‘zgarmasligi uchun suv qarshiligi qanchaga yetishi kerak?",
+"Найдите равнодействующую силу. До какого значения должно вырасти сопротивление воды, чтобы скорость не менялась?",
+"Find the resultant force. What must the water resistance become for the speed to stay constant?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O10": {
+"s": "quti",
+"P": {
+"F": 400,
+"mu": 0.3
+},
+"h": "2,0 N · 4,1 N · 0,3 N",
+"f": "3-4",
+"giv": {},
+"say": [
+[
+"Yog‘och brusok dinamometr bilan polda bir tekis tortildi: 2,0 N; brusok ustiga yuk qo‘yilganda 4,1 N; tagiga dumaloq qalamlar qo‘yilganda 0,3 N.",
+"Деревянный брусок равномерно тянут по полу динамометром: 2,0 Н; с грузом сверху 4,1 Н; на круглых карандашах 0,3 Н.",
+"A wooden block is pulled steadily along the floor with a newton meter: 2.0 N; with a load on top 4.1 N; on round pencils 0.3 N."
+],
+[
+"Nega dinamometr ishqalanish kuchini ko‘rsatadi? Tajribadan ikkita xulosa chiqaring.",
+"Почему динамометр показывает силу трения? Сделайте из опыта два вывода.",
+"Why does the newton meter show the friction force? Draw two conclusions from the experiment."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O11": {
+"s": "shkaf",
+"P": {
+"F": 360,
+"m": 80
+},
+"h": "320 N · 110 N · 180 N + 180 N",
+"giv": {
+"F1": [
+180,
+"N"
+],
+"F2": [
+180,
+"N"
+],
+"F3": [
+320,
+"N"
+]
+},
+"say": [
+[
+"Shkafni surish uchun ikki usul taklif qilindi. A: tagiga namat qo‘yish, ishqalanish 320 N dan 110 N gacha kamayadi. B: ikki kishi bo‘lib itarish, har biri 180 N.",
+"Предложены два способа сдвинуть шкаф. A: подложить войлок, трение уменьшится с 320 до 110 Н. B: толкать вдвоём, каждый с силой 180 Н.",
+"Two ways to move a wardrobe are suggested. A: put felt under it, which cuts friction from 320 N to 110 N. B: two people push, each with 180 N."
+],
+[
+"B usulda natijaviy kuch qancha bo‘ladi? Qaysi usulni tanlaysiz? Yutuq va kamchiliklarini solishtiring.",
+"Какова равнодействующая в способе B? Какой способ выберете? Сравните плюсы и минусы.",
+"What is the resultant force with method B? Which method would you choose? Compare the advantages and drawbacks."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M01-O12": {
+"s": "shayba",
+"P": {
+"v": 2.5
+},
+"h": "90 N · 35 N",
+"giv": {
+"F1": [
+90,
+"N"
+],
+"F2": [
+35,
+"N"
+]
+},
+"say": [
+[
+"Siz qishda sirpanib yiqilishni kamaytiruvchi poyabzal tagini loyihalaysiz. Yurganda oyoq yerni 90 N kuch bilan orqaga itaradi. Muzda oddiy tag ishqalanishi ko‘pi bilan 35 N.",
+"Вы проектируете подошву, которая уменьшит падения зимой. При ходьбе нога толкает землю назад с силой 90 Н. На льду трение обычной подошвы не больше 35 Н.",
+"You design a sole that reduces slipping in winter. When walking, a foot pushes back on the ground with 90 N. On ice an ordinary sole gives at most 35 N of friction."
+],
+[
+"Yangi tag ishqalanishni kamida qanchaga oshirishi kerak? Tagning naqshi va materialini tanlang, uni qanday sinashingizni yozing.",
+"На сколько, не меньше, новая подошва должна увеличить трение? Выберите рисунок и материал подошвы, опишите её испытание.",
+"By how much, at least, must the new sole increase friction? Choose the tread and material of the sole and describe how you will test it."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

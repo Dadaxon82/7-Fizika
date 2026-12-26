@@ -1,0 +1,934 @@
+{
+"F7-B04-M02-T06": {
+"s": "argimchoq",
+"P": {
+"a": 500,
+"b": 800,
+"d": 1
+},
+"h": "500 N · 2,0 m · 800 N;  20 N · 10 N",
+"f": "4-1",
+"giv": {
+"F1": [
+10,
+"N"
+],
+"d1": [
+0.5,
+"m"
+],
+"F2": [
+800,
+"N"
+],
+"W": [
+20,
+"N"
+],
+"d2": [
+1.5,
+"m"
+],
+"d3": [
+0.5,
+"m"
+]
+},
+"say": [
+[
+"Momentlar qoidasi.",
+"Правило моментов.",
+"Principle of moments."
+],
+[
+"Qizcha 500 N, o‘qdan 2,0 m. Otasi 800 N. Ota qancha masofada o‘tirsin? 2,0 m richag (20 N, og‘irligi tayanchdan 0,5 m da), 10 N kuch 1,5 m da. Teskari tomonda 0,5 m da qanday kuch kerak?",
+"Девочка 500 Н сидит в 2,0 м от оси. Отец весит 800 Н. На каком расстоянии он должен сесть? Рычаг длиной 2,0 м (вес 20 Н приложен в 0,5 м от опоры), сила 10 Н в 1,5 м. Какая сила нужна с другой стороны в 0,5 м?",
+"A 500 N girl sits 2.0 m from the pivot. Her father weighs 800 N. How far away should he sit? A 2.0 m lever (its 20 N weight acts 0.5 m from the pivot) has a 10 N force at 1.5 m. What force is needed at 0.5 m on the other side?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T07": {
+"s": "kalit",
+"P": {
+"F": 60,
+"d": 0.4
+},
+"h": "30 N · 40 cm;  90 N · 0,18 m;  60 kg · 49 kg",
+"f": "4-1",
+"giv": {
+"F": [
+30,
+"N"
+],
+"d": [
+40,
+"cm"
+],
+"F1": [
+90,
+"N"
+],
+"d1": [
+2.7,
+"m"
+],
+"d2": [
+0.07,
+"m"
+],
+"m1": [
+60,
+"kg"
+],
+"m2": [
+49,
+"kg"
+]
+},
+"say": [
+[
+"Momentlarni hisoblash.",
+"Расчёт моментов.",
+"Calculating moments."
+],
+[
+"Kalit uchiga 30 N kuch tik qo‘yilgan; o‘qdan kuch chizig‘igacha tik masofa 40 cm. Moment? Metr tayoq: 90 N o‘qdan 0,18 m da; F o‘qdan 0,07 m da (qarama-qarshi tomonda). F = ? Bola 60 kg, o‘qdan 2,7 m; singlisi 49 kg. Singlisi qayerda o‘tirsin?",
+"К концу ключа перпендикулярно приложена сила 30 Н; расстояние от оси до линии силы 40 см. Каков момент? Метровая линейка: 90 Н в 0,18 м от оси; F в 0,07 м от оси (с другой стороны). F = ? Мальчик 60 кг сидит в 2,7 м от оси; его сестра 49 кг. Где она должна сесть?",
+"A 30 N force acts at right angles at the end of a spanner; the perpendicular distance is 40 cm. What is the moment? Metre rule: 90 N at 0.18 m from the pivot; F at 0.07 m on the other side. F = ? A 60 kg boy sits 2.7 m from the pivot; his sister is 49 kg. Where should she sit?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T08": {
+"s": "tayoq",
+"P": {
+"a": 4,
+"x": 0.44,
+"b": 3,
+"y": 0.34,
+"c": 6,
+"z": 0.12
+},
+"h": "76 N · 0,44 m;  56 N · 0,34 m;  125 N",
+"giv": {
+"F1": [
+76,
+"N"
+],
+"d1": [
+0.44,
+"m"
+],
+"F2": [
+56,
+"N"
+],
+"d2": [
+0.34,
+"m"
+],
+"F3": [
+125,
+"N"
+],
+"F": [
+0.47,
+"N"
+],
+"d": [
+0.13,
+"m"
+],
+"M": [
+0.0611,
+"N·m"
+],
+"W": [
+0.79,
+"N"
+]
+},
+"say": [
+[
+"9: metr tayoq o‘rtasidan tayangan; 76 N tayanchdan 0,44 m chapda, 56 N 0,34 m o‘ngda, 125 N o‘ngda noma’lum masofada. 10: richag tayanchdan 0,33 m da muvozanatda edi; uchiga 0,47 N yuk osilgach, 0,13 m da muvozanatga keldi.",
+"9: метровая линейка опирается на середину; 76 Н в 0,44 м слева, 56 Н в 0,34 м справа, 125 Н справа на неизвестном расстоянии. 10: рычаг был в равновесии при опоре в 0,33 м; когда на конец повесили груз 0,47 Н, равновесие наступило при 0,13 м.",
+"9: a metre rule is supported at its middle; 76 N is 0.44 m to the left, 56 N is 0.34 m to the right and 125 N is at an unknown distance to the right. 10: a lever balanced at 0.33 m; with a 0.47 N weight on its end it balances at 0.13 m."
+],
+[
+"125 N yuk tayanchdan qancha masofada? Tayanch reaksiyasi (tayoq og‘irligisiz). 0,47 N kuchning momenti. Richag og‘irligi 0,79 N. Og‘irlik markazi tayanchdan qancha masofada?",
+"На каком расстоянии от опоры находится груз 125 Н? Реакция опоры (без веса линейки). Момент силы 0,47 Н. Вес рычага 0,79 Н. На каком расстоянии от опоры его центр тяжести?",
+"How far from the pivot is the 125 N weight? The reaction at the pivot (without the weight of the rule). The moment of the 0.47 N force. The lever weighs 0.79 N. How far from the pivot is its centre of gravity?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T09": {
+"s": "koprik",
+"P": {
+"W": 100,
+"x": 0
+},
+"h": "W = 9,8 N",
+"giv": {},
+"say": [
+[
+"Metr tayoq uchlari ikki prujinali taroziga osilgan; 9,8 N yuk tayoq bo‘ylab suriladi va F_A, F_B o‘lchanadi.",
+"Концы метровой линейки подвешены на двух динамометрах; груз 9,8 Н двигают вдоль линейки и измеряют F_A и F_B.",
+"The ends of a metre rule hang from two spring balances; a 9.8 N load is moved along the rule and F_A and F_B are measured."
+],
+[
+"Nega har o‘lchashdan oldin tayoq gorizontal bo‘lishi kerak? Nega F_A + F_B yuk og‘irligidan (9,8 N) biroz katta chiqadi?",
+"Почему перед каждым измерением линейка должна быть горизонтальной? Почему F_A + F_B немного больше веса груза (9,8 Н)?",
+"Why must the rule be horizontal before each reading? Why is F_A + F_B slightly more than the load (9.8 N)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T10": {
+"s": "tayoq",
+"P": {
+"a": 1,
+"x": 0.45,
+"b": 3,
+"y": 0.15,
+"c": 0
+},
+"h": "3,75 N · 25 cm;  300 N · 1,5 m · 900 N",
+"giv": {
+"F": [
+3.75,
+"N"
+],
+"d": [
+25,
+"cm"
+],
+"F1": [
+300,
+"N"
+],
+"d1": [
+1.5,
+"m"
+],
+"F2": [
+900,
+"N"
+]
+},
+"say": [
+[
+"7: stol lampasi — lampa va tutqich og‘irligi 3,75 N, o‘qdan 25 cm da. 8: syorfingchi (900 N) va shamol kuchi 300 N; shamol kuchi o‘qdan 1,5 m da ta’sir qiladi.",
+"7: настольная лампа — вес лампы и держателя 3,75 Н, в 25 см от оси. 8: виндсёрфер (900 Н) и сила ветра 300 Н, действующая в 1,5 м от оси.",
+"7: a desk lamp: the lamp and arm weigh 3.75 N, 25 cm from the pivot. 8: a windsurfer (900 N) and a 300 N wind force acting 1.5 m from the pivot."
+],
+[
+"Tutqich gorizontal bo‘lganda moment. Tutqich egilganda 3,75 N kuch momenti qanday o‘zgaradi? Syorfingchi og‘irlik markazini o‘qdan qancha masofaga surgan? Shamol susaysa, syorfingchi nima qilishi kerak?",
+"Момент, когда держатель горизонтален. Как изменится момент силы 3,75 Н, если держатель наклонить? На какое расстояние от оси виндсёрфер сместил свой центр тяжести? Что должен сделать виндсёрфер, если ветер ослабнет?",
+"The moment when the arm is horizontal. How does the moment of the 3.75 N force change when the arm is tilted? How far from the pivot has the windsurfer moved their centre of gravity? What should the windsurfer do if the wind drops?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T01": {
+"s": "tayoq",
+"P": {
+"a": 6,
+"x": 0.1,
+"b": 2,
+"y": 0.3,
+"c": 0
+},
+"h": "200 N · 0,2 m · 60 N;  50 N · 2,5 m · 2 m",
+"giv": {
+"F1": [
+50,
+"N"
+],
+"d1": [
+2.5,
+"m"
+],
+"F2": [
+60,
+"N"
+],
+"d2": [
+2,
+"m"
+]
+},
+"say": [
+[
+"4.4-rasm: muvozanatdagi balkalar. A: 200 N tayanchdan 0,2 m chapda, 60 N o‘ngda x masofada. D: 50 N tayanchdan 2,5 m chapda, z kuch 2 m o‘ngda.",
+"Рис. 4.4: балки в равновесии. A: 200 Н в 0,2 м слева от опоры, 60 Н справа на расстоянии x. D: 50 Н в 2,5 м слева, сила z в 2 м справа.",
+"Fig. 4.4: balanced beams. A: 200 N is 0.2 m to the left of the pivot and 60 N is a distance x to the right. D: 50 N is 2.5 m to the left and force z is 2 m to the right."
+],
+[
+"Bo‘sh joyni to‘ldiring: kuch … — kuchning aylantiruvchi ta’siri; u kuchni tayanchdan kuch chizig‘iga o‘tkazilgan … masofaga ko‘paytirib topiladi. x masofani toping. z kuchni toping. Nega balka og‘irligini hisobga olmadik?",
+"Заполните пропуски: … силы — это её вращающее действие; его находят, умножая силу на … расстояние от опоры до линии силы. Найдите расстояние x. Найдите силу z. Почему мы не учли вес балки?",
+"Fill in the gaps: the … of a force is its turning effect; it is found by multiplying the force by the … distance from the pivot to the line of the force. Find the distance x. Find the force z. Why did we ignore the weight of the beam?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T02": {
+"s": "tayoq",
+"P": {
+"a": 4,
+"x": 0.45,
+"b": 4,
+"y": 0.2,
+"c": 4,
+"z": 0.45
+},
+"h": "5 × F",
+"giv": {},
+"say": [
+[
+"4.5-rasm: beshta teng kuch balkaga turli joylarda ta’sir qiladi: 1 — A uchida pastga; 2 va 3 — o‘rtada va B ga yaqin pastga; 4 — B uchida balka bo‘ylab; 5 — qiya.",
+"Рис. 4.5: пять равных сил действуют на балку в разных местах: 1 — вниз на конце A; 2 и 3 — вниз посередине и ближе к B; 4 — вдоль балки на конце B; 5 — наклонно.",
+"Fig. 4.5: five equal forces act on a beam: 1 is down at end A; 2 and 3 are down at the middle and near B; 4 is along the beam at end B; 5 is slanted."
+],
+[
+"A nuqtaga nisbatan qaysi kuch eng katta momentga ega? B nuqtaga nisbatan qaysi kuch moment hosil qilmaydi?",
+"Какая сила имеет наибольший момент относительно точки A? Какая сила не создаёт момента относительно точки B?",
+"Which force has the largest moment about point A? Which force has no moment about point B?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T03": {
+"s": "tayoq",
+"P": {
+"a": 3,
+"x": 0.2,
+"b": 2,
+"y": 0.3,
+"c": 1,
+"z": 0.45
+},
+"h": "30 N · 0,20 m;  20 N · 0,30 m;  10 N · 0,80 m",
+"giv": {
+"F": [
+10,
+"N"
+],
+"d": [
+0.8,
+"m"
+]
+},
+"say": [
+[
+"4.6-rasm: tayanch balkaning chap uchidan 0,20 m da. A = 30 N chap uchda (tayanchdan 0,20 m chapda), B = 20 N tayanchdan 0,30 m o‘ngda, D = 10 N tayanchdan 0,80 m o‘ngda (balka og‘irligini hisobga olmang).",
+"Рис. 4.6: опора в 0,20 м от левого конца балки. A = 30 Н на левом конце (0,20 м слева от опоры), B = 20 Н в 0,30 м справа, D = 10 Н в 0,80 м справа (вес балки не учитывайте).",
+"Fig. 4.6: the pivot is 0.20 m from the left end. A = 30 N at the left end (0.20 m to the left), B = 20 N at 0.30 m to the right, D = 10 N at 0.80 m to the right (ignore the weight of the beam)."
+],
+[
+"A kuch momenti (soat miliga teskari). B kuch momenti (soat mili bo‘yicha). D kuch momenti (soat mili bo‘yicha). Muvozanat uchun qaysi kuchni olib tashlash kerak?",
+"Момент силы A (против часовой стрелки). Момент силы B (по часовой стрелке). Момент силы D (по часовой стрелке). Какую силу нужно убрать, чтобы наступило равновесие?",
+"The moment of force A (anticlockwise). The moment of force B (clockwise). The moment of force D (clockwise). Which force should be removed to balance the beam?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T04": {
+"s": "tayoq",
+"P": {
+"a": 2,
+"x": 0.45,
+"b": 5,
+"y": 0.18,
+"c": 0
+},
+"h": "80 N · 6,0 m;  100 N · 2,0 m;  2,0 m",
+"giv": {
+"F1": [
+80,
+"N"
+],
+"d1": [
+6,
+"m"
+],
+"F2": [
+100,
+"N"
+],
+"d2": [
+2,
+"m"
+],
+"d3": [
+2,
+"m"
+]
+},
+"say": [
+[
+"4.7-rasm: tayanch o‘ng uchdan 2,0 m da. Chapda 80 N tayanchdan 6,0 m da va 100 N tayanchdan 2,0 m da; o‘ng uchda F (tayanchdan 2,0 m).",
+"Рис. 4.7: опора в 2,0 м от правого конца. Слева 80 Н в 6,0 м и 100 Н в 2,0 м от опоры; на правом конце сила F (2,0 м от опоры).",
+"Fig. 4.7: the pivot is 2.0 m from the right end. On the left are 80 N at 6.0 m and 100 N at 2.0 m; force F is at the right end (2.0 m from the pivot)."
+],
+[
+"F ni toping.",
+"Найдите F.",
+"Find F."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-T05": {
+"s": "eshik",
+"P": {
+"F": 40,
+"d": 0.8,
+"b": 45
+},
+"h": "M = F · x",
+"f": "4-1",
+"giv": {},
+"say": [
+[
+"4.8-rasm: balkaga F kuch o‘tkir burchak ostida ta’sir qiladi; rasmda w, x, y, z masofalar ko‘rsatilgan (x — X nuqtadan kuch chizig‘iga tik).",
+"Рис. 4.8: сила F действует на балку под острым углом; показаны расстояния w, x, y, z (x — перпендикуляр из точки X на линию силы).",
+"Fig. 4.8: force F acts on a beam at an acute angle; distances w, x, y and z are shown (x is perpendicular from point X to the line of the force)."
+],
+[
+"X nuqtaga nisbatan momentni qaysi masofa bilan hisoblash kerak va nega?",
+"С каким расстоянием надо вычислять момент относительно точки X и почему?",
+"Which distance should be used for the moment about X, and why?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O01": {
+"s": "tayoq",
+"P": {
+"a": 4,
+"x": 0.3,
+"b": 4,
+"y": 0.3,
+"c": 0
+},
+"h": "ΣF = 0 · ΣM = 0",
+"giv": {},
+"say": [
+[
+"Jism ip bilan osilgan va tinch turibdi, lekin unga ikki kuch ta’sir qiladi.",
+"Тело висит на нити неподвижно, но на него действуют две силы.",
+"An object hangs at rest on a string, yet two forces act on it."
+],
+[
+"Muvozanatning ikki shartini ayting va shu jism uchun tekshiring.",
+"Назовите два условия равновесия и проверьте их для этого тела.",
+"State the two conditions for equilibrium and check them for this object."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O02": {
+"s": "tayoq",
+"P": {
+"a": 4,
+"x": 0.3,
+"b": 3,
+"y": 0.4,
+"c": 0
+},
+"h": "4,0 N · 0,30 m · 3,0 N",
+"giv": {
+"F1": [
+4,
+"N"
+],
+"d1": [
+0.3,
+"m"
+],
+"F2": [
+3,
+"N"
+]
+},
+"say": [
+[
+"Metr tayoqqa tayanchdan 0,30 m chapda 4,0 N yuk osilgan. O‘ngda 3,0 N yuk bor.",
+"На метровой линейке в 0,30 м слева от опоры висит груз 4,0 Н. Справа есть груз 3,0 Н.",
+"A 4.0 N weight hangs 0.30 m to the left of the pivot of a metre rule. A 3.0 N weight is on the right."
+],
+[
+"O‘ngdagi yuk tayanchdan qancha masofada bo‘lishi kerak?",
+"На каком расстоянии от опоры должен быть правый груз?",
+"How far from the pivot must the right-hand weight be?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O03": {
+"s": "kran",
+"P": {
+"m": 2,
+"d": 30,
+"c": 5
+},
+"h": "2,0 t · 30 m · 6,0 t",
+"giv": {
+"m1": [
+2,
+"t"
+],
+"d1": [
+30,
+"m"
+],
+"m2": [
+6,
+"t"
+]
+},
+"say": [
+[
+"Minora kran 2,0 t yukni minoradan 30 m masofada ko‘taradi. Posangi 6,0 t.",
+"Башенный кран поднимает груз 2,0 т на расстоянии 30 м от башни. Противовес 6,0 т.",
+"A tower crane lifts a 2.0 t load 30 m from the mast. The counterweight is 6.0 t."
+],
+[
+"To‘liq muvozanat uchun posangi minoradan qancha masofada bo‘lishi kerak?",
+"На каком расстоянии от башни должен быть противовес для полного равновесия?",
+"How far from the mast must the counterweight be for full balance?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O04": {
+"s": "tayoq",
+"P": {
+"a": 5,
+"x": 0.3,
+"b": 3,
+"y": 0.2,
+"c": 2,
+"z": 0.45
+},
+"h": "2,0 N · 0,45 m;  3,0 N · 0,20 m;  0,30 m",
+"giv": {
+"F1": [
+2,
+"N"
+],
+"d1": [
+0.45,
+"m"
+],
+"F2": [
+3,
+"N"
+],
+"d2": [
+0.2,
+"m"
+],
+"d3": [
+0.3,
+"m"
+],
+"F3": [
+5,
+"N"
+]
+},
+"say": [
+[
+"Tayanchdan chapda 0,45 m da 2,0 N, 0,20 m da 3,0 N yuk osilgan. O‘ngda bitta yuk 0,30 m da.",
+"Слева от опоры висят грузы: 2,0 Н в 0,45 м и 3,0 Н в 0,20 м. Справа один груз в 0,30 м.",
+"To the left of the pivot hang 2.0 N at 0.45 m and 3.0 N at 0.20 m. One weight hangs 0.30 m to the right."
+],
+[
+"O‘ngdagi yuk og‘irligini toping. Tayanch tayoqni qanday kuch bilan ushlaydi (tayoq og‘irligisiz)?",
+"Найдите вес правого груза. С какой силой опора держит линейку (без веса линейки)?",
+"Find the weight on the right. What force does the pivot exert on the rule (ignore its weight)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O05": {
+"s": "koprik",
+"P": {
+"W": 160,
+"x": 8
+},
+"h": "160 kN · 40 m · 10 m",
+"giv": {
+"W": [
+160,
+"kN"
+],
+"d1": [
+10,
+"m"
+],
+"d2": [
+40,
+"m"
+],
+"F1": [
+40,
+"kN"
+]
+},
+"say": [
+[
+"Uzunligi 40 m ko‘prikda og‘irligi 160 kN yuk mashinasi A ustundan 10 m da turibdi. Ko‘prik og‘irligini hisobga olmang.",
+"На мосту длиной 40 м грузовик весом 160 кН стоит в 10 м от опоры A. Вес моста не учитывайте.",
+"On a 40 m bridge a lorry weighing 160 kN stands 10 m from pier A. Ignore the weight of the bridge."
+],
+[
+"B ustunning reaksiya kuchini toping. A ustunnikini toping.",
+"Найдите реакцию опоры B. Найдите реакцию опоры A.",
+"Find the reaction force at pier B. Find the reaction at pier A."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O06": {
+"s": "tayoq",
+"P": {
+"a": 5,
+"x": 0.24,
+"b": 4,
+"y": 0.3,
+"c": 0
+},
+"h": "5,0 N · 0,24 m;  4,0 N · 0,30 m",
+"giv": {
+"F1": [
+5,
+"N"
+],
+"d1": [
+0.24,
+"m"
+]
+},
+"say": [
+[
+"O‘quvchilar metr tayoqni muvozanatga keltirdi: chapda F₁ = 5,0 N, d₁ = 0,24 m; o‘ngda F₂ = 4,0 N, d₂ = 0,30 m.",
+"Ученики уравновесили линейку: слева F₁ = 5,0 Н, d₁ = 0,24 м; справа F₂ = 4,0 Н, d₂ = 0,30 м.",
+"Students balanced a metre rule: left F₁ = 5.0 N, d₁ = 0.24 m; right F₂ = 4.0 N, d₂ = 0.30 m."
+],
+[
+"Chapdagi momentni toping. Natija momentlar qoidasini tasdiqlaydimi? Tajribani qanday yaxshilash mumkin?",
+"Найдите левый момент. Подтверждает ли результат правило моментов? Как улучшить опыт?",
+"Find the left-hand moment. Does the result support the principle of moments? How could the experiment be improved?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O07": {
+"s": "argimchoq",
+"P": {
+"a": 300,
+"b": 600,
+"d": 1
+},
+"h": "4,0 m · 200 N · 1,0 m",
+"f": "4-1",
+"giv": {
+"L": [
+4,
+"m"
+],
+"d1": [
+1,
+"m"
+],
+"W": [
+200,
+"N"
+],
+"d": [
+1,
+"m"
+]
+},
+"say": [
+[
+"Uzunligi 4,0 m, og‘irligi 200 N bir jinsli taxta chap uchidan 1,0 m da tayanchga qo‘yilgan. Chap uchida bola o‘tiradi.",
+"Однородная доска длиной 4,0 м и весом 200 Н лежит на опоре в 1,0 м от левого конца. На левый конец садится ребёнок.",
+"A uniform 4.0 m plank weighing 200 N rests on a pivot 1.0 m from its left end. A child sits on the left end."
+],
+[
+"Taxta og‘irlik markazi tayanchdan qancha uzoqda? Muvozanat uchun bolaning og‘irligi qancha bo‘lishi kerak?",
+"На каком расстоянии от опоры центр тяжести доски? Каким должен быть вес ребёнка для равновесия?",
+"How far is the plank’s centre of gravity from the pivot? What must the child weigh for balance?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O08": {
+"s": "koprik",
+"P": {
+"W": 120,
+"x": 10
+},
+"h": "3,0 m · 600 N · 1,0 m",
+"giv": {
+"W": [
+600,
+"N"
+],
+"d1": [
+1,
+"m"
+],
+"L": [
+3,
+"m"
+],
+"F1": [
+200,
+"N"
+]
+},
+"say": [
+[
+"Ikki ishchi 3,0 m li to‘sinni uchlaridan ko‘tarmoqda. Unga 600 N yuk chap uchidan 1,0 m da osilgan. To‘sin yengil.",
+"Двое рабочих держат за концы балку длиной 3,0 м. Груз 600 Н висит в 1,0 м от левого конца. Балка лёгкая.",
+"Two workers hold the ends of a 3.0 m beam. A 600 N load hangs 1.0 m from the left end. The beam is light."
+],
+[
+"O‘ngdagi ishchining kuchini toping. Chapdagi ishchining kuchini toping.",
+"Найдите силу правого рабочего. Найдите силу левого рабочего.",
+"Find the force from the worker on the right. Find the force from the worker on the left."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O09": {
+"s": "tayoq",
+"P": {
+"a": 6,
+"x": 0.1,
+"b": 2,
+"y": 0.3,
+"c": 0
+},
+"h": "6 N · 0,1 m;  2 N · 0,3 m",
+"giv": {},
+"say": [
+[
+"O‘quvchi: «Muvozanat uchun ikki tomondagi kuchlar teng bo‘lishi shart», dedi.",
+"Ученик сказал: «Для равновесия силы с двух сторон обязательно равны».",
+"A student says: “For balance the forces on both sides must be equal.”"
+],
+[
+"Bu fikrni tekshiring va to‘g‘rilang.",
+"Проверьте и исправьте это утверждение.",
+"Check and correct this statement."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O10": {
+"s": "eshik",
+"P": {
+"F": 30,
+"d": 0.3,
+"b": 90
+},
+"h": "4,0 cm · 30 N · 32 cm",
+"f": "4-1",
+"giv": {
+"F1": [
+30,
+"N"
+],
+"d1": [
+32,
+"cm"
+],
+"d2": [
+4,
+"cm"
+]
+},
+"say": [
+[
+"Bilak mushagi tirsak o‘qidan 4,0 cm da tortadi. Kaftdagi 30 N li yuk o‘qdan 32 cm da. Qo‘l og‘irligini hisobga olmang.",
+"Бицепс тянет предплечье в 4,0 см от оси локтя. В ладони груз 30 Н в 32 см от оси. Вес руки не учитывайте.",
+"The biceps pulls the forearm 4.0 cm from the elbow joint. A 30 N load in the hand is 32 cm from the joint. Ignore the weight of the arm."
+],
+[
+"Mushak kuchini toping.",
+"Найдите силу мышцы.",
+"Find the force of the muscle."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O11": {
+"s": "kran",
+"P": {
+"m": 4.5,
+"d": 20,
+"c": 7.5
+},
+"h": "2,0 t · 40 m;  4,5 t · 20 m",
+"giv": {
+"m1": [
+2,
+"t"
+],
+"d1": [
+40,
+"m"
+],
+"d2": [
+20,
+"m"
+]
+},
+"say": [
+[
+"Minora kran pasporti: 40 m da eng ko‘pi 2,0 t ko‘taradi. Kranchi 20 m da 4,5 t ko‘tarmoqchi.",
+"Паспорт крана: на 40 м не больше 2,0 т. Крановщик хочет поднять 4,5 т на 20 м.",
+"A crane’s data sheet allows at most 2.0 t at 40 m. The operator wants to lift 4.5 t at 20 m."
+],
+[
+"20 m da ruxsat etilgan eng katta massani toping (moment bir xil). Ko‘tarishga ruxsat berasizmi? Yana nimani hisobga olish kerak?",
+"Найдите допустимую массу на 20 м (момент тот же). Разрешите ли вы подъём? Что ещё нужно учесть?",
+"Find the largest mass allowed at 20 m (same moment). Would you allow the lift? What else must be considered?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M02-O12": {
+"s": "tayoq",
+"P": {
+"a": 4,
+"x": 0.2,
+"b": 2,
+"y": 0.4,
+"c": 0
+},
+"h": "0,30 N · 20 cm · 60 cm",
+"giv": {
+"F1": [
+0.3,
+"N"
+],
+"d1": [
+20,
+"cm"
+],
+"d2": [
+40,
+"cm"
+]
+},
+"say": [
+[
+"Siz osma mobil (havoda muvozanatlanuvchi bezak) yasaysiz. 60 cm li cho‘pning chap uchiga 0,30 N yulduz osildi. Ip chap uchdan 20 cm da bog‘langan.",
+"Вы делаете подвесной мобиль. На левый конец палочки 60 см повесили звезду 0,30 Н. Нить привязана в 20 см от левого конца.",
+"You make a hanging mobile. A 0.30 N star hangs on the left end of a 60 cm stick. The thread is tied 20 cm from the left end."
+],
+[
+"O‘ng uchga qanday og‘irlikdagi bezak kerak (cho‘p yengil)? Uch qavatli mobil sxemasini chizing va muvozanatini isbotlang.",
+"Какого веса украшение нужно на правый конец (палочка лёгкая)? Начертите схему трёхъярусного мобиля и докажите его равновесие.",
+"What weight is needed on the right end (the stick is light)? Draw a three-level mobile and prove that it balances."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

@@ -650,3 +650,178 @@ Kichik burchakli tebranish	Колебания с малым углом	Small-ang
 Ishqalanish hisobga olinmagan	Трение не учитывается	Friction is ignored
 Ip uzunligi	Длина нити	String length
 Og‘dirish burchagi	Угол отклонения	Angle of release
+# --- sahna.js: 3D laboratoriya sahnalari (2–8-boblar) ---
+Aravacha va nurli darchalar	Тележка и световые ворота	Trolley and light gates
+Grafik: s(t) va v(t)	График: s(t) и v(t)	Graph: s(t) and v(t)
+Boshlang‘ich tezlik v₀	Начальная скорость v₀	Initial velocity v₀
+{#}-darcha	Ворота {#}	Gate {#}
+Taymer (darchalar orasi)	Таймер (между воротами)	Timer (between the gates)
+Vaqt t	Время t	Time t
+Tezlik v	Скорость v	Speed v
+O‘rtacha tezlik d/t (darchalar)	Средняя скорость d/t (ворота)	Average speed d/t (gates)
+Masshtab {#}:{#} (metr)	Масштаб {#}:{#} (метры)	Scale {#}:{#} (metres)
+Tezlanish a	Ускорение a	Acceleration a
+Darchalar orasi d	Расстояние между воротами d	Distance between gates d
+Tushish: og‘irlik va havo qarshiligi	Падение: вес и сопротивление воздуха	Falling: weight and air resistance
+Grafik: v(t)	График: v(t)	Graph: v(t)
+Massa m	Масса m	Mass m
+Ko‘ndalang yuza S (parashyut)	Площадь сечения S (парашют)	Cross-sectional area S (parachute)
+og‘irlik {#} N	вес {#} Н	weight {#} N
+Vaqt	Время	Time
+Balandlik	Высота	Height
+Og‘irlik kuchi mg	Сила тяжести mg	Weight mg
+Havo qarshiligi	Сопротивление воздуха	Air resistance
+Terminal tezlik (hisob)	Установившаяся скорость (расчёт)	Terminal velocity (calculated)
+Kuch strelkalari — shartli tasvir	Стрелки сил — условное изображение	Force arrows are schematic
+Jism o‘lchami kattalashtirilgan	Размер тела увеличен	The object is drawn enlarged
+Aylana bo‘ylab harakat (yuqoridan ko‘rinish)	Движение по окружности (вид сверху)	Circular motion (view from above)
+✋ Ipni qo‘yib yuborish	✋ Отпустить нить	✋ Release the string
+Radius r	Радиус r	Radius r
+tezlik (urinma)	скорость (по касательной)	velocity (tangent)
+markazga yo‘nalgan kuch	сила, направленная к центру	force towards the centre
+Ipning taranglik kuchi F = mv²/r	Сила натяжения нити F = mv²/r	Tension in the string F = mv²/r
+Bir aylanish vaqti {#}πr/v	Время одного оборота {#}πr/v	Time for one revolution {#}πr/v
+Gorizontal tekislik: og‘irlik hisobga olinmagan	Горизонтальная плоскость: вес не учитывается	Horizontal plane: weight is not included
+Strelkalar — shartli tasvir	Стрелки — условное изображение	Arrows are schematic
+Muhit	Среда	Environment
+Yer, havoda	Земля, в воздухе	Earth, in air
+Yer, vakuumda	Земля, в вакууме	Earth, in a vacuum
+Oy (havo yo‘q)	Луна (без воздуха)	Moon (no air)
+Mars (siyrak havo)	Марс (разреженный воздух)	Mars (thin air)
+Yupiter (havosiz model)	Юпитер (модель без воздуха)	Jupiter (model without air)
+yo‘q (havo yo‘q)	нет (нет воздуха)	none (no air)
+Brusokka ta’sir qiluvchi kuchlar	Силы, действующие на брусок	Forces acting on a block
+O‘ngga tortish F₁	Тяга вправо F₁	Pull to the right F₁
+Chapga tortish F₂	Тяга влево F₂	Pull to the left F₂
+natijaviy {#} N	равнодействующая {#} Н	resultant {#} N
+Natijaviy kuch	Равнодействующая сила	Resultant force
+Tezlanish a = F/m	Ускорение a = F/m	Acceleration a = F/m
+Ishqalanish kuchi	Сила трения	Friction
+Ko‘chish	Перемещение	Displacement
+F₁ bajargan ish F₁·s	Работа силы F₁: F₁·s	Work done by F₁: F₁·s
+Kuch strelkalari — shartli tasvir ({#} N ≈ {#} cm)	Стрелки сил — условное изображение ({#} Н ≈ {#} см)	Force arrows are schematic ({#} N ≈ {#} cm)
+Ishqalanish koeffitsiyenti μ	Коэффициент трения μ	Coefficient of friction μ
+ishqalanish {#} N	трение {#} Н	friction {#} N
+Momentlar qoidasi: tayanchdagi balka	Правило моментов: балка на опоре	Principle of moments: a beam on a pivot
+Chapdagi yuk F₁	Груз слева F₁	Left load F₁
+F₁ yelkasi d₁	Плечо силы F₁: d₁	Distance of F₁ from the pivot, d₁
+O‘ngdagi yuk F₂	Груз справа F₂	Right load F₂
+F₂ yelkasi d₂	Плечо силы F₂: d₂	Distance of F₂ from the pivot, d₂
+Soat millariga teskari moment (chapda)	Момент против часовой стрелки (слева)	Anticlockwise moment (left)
+Soat millari bo‘yicha moment (o‘ngda)	Момент по часовой стрелке (справа)	Clockwise moment (right)
+Farq	Разность	Difference
+<b>Muvozanat:</b> soat millari bo‘yicha va teskari momentlar teng.	<b>Равновесие:</b> моменты по часовой стрелке и против неё равны.	<b>Balanced:</b> the clockwise and anticlockwise moments are equal.
+Balka bir jinsli, o‘rtasidan tayangan	Балка однородная, опирается посередине	Uniform beam, supported at its centre
+Kuchlar — yuklar og‘irligi	Силы — вес грузов	The forces are the weights of the loads
+Balka <b>o‘ngga</b> (soat millari bo‘yicha) buriladi.	Балка поворачивается <b>вправо</b> (по часовой стрелке).	The beam turns to the <b>right</b> (clockwise).
+O‘ngdagi {#}-yuk F₃	{#}-й груз справа F₃	Right load {#}, F₃
+F₃ yelkasi d₃	Плечо силы F₃: d₃	Distance of F₃ from the pivot, d₃
+Balka <b>chapga</b> (soat millariga teskari) buriladi.	Балка поворачивается <b>влево</b> (против часовой стрелки).	The beam turns to the <b>left</b> (anticlockwise).
+Kuchlarni qo‘shish (yuqoridan ko‘rinish)	Сложение сил (вид сверху)	Adding forces (view from above)
+Kuchlar orasidagi burchak	Угол между силами	Angle between the forces
+Natijaviy kuch R	Равнодействующая R	Resultant force R
+F₁ yo‘nalishiga nisbatan burchak	Угол к направлению F₁	Angle to the direction of F₁
+Strelkalar masshtabda: {#} N = {#} birlik	Стрелки в масштабе: {#} Н = {#} единицы	Arrows to scale: {#} N = {#} unit
+Parallelogramm usuli	Правило параллелограмма	Parallelogram rule
+Prujinani cho‘zish	Растяжение пружины	Stretching a spring
+Grafik: F(x)	График: F(x)	Graph: F(x)
+Yuklanish F	Нагрузка F	Load F
+Prujina uzunligi	Длина пружины	Length of the spring
+Cho‘zilish x	Удлинение x	Extension x
+Ko‘rsatkich chizg‘ichda yaqindan (bo‘lim qiymati {#} mm)	Указатель на линейке крупным планом (цена деления {#} мм)	Close-up of the pointer on the ruler (scale division {#} mm)
+Cho‘zilish yuklanishga to‘g‘ri proporsional: \(F = kx\).	Удлинение прямо пропорционально нагрузке: \(F = kx\).	Extension is directly proportional to load: \(F = kx\).
+Prujina massasi hisobga olinmagan	Масса пружины не учитывается	The mass of the spring is ignored
+Chizg‘ich bo‘lim qiymati {#} mm	Цена деления линейки {#} мм	Ruler scale division {#} mm
+Bikrlik k	Жёсткость k	Spring constant k
+Proporsionallik chegarasi	Предел пропорциональности	Limit of proportionality
+<b>Proporsionallik chegarasidan o‘tildi:</b> cho‘zilish yuklanishga proporsional emas, prujina asl holiga to‘liq qaytmasligi mumkin.	<b>Предел пропорциональности пройден:</b> удлинение не пропорционально нагрузке, пружина может не вернуться полностью в исходное состояние.	<b>Limit of proportionality passed:</b> extension is no longer proportional to load, and the spring may not return fully to its original length.
+Aravachalar to‘qnashuvi va impuls	Столкновение тележек и импульс	Trolley collision and momentum
+Grafik: impuls p(t)	График: импульс p(t)	Graph: momentum p(t)
+{#}-aravacha massasi	Масса тележки {#}	Mass of trolley {#}
+{#}-aravacha tezligi	Скорость тележки {#}	Velocity of trolley {#}
+{#}-aravacha impulsi m₁v₁	Импульс тележки {#}: m₁v₁	Momentum of trolley {#}: m₁v₁
+{#}-aravacha impulsi m₂v₂	Импульс тележки {#}: m₂v₂	Momentum of trolley {#}: m₂v₂
+Umumiy impuls (hozir)	Полный импульс (сейчас)	Total momentum (now)
+Umumiy impuls (boshida)	Полный импульс (вначале)	Total momentum (at the start)
+Kinetik energiya (hozir)	Кинетическая энергия (сейчас)	Kinetic energy (now)
+Masshtab {#}:{#}	Масштаб {#}:{#}	Scale {#}:{#}
+Energiyaning aylanishi: qiyalikdagi sharcha	Превращение энергии: шарик на склоне	Energy transfer: a ball on a slope
+Grafik: energiya E(t)	График: энергия E(t)	Graph: energy E(t)
+Energiya oqimi (Sankey) diagrammasi	Диаграмма потоков энергии (Санкей)	Energy flow (Sankey) diagram
+Boshlang‘ich balandlik h	Начальная высота h	Initial height h
+Potensial energiya mgh	Потенциальная энергия mgh	Gravitational potential energy mgh
+Kinetik energiya mv²/{#}	Кинетическая энергия mv²/{#}	Kinetic energy mv²/{#}
+Issiqlikka (isrof)	В тепло (потери)	To thermal energy (wasted)
+Jami	Всего	Total
+potensial energiya (boshida): {#}	потенциальная энергия (вначале): {#}	potential energy (at the start): {#}
+potensial: {#} ({#} %)	потенциальная: {#} ({#} %)	potential: {#} ({#}%)
+kinetik: {#} ({#} %)	кинетическая: {#} ({#} %)	kinetic: {#} ({#}%)
+issiqlik: {#} ({#} %)	тепло: {#} ({#} %)	thermal: {#} ({#}%)
+Sharcha nuqta deb olingan (aylanish energiyasi yo‘q)	Шарик принят за точку (энергия вращения не учитывается)	The ball is treated as a point (no rotational energy)
+Ishqalanishdagi isrof (butun yo‘lda)	Потери на трение (на всём пути)	Energy lost to friction (whole path)
+Og‘irlik markazi va ag‘darilish	Центр тяжести и опрокидывание	Centre of gravity and toppling
+Taxta qiyaligi θ	Наклон доски θ	Tilt of the board θ
+Asos eni	Ширина основания	Width of the base
+Og‘irlik markazi balandligi	Высота центра тяжести	Height of the centre of gravity
+og‘irlik markazi	центр тяжести	centre of gravity
+Ag‘darilish burchagi θ_kr = arctg(eni/{#} : balandlik)	Угол опрокидывания θ_кр = arctg(ширина/{#} : высота)	Toppling angle θ_c = arctan(width/{#} ÷ height)
+Qiyalik θ	Наклон θ	Tilt θ
+<b>Turg‘un:</b> og‘irlik chizig‘i tayanch yuzasi ichidan o‘tadi; og‘irlik momenti jismni joyiga qaytaradi.	<b>Устойчиво:</b> линия действия веса проходит внутри площади опоры; момент веса возвращает тело на место.	<b>Stable:</b> the line of action of the weight passes inside the base; the moment of the weight turns the object back.
+Og‘irlik chizig‘i — shartli tasvir	Линия веса — условное изображение	The weight line is schematic
+Sirpanish yo‘q deb olingan	Считаем, что скольжения нет	Sliding is assumed not to happen
+<b>Ag‘dariladi:</b> og‘irlik markazidan o‘tgan vertikal chiziq tayanch yuzasidan tashqariga chiqdi.	<b>Опрокидывается:</b> вертикаль через центр тяжести вышла за пределы площади опоры.	<b>Topples:</b> the vertical line through the centre of gravity falls outside the base.
+Bosim	Давление	Pressure
+G‘isht massasi	Масса кирпича	Mass of the brick
+Tayanch yog‘i	Опорная грань	Face it rests on
+eng katta yog‘i {#} × {#} cm	самая большая грань {#} × {#} см	largest face {#} × {#} cm
+o‘rta yog‘i {#} × {#} cm	средняя грань {#} × {#} см	middle face {#} × {#} cm
+eng kichik yog‘i {#} × {#} cm	самая маленькая грань {#} × {#} см	smallest face {#} × {#} cm
+botish ≈ {#} mm	погружение ≈ {#} мм	sinks ≈ {#} mm
+Bosim kuchi F = mg	Сила давления F = mg	Force F = mg
+Tayanch yuzasi A	Площадь опоры A	Contact area A
+Bosim p = F/A	Давление p = F/A	Pressure p = F/A
+kilopaskalda	в килопаскалях	in kilopascals
+kPa	кПа	kPa
+Botish chuqurligi bosimga proporsional deb olingan	Глубина погружения принята пропорциональной давлению	The depth of sinking is taken as proportional to pressure
+suv ({#} kg/m³)	вода ({#} кг/м³)	water ({#} kg/m³)
+sho‘r suv ({#} kg/m³)	солёная вода ({#} кг/м³)	salt water ({#} kg/m³)
+o‘simlik moyi ({#} kg/m³)	растительное масло ({#} кг/м³)	vegetable oil ({#} kg/m³)
+simob ({#} kg/m³)	ртуть ({#} кг/м³)	mercury ({#} kg/m³)
+Chuqurlik h	Глубина h	Depth h
+Zichlik ρ	Плотность ρ	Density ρ
+Bosim p = ρgh	Давление p = ρgh	Pressure p = ρgh
+Atmosfera bosimi alohida hisobga olinadi	Атмосферное давление учитывается отдельно	Atmospheric pressure is counted separately
+Bosim p = ρgh + p_atm	Давление p = ρgh + p_атм	Pressure p = ρgh + p_atm
+Atmosfera bosimi	Атмосферное давление	Atmospheric pressure
+Hisobga olinmaydi	Не учитывается	Not included
+Qo‘shiladi ({#} kPa)	Прибавляется ({#} кПа)	Added ({#} kPa)
+Quyosh paneli	Солнечная панель	Solar panel
+Panel uchun energiya oqimi (Sankey) diagrammasi	Диаграмма потоков энергии (Санкей) для панели	Energy flow (Sankey) diagram for the panel
+Panel yuzasi	Площадь панели	Area of the panel
+Panel FIK	КПД панели	Efficiency of the panel
+Nur va panel normali orasidagi burchak	Угол между лучом и нормалью к панели	Angle between the ray and the panel normal
+Panelga tushayotgan quvvat	Мощность падающего света	Power falling on the panel
+Elektr quvvat (foydali)	Электрическая мощность (полезная)	Electrical power (useful)
+Issiqlikka	В тепло	To thermal energy
+{#} soatda elektr energiya	Электроэнергия за {#} ч	Electrical energy in {#} h
+Quyosh nuri, W: {#}	Солнечный свет, Вт: {#}	Sunlight, W: {#}
+elektr: {#} ({#} %)	электричество: {#} ({#} %)	electrical: {#} ({#}%)
+issiqlik (isrof): {#} ({#} %)	тепло (потери): {#} ({#} %)	thermal (wasted): {#} ({#}%)
+Quyosh nurlanishi {#} W/m² (tik tushganda)	Солнечное излучение {#} Вт/м² (при отвесном падении)	Solar radiation {#} W/m² (at normal incidence)
+Quyosh nurlari — shartli tasvir	Солнечные лучи — условное изображение	Sun rays are schematic
+Kran yukni ko‘taradi: ish va quvvat	Кран поднимает груз: работа и мощность	A crane lifts a load: work and power
+Grafik: W(t)	График: W(t)	Graph: W(t)
+Ko‘tarish tezligi	Скорость подъёма	Lifting speed
+Ko‘tarish kuchi F = mg	Подъёмная сила F = mg	Lifting force F = mg
+Bajarilgan ish W = Fh	Совершённая работа W = Fh	Work done W = Fh
+Foydali quvvat P = W/t	Полезная мощность P = W/t	Useful power P = W/t
+Dvigatel iste’mol quvvati P/FIK	Потребляемая мощность двигателя P/КПД	Input power of the motor P/efficiency
+Yuk tekis (o‘zgarmas tezlikda) ko‘tariladi	Груз поднимается равномерно (с постоянной скоростью)	The load rises at constant speed
+Dvigatel FIK	КПД двигателя	Efficiency of the motor
+Ko‘tarish balandligi	Высота подъёма	Lifting height
+Quyosh balandligi	Высота Солнца	Height of the Sun
+Panel qiyaligi	Наклон панели	Tilt of the panel
+Yo‘l s	Путь s	Distance s
+Qattiq jism: g‘isht qumda	Твёрдое тело: кирпич на песке	Solid: a brick on sand
+Suyuqlik: chuqurlik bo‘yicha bosim	Жидкость: давление на глубине	Liquid: pressure at depth
+Aravachalar bir-biriga yaqinlashmaydi: {#}-aravacha tezligi {#}-sidan katta bo‘lsin.	Тележки не сближаются: скорость тележки {#} должна быть больше скорости тележки {#}.	The trolleys are not approaching each other: trolley {#} must move faster than trolley {#}.

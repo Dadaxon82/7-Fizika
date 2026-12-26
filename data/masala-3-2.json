@@ -1,0 +1,482 @@
+{
+"F7-B03-M02-T03": {
+"s": "sayyora",
+"P": {
+"m": 1
+},
+"h": "m = 1 kg",
+"giv": {},
+"say": [
+[
+"1 kg jismning Yerdagi og‘irligi ≈ 10 N.",
+"Вес тела массой 1 кг на Земле ≈ 10 Н.",
+"A 1 kg object weighs ≈ 10 N on Earth."
+],
+[
+"Oyga olib borilsa, massasi va og‘irligi haqida nima deysiz? Yupiterga olib borilsa-chi?",
+"Что вы скажете о его массе и весе на Луне? А на Юпитере?",
+"What can you say about its mass and weight on the Moon? And on Jupiter?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-T01": {
+"s": "sayyora",
+"P": {
+"m": 1
+},
+"h": "W = m · g",
+"giv": {
+"W": [
+9.8,
+"N"
+],
+"m": [
+1,
+"kg"
+]
+},
+"say": [
+[
+"Massa, og‘irlik va gravitatsiya.",
+"Масса, вес и гравитация.",
+"Mass, weight and gravity."
+],
+[
+"Og‘irlik kuchiga ta’rif bering. Massa va og‘irlik kuchini bog‘lovchi formula. Yerda g ning qabul qilingan qiymati. Xalqaro kosmik stansiyadagi astronavt «vaznsiz»mi?",
+"Дайте определение силы тяжести. Формула, связывающая массу и силу тяжести. Принятое значение g на Земле. Находится ли астронавт на Международной космической станции в «невесомости»?",
+"Define weight. The equation linking mass and weight. The accepted value of g on Earth. Is an astronaut on the International Space Station “weightless”?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-T02": {
+"s": "sakrash",
+"P": {
+"v": 2.5
+},
+"h": "g = 9,8 N/kg · g = 24,8 N/kg",
+"giv": {},
+"say": [
+[
+"Bino ichida skaydayving: odam havo oqimida muallaq turibdi. Yupiterlik jonzotlar Yerda sakrash musobaqasida.",
+"Скайдайвинг в помещении: человек висит в потоке воздуха. Жители Юпитера участвуют в прыжках на Земле.",
+"Indoor skydiving: a person floats in a stream of air. Creatures from Jupiter take part in a jumping contest on Earth."
+],
+[
+"Yerdagi binoda va ochiq kosmosda muallaq odamni gorizontal siljitish uchun kerakli kuchlarni solishtiring. Musobaqada kim g‘olib bo‘ladi?",
+"Сравните силы, нужные, чтобы сдвинуть по горизонтали человека, висящего в воздухе в здании на Земле и в открытом космосе. Кто победит в соревновании?",
+"Compare the forces needed to push a floating person sideways in a building on Earth and in open space. Who wins the contest?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O01": {
+"s": "sayyora",
+"P": {
+"m": 4
+},
+"h": "m = 4 kg",
+"giv": {},
+"say": [
+[
+"Xaridor: «Bu qovunning og‘irligi 4 kg», dedi.",
+"Покупатель сказал: «Вес этой дыни 4 кг».",
+"A customer says: “The weight of this melon is 4 kg.”"
+],
+[
+"Fizika tilida gapni to‘g‘rilang. Do‘kondagi elektron tarozi aslida nimani sezadi?",
+"Исправьте фразу на языке физики. Что на самом деле чувствует электронный прибор в магазине?",
+"Correct the sentence in the language of physics. What does an electronic shop scale really sense?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O02": {
+"s": "sayyora",
+"P": {
+"m": 3.5
+},
+"h": "m = 3,5 kg",
+"giv": {
+"m": [
+3.5,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+]
+},
+"say": [
+[
+"Maktab sumkasining massasi 3,5 kg.",
+"Масса школьной сумки 3,5 кг.",
+"A school bag has a mass of 3.5 kg."
+],
+[
+"Yerda unga ta’sir qiluvchi og‘irlik kuchini toping.",
+"Найдите силу тяжести, действующую на неё на Земле.",
+"Find its weight on Earth."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O03": {
+"s": "sakrash",
+"P": {
+"v": 2
+},
+"h": "m = 160 kg · g = 1,6 N/kg",
+"giv": {
+"m": [
+160,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+]
+},
+"say": [
+[
+"Astronavt skafandri bilan 160 kg. Oyda g = 1,6 N/kg.",
+"Астронавт в скафандре имеет массу 160 кг. На Луне g = 1,6 Н/кг.",
+"An astronaut in a spacesuit has a mass of 160 kg. On the Moon g = 1.6 N/kg."
+],
+[
+"Oydagi og‘irligi qancha? Yerda bu yuk qancha tortar edi?",
+"Каков его вес на Луне? Сколько весил бы этот груз на Земле?",
+"What is the weight on the Moon? What would the same load weigh on Earth?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O04": {
+"s": "sayyora",
+"P": {
+"m": 1.5
+},
+"h": "W = 14,7 N",
+"giv": {
+"W": [
+14.7,
+"N"
+],
+"g": [
+3.7,
+"N/kg"
+],
+"m": [
+1.5,
+"kg"
+]
+},
+"say": [
+[
+"Dinamometrga osilgan tosh Yerda 14,7 N ni ko‘rsatdi.",
+"Камень, подвешенный к динамометру, на Земле показал 14,7 Н.",
+"A stone hung from a newton meter on Earth reads 14.7 N."
+],
+[
+"Toshning massasini toping. Marsda (g = 3,7 N/kg) dinamometr nimani ko‘rsatadi?",
+"Найдите массу камня. Что покажет динамометр на Марсе (g = 3,7 Н/кг)?",
+"Find the mass of the stone. What will the meter read on Mars (g = 3.7 N/kg)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O05": {
+"s": "sayyora",
+"P": {
+"m": 2.5
+},
+"h": "m = 2,5 kg · W = 21,5 N",
+"giv": {
+"W": [
+21.5,
+"N"
+],
+"m": [
+2.5,
+"kg"
+]
+},
+"say": [
+[
+"Noma’lum sayyorada 2,5 kg asbob 21,5 N tortdi.",
+"На неизвестной планете прибор массой 2,5 кг весит 21,5 Н.",
+"On an unknown planet a 2.5 kg instrument weighs 21.5 N."
+],
+[
+"Shu sayyorada g ni toping.",
+"Найдите g на этой планете.",
+"Find g on this planet."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O06": {
+"s": "lift",
+"P": {},
+"h": "5 · 72 kg",
+"f": "8-3",
+"nl": 1,
+"giv": {
+"n": [
+5,
+""
+],
+"m": [
+72,
+"kg"
+],
+"g": [
+9.8,
+"N/kg"
+]
+},
+"say": [
+[
+"Liftda «400 kg» deb yozilgan. Unga massasi 72 kg dan bo‘lgan 5 kishi kirdi.",
+"В лифте написано «400 кг». Вошли 5 человек массой по 72 кг.",
+"A lift is marked “400 kg”. Five people of 72 kg each get in."
+],
+[
+"Yo‘lovchilarning umumiy og‘irligini toping.",
+"Найдите общий вес пассажиров.",
+"Find the total weight of the passengers."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O07": {
+"s": "fazogir",
+"P": {
+"F": 200,
+"m": 800
+},
+"h": "m = 100 kg",
+"f": "3-4",
+"giv": {},
+"say": [
+[
+"Kosmik stansiyada astronavt 100 kg li qutini qo‘lda osongina ushlab turadi, lekin uni itarib yuborganda katta kuch kerak bo‘ladi.",
+"На космической станции астронавт легко удерживает ящик массой 100 кг, но чтобы его толкнуть, нужна большая сила.",
+"On a space station an astronaut easily holds a 100 kg box, but pushing it needs a large force."
+],
+[
+"Buni massa va og‘irlik tushunchalari bilan tushuntiring. Stansiyada (400 km balandlikda) g nolga tengmi?",
+"Объясните это с помощью понятий массы и веса. Равно ли g нулю на станции (высота 400 км)?",
+"Explain this using mass and weight. Is g zero at the station, 400 km up?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O08": {
+"s": "sayyora",
+"P": {
+"m": 4
+},
+"h": "W = 45 N · g = 1,6 N/kg",
+"giv": {
+"W": [
+45,
+"N"
+],
+"g": [
+1.6,
+"N/kg"
+]
+},
+"say": [
+[
+"Bola Yerda 45 N dan og‘ir yukni ko‘tara olmaydi.",
+"Ребёнок на Земле не может поднять груз тяжелее 45 Н.",
+"A child cannot lift more than 45 N on Earth."
+],
+[
+"Oyda (g = 1,6 N/kg) u eng ko‘pi bilan necha kg ko‘tara oladi?",
+"Сколько килограммов он поднимет на Луне (g = 1,6 Н/кг), самое большее?",
+"What is the greatest mass the child could lift on the Moon (g = 1.6 N/kg)?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O09": {
+"s": "sayyora",
+"P": {
+"m": 4
+},
+"h": "49 N · 18,5 N · 8,0 N",
+"giv": {
+"W": [
+18.5,
+"N"
+],
+"m": [
+5,
+"kg"
+]
+},
+"say": [
+[
+"Jadvalda uch osmon jismida bir xil yukning og‘irligi berilgan.",
+"В таблице дан вес одного и того же груза на трёх небесных телах.",
+"The table gives the weight of the same load on three worlds."
+],
+[
+"B jism uchun g ni toping (yuk massasi 5,0 kg). Qaysi jism Oy bo‘lishi mumkin? Nega?",
+"Найдите g для тела B (масса груза 5,0 кг). Какое тело может быть Луной? Почему?",
+"Find g for world B (the load has a mass of 5.0 kg). Which world could be the Moon? Why?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O10": {
+"s": "strob",
+"P": {
+"p": 0
+},
+"h": "0,6 s · 1,9 s",
+"giv": {},
+"say": [
+[
+"Tajribada balandlikdan ikkita qog‘oz varag‘i tashlandi: biri tekis, ikkinchisi g‘ijimlangan. G‘ijimlangani 0,6 s da, tekisi 1,9 s da tushdi.",
+"В опыте с одной высоты бросили два листа бумаги: ровный и скомканный. Скомканный упал за 0,6 с, ровный — за 1,9 с.",
+"Two sheets of paper are dropped from the same height, one flat and one crumpled. The crumpled one lands in 0.6 s and the flat one in 1.9 s."
+],
+[
+"Massalar teng. Nega vaqtlar har xil? Tajribani havosiz idishda takrorlasak, nima bo‘ladi?",
+"Массы равны. Почему время разное? Что будет, если повторить опыт в сосуде без воздуха?",
+"The masses are equal. Why are the times different? What happens if the experiment is repeated in a vessel without air?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O11": {
+"s": "tarozi",
+"P": {
+"m": 450,
+"p": 1
+},
+"h": "W = 5,6 N · g = 1,6 N/kg",
+"giv": {
+"W": [
+5.6,
+"N"
+],
+"g": [
+1.6,
+"N/kg"
+]
+},
+"say": [
+[
+"Kosmik kemaga yangi asbob olish kerak. Pallali tarozi va prujinali dinamometr taklif qilindi. Oyda namuna massasini o‘lchash zarur.",
+"Для космической экспедиции нужен прибор. Предложены рычажные весы и пружинный динамометр. На Луне надо измерить массу образца.",
+"A space mission needs an instrument. A beam balance and a spring newton meter are suggested. The mass of a sample must be measured on the Moon."
+],
+[
+"Oyda dinamometr namunani 5,6 N deb ko‘rsatdi. Namuna massasini toping (g = 1,6 N/kg). Qaysi asbobni tanlaysiz? Ikkala tomonni ham dalillang.",
+"На Луне динамометр показал для образца 5,6 Н. Найдите его массу (g = 1,6 Н/кг). Какой прибор выберете? Приведите доводы за и против.",
+"On the Moon the newton meter reads 5.6 N for the sample. Find its mass (g = 1.6 N/kg). Which instrument would you choose? Give arguments for and against."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M02-O12": {
+"s": "sakrash",
+"P": {
+"v": 3.5
+},
+"h": "h = 0,60 m · g = 3,7 N/kg",
+"giv": {
+"h1": [
+0.6,
+"m"
+],
+"g1": [
+9.8,
+"N/kg"
+],
+"g2": [
+3.7,
+"N/kg"
+]
+},
+"say": [
+[
+"Siz Marsdagi stadion uchun basketbol maydonini loyihalaysiz. Yerda halqa 3,05 m balandlikda, o‘yinchi 0,60 m sakraydi. Marsda g = 3,7 N/kg.",
+"Вы проектируете баскетбольную площадку для стадиона на Марсе. На Земле кольцо на высоте 3,05 м, игрок прыгает на 0,60 м. На Марсе g = 3,7 Н/кг.",
+"You design a basketball court for a stadium on Mars. On Earth the ring is 3.05 m high and a player jumps 0.60 m. On Mars g = 3.7 N/kg."
+],
+[
+"Sakrash balandligi g ga teskari proporsional. Marsda o‘yinchi qancha sakraydi? Halqa balandligi, maydon va shift uchun o‘z loyihangizni bering va asoslang.",
+"Высота прыжка обратно пропорциональна g. На сколько подпрыгнет игрок на Марсе? Предложите высоту кольца, размеры площадки и потолка, обоснуйте.",
+"Jump height is inversely proportional to g. How high does the player jump on Mars? Propose the height of the ring, the court and the ceiling and give reasons."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

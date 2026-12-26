@@ -82,6 +82,12 @@ def inner(el):
     return norm("".join(str(c) for c in el.contents))
 
 
+def past(html):
+    """Oddiy matndagi «F_y» → F<sub>y</sub> (teg, skript va \\(…\\) formulalariga tegilmaydi)."""
+    return re.sub(r"<script.*?</script>|<style.*?</style>|<title.*?</title>|<[^>]*>|\\\(.*?\\\)|\\\[.*?\\\]|(?<![A-Za-zА-я_\\])([A-Za-z])_([^\W_](?:(?![²³])[\w‘’])*)",
+                  lambda m: f"{m[1]}<sub>{m[2]}</sub>" if m[1] else m[0], html, flags=re.S)
+
+
 class Page:
     def __init__(self, name, html):
         self.name = name
@@ -134,7 +140,7 @@ class Page:
                 continue
             if c.name == "svg":  # rasm yorliqlari ham tarjima qilinadi
                 for tx in c.find_all("text"):
-                    if has_words(tx.get_text()):
+                    if re.search(r"[^\W\d_]", tx.get_text()):  # «600 N» ham: RU da birlik «Н»
                         tx["data-i"] = self._add(inner(tx))
                 continue
             if c.name in SKIP:
@@ -180,7 +186,7 @@ class Page:
             self.voice.append({"id": vid, "k": keys, "f": f, "h": blk.name in ("h1", "h2", "h3", "h4")})
 
     def html(self):
-        return str(self.soup)
+        return past(str(self.soup))
 
 
 # ---------------- Tarjima xotirasi ----------------
@@ -210,7 +216,10 @@ class TM:
         return e.get(lang)
 
 
-def emit(root, pages, tm, full_pages=()):
+MUZ = re.compile(r"(mavzu|mashq|model)-1-\d\.html$")
+
+
+def emit(root, pages, tm, full_pages=(), avto=None):
     """i18n/<sahifa>.{uz,ru,en}.json, voice/<sahifa>.json va qamrov hisobotini yozadi."""
     os.makedirs(os.path.join(root, "i18n"), exist_ok=True)
     os.makedirs(os.path.join(root, "voice"), exist_ok=True)
@@ -222,8 +231,10 @@ def emit(root, pages, tm, full_pages=()):
             out = {}
             for k, uz in p.units.items():
                 if lang == "uz":
-                    out[k] = uz; continue
+                    out[k] = past(uz); continue
                 v = tm.get(k, uz, lang)
+                if v is None and avto and p.name in full_pages:  # matn.py: L() ro‘yxati va qoliplar
+                    v = avto(uz, lang, p.name)
                 if v is None and k in p.neutral:
                     v = re.sub(r"(?<=\d),(?=\d)", ".", uz) if lang == "en" else uz  # EN: o‘nli kasr nuqta bilan (14,2 → 14.2)
                 if v is None:
@@ -231,11 +242,13 @@ def emit(root, pages, tm, full_pages=()):
                     if p.name in full_pages:
                         todo.setdefault(p.name, {})[k] = {"uz": uz}
                     continue
-                out[k] = v
+                out[k] = past(v)
+            if MUZ.match(p.name):
+                continue
             with open(os.path.join(root, "i18n", f"{base}.{lang}.json"), "w", encoding="utf-8", newline="\n") as fh:
                 json.dump(out, fh, ensure_ascii=False, indent=0, sort_keys=False)
                 fh.write("\n")
-        if p.voice:
+        if p.voice and not MUZ.match(p.name):
             with open(os.path.join(root, "voice", f"{base}.json"), "w", encoding="utf-8", newline="\n") as fh:
                 json.dump(p.voice, fh, ensure_ascii=False, indent=0)
                 fh.write("\n")

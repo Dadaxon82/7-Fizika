@@ -132,3 +132,25 @@ a.btn.primary { background:linear-gradient(135deg,#2563eb,#06b6d4); color:#fff; 
 .m3d { display:block; width:100%; height:min(80vh,660px); border:0; }
 .m3d-bar { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin-top:.7rem; }
 @media (max-width:760px){ .m3d { height:1250px; } }
+/* boyitilgan sahifalar (gen/boyit.py): rasm, juft rasm, to‘ldiriladigan jadval */
+.foto { margin:1rem 0; } .foto img { display:block; width:100%; max-height:26rem; object-fit:cover; border-radius:.75rem; background:var(--surface,transparent); } .foto figcaption { margin:.5rem 0 0; font-size:.92em; color:var(--muted,inherit); }
+.foto-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:1rem; margin:1rem 0; } .foto-grid .foto { margin:0; } .foto-grid img { aspect-ratio:3/2; }
+.jad-nom { margin:1rem 0 .3rem; } .katak { width:100%; min-width:7rem; padding:.45rem .6rem; border:1px solid var(--line); border-radius:.5rem; background:var(--card,transparent); color:inherit; font:inherit; }
+/* uch sahifali andoza, yechim muharriri (js/yechim.js) va masala sahnasi */
+.uch { border-bottom:1px solid var(--line); } .uch .container { display:flex; gap:.5rem; padding-top:.7rem; padding-bottom:.7rem; overflow-x:auto; }
+.uch a { display:flex; align-items:center; gap:.5rem; min-height:44px; padding:.3rem .9rem .3rem .4rem; border:1px solid var(--line); border-radius:999px; text-decoration:none; color:inherit; font-weight:600; font-size:.9rem; white-space:nowrap; }
+.uch a b { display:grid; place-items:center; width:1.8rem; height:1.8rem; border-radius:50%; background:#33415566; font:700 .85rem 'JetBrains Mono',monospace; } .uch a[aria-current] { border-color:#22d3ee; background:#0891b222; } .uch a[aria-current] b { background:#0891b2; color:#fff; }
+.y3d { margin:.6rem 0; } .m3d-m { display:block; width:100%; height:min(62vh,430px); border:0; border-radius:12px; background:#050a18; } @media (max-width:760px){ .m3d-m { height:min(74vh,470px); } }
+.ysub { margin:.7rem 0; padding:.5rem .7rem; border-left:2px solid var(--line); } .ysub details.sol:not(.ready) { display:none; }
+.y-ed { margin-top:.4rem; } .y-keys { display:flex; flex-wrap:wrap; gap:.3rem; margin:.5rem 0; position:sticky; top:4.2rem; z-index:3; padding:.35rem; border-radius:10px; background:#0b1424f2; border:1px solid var(--line); }
+.y-keys button { min-width:40px; min-height:40px; padding:0 .55rem; border-radius:8px; border:1px solid var(--line); background:#13203a; color:#e2e8f0; font:600 .9rem 'JetBrains Mono',monospace; cursor:pointer; } .y-keys .u { color:#fcd34d; }
+[data-theme="light"] .y-keys { background:#fffffff2; } [data-theme="light"] .y-keys button { background:#f1f5f9; color:#0f172a; } [data-theme="light"] .y-keys .u { color:#92400e; }
+.y-row { display:grid; grid-template-columns:minmax(9rem,13rem) 1fr; gap:.2rem .8rem; align-items:center; padding:.35rem .5rem; border-left:3px solid transparent; border-radius:8px; } .y-row label { display:flex; align-items:center; gap:.45rem; font-weight:600; font-size:.88rem; }
+.y-n { flex:none; display:grid; place-items:center; width:1.45rem; height:1.45rem; border-radius:50%; background:#33415588; font:700 .72rem 'JetBrains Mono',monospace; } .y-st { margin-left:auto; font-style:normal; font-weight:800; color:var(--muted); }
+.y-row input, .y-row textarea { width:100%; min-height:44px; padding:.45rem .7rem; border-radius:10px; border:1px solid var(--line); background:#0b1424; color:#e2e8f0; font:600 1rem 'JetBrains Mono',monospace; } .y-row textarea { font-family:inherit; font-weight:500; }
+[data-theme="light"] .y-row input, [data-theme="light"] .y-row textarea { background:#fff; color:#0f172a; } .y-row.ok { border-left-color:#10b981; } .y-row.ok .y-st { color:#10b981; } .y-row.no { border-left-color:#f43f5e; background:#e11d4814; } .y-row.no .y-st { color:#f43f5e; } .y-row.no input, .y-row.no textarea { border-color:#f43f5e; }
+.y-pv { grid-column:2; min-height:0; overflow-x:auto; } .y-pv:empty { display:none; } .y-sep { margin-right:.4rem; } .y-ref { display:flex; flex-wrap:wrap; gap:.35rem; } .y-ref button { min-height:40px; font-size:.8rem; } .y-ref [aria-pressed="true"] { border-color:#22d3ee; }
+.y-calc { margin:.4rem 0; } .y-calc output { font:700 1rem 'JetBrains Mono',monospace; }
+@media (max-width:640px){ .y-row { grid-template-columns:1fr; } .y-pv { grid-column:1; } .y-keys { flex-wrap:nowrap; overflow-x:auto; } .y-keys button { flex:none; } }
+.manba { font-size:.8em; color:var(--muted,inherit); } .foto svg image { image-rendering:auto; }
+.y-row input, .y-row textarea { scroll-margin-top:9rem; }

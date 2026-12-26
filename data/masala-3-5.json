@@ -1,0 +1,862 @@
+{
+"F7-B03-M05-T04": {
+"s": "mashina",
+"P": {
+"F": 300
+},
+"h": "m = 600 kg · v = 15 m/s · 30 N · 10 s",
+"f": "3-1",
+"giv": {
+"m": [
+600,
+"kg"
+],
+"v": [
+15,
+"m/s"
+],
+"F": [
+30,
+"N"
+],
+"t": [
+10,
+"s"
+],
+"p1": [
+9000,
+"kg·m/s"
+]
+},
+"say": [
+[
+"600 kg avtomobil 15 m/s da; 30 N natijaviy kuch 10 s ta’sir qiladi.",
+"Автомобиль массой 600 кг движется со скоростью 15 м/с; равнодействующая сила 30 Н действует 10 с.",
+"A 600 kg car moves at 15 m/s; a resultant force of 30 N acts for 10 s."
+],
+[
+"Avtomobil impulsi. Kuch impulsi. Keyingi impuls.",
+"Импульс автомобиля. Импульс силы. Конечный импульс.",
+"The momentum of the car. Impulse. The final momentum."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-T05": {
+"s": "raketa",
+"P": {},
+"h": "10,5 g · 553 m/s;  500 N · 600 s",
+"f": "6-2",
+"giv": {
+"m": [
+10.5,
+"g"
+],
+"v": [
+553,
+"m/s"
+],
+"F": [
+500,
+"N"
+],
+"t": [
+600,
+"s"
+]
+},
+"say": [
+[
+"Impuls hisoblari.",
+"Расчёты импульса.",
+"Momentum calculations."
+],
+[
+"Tezligi 553 m/s, massasi 10,5 g bo‘lgan o‘q impulsi. Raketaga 500 N kuch 600 s ta’sir qildi. Impulsi qanchaga ortadi?",
+"Импульс пули массой 10,5 г при скорости 553 м/с. На ракету 600 с действует сила 500 Н. На сколько возрастёт её импульс?",
+"The momentum of a 10.5 g bullet moving at 553 m/s. A force of 500 N acts on a rocket for 600 s. By how much does its momentum increase?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-T06": {
+"s": "yostiq",
+"P": {
+"v": 15,
+"T": 0.15
+},
+"h": "m = 70 kg · 15 m/s · 0,03 s · 0,15 s",
+"giv": {
+"m": [
+70,
+"kg"
+],
+"v": [
+15,
+"m/s"
+],
+"t": [
+0.15,
+"s"
+]
+},
+"say": [
+[
+"70 kg maneken 15 m/s dan to‘xtaydi: yostiqchasiz 0,03 s da, yostiqcha bilan 0,15 s da.",
+"Манекен массой 70 кг останавливается с 15 м/с: без подушки за 0,03 с, с подушкой за 0,15 с.",
+"A 70 kg dummy stops from 15 m/s: in 0.03 s without an airbag and in 0.15 s with one."
+],
+[
+"Yostiqchasiz kuch. Yostiqcha bilan kuch.",
+"Сила без подушки. Сила с подушкой.",
+"The force without an airbag. The force with an airbag."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-T07": {
+"s": "yostiq",
+"P": {
+"v": 15,
+"T": 0.2
+},
+"h": "m = 100 kg · v = 60 m/s · t = 0,25 s",
+"giv": {
+"m": [
+100,
+"kg"
+],
+"v": [
+60,
+"m/s"
+],
+"t": [
+0.25,
+"s"
+],
+"g": [
+9.8,
+"N/kg"
+],
+"F": [
+24000,
+"N"
+],
+"W": [
+980,
+"N"
+]
+},
+"say": [
+[
+"Supermen: massasi 100 kg, 0,25 s da sakrab 60 m/s tezlikda yuqoriga uchadi.",
+"Супермен массой 100 кг отталкивается за 0,25 с и летит вверх со скоростью 60 м/с.",
+"Superman (100 kg) pushes off in 0.25 s and flies upwards at 60 m/s."
+],
+[
+"Sakrash uchun kerakli kuch. Unga ta’sir qiluvchi og‘irlik kuchi. Sakrash kuchi og‘irlikdan necha marta katta?",
+"Сила, нужная для прыжка. Действующая на него сила тяжести. Во сколько раз сила прыжка больше силы тяжести?",
+"The force needed for the jump. His weight. How many times larger than his weight is the jumping force?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-T08": {
+"s": "raketka",
+"P": {
+"m": 3,
+"v": 20
+},
+"h": "3,0 kg · 20 m/s · 18 m/s · 0,25 kg",
+"giv": {
+"m": [
+0.25,
+"kg"
+],
+"v1": [
+20,
+"m/s"
+],
+"v2": [
+18,
+"m/s"
+],
+"p": [
+6,
+"kg·m/s"
+]
+},
+"say": [
+[
+"Raketka 3,0 kg: urishdan oldin 20 m/s, keyin 18 m/s; tinch turgan to‘p 0,25 kg.",
+"Ракетка 3,0 кг: до удара 20 м/с, после 18 м/с; неподвижный мяч 0,25 кг.",
+"A 3.0 kg racket: 20 m/s before the hit, 18 m/s after; a stationary ball of 0.25 kg."
+],
+[
+"Raketka yo‘qotgan impuls. To‘p tezligi.",
+"Импульс, потерянный ракеткой. Скорость мяча.",
+"The momentum lost by the racket. The speed of the ball."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-T09": {
+"s": "yostiq",
+"P": {
+"v": 13,
+"T": 0.17
+},
+"h": "m = 83 kg · v = 13 m/s · t = 0,17 s",
+"giv": {
+"m": [
+83,
+"kg"
+],
+"v": [
+13,
+"m/s"
+],
+"p": [
+1250,
+"kg·m/s"
+],
+"t": [
+0.17,
+"s"
+]
+},
+"say": [
+[
+"83 kg maneken avtomobilda 13 m/s tezlikda betonga urildi.",
+"Манекен массой 83 кг в автомобиле врезался в бетон со скоростью 13 м/с.",
+"An 83 kg dummy in a car hit concrete at 13 m/s."
+],
+[
+"Maneken impulsi. Boshqa sinovda impuls 0,17 s da 1250 kg·m/s ga o‘zgardi. O‘rtacha kuch? Kamar va siqiladigan zonalar jarohatni qanday kamaytiradi?",
+"Импульс манекена. В другом испытании импульс изменился на 1250 кг·м/с за 0,17 с. Средняя сила? Как ремень и сминаемые зоны уменьшают травмы?",
+"The dummy’s momentum. In another test the momentum changed by 1250 kg·m/s in 0.17 s. What was the average force? How do a seat belt and crumple zones reduce injuries?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-T01": {
+"s": "parashyut",
+"P": {
+"to": 15,
+"m": 80
+},
+"h": "m = 80 kg · 15 m/s · 5 m/s",
+"f": "2-4",
+"giv": {
+"m": [
+80,
+"kg"
+],
+"v": [
+15,
+"m/s"
+],
+"v1": [
+15,
+"m/s"
+],
+"v2": [
+5,
+"m/s"
+]
+},
+"say": [
+[
+"80 kg parashyutchi 15 m/s tezlikda tushmoqda; parashyut ochilgach, tezlik 5 m/s ga tushdi.",
+"Парашютист массой 80 кг падает со скоростью 15 м/с; после раскрытия парашюта скорость уменьшилась до 5 м/с.",
+"An 80 kg parachutist falls at 15 m/s; after the parachute opens the speed drops to 5 m/s."
+],
+[
+"Parashyutchi impulsi. Parashyut ochilganda paydo bo‘lgan kuch impulsi (impuls o‘zgarishi).",
+"Импульс парашютиста. Импульс силы при раскрытии парашюта (изменение импульса).",
+"The parachutist’s momentum. The impulse when the parachute opens (the change of momentum)."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-T02": {
+"s": "vagon",
+"P": {
+"m1": 1000,
+"m2": 2000,
+"v": 9,
+"e": 0
+},
+"h": "1000 kg · 9,0 m/s · 2000 kg",
+"giv": {
+"m": [
+2000,
+"kg"
+],
+"v": [
+9,
+"m/s"
+],
+"m1": [
+1000,
+"kg"
+],
+"m2": [
+2000,
+"kg"
+],
+"v1": [
+9,
+"m/s"
+],
+"u": [
+3,
+"m/s"
+]
+},
+"say": [
+[
+"1000 kg vagon 9,0 m/s da turgan 2000 kg vagonga urilib, ulanib qoldi.",
+"Вагон массой 1000 кг при скорости 9,0 м/с ударил стоящий вагон массой 2000 кг и сцепился с ним.",
+"A 1000 kg wagon at 9.0 m/s hit a stationary 2000 kg wagon and coupled to it."
+],
+[
+"Harakatdagi vagon impulsi. Nega ikkinchi vagon impulsi nol edi? To‘qnashuvdan keyingi umumiy massa. Birgalikdagi tezlik. Avval turgan vagonning keyingi impulsi.",
+"Импульс движущегося вагона. Почему импульс второго вагона был равен нулю? Общая масса после столкновения. Общая скорость. Импульс вагона, который раньше стоял.",
+"The momentum of the moving wagon. Why was the momentum of the second wagon zero? The total mass after the collision. Their common speed. The final momentum of the wagon that was at rest."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-T03": {
+"s": "yostiq",
+"P": {
+"v": 15,
+"T": 0.2
+},
+"h": "m = 500 kg · 200 N · 12 s · 0,5 s",
+"giv": {
+"F": [
+200,
+"N"
+],
+"t": [
+0.5,
+"s"
+],
+"m": [
+500,
+"kg"
+],
+"v0": [
+10,
+"m/s"
+],
+"v": [
+14.8,
+"m/s"
+]
+},
+"say": [
+[
+"500 kg avtomobil 10 m/s da; unga 200 N kuch 12 s ta’sir qiladi. Keyin avtomobil devorga urilib, 0,5 s da to‘xtaydi.",
+"Автомобиль массой 500 кг движется со скоростью 10 м/с; на него 12 с действует сила 200 Н. Затем автомобиль врезается в стену и останавливается за 0,5 с.",
+"A 500 kg car moves at 10 m/s; a force of 200 N acts on it for 12 s. The car then hits a wall and stops in 0.5 s."
+],
+[
+"Tezlatuvchi kuch impulsi. Tezlanishdan keyingi tezlik. Devorga urilishdagi o‘rtacha kuch.",
+"Импульс ускоряющей силы. Скорость после разгона. Средняя сила при ударе о стену.",
+"The impulse of the accelerating force. The speed after accelerating. The average force when it hits the wall."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O01": {
+"s": "vagon",
+"P": {
+"m1": 1000,
+"m2": 3000,
+"v": 5,
+"e": 0
+},
+"h": "p = m · v",
+"giv": {},
+"say": [
+[
+"Bir xil 5 km/h tezlikda odam va yuk mashinasi harakatlanmoqda. Mashinani to‘xtatish ancha qiyin.",
+"Человек и грузовик движутся с одинаковой скоростью 5 км/ч. Грузовик остановить гораздо труднее.",
+"A person and a lorry both move at 5 km/h. The lorry is much harder to stop."
+],
+[
+"Buni impuls bilan tushuntiring. Kichik jism impulsi katta bo‘lishi mumkinmi? Misol keltiring.",
+"Объясните это с помощью импульса. Может ли импульс маленького тела быть большим? Приведите пример.",
+"Explain this using momentum. Can a small object have a large momentum? Give an example."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O02": {
+"s": "raketka",
+"P": {
+"m": 3,
+"v": 25
+},
+"h": "m = 0,43 kg · v = 25 m/s",
+"giv": {
+"m": [
+0.43,
+"kg"
+],
+"v": [
+25,
+"m/s"
+]
+},
+"say": [
+[
+"Futbol to‘pining massasi 0,43 kg, tezligi 25 m/s.",
+"Масса футбольного мяча 0,43 кг, скорость 25 м/с.",
+"A football has a mass of 0.43 kg and moves at 25 m/s."
+],
+[
+"To‘p impulsini toping.",
+"Найдите импульс мяча.",
+"Find the momentum of the ball."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O03": {
+"s": "yostiq",
+"P": {
+"v": 14,
+"T": 0.13
+},
+"h": "m = 65 kg · v = 14 m/s · t = 0,13 s",
+"giv": {
+"m": [
+65,
+"kg"
+],
+"v": [
+14,
+"m/s"
+],
+"t": [
+0.13,
+"s"
+]
+},
+"say": [
+[
+"Avtomobil to‘qnashganda 65 kg li yo‘lovchi 14 m/s dan to‘xtaydi. Xavfsizlik yostiqchasi to‘xtash vaqtini 0,13 s ga uzaytiradi.",
+"При столкновении пассажир массой 65 кг останавливается со скорости 14 м/с. Подушка безопасности увеличивает время остановки до 0,13 с.",
+"In a crash a 65 kg passenger is brought to rest from 14 m/s. The airbag lengthens the stopping time to 0.13 s."
+],
+[
+"Yo‘lovchiga ta’sir qiluvchi o‘rtacha kuchni toping.",
+"Найдите среднюю силу, действующую на пассажира.",
+"Find the average force on the passenger."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O04": {
+"s": "konki",
+"P": {
+"m1": 60,
+"m2": 45,
+"J": 70
+},
+"h": "60 kg · 45 kg · 1,6 m/s",
+"giv": {
+"m1": [
+60,
+"kg"
+],
+"m2": [
+45,
+"kg"
+],
+"u2": [
+1.6,
+"m/s"
+]
+},
+"say": [
+[
+"Muz ustida 60 kg li konkichi 45 kg li qizchani itardi. Qizcha 1,6 m/s tezlik oldi. Avval ikkalasi tinch turgan.",
+"На льду конькобежец массой 60 кг оттолкнул девочку массой 45 кг. Девочка получила скорость 1,6 м/с. Сначала оба стояли.",
+"On ice a 60 kg skater pushes a 45 kg girl. She moves off at 1.6 m/s. Both were at rest before."
+],
+[
+"Konkichi qanday tezlik oladi?",
+"Какую скорость получит конькобежец?",
+"What speed does the skater get?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O05": {
+"s": "raketka",
+"P": {
+"m": 2,
+"v": 20
+},
+"h": "0,058 kg · 30 m/s · 20 m/s",
+"giv": {
+"m": [
+0.058,
+"kg"
+],
+"v1": [
+30,
+"m/s"
+],
+"v2": [
+20,
+"m/s"
+]
+},
+"say": [
+[
+"Tennis to‘pi (0,058 kg) devorga 30 m/s da urilib, 20 m/s da orqaga qaytdi.",
+"Теннисный мяч (0,058 кг) ударился о стену со скоростью 30 м/с и отскочил со скоростью 20 м/с.",
+"A tennis ball (0.058 kg) hits a wall at 30 m/s and bounces back at 20 m/s."
+],
+[
+"Impuls o‘zgarishini toping.",
+"Найдите изменение импульса.",
+"Find the change in momentum."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O06": {
+"s": "raketa",
+"P": {},
+"h": "12 kg · 25 m/s · 1 s",
+"f": "6-2",
+"giv": {
+"m": [
+12,
+"kg"
+],
+"v": [
+25,
+"m/s"
+],
+"t": [
+1,
+"s"
+]
+},
+"say": [
+[
+"O‘t o‘chiruvchi shlangidan har sekundda 12 kg suv 25 m/s tezlikda otilib chiqadi.",
+"Из пожарного шланга каждую секунду вылетает 12 кг воды со скоростью 25 м/с.",
+"A fire hose shoots out 12 kg of water every second at 25 m/s."
+],
+[
+"Shlang orqaga qanday kuch bilan turtadi?",
+"С какой силой шланг толкает назад?",
+"With what force does the hose push back?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O07": {
+"s": "vagon",
+"P": {
+"m1": 1500,
+"m2": 2500,
+"v": 10,
+"e": 0
+},
+"h": "1500 kg · 12 m/s · 2500 kg · 4,0 m/s",
+"giv": {
+"m1": [
+1500,
+"kg"
+],
+"v1": [
+12,
+"m/s"
+],
+"m2": [
+2500,
+"kg"
+],
+"v2": [
+4,
+"m/s"
+]
+},
+"say": [
+[
+"1500 kg li avtomobil 12 m/s da ketib, oldidagi shu yo‘nalishda 4,0 m/s da ketayotgan 2500 kg li furgonga urildi. Ular ulanib qoldi.",
+"Автомобиль массой 1500 кг, ехавший со скоростью 12 м/с, врезался в фургон массой 2500 кг, ехавший туда же со скоростью 4,0 м/с. Они сцепились.",
+"A 1500 kg car at 12 m/s runs into a 2500 kg van moving the same way at 4.0 m/s. They stick together."
+],
+[
+"To‘qnashuvdan keyingi umumiy tezlikni toping.",
+"Найдите общую скорость после столкновения.",
+"Find their common speed after the collision."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O08": {
+"s": "konki",
+"P": {
+"m1": 40,
+"m2": 90,
+"J": 80
+},
+"h": "p₁ + p₂ = 0",
+"giv": {},
+"say": [
+[
+"Bola turgan qayiqdan qirg‘oqqa sakradi va suvga tushib ketdi: qayiq orqaga surildi.",
+"Мальчик прыгнул с неподвижной лодки на берег и упал в воду: лодка отплыла назад.",
+"A boy jumps from a still boat towards the bank and falls in the water because the boat moves back."
+],
+[
+"Impuls saqlanishi bilan tushuntiring. Og‘ir kemadan sakrasa, nega bunday bo‘lmaydi?",
+"Объясните с помощью сохранения импульса. Почему этого не происходит при прыжке с большого корабля?",
+"Explain using conservation of momentum. Why does this not happen when jumping from a large ship?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O09": {
+"s": "raketka",
+"P": {
+"m": 3,
+"v": 26
+},
+"h": "F(max) = 600 N · t = 0,04 s",
+"giv": {
+"F": [
+600,
+"N"
+],
+"t": [
+0.04,
+"s"
+],
+"p": [
+12,
+"N·s"
+],
+"m": [
+0.4,
+"kg"
+]
+},
+"say": [
+[
+"Zarba kuchi grafigi: kuch 0,02 s da 0 dan 600 N gacha tekis ortdi va yana 0,02 s da nolga tushdi. To‘p 0,40 kg.",
+"График силы удара: за 0,02 с сила равномерно выросла от 0 до 600 Н и ещё за 0,02 с упала до нуля. Мяч 0,40 кг.",
+"A force–time graph for a hit: the force rises steadily from 0 to 600 N in 0.02 s and falls to zero in another 0.02 s. The ball is 0.40 kg."
+],
+[
+"Kuch impulsini (grafik ostidagi yuzani) toping. Tinch turgan to‘p qanday tezlik oladi?",
+"Найдите импульс силы (площадь под графиком). Какую скорость получит неподвижный мяч?",
+"Find the impulse (the area under the graph). What speed does the ball, initially at rest, get?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O10": {
+"s": "vagon",
+"P": {
+"m1": 1000,
+"m2": 1000,
+"v": 6,
+"e": 0
+},
+"h": "0,50 kg · 0,60 m/s · 0,50 kg",
+"giv": {
+"m1": [
+0.5,
+"kg"
+],
+"v1": [
+0.6,
+"m/s"
+],
+"m2": [
+0.5,
+"kg"
+]
+},
+"say": [
+[
+"Laboratoriyada 0,50 kg aravacha 0,60 m/s da kelib, tinch turgan 0,50 kg aravachaga yopishdi. O‘lchangan umumiy tezlik 0,29 m/s.",
+"В лаборатории тележка 0,50 кг со скоростью 0,60 м/с сцепилась с неподвижной тележкой 0,50 кг. Измеренная общая скорость 0,29 м/с.",
+"In the laboratory a 0.50 kg trolley at 0.60 m/s sticks to a 0.50 kg trolley at rest. The measured common speed is 0.29 m/s."
+],
+[
+"Nazariy tezlikni hisoblang. O‘lchangan tezlik nega sal kichik? Tajribani qanday yaxshilaysiz?",
+"Вычислите теоретическую скорость. Почему измеренная скорость чуть меньше? Как улучшить опыт?",
+"Work out the theoretical speed. Why is the measured speed slightly smaller? How would you improve the experiment?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O11": {
+"s": "yostiq",
+"P": {
+"v": 5,
+"T": 0.08
+},
+"h": "5,0 kg · 5,0 m/s · 0,004 s · 0,010 s",
+"giv": {
+"m": [
+5,
+"kg"
+],
+"v": [
+5,
+"m/s"
+],
+"t": [
+0.01,
+"s"
+]
+},
+"say": [
+[
+"Velosiped dubulg‘asi ikki xil: qattiq plastik zarbani 0,004 s da, ichida ko‘pik bori 0,010 s da to‘xtatadi. Bosh massasi 5,0 kg, urilish tezligi 5,0 m/s.",
+"Есть два велосипедных шлема: жёсткий пластик гасит удар за 0,004 с, шлем с пенопластом — за 0,010 с. Масса головы 5,0 кг, скорость удара 5,0 м/с.",
+"There are two bicycle helmets: hard plastic stops a blow in 0.004 s and one with foam in 0.010 s. The head has a mass of 5.0 kg and hits at 5.0 m/s."
+],
+[
+"Ko‘pikli dubulg‘ada o‘rtacha kuchni toping. Zarbadan keyin ko‘pik ezilib qoladi. Uni almashtirish kerakmi? Fikringizni asoslang.",
+"Найдите среднюю силу для шлема с пенопластом. После удара пенопласт остаётся смятым. Нужно ли менять шлем? Обоснуйте.",
+"Find the average force with the foam helmet. After a crash the foam stays crushed. Should the helmet be replaced? Justify your answer."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B03-M05-O12": {
+"s": "yostiq",
+"P": {
+"v": 5,
+"T": 0.2
+},
+"h": "0,060 kg · 4,0 m/s · 12 N",
+"giv": {
+"m": [
+0.06,
+"kg"
+],
+"v": [
+4,
+"m/s"
+],
+"F": [
+12,
+"N"
+]
+},
+"say": [
+[
+"Siz tuxum uchun «avtomobil» sinovini loyihalaysiz. 0,060 kg tuxum 4,0 m/s da devorga boradi. Tuxum po‘sti 12 N dan katta kuchda yoriladi.",
+"Вы проектируете испытание «автомобиля» для яйца. Яйцо 0,060 кг движется к стене со скоростью 4,0 м/с. Скорлупа трескается при силе больше 12 Н.",
+"You design a crash test for an egg “car”. The 0.060 kg egg moves towards a wall at 4.0 m/s. The shell cracks if the force is greater than 12 N."
+],
+[
+"Tuxum butun qolishi uchun to‘xtash kamida qancha davom etishi kerak? Himoyani loyihalang va uni qanday sinab baholashingizni yozing.",
+"Сколько, не меньше, должна длиться остановка, чтобы яйцо уцелело? Спроектируйте защиту и опишите, как её испытать и оценить.",
+"How long, at least, must the stop take for the egg to survive? Design the protection and explain how you would test and judge it."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

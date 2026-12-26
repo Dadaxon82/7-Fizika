@@ -24,7 +24,23 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 | mashq-1-2 | ✓ 8 bo‘limli boyitilgan sahifa (mashq kitobi 9–12-betlar), 8 rasm, 5 test savoli, 6 topshiriq (1a: 10 modda) | ✓ 370/370 | ✓ 214 bo‘lak × 3 til | main ga tushganda | — |
 | mavzu-1-3 | ✓ 12 bo‘limli nazariya (vaqtni o‘lchash), 12 rasm, 10 test, 4 topshiriq, laboratoriya F7-L02 | ✓ 588/588 | ✓ 377 bo‘lak × 3 til | main ga tushganda | — |
 | model-1-3 (3D) | ✓ 7 sahna: 100 m yugurish, kurantlar, yorug‘lik darvozasi, mayatnik (RK4), T(L) grafigi, Gyuygens soati, video kadrlari | ✓ 8/8 + 3D matnlari | ✓ 7 bo‘lak × 3 til | main ga tushganda | — |
-| qolgan mavzu-*, mashq-*, lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
+| mashq-1-3 | ✓ mashq kitobi 12–14-betlar, jadvallar, xavfsizlik eslatmasi | ✓ | ✓ | qurilma ovozi | ✓ (2026-12-22) |
+| mavzu-2-1 … 2-4, mashq-2-1 … 2-4 | ✓ 2-1 dagi tuzilma va tartib, grafiklar, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
+| model-2-1 … 2-4 (3D) | ✓ 7 + 4 + 5 + 5 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| mavzu-3-1 … 3-6, mashq-3-1 … 3-5 | ✓ 2-1 dagi tuzilma va tartib, grafiklar, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
+| model-3-1 … 3-6 (3D) | ✓ 24 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| mavzu-4-1 … 4-3, mashq-4-1 … 4-3 | ✓ 2-1 dagi tuzilma va tartib, richag sxemalari, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
+| model-4-1 … 4-3 (3D) | ✓ 12 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| mavzu-5-1 … 5-5, mashq-5-1 … 5-5 | ✓ 2-1 dagi tuzilma va tartib, grafiklar va kuch–cho‘zilish jadvallari, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
+| model-5-1 … 5-5 (3D) | ✓ 20 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| mavzu-6-1 … 6-4, mashq-6-1 … 6-4 | ✓ 2-1 dagi tuzilma va tartib, Sankey diagrammalari va blok-sxemalar, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
+| model-6-1 … 6-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| mavzu-7-1 … 7-2, mashq-7-1 … 7-2 | ✓ 2-1 dagi tuzilma va tartib, Sankey diagrammalari va blok-sxemalar, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
+| model-7-1 … 7-2 (3D) | ✓ 8 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| mavzu-8-1 … 8-4, mashq-8-1 … 8-4 | ✓ 2-1 dagi tuzilma va tartib, grafik, richag va Sankey sxemalari, 10 tadan test | ✓ | ✓ | to‘liq matn qurilma ovozida | ✓ (2026-12-26) |
+| model-8-1 … 8-4 (3D) | ✓ 16 sahna (`js/m3d.js` umumiy dvigatel) | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| masala-2-1 … 8-4 | ✓ har mavzuda 12 ta mualliflik masalasi, har birida 3D sahna, bosqichli tekshiruv | ✓ | ✓ | ✓ namoyish va masalalar × 3 til | ✓ (2026-12-26) |
+| lab-*, yordamchi sahifalar | ✓ | ✗ (C bosqich) | ✗ | ✗ | — |
 | annotatsiya (mezonlar jadvali) | ✗ (C bosqich) | ✗ | ✗ | ✗ | — |
 
 ## Pilotda tekshirilgan (Playwright, Chromium)
@@ -42,3 +58,16 @@ Sessiya uzilsa, ish shu fayldan davom ettiriladi. Belgilar: ✓ tayyor, ◐ qism
 ## Keyingi qadam
 
 Foydalanuvchi pilotni ko‘rib chiqishi: matn sifati, ovoz namunalari (kalit bo‘lgach), ayol/erkak ovoz tanlovi. Shundan so‘ng C bosqich: boblar bo‘yicha, har bobdan keyin alohida commit.
+
+## 2-bobdan boshlab ish tartibi (2026-12-22)
+
+- Mavzu matni `gen/bN.py`, boyitma `gen/tNN.py` (QOSH/TH2/X/MX), model `js/model-N-N.js` + `gen/modellar.py`, tarjima `i18n/src/boblar.tsv` (uz⇥ru⇥en) yoki matn ichida `L(uz, ru, en)`. Tayyor mavzu `matn.TAYYOR` ga qo‘shiladi.
+- Tarjimasiz bo‘laklar: `i18n/src/_yoq.json` (build yozadi). 3D manzaralardan rasm: `node tools/kadr.js 2-2` (odamsiz sahnalar).
+- MP3: 1-bob sahifalari, 2.1–8.4 namoyish va masala matnlari; 2–8-bob sahifalarining to‘liq matni qurilma ovozida (GitHub Pages 1 GB chegarasi).
+
+## Uch sahifali andoza: 2.1–8.4, hamma mavzuda (2026-12-26)
+
+- Andoza: mavzu bayoni (`mavzu-2-1`), mashq daftari (`mashq-2-1`), mustaqil masalalar (`masala-2-1`). Hamma 28 mavzuga o‘tkazildi (foydalanuvchi 2026-12-26 da tasdiqladi). O‘z masalalari `gen/yNN.py`, bir xil tartib `gen/yangi.py`. PR tasdiqsiz birlashtirilmaydi. 1-bob muzlatilgan (`gen/i18n.py` MUZ).
+- Yangi mavzuga o‘tkazish: `gen/build.py` YANGI; masala shartlari va 3D sahnalar `gen/yech.py`; o‘z masalalari `gen/m21.py`; o‘qituvchi, texnologiya, STEAM `gen/metod21.py`; surat va xarita `gen/foto21.py`; tajriba sahnaning `exp` xossasi (`js/tajriba.js`); qadamli namoyish `tour` (`js/m3d.js`).
+- Ovoz matni: `node tools/ovoz-matn.js` → `i18n/src/ovoz.json`; MP3: Actions → «Ovoz yaratish», `sahifalar` = `model-N-N yechim`. Sahifalarning to‘liq matni uchun MP3 yaratilmaydi (1 GB chegarasi), ular qurilma ovozida.
+- Sinov: `node tools/yechim.test.js` (tekshiruvchi va saytdagi har bir masala kaliti).

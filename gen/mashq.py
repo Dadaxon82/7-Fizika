@@ -92,6 +92,14 @@ M = {
         "Kuch qancha katta bo‘lsa yoki qancha uzoq ta’sir etsa, tezlik shuncha ko‘p o‘zgaradi: \\(F\\Delta t = \\Delta(mv)\\).",
         "Impuls faqat tashqi kuchlar ta’sir etmaganda saqlanadi; masalalarda ishqalanish e’tiborga olinmaydi.",
         "To‘qnashuv vaqti uzaytirilsa (prujina, havo yostig‘i), xuddi shu impuls o‘zgarishi kichikroq kuch bilan yuz beradi."]),
+"3.6": dict(
+    maq=["vektor va skalyar kattaliklarni ajratasiz;",
+         "bir chiziqdagi va to‘g‘ri burchak ostidagi vektorlarni qo‘shasiz;",
+         "natijaviy vektor yo‘nalishini burchak bilan aytasiz."],
+    es=["Skalyar kattalikning faqat son qiymati bor, vektor kattalikning esa yo‘nalishi ham bor.",
+        "Bir tomonga yo‘nalgan vektorlar qo‘shiladi, qarama-qarshi yo‘nalganlari ayiriladi.",
+        "To‘g‘ri burchak ostidagi ikki vektor uchun: \\(R^2 = F_x^2 + F_y^2\\).",
+        "Natijaviy kuchning kattaligi bilan birga yo‘nalishini ham yozing."]),
 "4.1": dict(
     maq=["aylanish effekti (kuch momenti) va muvozanat haqidagi tushunchangizni tekshirasiz;",
          "kuch momentining kuchga va masofaga bog‘liqligini tushuntirasiz."],
@@ -142,7 +150,7 @@ M = {
 "6.1": dict(
     maq=["energiya turlari va zaxiralarini aniqlaysiz;",
          "energiya saqlanadigan va uzatiladigan hayotiy vaziyatlarni ajratasiz."],
-    es=["Energiya zaxiralari: kimyoviy, gravitatsion potensial, elastik potensial, yadroviy, ichki (issiqlik), kinetik.",
+    es=["Energiya zaxiralari: kimyoviy, gravitatsiya potensial, elastik potensial, yadroviy, ichki (issiqlik), kinetik.",
         "Energiya yaratilmaydi va yo‘qolmaydi — faqat bir turdan boshqasiga o‘tadi yoki uzatiladi."]),
 "6.2": dict(
     maq=["energiya uzatilishini energiya oqimi (Sankey) diagrammasida tasvirlaysiz;",
@@ -153,10 +161,10 @@ M = {
     maq=["«foydali ish koeffitsiyenti» (FIK) tushunchasini o‘zlashtirasiz;",
          "qurilmalar va elektr stansiyalarining FIK ini hisoblaysiz va taqqoslaysiz."],
     es=["Nima foydali ekanini aniqlash uchun o‘zingizga savol bering: «Bu qurilma nima uchun ishlatiladi?» Lampochka yorug‘lik uchun, demak, uning issiqligi foydali emas.",
-        "FIK doim 100 % dan kichik; ketma-ket ulangan qurilmalarning umumiy FIK i ularning FIK lari ko‘paytmasiga teng.",
+        "FIK hech qachon 100 % dan oshmaydi; ketma-ket ulangan qurilmalarning umumiy FIK i ularning FIK lari ko‘paytmasiga teng.",
         "FIK ni energiya orqali ham, quvvat orqali ham hisoblash mumkin."]),
 "6.4": dict(
-    maq=["kinetik va gravitatsion potensial energiya o‘zgarishini hisoblash formulalarini eslaysiz;",
+    maq=["kinetik va gravitatsiya potensial energiya o‘zgarishini hisoblash formulalarini eslaysiz;",
          "ularni energiyaning saqlanish qonuni bilan murakkabroq masalalarda qo‘llaysiz."],
     es=["Tezlik \\(v_1\\) dan \\(v_2\\) ga o‘zgarsa, kinetik energiya o‘zgarishi \\(\\tfrac12 m v_2^2 - \\tfrac12 m v_1^2\\); \\(\\tfrac12 m (v_2 - v_1)^2\\) emas!",
         "Yuqoriga otilgan jism: eng yuqori nuqtada kinetik energiya to‘liq potensial energiyaga o‘tadi: \\(mgh = \\tfrac12 mv^2\\), bundan \\(h = v^2/(2g)\\).",

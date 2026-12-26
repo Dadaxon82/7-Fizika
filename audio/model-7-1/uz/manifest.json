@@ -1,0 +1,275 @@
+{
+"voice": "uz-UZ-SardorNeural",
+"items": {
+"vd9f7989a": {
+"f": "audio/model-7-1/uz/vd9f7989a.mp3",
+"h": "29679f575f51",
+"d": 9.79
+},
+"vb46c0e74": {
+"f": "audio/model-7-1/uz/vb46c0e74.mp3",
+"h": "2024cca931f4",
+"d": 10.78
+},
+"vde46732a": {
+"f": "audio/model-7-1/uz/vde46732a.mp3",
+"h": "e217ab2fcc76",
+"d": 8.62
+},
+"va55de483": {
+"f": "audio/model-7-1/uz/va55de483.mp3",
+"h": "f29ba48cbf1f",
+"d": 6.31
+},
+"v50e7f36d": {
+"f": "audio/model-7-1/uz/v50e7f36d.mp3",
+"h": "af89ccb41e65",
+"d": 7.61
+},
+"v866834cf": {
+"f": "audio/model-7-1/uz/v866834cf.mp3",
+"h": "b9216dc97daf",
+"d": 7.8
+},
+"vf2270597": {
+"f": "audio/model-7-1/uz/vf2270597.mp3",
+"h": "792fa99257ef",
+"d": 8.78
+},
+"v3d576706": {
+"f": "audio/model-7-1/uz/v3d576706.mp3",
+"h": "c1656faddb34",
+"d": 3.55
+},
+"v0f4ca00a": {
+"f": "audio/model-7-1/uz/v0f4ca00a.mp3",
+"h": "08a560b36526",
+"d": 10.34
+},
+"v827f8bec": {
+"f": "audio/model-7-1/uz/v827f8bec.mp3",
+"h": "6bee5e6febf3",
+"d": 5.23
+},
+"v842162c0": {
+"f": "audio/model-7-1/uz/v842162c0.mp3",
+"h": "e7f10b5aad10",
+"d": 3.41
+},
+"ve24ea07e": {
+"f": "audio/model-7-1/uz/ve24ea07e.mp3",
+"h": "fe516d6ed049",
+"d": 12.74
+},
+"vb5df5db1": {
+"f": "audio/model-7-1/uz/vb5df5db1.mp3",
+"h": "7a806a80b890",
+"d": 1.87
+},
+"vdc38cb41": {
+"f": "audio/model-7-1/uz/vdc38cb41.mp3",
+"h": "401e5d6ca6b0",
+"d": 12.12
+},
+"v53f612bc": {
+"f": "audio/model-7-1/uz/v53f612bc.mp3",
+"h": "0de1ac0f2cb4",
+"d": 1.9
+},
+"v62c8a752": {
+"f": "audio/model-7-1/uz/v62c8a752.mp3",
+"h": "59f60b20616a",
+"d": 25.66
+},
+"vb78e1021": {
+"f": "audio/model-7-1/uz/vb78e1021.mp3",
+"h": "aed1d2c7e9b2",
+"d": 7.46
+},
+"v39036669": {
+"f": "audio/model-7-1/uz/v39036669.mp3",
+"h": "9938ae2066c5",
+"d": 14.35
+},
+"veab32a6d": {
+"f": "audio/model-7-1/uz/veab32a6d.mp3",
+"h": "17c534d218df",
+"d": 5.59
+},
+"v412b0602": {
+"f": "audio/model-7-1/uz/v412b0602.mp3",
+"h": "049451baf60d",
+"d": 11.33
+},
+"ve7cda34a": {
+"f": "audio/model-7-1/uz/ve7cda34a.mp3",
+"h": "fe6aaf1979c9",
+"d": 5.98
+},
+"v2f835047": {
+"f": "audio/model-7-1/uz/v2f835047.mp3",
+"h": "67d9eec6a9af",
+"d": 18.34
+},
+"ve06dff7a": {
+"f": "audio/model-7-1/uz/ve06dff7a.mp3",
+"h": "acb98ec243f5",
+"d": 7.54
+},
+"v41d5d69d": {
+"f": "audio/model-7-1/uz/v41d5d69d.mp3",
+"h": "85be0cb2d229",
+"d": 10.85
+},
+"va033f18c": {
+"f": "audio/model-7-1/uz/va033f18c.mp3",
+"h": "2987d75287c3",
+"d": 33.14
+},
+"v7fc2b355": {
+"f": "audio/model-7-1/uz/v7fc2b355.mp3",
+"h": "948ce94b8074",
+"d": 20.23
+},
+"v4ad6a6bf": {
+"f": "audio/model-7-1/uz/v4ad6a6bf.mp3",
+"h": "492aae56c678",
+"d": 4.1
+},
+"v089704c2": {
+"f": "audio/model-7-1/uz/v089704c2.mp3",
+"h": "370877408c47",
+"d": 6.77
+},
+"v1e8eafde": {
+"f": "audio/model-7-1/uz/v1e8eafde.mp3",
+"h": "6427d73bd9a9",
+"d": 10.73
+},
+"v96dc1db5": {
+"f": "audio/model-7-1/uz/v96dc1db5.mp3",
+"h": "50b0b71822b5",
+"d": 14.35
+},
+"vc4e46f39": {
+"f": "audio/model-7-1/uz/vc4e46f39.mp3",
+"h": "bdd2bb79cb52",
+"d": 7.85
+},
+"vf8c2a25d": {
+"f": "audio/model-7-1/uz/vf8c2a25d.mp3",
+"h": "7a22cf7fcb87",
+"d": 7.01
+},
+"v8b7215c0": {
+"f": "audio/model-7-1/uz/v8b7215c0.mp3",
+"h": "72c6168c7e56",
+"d": 9.6
+},
+"vf720a4b3": {
+"f": "audio/model-7-1/uz/vf720a4b3.mp3",
+"h": "168f254fd37d",
+"d": 3.02
+},
+"v0b3c9f9e": {
+"f": "audio/model-7-1/uz/v0b3c9f9e.mp3",
+"h": "44127727fb29",
+"d": 10.42
+},
+"v95707afe": {
+"f": "audio/model-7-1/uz/v95707afe.mp3",
+"h": "5a61439a9ef9",
+"d": 6.84
+},
+"v145fa9eb": {
+"f": "audio/model-7-1/uz/v145fa9eb.mp3",
+"h": "d3e77378834b",
+"d": 11.14
+},
+"vb09fd660": {
+"f": "audio/model-7-1/uz/vb09fd660.mp3",
+"h": "55ad1e3ec488",
+"d": 6.84
+},
+"v0a892d29": {
+"f": "audio/model-7-1/uz/v0a892d29.mp3",
+"h": "29d8fad26c30",
+"d": 11.42
+},
+"v872a6d68": {
+"f": "audio/model-7-1/uz/v872a6d68.mp3",
+"h": "f01103cc65fe",
+"d": 6.86
+},
+"vc6c668fa": {
+"f": "audio/model-7-1/uz/vc6c668fa.mp3",
+"h": "a7d64c8ff424",
+"d": 14.21
+},
+"v699ee6a5": {
+"f": "audio/model-7-1/uz/v699ee6a5.mp3",
+"h": "65d184ca6693",
+"d": 10.03
+},
+"v8723e754": {
+"f": "audio/model-7-1/uz/v8723e754.mp3",
+"h": "54731427d426",
+"d": 12.0
+},
+"v8b1ee9b3": {
+"f": "audio/model-7-1/uz/v8b1ee9b3.mp3",
+"h": "70f07e332c95",
+"d": 6.48
+},
+"v67f20ca0": {
+"f": "audio/model-7-1/uz/v67f20ca0.mp3",
+"h": "19380ab00933",
+"d": 10.37
+},
+"v093d3c2b": {
+"f": "audio/model-7-1/uz/v093d3c2b.mp3",
+"h": "b0e22d9a0fde",
+"d": 5.93
+},
+"vbe232d96": {
+"f": "audio/model-7-1/uz/vbe232d96.mp3",
+"h": "542520ccdcef",
+"d": 15.5
+},
+"ve0966ccf": {
+"f": "audio/model-7-1/uz/ve0966ccf.mp3",
+"h": "50f733a72de7",
+"d": 6.22
+},
+"v0582415a": {
+"f": "audio/model-7-1/uz/v0582415a.mp3",
+"h": "9071d28bf22a",
+"d": 7.82
+},
+"vc947fb58": {
+"f": "audio/model-7-1/uz/vc947fb58.mp3",
+"h": "ad32a2a90f35",
+"d": 11.64
+},
+"v97d3d6fd": {
+"f": "audio/model-7-1/uz/v97d3d6fd.mp3",
+"h": "fdb92c2161ed",
+"d": 12.31
+},
+"ve008b316": {
+"f": "audio/model-7-1/uz/ve008b316.mp3",
+"h": "b1be414afc96",
+"d": 15.12
+},
+"va15fbace": {
+"f": "audio/model-7-1/uz/va15fbace.mp3",
+"h": "7fb16cd85c30",
+"d": 17.16
+},
+"v37b4cb1b": {
+"f": "audio/model-7-1/uz/v37b4cb1b.mp3",
+"h": "573c0b70fd85",
+"d": 10.01
+}
+}
+}

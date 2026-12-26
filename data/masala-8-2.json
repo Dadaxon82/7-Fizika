@@ -1,0 +1,833 @@
+{
+"F7-B08-M02-T06": {
+"s": "kran",
+"P": {
+"F": 5,
+"d": 20
+},
+"h": "5,0 kN · 20 m",
+"giv": {
+"F": [
+5,
+"kN"
+],
+"d": [
+20,
+"m"
+],
+"W": [
+100,
+"kJ"
+]
+},
+"say": [
+[
+"Kran qutini 5,0 kN kuch bilan 20 m balandlikka ko‘taradi.",
+"Кран поднимает ящик на высоту 20 м силой 5,0 кН.",
+"A crane lifts a crate to a height of 20 m with a force of 5.0 kN."
+],
+[
+"Ko‘tarish kuchi bajargan ish. Qutiga berilgan energiya.",
+"Работа подъёмной силы. Энергия, переданная ящику.",
+"The work done by the lifting force. The energy given to the crate."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-T07": {
+"s": "qiya",
+"P": {
+"w": 400,
+"L": 2.5,
+"u": 0
+},
+"h": "400 N · 200 N · 2,5 m · 0,75 m",
+"giv": {
+"F": [
+200,
+"N"
+],
+"d": [
+2.5,
+"m"
+],
+"F1": [
+400,
+"N"
+],
+"h": [
+0.75,
+"m"
+],
+"Ep": [
+300,
+"J"
+],
+"W": [
+500,
+"J"
+]
+},
+"say": [
+[
+"Bola 400 N qutini 200 N kuch bilan 2,5 m uzun qiyalik bo‘ylab 0,75 m balandlikdagi platformaga chiqaradi.",
+"Мальчик поднимает коробку весом 400 Н силой 200 Н по наклонной плоскости длиной 2,5 м на платформу высотой 0,75 м.",
+"A boy pushes a 400 N box with a 200 N force up a 2.5 m ramp onto a platform 0.75 m high."
+],
+[
+"Bola bajargan ish. Qutining g.p.e. ortishi. Qiyalikning FIKi.",
+"Работа мальчика. Рост п. э. коробки. КПД наклонной плоскости.",
+"The work done by the boy. The gain in g.p.e. of the box. The efficiency of the ramp."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-T08": {
+"s": "orbita",
+"P": {
+"e": 0
+},
+"h": "50 N · 250 m;  100 g · 6 m · g = 10 N/kg;  650 N · 440 N · 1,6 m · 0,80 m",
+"giv": {
+"F": [
+440,
+"N"
+],
+"d": [
+1.6,
+"m"
+],
+"m": [
+100,
+"g"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+0.8,
+"m"
+],
+"F1": [
+650,
+"N"
+],
+"W1": [
+520,
+"J"
+],
+"W": [
+704,
+"J"
+]
+},
+"say": [
+[
+"2: chana 50 N bilan 250 m. 3: 100 g olma 6 m dan tushdi (g = 10). 4: 650 N kir yuvish mashinasi 1,6 m taxta bo‘ylab 440 N kuch bilan 0,80 m balandlikka chiqarildi.",
+"2: санки тянут силой 50 Н на 250 м. 3: яблоко 100 г упало с 6 м (g = 10). 4: стиральную машину весом 650 Н подняли на 0,80 м по доске 1,6 м силой 440 Н.",
+"2: a sledge is pulled 250 m with 50 N. 3: a 100 g apple fell 6 m (g = 10). 4: a 650 N washing machine was pushed up a 1.6 m plank with 440 N to a height of 0.80 m."
+],
+[
+"Nega Quyoshning tortishishi Yerga ish bajarmaydi? Bola bajargan ish. Og‘irlik kuchining ishi. Odam bajargan ish. Supermen bajargan ish (vertikal ko‘tardi). Qiyalikning samaradorligi (FIK).",
+"Почему притяжение Солнца не совершает работы над Землёй? Работа мальчика. Работа силы тяжести. Работа человека. Работа Супермена (поднял вертикально). Эффективность наклонной плоскости (КПД).",
+"Why does the pull of the Sun do no work on the Earth? The work done by the boy. The work done by the weight. The work done by the person. The work done by Superman (he lifted it vertically). The efficiency of the ramp."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-T01": {
+"s": "qiya",
+"P": {
+"w": 300,
+"L": 3,
+"u": 0
+},
+"h": "W = F · d",
+"giv": {},
+"say": [
+[
+"O‘quvchi yukni qiya taxta bo‘ylab tortib, bajargan ishini o‘lchamoqda. U taxta burchagini to‘rt marta o‘zgartiradi.",
+"Ученик тянет груз по наклонной доске и измеряет свою работу. Он меняет угол доски четыре раза.",
+"A student pulls a load up a sloping plank and measures the work done. The student uses four different angles."
+],
+[
+"Tortish kuchini qaysi asbob bilan o‘lchaydi? Yukning qaysi ko‘chishini o‘lchash kerak? Bajarilgan ish formulasini yozing. Natijalar jadvalida qanday ustunlar bo‘lishi kerak?",
+"Каким прибором он измеряет силу тяги? Какое перемещение груза нужно измерить? Запишите формулу работы. Какие столбцы должны быть в таблице результатов?",
+"Which instrument measures the pulling force? Which distance moved by the load must be measured? Write the formula for work done. Which columns should the results table have?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-T02": {
+"s": "devor",
+"P": {
+"i": 2,
+"F": 100
+},
+"h": "75 N · 4,0 m",
+"f": "8-1",
+"giv": {
+"F": [
+75,
+"N"
+],
+"d": [
+4,
+"m"
+]
+},
+"say": [
+[
+"Bola og‘ir qutini pol bo‘ylab 75 N kuch bilan itardi. Quti 4,0 m siljidi.",
+"Мальчик толкал тяжёлую коробку по полу силой 75 Н. Коробка сдвинулась на 4,0 м.",
+"A boy pushed a heavy box along the floor with a force of 75 N. The box moved 4.0 m."
+],
+[
+"Bola qancha ish bajardi?",
+"Какую работу совершил мальчик?",
+"How much work did the boy do?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-T03": {
+"s": "kran",
+"P": {
+"F": 2.5,
+"d": 6
+},
+"h": "2500 N · 6,0 m",
+"giv": {
+"F": [
+2500,
+"N"
+],
+"d": [
+6,
+"m"
+],
+"W": [
+15000,
+"J"
+]
+},
+"say": [
+[
+"Kran g‘ishtlarni 2500 N kuch bilan 6,0 m balandlikka ko‘tardi.",
+"Кран поднял кирпичи на высоту 6,0 м силой 2500 Н.",
+"A crane lifted bricks to a height of 6.0 m with a force of 2500 N."
+],
+[
+"Ko‘tarish kuchi qancha ish bajardi? G‘ishtlarga qancha energiya berildi? Bu qanday turdagi energiya?",
+"Какую работу совершила поднимающая сила? Сколько энергии передано кирпичам? Какой это вид энергии?",
+"How much work did the lifting force do? How much energy was given to the bricks? What type of energy is it?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-T04": {
+"s": "qiya",
+"P": {
+"w": 200,
+"L": 3,
+"u": 1
+},
+"h": "120 N · 1,6 m",
+"giv": {
+"F": [
+120,
+"N"
+],
+"h": [
+1.6,
+"m"
+]
+},
+"say": [
+[
+"Qiz 120 N og‘irlikdagi qutini 1,6 m balandlikka chiqarmoqchi. U qutini tik ko‘tarishi yoki qiya taxta bo‘ylab itarishi mumkin.",
+"Девочка хочет поднять коробку весом 120 Н на высоту 1,6 м. Она может поднять её прямо вверх или толкать по наклонной доске.",
+"A girl wants to raise a 120 N box to a height of 1.6 m. She can lift it straight up or push it up a sloping plank."
+],
+[
+"Tik ko‘tarsa, qancha ish bajaradi? Taxta bo‘ylab itarganda bajarilgan ish nimalarga bog‘liq? Nega taxta bo‘ylab chiqarish osonroq?",
+"Какую работу она совершит, поднимая прямо вверх? От чего зависит работа при толкании по доске? Почему по доске поднимать легче?",
+"How much work does she do if she lifts it straight up? What does the work done in pushing it up the plank depend on? Why is it easier to use the plank?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-T05": {
+"s": "domkrat",
+"P": {
+"W": 4,
+"l": 8
+},
+"h": "W₁ = W₂",
+"giv": {},
+"say": [
+[
+"Richag va domkrat og‘ir yukni kichik kuch bilan ko‘tarishga yordam beradi.",
+"Рычаг и домкрат помогают поднимать тяжёлый груз малой силой.",
+"A lever and a jack help to lift a heavy load with a small force."
+],
+[
+"Energiya saqlanadi. Kuch kamayganda yana nima o‘zgarishi kerak?",
+"Энергия сохраняется. Если сила уменьшилась, что ещё должно измениться?",
+"Energy is conserved. If the force is smaller, what else must change?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O01": {
+"s": "qiya",
+"P": {
+"w": 400,
+"L": 4,
+"u": 1
+},
+"h": "W = F · d",
+"giv": {},
+"say": [
+[
+"Ikki ishchi bir xil qutini bir xil mashinaga chiqardi: biri tik ko‘tardi, ikkinchisi silliq qiya taxtadan surdi.",
+"Двое рабочих погрузили одинаковые ящики в одну машину: один поднял вертикально, другой вкатил по гладкой наклонной доске.",
+"Two workers load identical crates onto the same lorry: one lifts straight up, the other pushes along a smooth ramp."
+],
+[
+"Ishqalanish bo‘lmasa, kim ko‘p ish bajardi? Qiya taxtaning foydasi nimada?",
+"Кто совершил больше работы, если трения нет? В чём польза доски?",
+"Without friction, who did more work? What is the use of the ramp?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O02": {
+"s": "kran",
+"P": {
+"F": 12.5,
+"d": 15
+},
+"h": "12 kN · 15 m",
+"giv": {
+"F": [
+12,
+"kN"
+],
+"d": [
+15,
+"m"
+]
+},
+"say": [
+[
+"Kran 12 kN og‘irlikdagi plitani 15 m balandlikka ko‘tardi.",
+"Кран поднял плиту весом 12 кН на высоту 15 м.",
+"A crane lifts a slab weighing 12 kN to a height of 15 m."
+],
+[
+"Kran bajargan ishni toping.",
+"Найдите работу крана.",
+"Find the work done by the crane."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O03": {
+"s": "qiya",
+"P": {
+"w": 700,
+"L": 4,
+"u": 1
+},
+"h": "900 N · 12 m · 1,0 m · 95 N",
+"giv": {
+"F": [
+95,
+"N"
+],
+"d": [
+12,
+"m"
+],
+"F1": [
+900,
+"N"
+],
+"h": [
+1,
+"m"
+],
+"W": [
+1140,
+"J"
+]
+},
+"say": [
+[
+"Nogironlar aravachasidagi odamning og‘irligi aravacha bilan birga 900 N. Uni uzunligi 12 m bo‘lgan pandusdan 95 N kuch bilan 1,0 m balandlikka chiqarishdi.",
+"Вес человека вместе с коляской 900 Н. Его подняли по пандусу длиной 12 м на высоту 1,0 м, прикладывая силу 95 Н.",
+"A person and wheelchair weigh 900 N together. They are pushed up a 12 m access ramp to a height of 1.0 m with a force of 95 N."
+],
+[
+"Itaruvchi qancha ish bajardi? Pandusning FIKini toping.",
+"Какую работу совершил помощник? Найдите КПД пандуса.",
+"How much work did the helper do? Find the efficiency of the ramp."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O04": {
+"s": "blok",
+"P": {
+"m": 10,
+"d": 3
+},
+"h": "12 kg · 8,0 m · 20 % · g = 10 N/kg",
+"f": "8-1",
+"giv": {
+"m": [
+12,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+8,
+"m"
+],
+"W1": [
+960,
+"J"
+],
+"a": [
+20,
+"%"
+]
+},
+"say": [
+[
+"Quduqdan 12 kg suvli chelak 8,0 m chuqurlikdan chiqarildi (g = 10 N/kg). Ishning 20 % i arqon va g‘altakdagi isrofga ketdi.",
+"Из колодца глубиной 8,0 м подняли ведро воды массой 12 кг (g = 10 Н/кг). 20 % работы ушло на потери в верёвке и вороте.",
+"A 12 kg bucket of water is raised 8.0 m from a well (g = 10 N/kg). 20% of the work is wasted in the rope and winch."
+],
+[
+"Foydali ishni toping. Odam bajargan to‘liq ishni toping.",
+"Найдите полезную работу. Найдите полную работу человека.",
+"Find the useful work. Find the total work done by the person."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O05": {
+"s": "qiya",
+"P": {
+"w": 500,
+"L": 4,
+"u": 0
+},
+"h": "500 N · 1,2 m",
+"giv": {
+"F": [
+200,
+"N"
+],
+"d": [
+4,
+"m"
+],
+"F1": [
+500,
+"N"
+],
+"h": [
+1.2,
+"m"
+],
+"W": [
+800,
+"J"
+]
+},
+"say": [
+[
+"Jadvalda bir xil 500 N yukni bir xil 1,2 m balandlikka turli uzunlikdagi taxtadan chiqarish natijalari berilgan.",
+"В таблице результаты подъёма груза 500 Н на высоту 1,2 м по доскам разной длины.",
+"The table shows the results of raising a 500 N load to a height of 1.2 m along ramps of different lengths."
+],
+[
+"Eng uzun taxtadagi ishni toping. Shu taxtaning FIKini toping. FIK uzunlik bilan qanday o‘zgaradi?",
+"Найдите работу на самой длинной доске. Найдите КПД этой доски. Как КПД меняется с длиной?",
+"Find the work done on the longest ramp. Find the efficiency of this ramp. How does it change with length?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O06": {
+"s": "blok",
+"P": {
+"m": 5,
+"d": 1
+},
+"h": "5,0 N · 0,30 m · 0,60 m · 3,0 N",
+"f": "8-1",
+"giv": {
+"F1": [
+5,
+"N"
+],
+"h": [
+0.3,
+"m"
+],
+"F": [
+3,
+"N"
+],
+"d": [
+0.6,
+"m"
+]
+},
+"say": [
+[
+"O‘quvchi 5,0 N yukni harakatlanuvchi blok bilan 0,30 m ga ko‘tardi. Ipni 0,60 m tortdi, dinamometr 3,0 N ko‘rsatdi.",
+"Ученик поднял груз 5,0 Н подвижным блоком на 0,30 м. Нить он вытянул на 0,60 м, динамометр показал 3,0 Н.",
+"A student raises a 5.0 N load by 0.30 m with a movable pulley. The string is pulled 0.60 m and the force meter shows 3.0 N."
+],
+[
+"Blokning FIKini toping. Isrofning ikki sababini ayting. Yuk og‘irlashsa, FIK qanday o‘zgaradi?",
+"Найдите КПД блока. Назовите две причины потерь. Как изменится КПД с более тяжёлым грузом?",
+"Find the efficiency of the pulley. Give two reasons for the waste. How would the efficiency change with a heavier load?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O07": {
+"s": "domkrat",
+"P": {
+"W": 4,
+"l": 8
+},
+"h": "0,40 m · 8,0 mm · 4,0 kN · 80 %",
+"giv": {
+"F2": [
+4,
+"kN"
+],
+"h": [
+8,
+"mm"
+],
+"W1": [
+32,
+"J"
+],
+"η": [
+80,
+"%"
+],
+"d": [
+0.4,
+"m"
+]
+},
+"say": [
+[
+"Domkrat dastasi har bosishda 0,40 m yuradi, avtomobil esa 8,0 mm ko‘tariladi. Avtomobil oldiga 4,0 kN og‘irlik tushadi, FIK 80 %.",
+"Рукоятка домкрата за нажатие проходит 0,40 м, автомобиль поднимается на 8,0 мм. На переднюю часть приходится 4,0 кН, КПД 80 %.",
+"The jack handle moves 0.40 m with each push and the car rises 8.0 mm. The weight on the front is 4.0 kN and the jack is 80% efficient."
+],
+[
+"Bir bosishda bajarilgan foydali ishni toping. Qo‘l qancha kuch bilan bosadi?",
+"Найдите полезную работу за одно нажатие. С какой силой нажимает рука?",
+"Find the useful work done in one push. What force does the hand use?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O08": {
+"s": "orbita",
+"P": {
+"e": 0
+},
+"h": "W = F · d",
+"giv": {},
+"say": [
+[
+"Yo‘ldosh Yer atrofida aylana orbitada motorsiz yillab uchadi. Unga doim tortishish kuchi ta’sir qiladi.",
+"Спутник годами летает вокруг Земли по круговой орбите без двигателя. На него всё время действует сила притяжения.",
+"A satellite orbits the Earth in a circle for years without an engine. Gravity acts on it all the time."
+],
+[
+"Nega yo‘ldoshning energiyasi tugab qolmaydi? Past orbitada esa nega asta-sekin pasayadi?",
+"Почему энергия спутника не заканчивается? Почему на низкой орбите он постепенно снижается?",
+"Why does the satellite not run out of energy? Why does it slowly descend in a low orbit?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O09": {
+"s": "kran",
+"P": {
+"F": 2.5,
+"d": 9
+},
+"h": "40 · 3,5 kg · 2,0 kg · 9,0 m · g = 10 N/kg",
+"giv": {
+"n": [
+40,
+""
+],
+"m": [
+3.5,
+"kg"
+],
+"g": [
+10,
+"N/kg"
+],
+"h": [
+9,
+"m"
+],
+"W1": [
+12600,
+"J"
+],
+"k": [
+4,
+""
+],
+"M": [
+2,
+"kg"
+]
+},
+"say": [
+[
+"Quruvchi 40 ta g‘ishtni 9,0 m balandlikka ko‘tarishi kerak. Bitta g‘isht 3,5 kg, chelak 2,0 kg va unga 10 ta g‘isht sig‘adi (g = 10 N/kg).",
+"Строителю нужно поднять 40 кирпичей на высоту 9,0 м. Кирпич 3,5 кг, ведро 2,0 кг вмещает 10 кирпичей (g = 10 Н/кг).",
+"A builder has to raise 40 bricks to a height of 9.0 m. A brick is 3.5 kg; the bucket is 2.0 kg and holds 10 bricks (g = 10 N/kg)."
+],
+[
+"G‘ishtlarni ko‘tarishning foydali ishini toping. Chelak bilan birga to‘liq ishni toping.",
+"Найдите полезную работу по подъёму кирпичей. Найдите полную работу вместе с ведром.",
+"Find the useful work of raising the bricks. Find the total work including the bucket."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O10": {
+"s": "qiya",
+"P": {
+"w": 700,
+"L": 3,
+"u": 1
+},
+"h": "1500 N · 1,0 m · 500 N",
+"giv": {
+"F1": [
+1500,
+"N"
+],
+"h": [
+1,
+"m"
+],
+"F": [
+500,
+"N"
+]
+},
+"say": [
+[
+"Yuk mashinasiga 1,0 m balandlikka 1500 N yukni chiqarish kerak. Ishchi ko‘pi bilan 500 N kuch bera oladi. Ishqalanish hisobga olinmaydi.",
+"Груз 1500 Н нужно поднять в кузов на высоту 1,0 м. Рабочий может приложить не больше 500 Н. Трением пренебречь.",
+"A 1500 N load must be raised 1.0 m onto a lorry. The worker can push with at most 500 N. Ignore friction."
+],
+[
+"Taxtaning eng kichik uzunligini toping.",
+"Найдите наименьшую длину доски.",
+"Find the shortest ramp needed."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O11": {
+"s": "qiya",
+"P": {
+"w": 700,
+"L": 4,
+"u": 1
+},
+"h": "0,60 m · 1 : 12 · 1000 N · 80 %",
+"giv": {
+"h": [
+0.6,
+"m"
+],
+"k": [
+12,
+""
+],
+"F1": [
+1000,
+"N"
+],
+"η": [
+80,
+"%"
+],
+"d": [
+7.2,
+"m"
+]
+},
+"say": [
+[
+"Maktabga kiraverishda 0,60 m balandlikda zina bor. Pandus qiyaligi qoidaga ko‘ra 1 : 12 dan oshmasligi kerak (1 m balandlikka 12 m uzunlik). Aravacha bilan odam 1000 N.",
+"У входа в школу лестница высотой 0,60 м. Уклон пандуса по правилам не больше 1 : 12 (12 м длины на 1 м высоты). Человек с коляской весит 1000 Н.",
+"There are steps 0.60 m high at a school entrance. The rules say an access ramp must not be steeper than 1 : 12 (12 m long for 1 m of height). A person with a wheelchair weighs 1000 N."
+],
+[
+"Pandusning eng kichik uzunligini toping. FIK 80 % bo‘lsa, itarish kuchi qancha? Hovlida atigi 5 m joy bor. Loyihani qanday o‘zgartirasiz?",
+"Найдите наименьшую длину пандуса. Какая сила нужна при КПД 80 %? Во дворе всего 5 м места. Как вы измените проект?",
+"Find the shortest length of the ramp. What pushing force is needed if the ramp is 80% efficient? There is only 5 m of space in the yard. How would you change the design?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B08-M02-O12": {
+"s": "ehrom",
+"P": {
+"u": 0,
+"m": 1000,
+"a": 8
+},
+"h": "25 kN · 2,0 m · 20 · 125 N · 40 m · 80 %",
+"f": "6-2",
+"giv": {
+"n": [
+20,
+""
+],
+"F1": [
+125,
+"N"
+],
+"d": [
+40,
+"m"
+],
+"F2": [
+25,
+"kN"
+],
+"h": [
+2,
+"m"
+],
+"W": [
+100,
+"kJ"
+]
+},
+"say": [
+[
+"Qadimgi ehrom qurilishida 25 kN tosh blokni 2,0 m balandlikka chiqarishning ikki usuli: 20 ta odam 40 m li yo‘lda har biri 125 N dan tortadi yoki richag bilan 10 ta zinama-zina ko‘tariladi, umumiy FIK 80 %.",
+"При строительстве пирамиды блок 25 кН поднимали на 2,0 м двумя способами: 20 человек тянут по дороге длиной 40 м с силой 125 Н каждый или рычагом поднимают по ступеням, общий КПД 80 %.",
+"Two ways to raise a 25 kN block by 2.0 m when building a pyramid: 20 people each pull with 125 N along a 40 m path, or levers raise it step by step with an overall efficiency of 80%."
+],
+[
+"Yo‘l usulida bajarilgan to‘liq ishni toping. Yo‘lning FIKini toping. Richag tejamliroq bo‘lsa ham, nega yo‘l usuli tanlangan bo‘lishi mumkin?",
+"Найдите полную работу при подъёме по дороге. Найдите КПД дороги. Рычаг экономичнее. Почему всё же могли выбрать дорогу?",
+"Find the total work done using the path. Find the efficiency of the path. The lever is more efficient. Why might the path still have been chosen?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

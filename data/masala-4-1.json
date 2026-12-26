@@ -1,0 +1,569 @@
+{
+"F7-B04-M01-T03": {
+"s": "eshik",
+"P": {
+"F": 40,
+"d": 0.8,
+"b": 45
+},
+"h": "300 N · 200 N · 0°; 45°; 90°",
+"giv": {},
+"say": [
+[
+"Kuch momenti haqida.",
+"О моменте силы.",
+"About the moment of a force."
+],
+[
+"To‘g‘ri so‘zni tanlang: kuch (kichikroq/kattaroq) bo‘lsa, moment kattaroq; kuch o‘qdan (yaqinroq/uzoqroq) ta’sir qilsa, moment kattaroq; kuch {0°; 45°; 90°} da ta’sir qilsa moment eng katta. Lyuk qopqog‘iga 300 N (oshiq-moshiq yonida), 200 N (chetida, tik) va 200 N (chetida, qiya) kuchlar. Qaysi biri eng katta aylantirish ta’siriga ega? Nega uzun dastakli kalit qulay? Nega baland daraxtlar shamolda tezroq ag‘dariladi?",
+"Выберите слово: если сила (меньше/больше), момент больше; если сила действует (ближе к оси/дальше от оси), момент больше; момент наибольший, если сила действует под углом {0°; 45°; 90°}. На крышку люка действуют 300 Н (у петель), 200 Н (на краю, перпендикулярно) и 200 Н (на краю, наклонно). Какая сила вращает сильнее всего? Почему удобен ключ с длинной рукояткой? Почему высокие деревья ветер валит легче?",
+"Choose the correct word: a (smaller/larger) force has a larger moment; a force acting (closer to/farther from) the pivot has a larger moment; the moment is largest when the force acts at {0°; 45°; 90°}. Forces of 300 N (near the hinge), 200 N (at the edge, at right angles) and 200 N (at the edge, slanted) act on a hatch. Which has the largest turning effect? Why is a spanner with a long handle useful? Why are tall trees blown over more easily?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-T04": {
+"s": "kalit",
+"P": {
+"F": 200,
+"d": 0.45
+},
+"h": "M = F · d",
+"giv": {},
+"say": [
+[
+"Aylantiruvchi ta’sir va muvozanat.",
+"Вращающее действие и равновесие.",
+"Turning effect and equilibrium."
+],
+[
+"Momentni oshirishning ikki usuli. Jism muvozanatda emasligini ko‘rsatuvchi ikki belgi.",
+"Два способа увеличить момент. Два признака того, что тело не в равновесии.",
+"Two ways to increase a moment. Two signs that an object is not in equilibrium."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-T01": {
+"s": "argimchoq",
+"P": {
+"a": 400,
+"b": 800,
+"d": 1
+},
+"h": "↺ = ↻",
+"giv": {},
+"say": [
+[
+"Arg‘imchoq muvozanati.",
+"Равновесие качелей.",
+"Balancing a seesaw."
+],
+[
+"Arg‘imchoq qanday holatda muvozanatda bo‘ladi? Muvozanatdagi jismga ta’sir qiluvchi natijaviy kuch qancha?",
+"Когда качели находятся в равновесии? Какова равнодействующая сил, действующих на тело в равновесии?",
+"When is a seesaw in equilibrium? What is the resultant force on an object in equilibrium?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-T02": {
+"s": "zambil",
+"P": {
+"W": 600,
+"L": 1.35
+},
+"h": "100 N · 0,4 m · 200 N",
+"giv": {
+"F1": [
+100,
+"N"
+],
+"d1": [
+0.4,
+"m"
+],
+"F2": [
+200,
+"N"
+]
+},
+"say": [
+[
+"Tuproqli og‘ir arava (4.2-rasm); markazidan tayanchga qo‘yilgan bir jinsli balka (4.3-rasm).",
+"Тяжёлая тачка с землёй (рис. 4.2); однородная балка, опирающаяся на середину (рис. 4.3).",
+"A heavy barrow of soil (Fig. 4.2); a uniform beam supported at its centre (Fig. 4.3)."
+],
+[
+"Aravani qanday harakatga keltirasiz? Kuchni qayerga, qaysi tomonga qo‘yasiz? 100 N kuch soat mili bo‘yicha moment beradi. 200 N kuch xuddi shunday teskari moment berishi uchun o‘qdan qanday masofada bo‘lishi kerak (100 N 0,4 m da bo‘lsa)? Nega tayanch reaksiyasi va balka og‘irligi momentlarini hisobga olmaymiz?",
+"Как вы сдвинете тачку? Где и в какую сторону приложите силу? Сила 100 Н создаёт момент по часовой стрелке. На каком расстоянии от оси должна действовать сила 200 Н, чтобы создать такой же момент против часовой (100 Н действует в 0,4 м)? Почему мы не учитываем моменты реакции опоры и веса балки?",
+"How do you get the barrow moving? Where and in which direction do you apply the force? A 100 N force has a clockwise moment. How far from the pivot must a 200 N force act to give the same anticlockwise moment (the 100 N acts at 0.4 m)? Why do we ignore the moments of the reaction force and the weight of the beam?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O01": {
+"s": "eshik",
+"P": {
+"F": 30,
+"d": 0.8,
+"b": 90
+},
+"h": "M = F · d",
+"giv": {},
+"say": [
+[
+"Eshik tutqichi oshiq-moshiqdan uzoqda o‘rnatiladi.",
+"Дверную ручку ставят далеко от петель.",
+"A door handle is fitted far from the hinges."
+],
+[
+"Buning sababini moment bilan tushuntiring. Eshikni oshiq-moshiqqa qarab itarsak, nega ochilmaydi?",
+"Объясните это с помощью момента силы. Почему дверь не откроется, если толкать её в сторону петель?",
+"Explain why, using moments. Why does the door not open if you push towards the hinges?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O02": {
+"s": "eshik",
+"P": {
+"F": 15,
+"d": 0.8,
+"b": 90
+},
+"h": "15 N · 0,80 m · 0,20 m",
+"giv": {
+"F": [
+15,
+"N"
+],
+"d": [
+0.2,
+"m"
+],
+"M": [
+12,
+"N·m"
+]
+},
+"say": [
+[
+"Eshikni oshiq-moshiqdan 0,80 m masofada 15 N kuch bilan tik itarishdi.",
+"Дверь толкают перпендикулярно с силой 15 Н на расстоянии 0,80 м от петель.",
+"A door is pushed at right angles with 15 N, 0.80 m from the hinges."
+],
+[
+"Kuch momentini toping. Oshiq-moshiqdan 0,20 m da itarsak, shu moment uchun qancha kuch kerak?",
+"Найдите момент силы. Какая сила нужна для того же момента на расстоянии 0,20 м от петель?",
+"Find the moment of the force. What force gives the same moment 0.20 m from the hinges?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O03": {
+"s": "kalit",
+"P": {
+"F": 200,
+"d": 0.45
+},
+"h": "F = 200 N · d = 0,45 m",
+"giv": {
+"F": [
+200,
+"N"
+],
+"d": [
+0.45,
+"m"
+]
+},
+"say": [
+[
+"Haydovchi g‘ildirak gaykasini bo‘shatish uchun uzunligi 0,45 m kalit uchiga 200 N kuch qo‘ydi.",
+"Чтобы отвернуть гайку колеса, водитель давит с силой 200 Н на конец ключа длиной 0,45 м.",
+"To loosen a wheel nut a driver pushes with 200 N on the end of a 0.45 m wrench."
+],
+[
+"Kuch momentini toping.",
+"Найдите момент силы.",
+"Find the moment of the force."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O04": {
+"s": "yol",
+"P": {
+"L": 120,
+"r": 8,
+"n": 6,
+"mv": [
+{
+"k": "bike",
+"v": 5,
+"z": 1,
+"n": [
+"velosipedchi",
+"велосипедист",
+"cyclist"
+]
+}
+]
+},
+"h": "240 N · 17 cm",
+"f": "2-1",
+"giv": {
+"F": [
+240,
+"N"
+],
+"d": [
+17,
+"cm"
+]
+},
+"say": [
+[
+"Velosiped pedali o‘qdan 17 cm uzoqda. Velosipedchi pedalni 240 N kuch bilan tik bosadi.",
+"Педаль велосипеда находится в 17 см от оси. Велосипедист давит перпендикулярно с силой 240 Н.",
+"A bicycle pedal is 17 cm from the axle. The cyclist pushes at right angles with 240 N."
+],
+[
+"Kuch momentini toping.",
+"Найдите момент силы.",
+"Find the moment of the force."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O05": {
+"s": "zambil",
+"P": {
+"W": 500,
+"L": 1.35
+},
+"h": "540 N · 0,45 m · 1,35 m",
+"giv": {
+"W": [
+540,
+"N"
+],
+"d1": [
+0.45,
+"m"
+],
+"d2": [
+1.35,
+"m"
+]
+},
+"say": [
+[
+"Zambilg‘altakdagi qum og‘irligi 540 N va u o‘qdan 0,45 m da. Dastak o‘qdan 1,35 m da.",
+"Вес песка в тачке 540 Н, он находится в 0,45 м от оси. Ручки в 1,35 м от оси.",
+"The sand in a wheelbarrow weighs 540 N and acts 0.45 m from the axle. The handles are 1.35 m from the axle."
+],
+[
+"Ko‘tarish uchun qancha kuch kerak?",
+"Какая сила нужна для подъёма?",
+"What force is needed to lift it?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O06": {
+"s": "kalit",
+"P": {
+"F": 240,
+"d": 0.35
+},
+"h": "0,20 m · 0,40 m · 0,50 m",
+"giv": {
+"F": [
+400,
+"N"
+],
+"d": [
+0.2,
+"m"
+]
+},
+"say": [
+[
+"Gaykani bo‘shatish uchun turli uzunlikdagi kalitlar sinaldi. Kerakli kuch: 0,20 m da 400 N, 0,40 m da 200 N, 0,50 m da 160 N.",
+"Гайку отворачивали ключами разной длины. Нужная сила: 400 Н при 0,20 м, 200 Н при 0,40 м, 160 Н при 0,50 м.",
+"A nut was loosened with wrenches of different lengths. Force needed: 400 N at 0.20 m, 200 N at 0.40 m and 160 N at 0.50 m."
+],
+[
+"Gaykani bo‘shatuvchi momentni toping. Kuch va masofa qanday bog‘langan?",
+"Найдите момент, при котором гайка поддаётся. Как связаны сила и расстояние?",
+"Find the moment that loosens the nut. How are force and distance linked?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O07": {
+"s": "argimchoq",
+"P": {
+"a": 400,
+"b": 600,
+"d": 1.35
+},
+"h": "400 N · 1,8 m · 300 N · 2,4 m",
+"giv": {
+"F": [
+400,
+"N"
+],
+"d": [
+1.8,
+"m"
+]
+},
+"say": [
+[
+"Arg‘imchoqda 400 N li bola o‘qdan 1,8 m chapda, 300 N li bola 2,4 m o‘ngda o‘tiribdi.",
+"На качелях ребёнок весом 400 Н сидит в 1,8 м слева от оси, ребёнок весом 300 Н в 2,4 м справа.",
+"On a seesaw a child weighing 400 N sits 1.8 m to the left of the pivot and a child weighing 300 N sits 2.4 m to the right."
+],
+[
+"Chapdagi bola momentini toping. Arg‘imchoq qaysi tomonga og‘adi?",
+"Найдите момент левого ребёнка. В какую сторону наклонятся качели?",
+"Find the moment of the child on the left. Which way does the seesaw tip?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O08": {
+"s": "eshik",
+"P": {
+"F": 60,
+"d": 0.1,
+"b": 90
+},
+"h": "60 N · 0,1 m;  20 N · 0,8 m",
+"giv": {},
+"say": [
+[
+"O‘quvchi: «Kuch qancha katta bo‘lsa, eshik shuncha oson ochiladi, qayeridan itarish ahamiyatsiz», dedi.",
+"Ученик сказал: «Чем больше сила, тем легче открыть дверь, а где толкать, неважно».",
+"A student says: “The larger the force, the easier the door opens; where you push does not matter.”"
+],
+[
+"Bu fikrning xatosini misol bilan ko‘rsating.",
+"Покажите ошибку на примере.",
+"Show the mistake with an example."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O09": {
+"s": "tayoq",
+"P": {
+"a": 5,
+"x": 0.2,
+"b": 1,
+"y": 0.45,
+"c": 0
+},
+"h": "900 N · 0,60 m · 180 N · 2,5 m",
+"f": "4-2",
+"giv": {
+"F1": [
+900,
+"N"
+],
+"d1": [
+0.6,
+"m"
+],
+"M1": [
+540,
+"N·m"
+],
+"F2": [
+180,
+"N"
+],
+"d2": [
+2.5,
+"m"
+]
+},
+"say": [
+[
+"Shlagbaum: qisqa yelkada o‘qdan 0,60 m da 900 N li yuk, uzun yelka og‘irligi 180 N va u o‘qdan 2,5 m da ta’sir qiladi.",
+"Шлагбаум: на коротком плече в 0,60 м от оси груз 900 Н, длинное плечо весит 180 Н, его вес приложен в 2,5 м от оси.",
+"A road barrier has a 900 N weight on the short arm, 0.60 m from the pivot. The long arm weighs 180 N, acting 2.5 m from the pivot."
+],
+[
+"Yuk momentini toping. Yuk shlagbaumni o‘zi ko‘tarishi uchun yetadimi? Farqni toping.",
+"Найдите момент груза. Хватит ли груза, чтобы шлагбаум поднялся сам? Найдите разность.",
+"Find the moment of the weight. Is the weight enough to raise the barrier by itself? Find the difference."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O10": {
+"s": "kalit",
+"P": {
+"F": 120,
+"d": 0.3
+},
+"h": "M = 1,2 N·m · 2,0 cm · 10 cm",
+"giv": {
+"M": [
+1.2,
+"N·m"
+],
+"d": [
+10,
+"cm"
+]
+},
+"say": [
+[
+"Kranni ochish uchun 1,2 N·m moment kerak. Yumaloq dastak radiusi 2,0 cm, uzun richagli dastak 10 cm.",
+"Чтобы открыть кран, нужен момент 1,2 Н·м. Радиус круглой ручки 2,0 см, длина рычажной ручки 10 см.",
+"A tap needs a moment of 1.2 N·m to open. A round knob has a radius of 2.0 cm and a lever handle is 10 cm long."
+],
+[
+"Richagli dastak uchun kerakli kuchni toping. Qaysi dastak keksalar va qo‘li kuchsiz odamlar uchun qulay? Nega?",
+"Найдите силу для рычажной ручки. Какая ручка удобнее пожилым и людям со слабыми руками? Почему?",
+"Find the force needed on the lever handle. Which handle suits older people and people with weak hands? Why?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O11": {
+"s": "kalit",
+"P": {
+"F": 250,
+"d": 0.45
+},
+"h": "110 N·m · 250 N",
+"giv": {
+"M": [
+110,
+"N·m"
+],
+"F": [
+250,
+"N"
+]
+},
+"say": [
+[
+"Sizda kuchi 250 N dan oshmaydigan odam va 110 N·m bilan qotirilgan gayka bor. Do‘konda 0,30 m, 0,45 m va 0,60 m li kalitlar sotiladi.",
+"Человек давит с силой не больше 250 Н, а гайка затянута моментом 110 Н·м. В магазине есть ключи 0,30 м, 0,45 м и 0,60 м.",
+"A person can push with at most 250 N and a nut is tightened to 110 N·m. The shop sells wrenches 0.30 m, 0.45 m and 0.60 m long."
+],
+[
+"Eng qisqa yaroqli kalit uzunligini hisoblang. Qaysi kalitni olasiz? Uzun kalitning kamchiligi bormi?",
+"Вычислите наименьшую пригодную длину ключа. Какой ключ вы выберете? Есть ли недостаток у длинного?",
+"Work out the shortest wrench length that works. Which wrench would you choose? Does the long one have a drawback?"
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+},
+"F7-B04-M01-O12": {
+"s": "zambil",
+"P": {
+"W": 600,
+"L": 1.6
+},
+"h": "600 N · 0,40 m · 150 N",
+"giv": {
+"W": [
+600,
+"N"
+],
+"d1": [
+0.4,
+"m"
+],
+"F": [
+150,
+"N"
+]
+},
+"say": [
+[
+"Maktab bog‘i uchun zambilg‘altak loyihalaysiz. Yuk 600 N va o‘qdan 0,40 m da. O‘quvchi 150 N dan ortiq kuch qo‘ymasligi kerak.",
+"Вы проектируете тачку для школьного сада. Груз 600 Н в 0,40 м от оси. Ученик не должен прикладывать больше 150 Н.",
+"You design a wheelbarrow for the school garden. The load is 600 N, 0.40 m from the axle. A student must not use more than 150 N."
+],
+[
+"Dastak o‘qdan kamida qancha masofada bo‘lsin? 1,6 m uzun bo‘lib ketsa, boshqa yechim taklif qiling va uni baholang.",
+"На каком, не меньше, расстоянии от оси должны быть ручки? Если 1,6 м слишком длинно, предложите другое решение и оцените его.",
+"How far from the axle, at least, must the handles be? If 1.6 m is too long, suggest another solution and judge it."
+],
+[
+"Endi berilganlarni yozing va masalani o‘zingiz bosqichma-bosqich yeching.",
+"Теперь запишите, что дано, и решите задачу самостоятельно по шагам.",
+"Now write down what is given and solve the problem yourself, step by step."
+]
+]
+}
+}

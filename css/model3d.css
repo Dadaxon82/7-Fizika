@@ -58,3 +58,24 @@ details summary{cursor:pointer;font:700 10.5px 'JetBrains Mono',monospace;letter
   #lupa{width:150px;height:104px;left:auto;right:10px;top:auto;bottom:12px}
   #cap{max-width:calc(100% - 20px)}
 }
+/* m3d.js: yorliq chizig‘i obyekt nuqtasida tugaydi */
+.lb.pin::after{content:'';position:absolute;left:calc(50% + var(--x,0px));top:100%;width:1.5px;height:var(--d,14px);background:currentColor;opacity:.85}
+.plot{display:block;width:100%;height:190px;margin-top:4px}
+.bar{display:flex;align-items:center;gap:6px;margin:5px 0;font-size:12px}.bar span{width:96px;color:#aeb9d0}.bar i{flex:1;height:12px;background:#0b1326;border-radius:6px;overflow:hidden}.bar em{display:block;height:100%;border-radius:6px}.bar b{font:700 12px 'JetBrains Mono',monospace;min-width:58px;text-align:right}
+.seg .btn.yes{border-color:#2f8f63;color:#a7f3cf}.seg .btn.no{border-color:#9f3a3a;color:#fecaca}
+/* qadamli namoyish: subtitr, formula va boshqaruv; masala rejimi; 2D muqobil */
+#cap p{margin:0}#cap .show{font:700 17px 'JetBrains Mono',monospace;color:#f8d98a;text-align:center;margin-bottom:5px}
+#cap .tb{display:flex;gap:6px;align-items:center;margin-top:8px}#cap .tb .btn{min-width:44px;min-height:40px}#cap .tb span{margin-left:auto;font:700 12px 'JetBrains Mono',monospace;color:#aeb9d0}
+body.touring #hud{bottom:auto;top:112px}
+#mb{display:none;position:absolute;right:10px;top:10px;z-index:6;gap:6px}#mb .btn{min-height:40px}
+body.mas #side,body.mas #scenes{display:none}body.mas #mb{display:flex}body.mas #stage{position:fixed;inset:0;height:auto;min-height:0}body.mas .top{max-width:60px}
+body.mas #hud{left:10px;right:10px;bottom:10px;max-width:none}body.mas.touring #hud{top:60px;bottom:auto;max-width:min(420px,calc(100% - 20px));right:auto}body.mas #cap{max-width:calc(100% - 20px);width:640px;bottom:10px;font-size:13.5px}
+#flat{position:absolute;left:60px;top:14px;z-index:4;font:600 11px Inter,sans-serif;color:#0b1326;background:#f5c45e;padding:4px 8px;border-radius:8px;pointer-events:none}body:not(.mas) #flat{top:auto;bottom:120px;left:14px}
+.xt{width:100%;border-collapse:collapse;font:600 12.5px 'JetBrains Mono',monospace}.xt td,.xt th{padding:7px 5px;border-bottom:1px solid #1d2944;text-align:right}.xt tr.sel td{background:#2a2412;color:#f5c45e}.xt tbody tr{cursor:pointer}.xt .btn{min-height:28px;padding:0 8px}
+#side textarea,#side select{width:100%;border-radius:9px;border:1px solid #2b3a5c;background:#050a18;color:#fff;font:500 13px Inter,sans-serif;padding:8px 10px;min-height:44px}
+@media (max-width:760px){#cap{position:absolute;bottom:8px;width:calc(100% - 20px);font-size:13px;padding:8px 10px}body.touring #hud{top:150px;max-width:calc(100% - 20px)}body.mas.touring #hud{top:58px}#cap .show{font-size:15px}}
+@media (min-width:761px){body.touring:not(.mas) #cap{left:14px;transform:none;width:calc(100% - 400px);max-width:640px}}
+body.touring:not(.mas) #side{opacity:.5;pointer-events:none}
+@media (max-width:760px){body.touring:not(.mas) #scenes{display:none}body.touring:not(.mas) #hud{top:60px}}
+.tmr{display:none}.tmr.tm-on{display:inline-block;margin:0 0 8px;padding:6px 12px;border-radius:8px;background:#06100b;color:#6ee7a0;font:700 19px "JetBrains Mono",monospace}@media (max-width:760px){.tmr{display:inline-block;margin:0 0 8px;padding:6px 12px;border-radius:8px;background:#06100b;color:#6ee7a0;font:700 20px 'JetBrains Mono',monospace}}
+@media (max-height:500px) and (min-width:761px){body.touring:not(.mas) #scenes,body.touring:not(.mas) #side{display:none}body.touring:not(.mas) #hud{top:12px;left:62px}body.touring:not(.mas) #cap{width:calc(100% - 28px);max-width:none;bottom:8px;padding:7px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}#cap p{flex:1 1 300px}body.touring:not(.mas) #cap .tb{margin:0}#cap .show{margin:0}}

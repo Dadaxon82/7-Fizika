@@ -316,10 +316,17 @@
     // birliklar: RU da см, мл, м …; UZ va EN da cm, ml, m
     unit: u => t(u),
   };
+  // birliklar: «5 km/h» → RU «5 км/ч»; EN — o‘nli nuqta (masala matnlari: js/yechim.js, js/m3d.js)
+  const RUU = Object.fromEntries('m м|s с|km км|cm см|mm мм|min мин|h ч|ms мс|m/s м/с|km/h км/ч|km/s км/с|cm/s см/с|m/s² м/с²|kg кг|g г|t т|N Н|kN кН|MN МН|J Дж|kJ кДж|MJ МДж|GJ ГДж|TJ ТДж|W Вт|kW кВт|MW МВт|GW ГВт|Pa Па|kPa кПа|MPa МПа|N/m Н/м|N/cm Н/см|kN/m кН/м|N/kg Н/кг|N·m Н·м|kN·m кН·м|N·cm Н·см|kW·h кВт·ч|N/m² Н/м²|N/cm² Н/см²|N·s Н·с|kg·m/s кг·м/с|kg/m³ кг/м³|g/cm³ г/см³|m² м²|m³ м³|cm² см²|mm² мм²|cm³ см³|l л|ml мл|m³/s м³/с|MJ/kg МДж/кг|kJ/kg кДж/кг|km² км²'.split('|').map(x => x.split(' ')));
+  const RUX = new RegExp('(\\d )(' + Object.keys(RUU).sort((a, b) => b.length - a.length).map(x => x.replace(/[/]/g, '\\$&')).join('|') + ')(?![\\w²³/·])', 'g');
+  W.F7U = { un: u => LANG === 'ru' ? RUU[u] || u : u, loc: x => LANG === 'ru' ? String(x).replace(RUX, (z, a, u) => a + RUU[u]) : LANG === 'en' ? String(x).replace(/(\d),(\d)/g, '$1.$2').replace(/(\S) : (?=\S)/g, '$1 ÷ ') : String(x) };
   W.F7V = {
     // 3D namoyish uchun: uz — o'zbekcha manba matni (kalit shundan), page — audio qaysi sahifada
-    say: (uz, page = PAGE) => { V.exclusive(); const s = t(uz); return V.speak('v' + fnv(uz), s.replace(/<[^>]+>/g, ''), page); },
+    say: (uz, page = PAGE, txt) => { V.exclusive(); const s = txt || t(uz); return V.speak('v' + fnv(uz), s.replace(/<[^>]+>/g, ''), page); },
     stop: () => V.halt(), player: V,
+    // MP3 to‘xtagan joyidan davom etadi; qurilma ovozi to‘xtatiladi va gap boshidan o‘qiladi (Android’da synth.pause ishonchsiz)
+    pause: () => { const a = V.audio; if (a && !a.paused && !a.ended) { a.pause(); V.held = V.sid; } else V.halt(); },
+    resume: () => { if (V.held === V.sid && V.audio) V.audio.play().catch(() => V.halt()); V.held = null; },
   };
   // alifbo.js dagi A() endi tarjimani ham qiladi (eski chaqiruvlar o'zgarmaydi)
   if (W.YAF_ALIF) W.YAF_ALIF.A = s => t(s);

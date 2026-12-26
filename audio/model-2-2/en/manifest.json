@@ -1,0 +1,220 @@
+{
+"voice": "en-GB-RyanNeural",
+"items": {
+"v95bcc51a": {
+"f": "audio/model-2-2/en/v95bcc51a.mp3",
+"h": "f306bd0ea880",
+"d": 8.66
+},
+"v52e99624": {
+"f": "audio/model-2-2/en/v52e99624.mp3",
+"h": "f87828640097",
+"d": 10.3
+},
+"v93d71d6b": {
+"f": "audio/model-2-2/en/v93d71d6b.mp3",
+"h": "17265be0ce26",
+"d": 12.96
+},
+"v47f30abc": {
+"f": "audio/model-2-2/en/v47f30abc.mp3",
+"h": "462878173bba",
+"d": 6.65
+},
+"v4334dc47": {
+"f": "audio/model-2-2/en/v4334dc47.mp3",
+"h": "36898bcfdc06",
+"d": 7.94
+},
+"v0617efa8": {
+"f": "audio/model-2-2/en/v0617efa8.mp3",
+"h": "e38cd2108243",
+"d": 7.58
+},
+"vb6199220": {
+"f": "audio/model-2-2/en/vb6199220.mp3",
+"h": "670eb347c53b",
+"d": 9.07
+},
+"vf176320f": {
+"f": "audio/model-2-2/en/vf176320f.mp3",
+"h": "0531ed924872",
+"d": 7.73
+},
+"v20a9739b": {
+"f": "audio/model-2-2/en/v20a9739b.mp3",
+"h": "4166451c32ef",
+"d": 6.84
+},
+"v866ab182": {
+"f": "audio/model-2-2/en/v866ab182.mp3",
+"h": "8947dae1d329",
+"d": 2.93
+},
+"v827f8bec": {
+"f": "audio/model-2-2/en/v827f8bec.mp3",
+"h": "4d903f0da516",
+"d": 5.28
+},
+"vb8b467fe": {
+"f": "audio/model-2-2/en/vb8b467fe.mp3",
+"h": "fd1c9e330aad",
+"d": 12.74
+},
+"v627e079e": {
+"f": "audio/model-2-2/en/v627e079e.mp3",
+"h": "7b42233202ee",
+"d": 7.08
+},
+"v98ff810c": {
+"f": "audio/model-2-2/en/v98ff810c.mp3",
+"h": "3ec0fa0f890b",
+"d": 14.47
+},
+"vf57ba1c0": {
+"f": "audio/model-2-2/en/vf57ba1c0.mp3",
+"h": "1dd188556ec2",
+"d": 17.21
+},
+"v1c1e08a7": {
+"f": "audio/model-2-2/en/v1c1e08a7.mp3",
+"h": "8c3972d59b04",
+"d": 11.42
+},
+"vf2cbde77": {
+"f": "audio/model-2-2/en/vf2cbde77.mp3",
+"h": "14d43c6c00f3",
+"d": 3.58
+},
+"v7ed49be7": {
+"f": "audio/model-2-2/en/v7ed49be7.mp3",
+"h": "0b808d9e57e7",
+"d": 13.01
+},
+"v495fb91d": {
+"f": "audio/model-2-2/en/v495fb91d.mp3",
+"h": "4808ded52e86",
+"d": 8.4
+},
+"v38758f0b": {
+"f": "audio/model-2-2/en/v38758f0b.mp3",
+"h": "263c89b240e4",
+"d": 12.0
+},
+"vbe148351": {
+"f": "audio/model-2-2/en/vbe148351.mp3",
+"h": "28278f29c72a",
+"d": 7.15
+},
+"v8af20771": {
+"f": "audio/model-2-2/en/v8af20771.mp3",
+"h": "885a7aac7458",
+"d": 8.74
+},
+"vd416b6a3": {
+"f": "audio/model-2-2/en/vd416b6a3.mp3",
+"h": "3e2178823d55",
+"d": 3.67
+},
+"v0c2ea69a": {
+"f": "audio/model-2-2/en/v0c2ea69a.mp3",
+"h": "602bd63ff2a8",
+"d": 5.62
+},
+"v32d48446": {
+"f": "audio/model-2-2/en/v32d48446.mp3",
+"h": "0ec522636e9e",
+"d": 4.08
+},
+"vfc699381": {
+"f": "audio/model-2-2/en/vfc699381.mp3",
+"h": "dd557ce0c5cd",
+"d": 13.25
+},
+"vc19713e7": {
+"f": "audio/model-2-2/en/vc19713e7.mp3",
+"h": "62853e5fe971",
+"d": 6.34
+},
+"ve1465c31": {
+"f": "audio/model-2-2/en/ve1465c31.mp3",
+"h": "32bf4b7dd465",
+"d": 9.55
+},
+"v9353ef00": {
+"f": "audio/model-2-2/en/v9353ef00.mp3",
+"h": "9cb5b4b5164a",
+"d": 3.89
+},
+"ved39b408": {
+"f": "audio/model-2-2/en/ved39b408.mp3",
+"h": "22bb4558ad2e",
+"d": 10.08
+},
+"v8906c726": {
+"f": "audio/model-2-2/en/v8906c726.mp3",
+"h": "5282cf6e37d4",
+"d": 6.98
+},
+"v41268ff5": {
+"f": "audio/model-2-2/en/v41268ff5.mp3",
+"h": "aca2033058bf",
+"d": 12.41
+},
+"vc47957a1": {
+"f": "audio/model-2-2/en/vc47957a1.mp3",
+"h": "bd493c490414",
+"d": 7.32
+},
+"va12386b2": {
+"f": "audio/model-2-2/en/va12386b2.mp3",
+"h": "f89b6f72dabd",
+"d": 13.82
+},
+"va2215078": {
+"f": "audio/model-2-2/en/va2215078.mp3",
+"h": "623533cba384",
+"d": 5.74
+},
+"v6a247346": {
+"f": "audio/model-2-2/en/v6a247346.mp3",
+"h": "42be851481bd",
+"d": 10.2
+},
+"vabb0b4a0": {
+"f": "audio/model-2-2/en/vabb0b4a0.mp3",
+"h": "3e4fff31aa67",
+"d": 6.84
+},
+"v8497fafb": {
+"f": "audio/model-2-2/en/v8497fafb.mp3",
+"h": "220cfd020f90",
+"d": 16.1
+},
+"vcadb340f": {
+"f": "audio/model-2-2/en/vcadb340f.mp3",
+"h": "2f5e745c52dd",
+"d": 5.95
+},
+"v2a5331cd": {
+"f": "audio/model-2-2/en/v2a5331cd.mp3",
+"h": "c076f50e4c45",
+"d": 11.69
+},
+"v7690752b": {
+"f": "audio/model-2-2/en/v7690752b.mp3",
+"h": "0bfda7fa1e1b",
+"d": 12.05
+},
+"v3e1a60c8": {
+"f": "audio/model-2-2/en/v3e1a60c8.mp3",
+"h": "027d98432cac",
+"d": 13.44
+},
+"vae999995": {
+"f": "audio/model-2-2/en/vae999995.mp3",
+"h": "53b1d081aa43",
+"d": 12.53
+}
+}
+}
