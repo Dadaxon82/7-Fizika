@@ -13,7 +13,7 @@ Buyruqlar:
 
 Kalit FAQAT muhit o‘zgaruvchisida (yoki .env faylida — u .gitignore da). Kalit saytga ham, repoga ham yozilmaydi.
 """
-import glob, hashlib, html, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
+import glob, hashlib, html, json, os, re, subprocess, sys, tempfile, threading, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -707,6 +707,16 @@ def check_voices(jins):
         sys.exit("Bu ovozlar Azure ro‘yxatida yo‘q: " + ", ".join(miss) + ". «python3 tools/ovoz.py ovozlar» bilan mavjudlarini ko‘ring va VOICES ni yangilang.")
 
 
+QULF = threading.Lock()
+
+
+def manifest_yoz(mp, voice, items):
+    with open(mp + ".tmp", "w", encoding="utf-8", newline="\n") as fh:
+        json.dump({"voice": voice[1], "items": items}, fh, ensure_ascii=False, indent=0)
+        fh.write("\n")
+    os.replace(mp + ".tmp", mp)
+
+
 def cmd_audio(pages, jins, only_lang=None):
     check_voices(jins)
     failed = []
@@ -729,11 +739,16 @@ def cmd_audio(pages, jins, only_lang=None):
                 else:
                     todo.append((cid, parts, hh, rel))
             os.makedirs(os.path.join(ROOT, "audio", page, l), exist_ok=True)
+            tayyor = {**items, **new}
             def one(x):  # bitta bo‘lakdagi xizmat xatosi butun ishni to‘xtatmasin: qolganlari saqlanadi
                 try:
-                    return tts(x[1], l, voice, os.path.join(ROOT, x[3]))
+                    d = tts(x[1], l, voice, os.path.join(ROOT, x[3]))
                 except RuntimeError as e:
                     return e
+                with QULF:  # ish vaqti tugab uzilsa ham tayyor bo‘lak manifestda qolsin
+                    tayyor[x[0]] = {"f": x[3], "h": x[2], "d": d}
+                    manifest_yoz(mp, voice, tayyor)
+                return d
             with ThreadPoolExecutor(4) as ex:  # Umumiy-fizika dagidek 4 ta parallel so‘rov
                 res = list(ex.map(one, todo))
             for k in range(2):  # muvaffaqiyatsizlarini biroz kutib, ketma-ket qayta urinish
@@ -755,10 +770,7 @@ def cmd_audio(pages, jins, only_lang=None):
                     os.unlink(os.path.join(ROOT, items[old]["f"]))
                 except OSError:
                     pass
-            os.makedirs(os.path.dirname(mp), exist_ok=True)
-            with open(mp, "w", encoding="utf-8", newline="\n") as fh:
-                json.dump({"voice": voice[1], "items": new}, fh, ensure_ascii=False, indent=0)
-                fh.write("\n")
+            manifest_yoz(mp, voice, new)
             print(f"{page}/{l}: {made} ta yangi, {len(new) - made} ta o‘zgarmagan ({voice[1]})")
     if failed:  # tayyorlari manifestga yozildi; qolganlari keyingi ishga tushirishda yaratiladi
         sys.exit(f"{len(failed)} ta bo‘lak yaratilmadi:\n" + "\n".join(failed[:20]))
